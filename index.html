@@ -1,0 +1,317 @@
+<title>Radar de startups de salud</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: registro clínico. Cabecera tipo ficha de laboratorio, barra de filtros pegajosa,
+   rejilla de tarjetas con regla superior en vez de sombra. */
+:root {
+  --paper: #f3f5f1;
+  --paper-2: #e9ede7;
+  --ink: #141c19;
+  --ink-2: #4e5b56;
+  --ink-3: #8a9690;
+  --rule: #cfd7d2;
+  --rule-strong: #9eaba5;
+  --accent: #1b6a5a;
+  --accent-ink: #ffffff;
+  --digital: #b9521c;
+  --digital-soft: #f5e3d7;
+  --tag: #dfe7e2;
+  --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", Roboto, sans-serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1513; --paper-2: #161e1b; --ink: #e5ece8; --ink-2: #a3b0aa; --ink-3: #6f7d77;
+    --rule: #26302c; --rule-strong: #46544e; --accent: #5fc5a6; --accent-ink: #0b1411;
+    --digital: #f0924f; --digital-soft: #3a2316; --tag: #22302a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1513; --paper-2: #161e1b; --ink: #e5ece8; --ink-2: #a3b0aa; --ink-3: #6f7d77;
+  --rule: #26302c; --rule-strong: #46544e; --accent: #5fc5a6; --accent-ink: #0b1411;
+  --digital: #f0924f; --digital-soft: #3a2316; --tag: #22302a; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.5 var(--body); margin: 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Masthead */
+.mast { padding-block: 28px 18px; border-bottom: 2px solid var(--ink); display: grid; gap: 14px; }
+.mast-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+.eyebrow { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02em; margin: 6px 0 0; text-wrap: balance; }
+.mast-meta { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 400 12.5px/1.4 var(--mono); color: var(--ink-2); }
+.mast-meta b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* Campañas */
+.camps { border-bottom: 1px solid var(--rule); }
+.camps summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding-block: 12px; font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+.camps summary::-webkit-details-marker { display: none; }
+.camps summary::after { content: "+"; margin-left: auto; font-size: 16px; color: var(--ink-3); }
+.camps[open] summary::after { content: "–"; }
+.camps-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; padding-bottom: 16px; }
+.camp { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; min-width: 0; }
+.camp b { font: 600 15px/1.25 var(--display); display: block; }
+.camp .f { font: 500 12px/1.4 var(--mono); color: var(--accent); }
+.camp .t { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.camp .d { font: 400 11px/1.4 var(--mono); color: var(--ink-3); }
+
+/* Toolbar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding-block: 10px; }
+.search { flex: 1 1 240px; min-width: 0; display: flex; align-items: center; gap: 8px; border: 1px solid var(--rule-strong); background: var(--paper-2); border-radius: 3px; padding: 0 10px; }
+.search input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: 400 14px/2.2 var(--body); outline: none; }
+.search svg { width: 15px; height: 15px; color: var(--ink-3); flex: none; }
+.seg { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 3px; overflow: hidden; }
+.seg button { border: 0; background: var(--paper-2); color: var(--ink-2); font: 500 12.5px/1 var(--body); padding: 9px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule-strong); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.sel { position: relative; }
+.sel select { appearance: none; -webkit-appearance: none; border: 1px solid var(--rule-strong); background: var(--paper-2); color: var(--ink); border-radius: 3px; font: 500 12.5px/1 var(--body); padding: 9px 28px 9px 10px; cursor: pointer; max-width: 200px; }
+.sel::after { content: ""; position: absolute; right: 11px; top: 50%; width: 6px; height: 6px; border-right: 1.5px solid var(--ink-2); border-bottom: 1.5px solid var(--ink-2); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.clear { border: 0; background: transparent; color: var(--ink-2); font: 500 12.5px/1 var(--body); padding: 9px 6px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.clear[hidden] { display: none; }
+
+/* Resultado */
+.status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding-block: 14px 4px; font: 400 12.5px/1.4 var(--mono); color: var(--ink-2); }
+.status b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; padding-block: 10px 48px; }
+.card { border-top: 1.5px solid var(--ink); padding: 12px 0 14px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.card.is-digital { border-top-color: var(--digital); }
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.card h2 { margin: 0; font: 600 20px/1.15 var(--display); letter-spacing: -.01em; }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a:hover { color: var(--accent); }
+.src { flex: none; font: 500 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-top: 5px; }
+.card .pitch { margin: 0; color: var(--ink); font-size: 14px; line-height: 1.45; }
+.card .where { font: 400 12px/1.4 var(--mono); color: var(--ink-2); }
+.card .where span + span::before { content: " · "; color: var(--ink-3); }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font: 500 11px/1 var(--body); padding: 5px 7px; border-radius: 2px; background: var(--tag); color: var(--ink-2); }
+.tag.dg { background: var(--digital-soft); color: var(--digital); }
+.card-foot { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 2px; }
+.fund { font: 500 16px/1 var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); }
+.fund.none { color: var(--ink-3); font-size: 12px; }
+.date { font: 400 11.5px/1 var(--mono); color: var(--ink-3); }
+.empty { padding-block: 40px; color: var(--ink-2); text-align: center; }
+.more { display: block; margin: 0 auto 56px; border: 1px solid var(--rule-strong); background: var(--paper-2); color: var(--ink); font: 500 13px/1 var(--body); padding: 12px 20px; border-radius: 3px; cursor: pointer; }
+.more[hidden] { display: none; }
+.foot { border-top: 1px solid var(--rule); padding-block: 14px 28px; font: 400 11.5px/1.5 var(--mono); color: var(--ink-3); }
+@media (max-width: 520px) {
+  .sel select { max-width: 150px; }
+  .card h2 { font-size: 18px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card { animation: in .25s ease both; }
+  @keyframes in { from { opacity: .35; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+}
+</style>
+
+<header class="wrap mast">
+  <div class="mast-top">
+    <div>
+      <div class="eyebrow">Registro privado · salud digital, biotech, medtech</div>
+      <h1>Radar de startups de salud</h1>
+    </div>
+    <div class="mast-meta" id="meta">
+      <span>cargando…</span>
+    </div>
+  </div>
+</header>
+
+<section class="wrap">
+  <details class="camps" id="camps" hidden>
+    <summary><span>En campaña en Capital Cell</span><span id="camps-n"></span></summary>
+    <div class="camps-list" id="camps-list"></div>
+  </details>
+</section>
+
+<div class="bar">
+  <div class="wrap">
+    <label class="search" for="q">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.5 10.5 3.5 3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar nombre, pitch, sector, país…" autocomplete="off">
+    </label>
+    <div class="seg" role="group" aria-label="Tipo">
+      <button type="button" id="seg-all" aria-pressed="true">Todas</button>
+      <button type="button" id="seg-digital" aria-pressed="false">Digital / IA</button>
+    </div>
+    <div class="sel"><select id="country" aria-label="País"><option value="">Todos los países</option></select></div>
+    <div class="sel"><select id="src" aria-label="Fuente"><option value="">Ambas fuentes</option><option value="BioExpert">BioExpert</option><option value="StartUp Health">StartUp Health</option></select></div>
+    <div class="sel"><select id="sort" aria-label="Orden"><option value="recent">Más reciente</option><option value="round">Mayor ronda</option><option value="az">A – Z</option></select></div>
+    <button type="button" class="clear" id="clear" hidden>Limpiar filtros</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="status"><span id="count">—</span><span id="hint"></span></div>
+  <div class="grid" id="grid"></div>
+  <button type="button" class="more" id="more" hidden>Mostrar más</button>
+</main>
+
+<footer class="wrap foot" id="foot"></footer>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
+                   ene: 0, abr: 3, ago: 7, dic: 11 };
+  const COUNTRY_FIX = { 'uk': 'United Kingdom', 'united kingdom': 'United Kingdom', 'usa': 'USA', 'us': 'USA', 'united states': 'USA' };
+  const PAGE = 90;
+  let all = [], view = [], shown = PAGE;
+  const state = { q: '', digital: false, country: '', src: '', sort: 'recent' };
+
+  function parseDate(d) {
+    const m = /^(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})$/.exec((d || '').trim());
+    if (!m) return 0;
+    const mo = MONTHS[m[2].toLowerCase()];
+    return mo == null ? 0 : Date.UTC(+m[3], mo, +m[1]);
+  }
+  function parseAmount(f) {
+    if (!f) return 0;
+    const s = f.replace(/\s/g, '');
+    const mm = /([\d.,]+)\s*M/i.exec(f);
+    if (mm) return parseFloat(mm[1].replace('.', '').replace(',', '.')) * 1e6;
+    const digits = s.replace(/[^\d]/g, '');
+    return digits ? +digits : 0;
+  }
+  function countries(c) {
+    return (c || '').split(/\s*[,/]\s*/).filter(Boolean).map((x) => COUNTRY_FIX[x.toLowerCase()] || x.replace(/kingdom/i, 'Kingdom'));
+  }
+  function esc(s) { return String(s || '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
+
+  function prep(s, i) {
+    s._i = i; s._t = parseDate(s.d); s._amt = parseAmount(s.f); s._cs = countries(s.c);
+    s._hay = [s.n, s.t, s.c, (s.s || []).join(' '), s.st, s.src, s.fo].join(' ').toLowerCase();
+    return s;
+  }
+
+  function apply() {
+    const q = state.q.trim().toLowerCase();
+    view = all.filter((s) =>
+      (!state.digital || s.dg) &&
+      (!state.src || s.src === state.src) &&
+      (!state.country || s._cs.includes(state.country)) &&
+      (!q || s._hay.includes(q)));
+    if (state.sort === 'round') view.sort((a, b) => (b._amt - a._amt) || (b._t - a._t) || (a._i - b._i));
+    else if (state.sort === 'az') view.sort((a, b) => a.n.localeCompare(b.n, 'es', { sensitivity: 'base' }));
+    else view.sort((a, b) => (b._t - a._t) || (a._i - b._i));
+    shown = PAGE;
+    render();
+    const active = q || state.digital || state.country || state.src;
+    $('clear').hidden = !active;
+    save();
+  }
+
+  function card(s) {
+    const name = s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n);
+    const where = [s.c, s.st].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join('');
+    const tags = (s.s || []).map((x) => `<span class="tag">${esc(x)}</span>`).join('') + (s.dg ? '<span class="tag dg">Digital / IA</span>' : '');
+    const fund = s.f ? `<span class="fund">${esc(s.f)}</span>` : '<span class="fund none">ronda no indicada</span>';
+    const extra = [s.y ? `fund. ${esc(s.y)}` : '', s.fo ? esc(s.fo) : ''].filter(Boolean).join(' · ');
+    return `<article class="card${s.dg ? ' is-digital' : ''}">
+      <div class="card-head"><h2>${name}</h2><span class="src">${esc(s.src)}</span></div>
+      ${s.t ? `<p class="pitch">${esc(s.t)}</p>` : ''}
+      ${where ? `<div class="where">${where}</div>` : ''}
+      ${extra ? `<div class="where"><span>${extra}</span></div>` : ''}
+      ${tags ? `<div class="tags">${tags}</div>` : ''}
+      <div class="card-foot">${fund}<span class="date">${esc(s.d)}</span></div>
+    </article>`;
+  }
+
+  function render() {
+    const grid = $('grid');
+    if (!view.length) {
+      grid.innerHTML = '<div class="empty">Ninguna startup coincide con estos filtros.</div>';
+    } else {
+      grid.innerHTML = view.slice(0, shown).map(card).join('');
+    }
+    $('more').hidden = shown >= view.length;
+    const total = all.length;
+    $('count').innerHTML = view.length === total ? `<b>${total}</b> startups` : `<b>${view.length}</b> de ${total} startups`;
+    const dg = view.filter((s) => s.dg).length;
+    const be = view.filter((s) => s.src === 'BioExpert').length;
+    $('hint').textContent = `${dg} digital / IA · ${be} BioExpert · ${view.length - be} StartUp Health`;
+  }
+
+  function fillCountries() {
+    const counts = new Map();
+    all.forEach((s) => s._cs.forEach((c) => { if (c !== '__none') counts.set(c, (counts.get(c) || 0) + 1); }));
+    const sel = $('country');
+    [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${n})`; sel.appendChild(o); });
+    const blank = all.filter((s) => !s.c).length;
+    if (blank) { const o = document.createElement('option'); o.value = '__none'; o.textContent = `Sin país indicado (${blank})`; sel.appendChild(o); }
+  }
+
+  function renderCampaigns(camps) {
+    if (!camps || !camps.length) return;
+    $('camps').hidden = false;
+    $('camps-n').textContent = `${camps.length} campañas`;
+    $('camps-list').innerHTML = camps.map((c) => `<div class="camp">
+      <b>${c.u ? `<a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a>` : esc(c.n)}</b>
+      ${c.f ? `<div class="f">${esc(c.f)}</div>` : ''}
+      ${c.t ? `<div class="t">${esc(c.t)}</div>` : ''}
+      <div class="d">${esc(c.d)}${c.dg ? ' · digital' : ''}</div>
+    </div>`).join('');
+  }
+
+  function save() { try { localStorage.setItem('radar-filters', JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ } }
+  function restore() {
+    try {
+      const s = JSON.parse(localStorage.getItem('radar-filters') || 'null');
+      if (s) Object.assign(state, s);
+    } catch (e) { /* sin almacenamiento */ }
+    $('q').value = state.q; $('src').value = state.src; $('sort').value = state.sort;
+    $('seg-all').setAttribute('aria-pressed', String(!state.digital));
+    $('seg-digital').setAttribute('aria-pressed', String(state.digital));
+  }
+
+  function wire() {
+    $('q').addEventListener('input', (e) => { state.q = e.target.value; apply(); });
+    $('seg-all').addEventListener('click', () => { state.digital = false; $('seg-all').setAttribute('aria-pressed', 'true'); $('seg-digital').setAttribute('aria-pressed', 'false'); apply(); });
+    $('seg-digital').addEventListener('click', () => { state.digital = true; $('seg-all').setAttribute('aria-pressed', 'false'); $('seg-digital').setAttribute('aria-pressed', 'true'); apply(); });
+    $('country').addEventListener('change', (e) => { state.country = e.target.value; apply(); });
+    $('src').addEventListener('change', (e) => { state.src = e.target.value; apply(); });
+    $('sort').addEventListener('change', (e) => { state.sort = e.target.value; apply(); });
+    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', digital: false, country: '', src: '' }); restore(); $('country').value = ''; apply(); });
+    $('more').addEventListener('click', () => { shown += PAGE; render(); });
+  }
+
+  function boot(data) {
+    all = (data.startups || []).map(prep);
+    all.forEach((s) => { if (!s._cs.length) s._cs = ['__none']; }); // "__none" = fichas sin país
+    $('meta').innerHTML = `<span>Actualizado <b>${esc(data.generado || '')}</b></span><span><b>${all.length}</b> startups</span><span>BioExpert <b>${data.bioexpert || 0}</b></span><span>StartUp Health <b>${data.startup_health || 0}</b></span>`;
+    $('foot').textContent = (data.fuentes ? 'Fuentes: ' + data.fuentes + '. ' : '') + 'Campos en blanco = no constaba en el correo. Marca Digital/IA por heurística sobre sector y pitch.';
+    fillCountries();
+    renderCampaigns(data.campanias_capital_cell);
+    restore();
+    $('country').value = state.country;
+    if ($('country').value !== state.country) state.country = '';
+    wire();
+    apply();
+  }
+
+  function fail(msg) {
+    $('meta').innerHTML = '<span>sin datos</span>';
+    $('grid').innerHTML = `<div class="empty">No se ha podido cargar <code>startups-data.json</code>. ${esc(msg)}</div>`;
+    $('count').textContent = '—';
+  }
+
+  const inline = document.getElementById('radar-data');
+  if (inline) {
+    try { boot(JSON.parse(inline.textContent)); } catch (e) { fail(e.message); }
+  } else {
+    fetch('startups-data.json', { cache: 'no-cache' })
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(boot)
+      .catch((e) => fail(e.message));
+  }
+})();
+</script>

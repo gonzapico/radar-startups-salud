@@ -1,0 +1,130 @@
+# Nombres que NO son startups en los boletines de StartUp Health (uno por línea, sin distinguir mayúsculas).
+# Personas, secciones, eventos, temas, países/ciudades y organizaciones del propio StartUp Health.
+# Añade aquí lo que se cuele en un refresco.
+StartUp Health
+StartUp Health TV
+StartUp Health NOW
+StartUp Health Insider
+StartUp Health Insights
+StartUp Health Community
+Health Transformer
+Health Transformers
+Health Transformer Journal
+Health Moonshot
+Health Moonshots
+Moonshot Moments
+Apollo House
+Apollo House Participants
+Unity Stoakes
+Steven Krein
+Esther Dyson
+Vinod Khosla
+Richard Lui
+Sami Inkinen
+Jennifer Hankin
+Nicole Kinsey
+Larry Cordisco
+Today
+Yesterday
+Tomorrow
+This
+That
+These
+Those
+There
+Here
+What
+When
+Where
+Why
+How
+It
+We
+You
+They
+He
+She
+Our
+The
+Watch
+Read
+Join
+Learn
+Follow
+Members
+Founders
+Investors
+Everyone
+Someone
+Nobody
+AI
+Health
+Healthcare
+Medicare
+Medicaid
+Alzheimer
+Alzheimer's
+Dementia
+Diabetes
+Cancer
+Caregiving
+Mental Health
+Women
+Children
+Kids
+Patients
+Doctors
+Nurses
+Hospitals
+Providers
+Payers
+Pharma
+Congress
+FDA
+CMS
+NIH
+WHO
+HHS
+United States
+US
+USA
+America
+Americans
+New York
+San Francisco
+Boston
+Chicago
+Los Angeles
+London
+Barcelona
+Madrid
+Spain
+Europe
+Africa
+Asia
+Australia
+Canada
+India
+China
+Israel
+Montana
+California
+Texas
+Florida
+The Digest
+MWC
+HLTH
+ViVE
+HIMSS
+JPM
+TEDMED
+Blue Shield
+Validation Institute
+PR Newswire
+PRWeb
+Forbes
+Fortune
+Fast Company
+TechCrunch
+Rock Health
+Boomerang Ventures

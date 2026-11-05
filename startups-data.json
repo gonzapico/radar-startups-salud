@@ -1,0 +1,8621 @@
+{
+ "generado": "2026-11-05",
+ "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026)",
+ "total_startups": 551,
+ "bioexpert": 391,
+ "startup_health": 160,
+ "bioexpert_con_ficha_completa": 308,
+ "nota": "Campos: n=nombre, c=pais, s=sectores, st=fase, f=ronda que busca, t=idea/pitch, d=fecha del correo, dg=digital/IA, y=año fundación, fo=fundadores, u=enlace fuente, src=fuente. StartUp Health: nombres por heurística (puede haber ruido residual); faltan empresas mencionadas en formatos antiguos sin patrón claro. Refresco semanal automático (viernes 9:00 Atlantic/Canary): ver README del proyecto startup-radar.",
+ "startups": [
+  {
+   "n": "IMD Pharma",
+   "c": "France",
+   "s": [
+    "Immunology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Resolving Inflammation without Immunosuppression",
+   "d": "5 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/imd-pharma/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kolathera",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Preventing fractures in fragile bone disease?",
+   "d": "5 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kolathera/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MediVIE Tech",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Continuous monitoring of five vital signs?",
+   "d": "5 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medivie-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Golden Gait",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Helping Parkinson’s patients walk safely again?",
+   "d": "5 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/golden-gait-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Artiness",
+   "c": "Italy",
+   "s": [
+    "Cardiology",
+    "Medical Imaging"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€5,000,000",
+   "t": "The Heart in 3D",
+   "d": "5 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/artiness/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ovocia",
+   "c": "France",
+   "s": [
+    "Fertility",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€800,000",
+   "t": "The right embryo at the right time",
+   "d": "4 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ovocia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Golden Gait Biotech",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Drug Development"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,200,000",
+   "t": "Helping Parkinson's Patients Walk Safely Again",
+   "d": "3 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/golden-gait-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "OncoRNA",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A cancer vaccine for any and every tumour?",
+   "d": "3 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/oncorna/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Smartery",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A fully endovascular ascending aorta implant?",
+   "d": "3 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/smartery/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MediVie",
+   "c": "France",
+   "s": [
+    "Critical Care",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€850,000",
+   "t": "Vital Signs at any Time",
+   "d": "3 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medivie-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "OSMO Medtech",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "Fluid volume: The crucial factor in heart failure care",
+   "d": "12 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/osmo-medtech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Neocor",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A dual-action cardiac regeneration platform?",
+   "d": "12 Oct 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neocor-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aceso Tx",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "RNA therapy to restore breath in cystic fibrosis?",
+   "d": "12 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aceso-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aceso Therapeutics",
+   "c": "France",
+   "s": [
+    "Respiratory Diseases",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "RNA Therapy to Restore Breath",
+   "d": "8 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aceso-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VitroScan",
+   "c": "Netherlands",
+   "s": [
+    "Oncology",
+    "Predictive Medicine"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€3,900,000",
+   "t": "Predictive AI for Ovarian Cancer Diagnosis",
+   "d": "8 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vitroscan/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BotaniX",
+   "c": "France",
+   "s": [
+    "Transversal",
+    "Drug Delivery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€1,500,000",
+   "t": "Will Plant-Derived Nanovesicles take over Drug Delivery?",
+   "d": "7 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/botanix-tower-farm/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Telendo",
+   "c": "France",
+   "s": [
+    "Urology",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Mapping the bladder for improved endoscopy analysis and documentation",
+   "d": "6 Oct 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/telendo/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kahimmune",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€1,500,000",
+   "t": "Unlocking the dark genome against cancer",
+   "d": "5 Oct 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kahimmune-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "OWL Lifesciences",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Brain Models with Perfusion",
+   "d": "30 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/owl-lifesciences-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Neocor Therapeutics",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Regenerative Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€5,000,000",
+   "t": "Dual-Action Cardiac Regeneration",
+   "d": "30 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neocor-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Vacuum Cancer",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "A vacuum cleaner for the tumour microenvironment",
+   "d": "29 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vacuum-cancer-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Endostart",
+   "c": "Italy",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€4,500,000",
+   "t": "A magnetic balloon for advanced endoscopy",
+   "d": "28 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kinergy-technologies-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kinergy",
+   "c": "Spain",
+   "s": [
+    "Rehabilitation",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "Avoiding sports injuries with adaptive resistance",
+   "d": "24 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kinergy-technologies-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ai.Qimia",
+   "c": "Switzerland",
+   "s": [
+    "Oncology",
+    "Artificial Intelligence"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€850,000",
+   "t": "Simulating scalability in process chemistry",
+   "d": "24 Sep 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ai-qimia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BioVie",
+   "c": "United Kingdom",
+   "s": [
+    "Psychiatry",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "£750,000",
+   "t": "An at-home device to break the cycle of depression?",
+   "d": "22 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biovie-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "nawu",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Breath-based diagnostics for respiratory infections?",
+   "d": "22 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nawu-diagnostics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Paindrainer AB",
+   "c": "Sweden",
+   "s": [
+    "Pain Management",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "Reducing pain by more than 70% with AI?",
+   "d": "18 Sep 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/paindrainer-ab/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Healshape",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€9,000,000",
+   "t": "Complication-Free Breast Reconstruction",
+   "d": "16 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/healshape/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BioQ",
+   "c": "USA",
+   "s": [
+    "Dermatology",
+    "Regenerative Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2500,000",
+   "t": "Female Baldness - An Underaddressed Issue",
+   "d": "16 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bioq/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Haermonics",
+   "c": "Netherlands",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,000,000",
+   "t": "Preventing Cardiac Surgery Bleeding Complications",
+   "d": "15 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/haermonics-bv/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "nawu Diagnostics",
+   "c": "France",
+   "s": [
+    "Infectious Diseases",
+    "Diagnostics"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€1,000,000",
+   "t": "No Swab, no Lab, just Breath",
+   "d": "14 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nawu-diagnostics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Noctua Care",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "Digital Therapy for Cardiovascular Health",
+   "d": "10 Sep 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/noctua-care/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "LeoMab",
+   "c": "Switzerland",
+   "s": [
+    "Hematology",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€2,000,000",
+   "t": "Non-Toxic Stem Cell Transplant Conditioning",
+   "d": "8 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/leomab/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MicroBrain",
+   "c": "France",
+   "s": [
+    "Transversal",
+    "Diagnostics"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€600,000",
+   "t": "Animal-free cardiotoxicity testing",
+   "d": "8 Sep 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/microbrain-biotech-sas/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Noctuamed",
+   "c": "Spain",
+   "s": [
+    "Cardiology",
+    "Artificial Intelligence"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500,000",
+   "t": "Monitoring Heartbeat 365 Days a Year",
+   "d": "28 Aug 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/noctuamed/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CardioMatrix",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Non-blood-contact support for failing hearts?",
+   "d": "28 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cambridge-cardiomatrix-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VRAIn",
+   "c": "Spain",
+   "s": [
+    "Trauma & Surgery",
+    "Artificial Intelligence"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€660,000",
+   "t": "Bringing Bioimages to Life",
+   "d": "27 Aug 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vrain-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cambridge CardioMatrix",
+   "c": "United Kingdom",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "£1,000,000",
+   "t": "Non-blood-contact cardiac support for heart failure",
+   "d": "26 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cambridge-cardiomatrix-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Amy",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "The First Biopsychosocial AI Assitant for Elderly Care?",
+   "d": "26 Aug 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ibh-inteligencia-para-el-bienestar-humano/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MSInsight",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "Identifying MSI for Better Immunotherapy Selection",
+   "d": "24 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/msinsight-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Quiddita",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Gene editing with a 10x higher efficiency than CRISPR?",
+   "d": "24 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/quidditas-sa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "RNAlead",
+   "c": "France",
+   "s": [
+    "Drug Delivery",
+    "Bioengineering"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "A delivery platform for next generation RNA therapeutics",
+   "d": "24 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/rnalead/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "fetaLife",
+   "c": "Spain",
+   "s": [
+    "Obstetrics",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€8,000,000",
+   "t": "A radical new approach to preterm newborn care",
+   "d": "21 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/fetalife-technologies-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Quidditas",
+   "c": "Belgium",
+   "s": [
+    "Oncology",
+    "Genomics & Gene Therapy"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€500,000",
+   "t": "Gene editing with 10x higher efficiency than CRISPR?",
+   "d": "14 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/quidditas-sa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tinnitus",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A home-based bimodal therapy for tinnitus?",
+   "d": "14 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/jtg-solutions-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Alia Santé",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Artificial Intelligence"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€750,000",
+   "t": "Are synthetic patients the future of clinical research?",
+   "d": "14 Aug 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/alia-sante/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "IBH",
+   "c": "Spain",
+   "s": [
+    "Elderly Care",
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€700,000",
+   "t": "Beyond health monitoring to comprehensive elderly care",
+   "d": "13 Aug 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ibh-inteligencia-para-el-bienestar-humano/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "GreenBone",
+   "c": "Italy",
+   "s": [
+    "Orthopaedics",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€20,000,000",
+   "t": "A bone regeneration technology to replace autografts",
+   "d": "13 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/greenbone-ortho-spa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tinniless",
+   "c": "United Kingdom",
+   "s": [
+    "Otolaryngology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,400,000",
+   "t": "Addressing one of the largest untreated neurological markets",
+   "d": "12 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/jtg-solutions-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kyrexa",
+   "c": "United Kingdom",
+   "s": [
+    "Animal Health",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "£1,500,000",
+   "t": "Dogs get cancer too... and they need a treatment that works",
+   "d": "10 Aug 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kyrexa-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Longevity Hub",
+   "c": "Spain",
+   "s": [
+    "Longevity",
+    "Digital Health"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€400,000",
+   "t": "Converting longevity science into actual healthy lifespan increases ",
+   "d": "29 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/longevity-hub/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CardioDyn",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Improving surivival rates for cardiogenic shock?",
+   "d": "29 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bypa-medical-solutions/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ICHORtec",
+   "c": "Germany",
+   "s": [
+    "Oncology",
+    "Biochemistry"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€1,500,000",
+   "t": "The right antibody for the right patient",
+   "d": "29 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ichortec-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VRET",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€300,000",
+   "t": "Curing phobias with VR exposure therapy",
+   "d": "28 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vret/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "IPCure",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€800,000",
+   "t": "A dual-mechanism disease-modifying treatment for dementia",
+   "d": "28 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ipcure/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Precise Health",
+   "c": "Switzerland",
+   "s": [
+    "Infectious Diseases",
+    "Artificial Intelligence"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€6,000,000",
+   "t": "Reinforcing antibiotics instead of replacing them?",
+   "d": "27 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/precise-health-sa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "HemaVision",
+   "c": "France",
+   "s": [
+    "Hematology",
+    "Cell Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Preventing cell therapy batch failure",
+   "d": "24 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/hemavision/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Nataly",
+   "c": "Spain",
+   "s": [
+    "Gynecology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Lifesaving quantification of postpartum hemorrhage",
+   "d": "23 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nataly/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Bypa Medical Solutions",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Improving survival rates for cardiogenic shock from 40% to 70%",
+   "d": "21 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bypa-medical-solutions/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "T-heart",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€8,000,000",
+   "t": "Tricuspid valve repacement in one simple step",
+   "d": "20 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/t-heart-sas/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "a-gO",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Preventive Medicine"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,500,000",
+   "t": "Measuring brain health from a five-minute walk",
+   "d": "17 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/a-go/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Samira",
+   "c": "Spain",
+   "s": [
+    "Respiratory Diseases",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€500,000",
+   "t": "Improving asthma outcomes with VR and video games?",
+   "d": "15 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/samira-dtx-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ispiron",
+   "c": "France",
+   "s": [
+    "Transversal",
+    "Synthetic Biology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Compressing 1000L of biomanufacturing into a 25L smart bioreactor?",
+   "d": "14 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ispiron/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Augmenteeth",
+   "c": "France",
+   "s": [
+    "Dentistry",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€5,000,000",
+   "t": "Improving the accuracy and safety of dental surgery with mixed reality",
+   "d": "14 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/augmenteeth/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Procope",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "An artificial heart for all shapes and sizes",
+   "d": "10 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/procope-medicals-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kiur",
+   "c": "Spain",
+   "s": [
+    "Elderly Care",
+    "Artifical Intelligence"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "Faster healing and fewer infections with AI-driven chronic wound management",
+   "d": "10 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kiur-healthcare-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VG2D Pharma",
+   "c": "France",
+   "s": [
+    "Respiratory Diseases",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€700,000",
+   "t": "A Cystic Fibrosis (CF) treatment that addresses the root cause and the symptoms",
+   "d": "9 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vg2d-pharma/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ansana",
+   "c": "Netherlands",
+   "s": [
+    "Trauma & Surgery",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€600,000",
+   "t": "Reducing OR utilization and throughput inefficiencies",
+   "d": "9 Jul 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ansana-b-v/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BrainOmega",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "Combining molecular and evironmental simulation in drug discovery",
+   "d": "7 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/brainomega/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Lifesome",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Nanotechnology"
+   ],
+   "st": "Proptotyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "A nanocarrier with intrinsic antitumoural activity",
+   "d": "6 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/lifesome/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Biometriks Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Adaptive neuromodulation for brain injury healing?",
+   "d": "6 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biometriks-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "New Leap",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€250,000",
+   "t": "Reproducible psilocybin for next generation mental health treatments",
+   "d": "6 Jul 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/newleap-biotech-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "FatrixGel",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Drug Discovery"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,600,000",
+   "t": "Human-Derived Extracellular Matrices for Drug Discovery",
+   "d": "29 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/fatrixgel/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MoAskin",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A non-immunosuppressive treatment for psoriasis?",
+   "d": "29 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/moaskin-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Star Tric",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A tailored transcatheter solution to tricuspid regurgitation?",
+   "d": "29 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/startric/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "kurae health",
+   "c": "Spain",
+   "s": [
+    "Dermatology",
+    "Artificial Intelligence"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€800,000",
+   "t": "Remote visual monitoring of diabetic foot ulcers",
+   "d": "26 Jun 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kurae-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Biometriks",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,500,000",
+   "t": "Healing the brain with neuromodulation",
+   "d": "23 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biometriks-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Terapet",
+   "c": "Switzerland",
+   "s": [
+    "Oncology",
+    "Medial Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€5,000,000",
+   "t": "Whole body PET scans for a fraction of the time and cost",
+   "d": "19 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/terapet/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "HD Immune",
+   "c": "Austria",
+   "s": [
+    "Neurology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€300,000",
+   "t": "Are antibodies the answer to curing Huntington's?",
+   "d": "18 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/hd-immune-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Allogenica",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Cell Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Engineering T cells at the precursor stage for better safety, efficacy and durability",
+   "d": "18 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/allogenica-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Start Tric 🖖",
+   "c": "Italy",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "A tailored transcatheter solution to tricuspid regurgitation?",
+   "d": "17 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/startric/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Fecundis",
+   "c": "Spain",
+   "s": [
+    "Gynaecology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€3,500,000",
+   "t": "Activating sperm cells to improve IVF success rates",
+   "d": "16 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/fecundis-lab-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Microomics",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Genomics"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500,000",
+   "t": "Real-world interpretation of microbiome data",
+   "d": "16 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/microomics-systems-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "See2Cure",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Nanotechnology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Making solid tumours visible down to a millimetre scale",
+   "d": "15 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/see2cure/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MoAskin Therapeutics",
+   "c": "Spain",
+   "s": [
+    "Dermatology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Treating psoriasis without broad immunosuppresion or side effects",
+   "d": "15 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/moaskin-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aligned Bio",
+   "c": "Sweden",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Single molecule precision for any benchtop NGS instrument? ",
+   "d": "12 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aligned-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Captain T Cell",
+   "c": "Germany",
+   "s": [
+    "Oncology",
+    "Cell Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,300,000",
+   "t": "The CAR-T alternative for solid tumours ",
+   "d": "11 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/captain-t-cell-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Dheart",
+   "c": "Spain",
+   "s": [
+    "Cardiology",
+    "Artificial Intelligence"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€650,000",
+   "t": "Is an 80% reduction in response time to cardiac events possible? ",
+   "d": "10 Jun 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Loutkar Robotics",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€500,000",
+   "t": "Modular Mobility Assistance for Neurological Injury",
+   "d": "9 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/loutkar-robotics-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "IRM.Life",
+   "c": "Belgium",
+   "s": [
+    "Health Administration",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Wireless powering of medical devices ",
+   "d": "2 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nicola-bv-irm-life/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Protevo Bio",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Making antibody production scalable and affordable?",
+   "d": "2 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/protevo-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Promethenz",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Nanotechnology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Producing chemotherapeutics at the tumour site ",
+   "d": "1 Jun 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/promethenz/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Loma Therapeutics",
+   "c": "Denmark",
+   "s": [
+    "Oncology",
+    "Gene Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Broader, stronger protection against HPV+ cancers ",
+   "d": "29 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/loma-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Iguana",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A vaccine against a common gastrointestinal bacteria?",
+   "d": "29 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/iguana-biotechnology-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MIMA",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Painless breast cancer screening for dense breast tissue?",
+   "d": "29 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mima-technologies-p-c/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CGenetix",
+   "c": "France",
+   "s": [
+    "Nephrology",
+    "Diagnostics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,500,000",
+   "t": "Quick, non-invasive organ rejection screening? ",
+   "d": "27 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cgenetix-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Protevo",
+   "c": "Germany",
+   "s": [
+    "Immunology",
+    "Synthetic Biology"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€3,000,000",
+   "t": "Making antibody production scalable and affordable ",
+   "d": "27 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/protevo-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MIMA Technologies",
+   "c": "Greece",
+   "s": [
+    "Oncology",
+    "Medical Imaging"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,200,000",
+   "t": "Breast cancer screening without the pain and radiation ",
+   "d": "25 May 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mima-technologies-p-c/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Criam Knowledge",
+   "c": "Portugal",
+   "s": [
+    "Infectious Diseases",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Point-of-care blood typing in under 5 minutes",
+   "d": "22 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/criam-knowledge-lda/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Famba",
+   "c": "Spain",
+   "s": [
+    "Infectious Diseases",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€500,000",
+   "t": "Moving from reaction to prediction of global disease outbreaks",
+   "d": "21 May 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/global-health-innovative-solutions-ghis/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Novepa",
+   "c": "Spain",
+   "s": [
+    "Cardiology",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€500,000",
+   "t": "The combined statin therapy of the future?",
+   "d": "21 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/novepa-therapeutics-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Humanithics",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Medical Devices"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€1,300,000",
+   "t": "Genetic identification in minutes",
+   "d": "20 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/humanithics-dnaid/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Lucky Loop",
+   "c": "Sweden",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€200,000",
+   "t": "Diagnosing Pancreating Cancer in Time",
+   "d": "19 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/lucky-loop-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Elixion",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Quantum-insights for true causation in drug discovery?",
+   "d": "19 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/elixion-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "3dthinks",
+   "c": "Spain",
+   "s": [
+    "Endocrinology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€400,000",
+   "t": "Pocket-sized continuous cortisol monitoring",
+   "d": "18 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/3dthinks/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Iguana Biotechnology",
+   "c": "Germany",
+   "s": [
+    "Gastroenterology",
+    "Vaccines"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€4,000,000",
+   "t": "Protection against multiple gastrointestinal conditions?",
+   "d": "18 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/iguana-biotechnology-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aspivix",
+   "c": "Switzerland",
+   "s": [
+    "Gynaecology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€9,000,000",
+   "t": "Painless transcervical procedures?",
+   "d": "15 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aspivix-sa-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Meliodays",
+   "c": "Germany",
+   "s": [
+    "Gynaecology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,500,000",
+   "t": "A year without period pain?",
+   "d": "15 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/meliodays-medical-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Luminara",
+   "c": "Spain",
+   "s": [
+    "Opthalmology",
+    "Synthetic Biology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€700,000",
+   "t": "A disease-modifying treatment for all retinitis pigmentosa patients?",
+   "d": "14 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/luminara-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cohesives",
+   "c": "France",
+   "s": [
+    "Trauma & Surgery",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "The end of surgical suture leaks?",
+   "d": "14 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cohesives/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Regenosca",
+   "c": "Switzerland",
+   "s": [
+    "Trauma & Surgery",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "A regenerative implant for soft tissue repair?",
+   "d": "12 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/regenosca/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CellFlow",
+   "c": "Spain",
+   "s": [
+    "Orthopaedics",
+    "Regenerative Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€300,000",
+   "t": "mL-scale blood separation without a centrifuge?",
+   "d": "11 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cellflow-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cell Guidance Systems",
+   "c": "United Kingdom",
+   "s": [
+    "Oncology",
+    "Bioengineering"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "£400,000",
+   "t": "The Solution to the Solid Tumour Drug Delivery Problem?",
+   "d": "11 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cell-guidance-systems/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Nexyra",
+   "c": "Spain",
+   "s": [
+    "Pathology",
+    "Precision Medicine"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€400,000",
+   "t": "Data interpretation with real biological insights?",
+   "d": "8 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nexyra-advanced-research/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Neurinnov",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€6,000,000",
+   "t": "Have they mastered selective nerve fibre stimulation?",
+   "d": "7 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neurinnov-sas/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Elixion Biotech",
+   "c": "Switzerland",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€2,700,000",
+   "t": "From correlation to true causation in oncology drug discovery?",
+   "d": "6 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/elixion-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Blue Route",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Automating analysis of autism behavioural markers?",
+   "d": "6 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/blue-route-technologies-for-neurodevelopment-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Dialybrid",
+   "c": "Italy",
+   "s": [
+    "Nephrology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Could this be the solution to vascular access issues in hemodialysis?",
+   "d": "6 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dialybrid-srl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Blue Route Technologies",
+   "c": "Spain",
+   "s": [
+    "Paediatrics",
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€600,000",
+   "t": "Can analysis of autism behavioural markers be automated?",
+   "d": "5 May 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/blue-route-technologies-for-neurodevelopment-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VitalDoc",
+   "c": "Spain",
+   "s": [
+    "Healthcare Adminsitration",
+    "AI"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€250,000",
+   "t": "Will this be the definitive healthcare management platform?",
+   "d": "5 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vitaldoc-europe-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Elaris FlexCo",
+   "c": "Austria",
+   "s": [
+    "Infectious Diseases",
+    "Vaccines"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Head-to-Head with Pfizer for a CDI Vaccine",
+   "d": "4 May 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/elaris-flexco/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Atenxia",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Artificial Intelligence"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€200,000",
+   "t": "AI-Powered Therapy for Dyslexia and ADHD",
+   "d": "4 May 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/atenxia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Oils4Cure",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "A Cannabis-Dervied Therapy for Refractory Epilepsy",
+   "d": "29 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/oils4cure/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "heecap",
+   "c": "Spain",
+   "s": [
+    "Respiratory Disease",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,500,000",
+   "t": "Muscle Stimulation to Relearn Breathing after Mechanical Ventilation",
+   "d": "28 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/heecap/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Metyos",
+   "c": "France",
+   "s": [
+    "Nephrology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "Direct Continuous Potassium Monitoring",
+   "d": "27 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/metyos/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "i-Virtual",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Cuffless Blood Pressure Monitoring",
+   "d": "27 Apr 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/i-virtual/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "TAG Therapeutics",
+   "c": "Austria",
+   "s": [
+    "Longevity",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Inhibiting Telomere Damage to Treat Lung Fibrosis",
+   "d": "24 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tag-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tidalium",
+   "c": "France, Finland",
+   "s": [
+    "Sleep Disorders",
+    "Medical Devices"
+   ],
+   "st": "Profit. Dividends",
+   "f": "€1,500,000",
+   "t": "Nerve Stimulation for Central Sleep Apnea",
+   "d": "23 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tidalium/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "KardioVis",
+   "c": "Italy",
+   "s": [
+    "Cardiology",
+    "Diagnostics"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,500,000",
+   "t": "Predicting Heart Failure 40 Days in Advance",
+   "d": "23 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kardiovis/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "e-miRgency",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Magnetic Nanoparticles and Hypothermia to detect miRNA",
+   "d": "17 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/e-mirgency/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Anocis Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A novel approach to treating pain and itch?",
+   "d": "17 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/anocis-therapeutics-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Exogene",
+   "c": "United Kingdom",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Screening Millions of T-Cell Receptors in Weeks",
+   "d": "17 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/exogene/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "SE Therapeutics",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Drug Delivery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Using Bacterial Evolution to get Gene Therapies to the Brain",
+   "d": "16 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/se-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Myogene Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Reactivating human heart regeneration?",
+   "d": "16 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/myogene-therapeutics-b-v/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aurax",
+   "c": "Spain",
+   "s": [
+    "Orthopaedics",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€3,000,000",
+   "t": "An Intra-Oral Digital Device Controller for Upper-Limb Immobility",
+   "d": "15 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aurax/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Sycobo",
+   "c": "France",
+   "s": [
+    "Urology",
+    "Robotics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Extended Reality and Robotics for Flexible Endoscopy",
+   "d": "15 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sycobo/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BHealthCare",
+   "c": "France",
+   "s": [
+    "Transversal",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "A Robotic Future for Blood Sample Collection?",
+   "d": "13 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bhealthcare/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "DICEtech",
+   "c": "Italy",
+   "s": [
+    "Pathology",
+    "Medical Imaging"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "Accelerated Analysis of Advanced MRI Data ",
+   "d": "13 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dicetech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Praetorian Bio",
+   "c": "USA",
+   "s": [
+    "Oral Health",
+    "Vaccines"
+   ],
+   "st": "In Vitro, Proof of Concept",
+   "f": "€1,000,000",
+   "t": "The World’s First Oral Health Vaccine ",
+   "d": "11 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/praetorian-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "in.bio.motion",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€3,000,000",
+   "t": "Enabling personalized adjuvant therapy for breast cancer ",
+   "d": "9 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/inbiomotion-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Altum Sequencing",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€5,000,000",
+   "t": "A Liquid Biopsy Platform for ctDNA Analysis",
+   "d": "9 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/altum-sequencing-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Neuhera",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€300,000",
+   "t": "Immersive Neurotechnology for Cognitive Improvement in ADHD",
+   "d": "8 Apr 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neuhera/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Anocis",
+   "c": "United KIngdom",
+   "s": [
+    "Pain Management",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "£1,750,000",
+   "t": "Novel Treatments for Pain and Itch",
+   "d": "2 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/anocis-therapeutics-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Magic Genomics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Unlocking genomic instability for precision oncology?",
+   "d": "2 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/magic-genomix-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MedIAgent",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Artificial Intelligence"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€300,000",
+   "t": "Clinical Data Management",
+   "d": "1 Apr 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mediagent/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "TeraDx",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Saliva-based diagnosis of head and neck cancer?",
+   "d": "1 Apr 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/teradx-diagnostics-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "FCEA Innovation",
+   "c": "France",
+   "s": [
+    "Sleep Disorders",
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€2,000,000",
+   "t": "Improved Sleep Apnea Management",
+   "d": "31 Mar 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/fcea-innovation/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CureDiab",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A new therapeutic axis in metabolic liver diseases?",
+   "d": "31 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cmr-curediab-metabolic-research-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mygene Therapeutics",
+   "c": "Netherlands",
+   "s": [
+    "Cardiology",
+    "Gene Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Reactivating the Regenerative Ability of the Human Heart",
+   "d": "30 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/myogene-therapeutics-b-v/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "HAON Life Sciences",
+   "c": "Ireland",
+   "s": [
+    "Neurology",
+    "Cell Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Scalable Endothelial Colony-Forming Cell (ECFC) Therapies",
+   "d": "26 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/haon-life-sciences-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Nanogrow",
+   "c": "Spain",
+   "s": [
+    "Immunology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Nanobodies for immune disorders and cancer",
+   "d": "25 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nanogrow-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Magic Genomix",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Genomics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€700,000",
+   "t": "Unlocking Genomic Instability for Oncology Drug Discovery and Treatment",
+   "d": "24 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/magic-genomix-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Neuroplast",
+   "c": "Netherlands",
+   "s": [
+    "Longevity",
+    "Cell Therapy"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "Autologous Stem Cells for CNS Disorders",
+   "d": "24 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neuroplast/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "TeraDx Diagnostics",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€300,000",
+   "t": "Saliva-Based Diagnosis of Head and Neck Cancer",
+   "d": "23 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/teradx-diagnostics-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "eyelumina",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Light-responsive small molecule drugs to restore sight?",
+   "d": "23 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/eyelumina/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Alexeia",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Short course immunotherapies to cure allergies?",
+   "d": "23 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/alexeia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Percevia",
+   "c": "Brazil, Spain",
+   "s": [
+    "Infectious Diseases",
+    "Diagnostics"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€2,000,000",
+   "t": "Five-Minute Sepsis Diagnosis",
+   "d": "23 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/percevia-diagnostics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CureDiab Metabolic Research",
+   "c": "Germany",
+   "s": [
+    "Hepatology",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,500,000",
+   "t": "A New Therapeutic Axis in Metabolic Liver Diseases",
+   "d": "19 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cmr-curediab-metabolic-research-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cebiotex",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Bioengineering"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,500,000",
+   "t": "Nanofiber Drug‑Delivery Platform for Solid Tumours",
+   "d": "18 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cebiotex-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BioLibrary",
+   "c": "Italy",
+   "s": [
+    "Orthopaedics",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€800,000",
+   "t": "Automated Custom Orthoses",
+   "d": "17 Mar 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biolibrary-s-r-l-s/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ninsun Biotech",
+   "c": "Switzerland",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Development, Clinical Trials",
+   "f": "€2,000,000",
+   "t": "Cancer Stem Cell Biomarkers for Diagnosis",
+   "d": "13 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ninsun-biotech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Rethink Medical",
+   "c": "Spain",
+   "s": [
+    "Urology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500,000",
+   "t": "Improved Urinary Control for Long-Term Catheterization",
+   "d": "13 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/rethink-medical-sl-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Brain Innovations",
+   "c": "Belgium",
+   "s": [
+    "Allergology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€6,000,000",
+   "t": "Short Course Immunotherapies for Allergies",
+   "d": "11 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/alexeia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mautilus Ehealth",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Making invisible MS disease progression visible?",
+   "d": "11 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mautilus/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Evexta Bio",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Pharmacology"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€6,000,000",
+   "t": "Overcoming Endocrine Resistance in Breast Cancer",
+   "d": "10 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/evexta-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Akira",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Degradable polymer scaffolds for breast reconstruction?",
+   "d": "10 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/akira-science-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BFlow",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Bioengineering"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€800,000",
+   "t": "Vascularised Organ-on-Chip Models",
+   "d": "9 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bflow/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Polygon Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Immunotherapies for cardiovascular diseases?",
+   "d": "9 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/polygon-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Protein Alternatives",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Predictive Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Bi-Specific Antibodies for Metastatic Colorectal Cancer",
+   "d": "6 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/protein-alternatives-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Systol Dynamics",
+   "c": "Spain",
+   "s": [
+    "Ophthalmology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Restoring Sight in Retinitis Pigmentosa",
+   "d": "6 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/eyelumina/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mautilus",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€350,000",
+   "t": "Making MS Progression Visible",
+   "d": "5 Mar 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mautilus/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MLA Diagnostics",
+   "c": "Netherlands",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,200,000",
+   "t": "The Future of Personalized Melanoma Care",
+   "d": "3 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mla-diagnostics-bv/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Medical Devicine",
+   "c": "Spain",
+   "s": [
+    "Emergency Medicine",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Effective CPR for Out-of-Hospital Cardiac Arrest",
+   "d": "3 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medical-devicine/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Akira Science",
+   "c": "Sweden",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "Soft Tissue Engineering for Breast Reconstruction",
+   "d": "2 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/akira-science-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Alpha Onco",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Gentle, non-invasive prostate cancer treatment?",
+   "d": "2 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/alphaonco/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Epigeneer",
+   "c": "Germany",
+   "s": [
+    "Neurology",
+    "Regenerative Medicine"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "Reactivating Epigenetic Programming for Myelin Repair",
+   "d": "2 Mar 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/epigeneer-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Polygon",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€15,000,000",
+   "t": "Immunotherapies for Cardiovascular Disease ()",
+   "d": "23 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/polygon-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "StereoDive",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Medical Imaging"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "Stereotactical Neurological Surgery Planning ()",
+   "d": "23 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/stereodive-medical-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Pikralida",
+   "c": "Poland",
+   "s": [
+    "Emergency Medicine",
+    "Drug Discovery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,100,000",
+   "t": "Rapid Response to Strokes and Snakebites ()",
+   "d": "23 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pikralida-sp-z-o-o/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ahtida",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A discreet, digital solution for sensitive health issues?",
+   "d": "23 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ahtida-health-clinic-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Veravas",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Veravas is pushing the frontier of blood-based detection with an active tau test that identifies pathology before symptoms appear.",
+   "d": "18 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Neotiv",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Neotiv brings early Alzheimer’s screening into everyday life by turning smartphones into scalable cognitive assessment tools.",
+   "d": "18 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sweanty",
+   "c": "Spain",
+   "s": [
+    "Transversal",
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500,000",
+   "t": "Smart Sweat-Analysis Patch ()",
+   "d": "15 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sweanty-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ahtida Health Clinic",
+   "c": "Switzerland",
+   "s": [
+    "Longevity",
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1,500,000",
+   "t": "Discreet Accessible Digital Health ()",
+   "d": "15 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ahtida-health-clinic-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AlphaOnco",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€10,000,000",
+   "t": "Non-invasive Prostate Cancer Treatment ()",
+   "d": "15 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/alphaonco/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Vital Signs",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Simultaneous detection of multiple biosignals?",
+   "d": "15 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vitalsigns/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Qaelon Medical",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Digital intra-operative surgical leak detection?",
+   "d": "15 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/qaelon-medical-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VIBEcare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "VIBEcare shows how behavioral health can truly work inside primary care.",
+   "d": "11 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "CAREgivers Insight",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "CAREgivers Insight empowers caregivers as the front door to better health.",
+   "d": "11 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Chatdok",
+   "c": "Germany",
+   "s": [
+    "Cardiology",
+    "Artificial Intelligence"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,000,000",
+   "t": "AI Heart Failure Risk Analysis ()",
+   "d": "7 Feb 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/chatdok/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Vitroscope",
+   "c": "Norway",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Perfused Vascularized Organoids ()",
+   "d": "7 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vitroscope/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "37 degrés",
+   "c": "France",
+   "s": [
+    "Urology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€300,000",
+   "t": "Fully Reversible Male Contraception ()",
+   "d": "7 Feb 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/37-degres/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Baseline Bio",
+   "c": "USA",
+   "s": [
+    "Metabolic Diseases",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "$1,500,000",
+   "t": "An Oral Drug for Diabetes Management ()",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/baseline-bio-therapeutics-inc/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "QuantiLight",
+   "c": "Germany",
+   "s": [
+    "Transversal",
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,200,000",
+   "t": "At-Home Post-Transplant Monitoring ()",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/quantilight/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Qaelon",
+   "c": "France",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€9,000,000",
+   "t": "Digital Intra-Operative Leak Detection ()",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/qaelon-medical-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VitalSigns",
+   "c": "Finland",
+   "s": [
+    "Internal Medicine",
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Hand-Held Multimodal Biosignal Detection ()",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vitalsigns/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cogniscan",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A portable brain scanner for early stroke diagnosis?",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cogniscan/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Loomee",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A management tool for psychiatric practices?",
+   "d": "29 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/loomee-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Electroducer",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€4,000,000",
+   "t": "Safer Easier, Cheaper Pacing Devices ()",
+   "d": "26 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/electroducer/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Inn’Pulse",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,500,000",
+   "t": "A Portable Pocket-Sized Defibrillator ()",
+   "d": "26 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/innpulse/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mist Studio",
+   "c": "France",
+   "s": [
+    "Pain Management",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€700,000",
+   "t": "Improving Paediatric Care with VR ()",
+   "d": "26 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mist-studio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Acorai",
+   "c": "Sweden",
+   "s": [
+    "Cardiology"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€4,500,000",
+   "t": "Non-invasive Heart Health Assessment ()",
+   "d": "20 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/acorai/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Womed",
+   "c": "France",
+   "s": [
+    "Gynaecology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€10,000,000",
+   "t": "Targeted Intrauterine Therapies ()",
+   "d": "20 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/womed/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "NxNeuro",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€4,000,000",
+   "t": "Safe Efficient Neuropathy for Epilepsy ()",
+   "d": "20 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nxneuro/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "P3 Therapeutics",
+   "c": "Croatia",
+   "s": [
+    "Immunology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€900,000",
+   "t": "Causal Treatment of Chronic Inflammation ()",
+   "d": "17 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/p3-therapeutics-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Loomee Health",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€500,000",
+   "t": "A Clinical Co-Pilot for Psychiatrists ()",
+   "d": "17 Jan 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/loomee-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Genicity",
+   "c": "Ireland",
+   "s": [
+    "Oncology",
+    "Cell Therapy"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "Preventing T-Cell Exhaustion in Solid Tumours ()",
+   "d": "14 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/genicity-limited/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Minduo",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Artificial Intelligence"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€250,000",
+   "t": "AI Emotional Voice Platform ()",
+   "d": "14 Jan 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/minduo/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Teleph0s",
+   "c": "Malta",
+   "s": [
+    "Neurology",
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,500,000",
+   "t": "Clinical Mental Health Scoring Tools ()",
+   "d": "9 Jan 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/teleph0s/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Annaida",
+   "c": "Switzerland",
+   "s": [
+    "Obstetrics",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trials",
+   "f": "€6,000,000",
+   "t": "Embryo Fingerprinting for IVF ()",
+   "d": "9 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/annaida-technologies-sa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Odix",
+   "c": "Belgium",
+   "s": [
+    "Rehabilitation",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€400,000",
+   "t": "Lower Back Pain Rehabilitation Device ()",
+   "d": "8 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/odix/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "PerFormS",
+   "c": "Italy",
+   "s": [
+    "Dermatology",
+    "Nanotechnology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€700,000",
+   "t": "Non-Steroidal Psoriasis Treatment ()",
+   "d": "8 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/performs/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Symbiontics",
+   "c": "Spain",
+   "s": [
+    "Agritech",
+    "Microbiology"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€300,000",
+   "t": "Microbiotech for Sustainable Agriculture ()",
+   "d": "8 Jan 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/symbiontics-developments-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CX Precision Medicine",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "CX Precision Medicine brings early dementia triage to primary care.",
+   "d": "3 Jan 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Stem Pharm",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Stem Pharm helps slow cognitive decline in early Alzheimer's.",
+   "d": "3 Jan 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Pelican Health",
+   "c": "France",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "Non-Invasive Gut Diagnostics ()",
+   "d": "19 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pelican-health/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Flavii Therapeutics",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Pharmacology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Targeting CNS Pathologies ()",
+   "d": "19 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/flavii-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Valux Medical",
+   "c": "Spain",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€500,000",
+   "t": "Improving Angioplasty Precision ()",
+   "d": "19 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/valux-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CardiaWave",
+   "c": "France",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "Stopping Aortic Stenosis Progression ()",
+   "d": "17 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cardiawave/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MB Therapeutics",
+   "c": "France",
+   "s": [
+    "Healthcare",
+    "Pharmacology"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,800,000",
+   "t": "Automated Custom Medicine Production ()",
+   "d": "17 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mb-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Time is Brain",
+   "c": "Spain",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Development, market Readiness",
+   "f": "€2,500,000",
+   "t": "Stroke Diagnosis and Monitoring ()",
+   "d": "17 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/time-is-brain/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Akrivision",
+   "c": "France",
+   "s": [
+    "Ophthalmology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€550,000",
+   "t": "Rethinking Eye Drop Administration ()",
+   "d": "12 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/akrivision-technologies/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Rosetta Omics",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Predictive Medicine"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€3,000,000",
+   "t": "An AI-enabled Multiomics Platform ()",
+   "d": "12 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/rosetta-omics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tenasors",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "An endoscopic probe with a smart steering handle?",
+   "d": "12 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tenasors-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MPC Therapeutics",
+   "c": "Switzerland",
+   "s": [
+    "Longevity",
+    "Regenerative Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€750,000",
+   "t": "Reprogramming Mitochondria ()",
+   "d": "11 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mpc-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "En Carta Diagnostics",
+   "c": "France",
+   "s": [
+    "Infectious Diseases",
+    "Synthetic Biology"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€5,000,000",
+   "t": "Rapid Testing for Lyme Disease and STIs ()",
+   "d": "4 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/en-carta-diagnostics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Violet Pharmaceuticals",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Nanotechnology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€400,000",
+   "t": "Making Immunotherapies Visible ()",
+   "d": "4 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/violet-pharmaceuticals/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Spartha",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Proven anti-infectious surface protection?",
+   "d": "4 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/spartha-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CleanOS",
+   "c": "Italy",
+   "s": [
+    "Oral Health",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phase",
+   "f": "€2,200,000",
+   "t": "Custom Smart Toothbrushes ()",
+   "d": "1 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cleanos/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tenasors Medical",
+   "c": "Cyprus",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,200,000",
+   "t": "A Smart Endoscopy Steering Device ()",
+   "d": "1 Dec 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tenasors-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BioPhenyx",
+   "c": "Denmark",
+   "s": [
+    "Oncology",
+    "Predictive Medicine"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,000,000",
+   "t": "A CRISPR Select Tool to Predict Drug Success ()",
+   "d": "27 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biophenyx-aps/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Abcely",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€10,500,000",
+   "t": "Transforming Mucosal Disease Paradigms ()",
+   "d": "27 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/abcely/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Boomerang Ventures",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Boomerang Ventures is backing StartUp Health community member SynchNeuro’s pioneering effort to build the world’s first brain-based, non-invasive continuous glucose monit",
+   "d": "26 Nov 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Beams",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "Near Complete Tumour Resection ()",
+   "d": "21 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/beams/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Spartha Medical",
+   "c": "France",
+   "s": [
+    "Infectious Disease",
+    "Preventative Medicine"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,500,000",
+   "t": "Anti-infectious Biological Coatings ()",
+   "d": "21 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/spartha-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Therasonic",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Drug Delivery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,500,000",
+   "t": "Ultrasound Drug Delivery to the Brain ()",
+   "d": "21 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/therasonic/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Selmod",
+   "c": "Switzerland",
+   "s": [
+    "Infectious Diseases",
+    "Microbiology"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€6,500,000",
+   "t": "Selective Mode AMR Therapeutics ()",
+   "d": "21 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/selmod/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Quodria",
+   "c": "United Kingdom",
+   "s": [
+    "Dermatology",
+    "Drug Discovery"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€750,000",
+   "t": "First-in-Class Drugs for Skin Conditions ()",
+   "d": "21 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/quodria-limited/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Slimbeez",
+   "c": "France",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€350,000",
+   "t": "An Affordable Hybrid Intragastric Balloon ()",
+   "d": "14 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/slimbeez/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "BeLiver",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Predictive Medicine"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "Optimizing Heterogenous Tumour Treatment ()",
+   "d": "14 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/beliver/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MyMind",
+   "c": "Spain",
+   "s": [
+    "Psychiatry",
+    "Digital Health"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€250,000",
+   "t": "AI-Driven Mental Health & Mindfulness ()",
+   "d": "13 Nov 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mymind/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cordys Analytics",
+   "c": "Netherlands",
+   "s": [
+    "Cardiology",
+    "Diagnostics"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,000,000",
+   "t": "AI-Powered ECG Diagnostics ()",
+   "d": "13 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cordys-analytics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Advance Medical Consulting",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Double-stranded RNA for immunity?",
+   "d": "13 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/advance-medicinal-consulting-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Gynetek",
+   "c": "Spain",
+   "s": [
+    "Gynaecology",
+    "Diagnostics"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€600,000",
+   "t": "New Treatments for Peri- and Menopause ()",
+   "d": "7 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/gynetek/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Detera Therapeutics",
+   "c": "France",
+   "s": [
+    "Urology",
+    "Pharmacology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Targeting Rare Kidney Diseases ()",
+   "d": "7 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/detera-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tailor Surgery",
+   "c": "Spain",
+   "s": [
+    "Orthopaedics",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€800,000",
+   "t": "Targeting Rare Kidney Diseases ()",
+   "d": "7 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tailor-surgery/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tolergyx",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Safe, effective and easy peanut allergy desensitization?",
+   "d": "7 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tolergyx/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Eodyne",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Continuous rehabilitation for strokes and injuries?",
+   "d": "7 Nov 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/eodyne-systems-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "React4Life",
+   "c": "Italy",
+   "s": [
+    "Immunology",
+    "Bioengineering"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€7,000,000",
+   "t": "Multi-Organ In vitro Human-on-a-Chip ()",
+   "d": "31 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/react4life/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Advance Medicinal Consulting",
+   "c": "United Kingdom",
+   "s": [
+    "Immunology",
+    "Bioengineering"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500,000",
+   "t": "Stimulating Natural Immunity ()",
+   "d": "31 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/advance-medicinal-consulting-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Papilio.bio",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A 15-minute self-administered HPV test?",
+   "d": "31 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/papilio-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Eodyne Systems",
+   "c": "Spain",
+   "s": [
+    "Rehabilitation",
+    "Artificial Intelligence"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1,500,000",
+   "t": "AI-Driven Neurorehabilitation ()",
+   "d": "30 Oct 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/eodyne-systems-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Genevation",
+   "c": "United Kingdom",
+   "s": [
+    "Oncology",
+    "Vaccines"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€5,000,000",
+   "t": "Personalized Cancer Vaccines ()",
+   "d": "24 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/genevation-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Liftya",
+   "c": "Netherlands",
+   "s": [
+    "Orthopaedics",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600,000",
+   "t": "AI-Driven Power-Assisted Shoulder Brace ()",
+   "d": "23 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/liftya/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Medsol AI",
+   "c": "South Africa",
+   "s": [
+    "Oncology",
+    "Artificial Intelligence"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€2,500,000",
+   "t": "Early Accurate Breast Cancer Detection ()",
+   "d": "23 Oct 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medsol-ai-solutions/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "PK Med",
+   "c": "France",
+   "s": [
+    "Rheumatology",
+    "Drug Delivery"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€20,000,000",
+   "t": "An Intra-Articular Treatment for Gout Flares ()",
+   "d": "23 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pk-med/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Phagenix",
+   "c": "France",
+   "s": [
+    "Infectious Diseases",
+    "Microbiology"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€500,000",
+   "t": "Phage Therapies for Drug-Resistant Bacteria ()",
+   "d": "17 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/phagenix/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "biaEnergy",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Remote charging of medical devices?",
+   "d": "17 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nicola-bv/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Serendo",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Long-term remission of autoimmune diseases?",
+   "d": "17 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/serendo-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Innovotex",
+   "c": "USA",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "$5,000,000",
+   "t": "Addressing Tumour Heterogeneity ()",
+   "d": "10 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/innovotex/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Bsure",
+   "c": "Spain",
+   "s": [
+    "Immunology",
+    "Bioengineering"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€600,000",
+   "t": "Improving Cosmetic Surgery Safety ()",
+   "d": "10 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bsure-medical-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Innovare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A single test that analyses 26000 genes?",
+   "d": "10 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ai-innovare-group-s-l-u/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CTX Lab",
+   "c": "France",
+   "s": [
+    "Gynaecology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,300,000",
+   "t": "The First Urinary Antimicrobial Barrier ()",
+   "d": "9 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ctx-lab/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "SoleCooler",
+   "c": "France",
+   "s": [
+    "Metabolic Diseases",
+    "Medical Devices"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€5,000,000",
+   "t": "Preventing Diabetic Foot Ulcers ()",
+   "d": "9 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/solecooler/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "biaNergy",
+   "c": "Netherlands",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Wireless Electricity Transfer ()",
+   "d": "9 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nicola-bv/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Serendo Therapeutics",
+   "c": "Sweden",
+   "s": [
+    "Immunology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€800,000",
+   "t": "Lasting Autoimmune Remission ()",
+   "d": "9 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/serendo-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Biotactical",
+   "c": "Netherlands",
+   "s": [
+    "Internal Medicine",
+    "Medical Devices"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,250,000",
+   "t": "Making Advanced Therapies Accessible ()",
+   "d": "6 Oct 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biotactical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Embryomic",
+   "c": "Ireland",
+   "s": [
+    "Gynaecology",
+    "Diagnostics"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,000,000",
+   "t": "Non-Invasive Embryo Viability Test ()",
+   "d": "26 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/embryomic-limited/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Innovare Genetics",
+   "c": "Spain",
+   "s": [
+    "Longevity",
+    "Genomics"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,000,000",
+   "t": "AI-Powered Genomic Analysis ()",
+   "d": "26 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ai-innovare-group-s-l-u/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ReST",
+   "c": "France",
+   "s": [
+    "Psychiatry",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€5,000,000",
+   "t": "Patient-Centric Precision Neuropsychiatry ()",
+   "d": "23 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/rest-therapeutics-inc/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MedSanix",
+   "c": "Spain",
+   "s": [
+    "Infectious disease",
+    "Microbiology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,500,000",
+   "t": "Precoital Antimicrobials against STDs ()",
+   "d": "23 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medsanix/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Virion X",
+   "c": "United Kingdom",
+   "s": [
+    "Infectious Diseases",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€500,000",
+   "t": "Viral Pseudotypes for Safer Research ()",
+   "d": "19 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/virion-x/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Methys Dx",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Diagnostics"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€700,000",
+   "t": "Real-time Cancer Monitoring ()",
+   "d": "19 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/methys-dx/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Airway Shield",
+   "c": "Spain",
+   "s": [
+    "Anaesthesiology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licencing Phases",
+   "f": "€800,000",
+   "t": "Simpler, Faster and Safer Intubation ()",
+   "d": "15 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/airway-shield/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "IDP Pharma",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Therapeutics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€800,000",
+   "t": "Breaking Drug Discovery Boundaries ()",
+   "d": "5 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/idp-pharma-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CanChip",
+   "c": "Germany",
+   "s": [
+    "Oncology",
+    "Precision Medicine"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€800,000",
+   "t": "Replicating the Tumour Microenvironment ()",
+   "d": "4 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/canchip-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Osta Therapeutics",
+   "c": "France",
+   "s": [
+    "Infectious Diseases",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€3,000,000",
+   "t": "Smart Drugs against Superbugs ()",
+   "d": "4 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/osta-therapeutics-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Avipero Bio",
+   "c": "USA",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€225,000",
+   "t": "Reversing Cancer Metastasis ()",
+   "d": "4 Sep 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/avipero-bio/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Real Research",
+   "c": "Poland",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,500,000",
+   "t": "3D Cell Cultures for Preclinical Research ()",
+   "d": "29 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/real-research-s-a/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Missia Care",
+   "c": "France",
+   "s": [
+    "Elderly Care",
+    "Artificial Intelligence"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,500,000",
+   "t": "Detecting Dependency in the Elderly ()",
+   "d": "29 Aug 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/missia-care/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "FEN EP",
+   "c": "United Kingdom",
+   "s": [
+    "Cardiology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€2,700,000",
+   "t": "Preventing Sudden Cardiac Death ()",
+   "d": "22 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/fen-ep-limited/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Vectiopep",
+   "c": "Estonia",
+   "s": [
+    "Oncology",
+    "Drug Delivery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Precise Immune Activation against Cancer ()",
+   "d": "22 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vectiopep/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Cementic",
+   "c": "France",
+   "s": [
+    "Dentistry",
+    "Nanotechnology"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,000,000",
+   "t": "Eliminating Root Canal Complications ()",
+   "d": "22 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/cementic/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Synergia Medical",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Vagus nerve stimulation to treat epilepsy?",
+   "d": "18 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/synergia-medical/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Symbiotica Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A micro-algae tattoo for drug delivery?",
+   "d": "18 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/symbiotica-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Spes Immunotherapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A vaccine against leukaemia relapse?",
+   "d": "8 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/spes-immunotherapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VSA Innovation",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ten biomarkers in a single automated urine test?",
+   "d": "1 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vsa-innovation-ab/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Sleepiz",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Contactless respiratory and sleep monitoring?",
+   "d": "1 Aug 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sleepiz-ag/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "TT3A",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Transcatheter repair of the ascending aorta?",
+   "d": "25 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tt3a/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Renalyse",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Determining kidney function from a drop of blood?",
+   "d": "25 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/renalyse-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MicroA",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Targeting the viral infections that exacerbate COPD?",
+   "d": "18 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/microa/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kairos",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Next-generation kinase inhibitors for hard-to-treat cancers?",
+   "d": "11 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kairos-discovery-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Arterya",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Easy detection of arteries for improved blood gas analysis?",
+   "d": "11 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/arterya/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aniling",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Decoding the genome and epigenome in a single NGS test?",
+   "d": "11 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aniling-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Medetia",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A single approach for multiple genetic diseases?",
+   "d": "11 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medetia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Telara",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Non-invasive vision protection at the source for glaucoma?",
+   "d": "11 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/telara-pharma-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ascenscia",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A modular, AI-driven voice assistant for research?",
+   "d": "11 Jul 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ascenscia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Access TeleCare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Access TeleCare has become the go-to provider of in-hospital telemedicine, reaching one million annual patient encounters, and they’re launching more than 300 new virtual",
+   "d": "5 Jul 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Ciatrix",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ciatrix is revolutionizing brain health through the science of movement, combining ancient movement practices with modern medical technology to treat neurodegenerative di",
+   "d": "5 Jul 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Imaginostics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Imaginostics is taking imaging diagnostics beyond geographic and scientific frontiers, pioneering a novel MRI platform that could detect Alzheimer’s earlier and make full",
+   "d": "5 Jul 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SmartCare Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "SmartCare Health helps healthcare providers deliver Medicare-reimbursed 24/7 remote monitoring to complex patients while generating new revenue. (https://startuphealth.us",
+   "d": "5 Jul 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Paperdrop",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Rapid, accurate paper-based diagnostic tests?",
+   "d": "4 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/paperdrop-diagnostics-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Conveyxo",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "miRNA-enhanced sEVs for degenerative diseases?",
+   "d": "4 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/conveyxo/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Phlecs",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Curing eczema with blue LED light?",
+   "d": "4 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/phlecs/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Moovet",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MicroRNA as biomarkers in veterinary diagnostics?",
+   "d": "4 Jul 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/moovet/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MagiA",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A multi-disease test for sexually transmitted infections?",
+   "d": "30 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/magia-diagnostics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ADMIR",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Identification of cells without chemical labelling or staining?",
+   "d": "30 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/admir/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ArthroSave",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "´Regenerating cartilage damaged by osteoarthritis?",
+   "d": "27 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/arthrosave-b-v/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Flomics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Detecting five different cancers from a single blood sample?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/flomics-biotech-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Algentech",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Reducing bioproduction costs by 130x?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/algentech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Sensars",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Neuromodulation to treat diabetic neuropathy?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sensars-neuroprosthetics-sarl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Open Stent",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Self-arranging transcatheter valve replacement?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/open-stent-solution-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "FreeOx",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A neuroprotective drug to prevent stroke damage?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/freeox-biotech-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AtG",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Outsmarting tumour adaptation with precision therapies?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/atg-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "NIB Biotec",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Prostate cancer diagnoses in 10 minutes?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nib-biotec-srl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Algenscribe",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "A 10x improvement in gene replacement efficiency?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/algenscribe/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Clarity",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Gamma sensory stimulation and VR to treat Alzheimer’s?",
+   "d": "6 Jun 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/clarity/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "EVIS Bioscience",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Targeted, high capacity RNA loading and delivery?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/evis-bioscience-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Veinsound",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Painless varicose vein removal in minutes?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/veinsound/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Oragen Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Oral administration of gene therapies?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/oragen-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ephion Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Wearables and AI to improve clinical trials?",
+   "d": "6 Jun 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ephion-health-3/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "DiaPee",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Contactless at-home urinary flow analysis with AI?",
+   "d": "6 Jun 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dedisol/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Inrobics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Clinical robots for virtual home therapy for kids?",
+   "d": "6 Jun 2025",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/inrobics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Predictive Healthcare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Predictive Healthcare uses an AI-based algorithm to prevent surgical site infections remotely.",
+   "d": "30 Apr 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Kernel Flow",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Kernel Flow headset provides an affordable, scalable, and portable 10-minute brain scan.",
+   "d": "22 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Punto Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Punto Health offers care plans and remote monitoring for people with dementia.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "NeuroEM",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "NeuroEM uses radio frequencies to reverse cognitive decline from Alzheimer’s.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "InsulinSaver",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "InsulinSaver helps people with diabetes keep their medications effective.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "C. Light Technologies",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "C. Light Technologies is using new eye movement tech to detect Alzheimer’s early.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Esya Labs",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Esya Labs is putting a new spin on brain health diagnostics.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "ALZpath",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "ALZpath is powering a new wave of blood-based Alzheimer’s tests.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MindAhead",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MindAhead offers digital cognitive therapy through a clinical trial-backed behavior activation program.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Chekkit Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Chekkit Health tackles the problem of counterfeit drugs with a more integrated supply chain.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Minutia",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Minutia is using nanosensors and machine learning to bring cell-based cures for T1D to market.",
+   "d": "5 Jan 2025",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "RetiSpec",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "RetiSpec raises $10M and inks partnerships to scale early Alzheimer’s detection platform.",
+   "d": "18 Dec 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Smart Immune",
+   "c": "France",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3,000,000",
+   "t": "Re-arming the Immune System",
+   "d": "18 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/smart-immune/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Olgram",
+   "c": "France",
+   "s": [
+    "Immunology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Curing trauma induced immune deficiencies",
+   "d": "17 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/olgram/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VB Tech",
+   "c": "France",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€800,000",
+   "t": "A Digital Brain Twin",
+   "d": "16 Dec 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vb-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Bioingenium",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,250,000",
+   "t": "Bioprocess Development and Analysis",
+   "d": "12 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/bioingenium/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MDsim",
+   "c": "Luxembourg",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "A Biomechanical Digital Twin",
+   "d": "12 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mdsim/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "APeT Holding",
+   "c": "Netherlands",
+   "s": [
+    "Food tech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "A targeted drug release platform",
+   "d": "10 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/apet-holding-b-v/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Succipro",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "First-in-class therapy for IBD",
+   "d": "10 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/succipro/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Embryoxite",
+   "c": "USA",
+   "s": [
+    "Fertility"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,500,000",
+   "t": "Improving IVF embryo selection",
+   "d": "3 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/embryoxite/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mikrobiomik",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€5,000,000",
+   "t": "Oral Microbiota Transplantations",
+   "d": "2 Dec 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mikrobiomik-healthcare-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Tomo",
+   "c": "France",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1,500,000",
+   "t": "Peer Support for Patients",
+   "d": "28 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/tomo/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "PreventScripts",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "PreventScripts provides a preventive health platform for a new era of cardiometabolic care.",
+   "d": "27 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "ViewMind",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "ViewMind provides non-invasive precision neurology.",
+   "d": "27 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SPyDiag",
+   "c": "France",
+   "s": [
+    "Biotech"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€800,000",
+   "t": "Saving transplanted kidneys from the BK virus",
+   "d": "27 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/spydiag/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ReACT Therapeutics",
+   "c": "France",
+   "s": [
+    "Cancer Therapeutics"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€950,000",
+   "t": "Combating multidrug resistance in cancer",
+   "d": "26 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/react-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Steminov",
+   "c": "France",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,800,000",
+   "t": "Stem cell therapies for inflammatory pathologies",
+   "d": "26 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/steminov-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Dooctoor Tech",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€250,000",
+   "t": "Managing Family Health Data",
+   "d": "20 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dooctoor-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Mindr",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Mindr is bringing Alzheimer’s research from the lab to lifestyle.",
+   "d": "20 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "24 Genetics",
+   "c": "Spain",
+   "s": [
+    "Genomics"
+   ],
+   "st": "Profit, Dividends",
+   "f": "€1,100,000",
+   "t": "Comprehensive DNA Testing",
+   "d": "19 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/24genetics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Robopedics",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,000,000",
+   "t": "Advanced personal bionic walking system",
+   "d": "18 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/robopedics-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Medical Plasmas",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1,200,000",
+   "t": "Wound healing with RONS",
+   "d": "18 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/medical-plasmas-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "NeoTargets",
+   "c": "Sweden",
+   "s": [
+    "Cancer Therapeutics"
+   ],
+   "st": "In vitro,",
+   "f": "€3,000,000",
+   "t": "Accelerating drug development",
+   "d": "15 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neotargets/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Medwise.ai",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Medwise.ai provides physicians with seamless access to clinical knowledge.",
+   "d": "13 Nov 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "INNITIUS",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€6,000,000",
+   "t": "Assessing the risk of preterm labour",
+   "d": "6 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/innitius-3/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Intelligent Implants",
+   "c": "Ireland",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,000,000",
+   "t": "An Electrostimulating Spinal Fusion Cage",
+   "d": "5 Nov 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/intelligent-implants/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Theralia",
+   "c": "Sweden",
+   "s": [
+    "Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Targeted therapies for bacterial infections",
+   "d": "29 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/theralia/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Metablue Solution",
+   "c": "Portugal",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€350,000",
+   "t": "Ear Care Anywhere",
+   "d": "25 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/metablue-solution/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AdrenoMed",
+   "c": "Germany",
+   "s": [
+    "Personalised Medicine"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2,150,000",
+   "t": "A First-in-Class Antibody for Sepsis",
+   "d": "21 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/adrenomed-ag/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Pancryos",
+   "c": "Denmark",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€3,000,000",
+   "t": "A stem cell therapy for Type 1 Diabetes",
+   "d": "18 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pancryos/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Systemilec Wealth",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Wound healing through electrostimulation",
+   "d": "17 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sabelec/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AbilyCare",
+   "c": "France",
+   "s": [
+    "Predictive Medicine"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1,300,000",
+   "t": "Assessing motor skills through gait and balance",
+   "d": "14 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/abilycare/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Nanobots Therapeutics",
+   "c": "Spain",
+   "s": [
+    "Cancer Therapeutics"
+   ],
+   "st": "In vitro,",
+   "f": "€1,000,000",
+   "t": "Self-propelling drug delivery vehicles",
+   "d": "14 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/nanobots-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ZeCardio",
+   "c": "Spain",
+   "s": [
+    "Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Heart regeneration for cardiovascular diseases",
+   "d": "8 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/zecardio-therapeutics-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "PainFreeze",
+   "c": "Poland",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€500,000",
+   "t": "A novel cold compression therapy device",
+   "d": "7 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/painfreeze/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Panasonic Well",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Panasonic Well is redefining well-being, starting with solutions that support modern families. This competition is open to companies working on a promising solution in an",
+   "d": "5 Oct 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "BioExpert Network",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Investment Credits Q3 2024",
+   "d": "4 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CREATe Therapeutics",
+   "c": "Hungary",
+   "s": [
+    "Biotech"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "$3,000,000",
+   "t": "Targeted Neuromodulating Therapeutics",
+   "d": "4 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/create-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AtmosR",
+   "c": "France",
+   "s": [
+    "Biotech"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€800,000",
+   "t": "Targeting Rare Neurological Disorders",
+   "d": "1 Oct 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/atmosr/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Avirca Solutions",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Hip Fracture Prevention",
+   "d": "10 Sep 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/avirca-solutions-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Moneta",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Moneta provides \"old school meets new school\" 24/7 AI-assisted cognitive rehabilitation therapy.",
+   "d": "4 Sep 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Matria Health",
+   "c": "France",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Post Partum Haemorrhage Treatment",
+   "d": "4 Sep 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/matria-health-technologies/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ADmit Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "ADmit Therapeutics has developed a prognostic blood test for Alzheimer's disease.",
+   "d": "28 Aug 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Neurosteer",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Neurosteer is decoding the brain’s complex signals with simple, wearable technology.",
+   "d": "28 Aug 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sinaptica Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Sinaptica Therapeutics is bridging neuroscience gaps to slow the progression of Alzheimer's disease.",
+   "d": "21 Aug 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MediaValue",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€300,000",
+   "t": "Digitalizing Pharmacy Management",
+   "d": "16 Aug 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/media-for-value-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "EVerZom",
+   "c": "France",
+   "s": [
+    "Immunology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "Pioneering exosome therapeutics",
+   "d": "14 Aug 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/everzom/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Viraschutz",
+   "c": "Italy",
+   "s": [
+    "Nanotechnology"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€500.000",
+   "t": "Anti-microbial surface coating",
+   "d": "1 Aug 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/viraschutz-europe/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "E Process Med",
+   "c": "Spain",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.500.000",
+   "t": "Improving URTI Diagnosis with AI",
+   "d": "31 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/e-process-med-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Translational Pharma Solutions.",
+   "c": "Spain",
+   "s": [
+    "Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.500.000",
+   "t": "Repurposed treatment for Spinal Muscular Atrophy",
+   "d": "30 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/translational-pharma-solutions/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "VB Devices",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€500.000",
+   "t": "Improved Varicose Vein Treatment",
+   "d": "26 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vascular-barcelona-devices-s-l-vb-devices/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Arjuna Therpeutics",
+   "c": "Spain",
+   "s": [
+    "Oncology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500.000",
+   "t": "Targeting cancer mitochondria",
+   "d": "23 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/arjuna-therapeutics-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Prolira",
+   "c": "Netherlands",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€3.500.000",
+   "t": "EEG screening for brain dysfunction",
+   "d": "18 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/prolira/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Replica Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Replica Health is building the future of personalized metabolic healthcare.",
+   "d": "17 Jul 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Virta Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Virta Health is the leading telehealth provider clinically proven to reverse metabolic diseases.",
+   "d": "17 Jul 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Bulsai",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Bulsai uses AI and infrared tech to help find proper injection sites.",
+   "d": "17 Jul 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Neocortex Digital",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€502.000",
+   "t": "Diagnostic device for visual dysfunctions",
+   "d": "11 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/neocortex-digital/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Diabetes Center Berne",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Diabetes Center Berne aims to make life easier for people with diabetes worldwide.",
+   "d": "10 Jul 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "EKTAH",
+   "c": "France",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.500.000",
+   "t": "Novel weight-loss solutions",
+   "d": "10 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ektah/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "KeyZell",
+   "c": "Spain",
+   "s": [
+    "Oncology"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1.600.000",
+   "t": "Precision oncology diagnostics and treatments",
+   "d": "9 Jul 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/keyzell-deep-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "mSurgery",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€400.000",
+   "t": "An immersive digital platform for surgery",
+   "d": "3 Jul 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/msurgery/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "eDevice",
+   "c": "France",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€2.000.000",
+   "t": "Remote heart failure monitoring",
+   "d": "18 Jun 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/edevice/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ilios",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ilios is also fortunate to have been supported by renowned fellowships, such as the Harvard Blavatnik Fellowship in Life Science Entrepreneurship, the Harvard Belfer Fell",
+   "d": "16 Jun 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Ysotope",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€200.000",
+   "t": "Targeted Nuclear Medicine for Precision Oncology",
+   "d": "10 Jun 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ysotope-theranostic/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Kairos Discovery",
+   "c": "France",
+   "s": [
+    "Cancer Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.500.000",
+   "t": "Targeting Protein Kinases in Cancer",
+   "d": "6 Jun 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/kairos-discovery/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Batea Oncology",
+   "c": "Spain",
+   "s": [
+    "Oncology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€600.000",
+   "t": "Focusing Residual Disease in Glioblastoma",
+   "d": "6 Jun 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/batea-oncology/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Dianosic",
+   "c": "France",
+   "s": [
+    "Drug Delivery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.000.000",
+   "t": "Intranasal Drug Delivery",
+   "d": "5 Jun 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dianosic/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Preapharm",
+   "c": "France",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€4.300.000",
+   "t": "Facilitating access to medications ",
+   "d": "3 Jun 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/preapharm/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "DyCare",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€2.000.000",
+   "t": "AI-Powered Rehabilitation ",
+   "d": "24 May 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dycare/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "ANKIAL",
+   "c": "France",
+   "s": [
+    "Therapeutics"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€3.000.000",
+   "t": "Novel Treatment for Hypertrophic Cardiomyopathy",
+   "d": "23 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ankial/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "SuperGiz",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€200.000",
+   "t": "Personalized arm prosthesis",
+   "d": "17 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/supergiz-salud-sl/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aptadel Therapeutics",
+   "c": "Spain",
+   "s": [
+    "Cancer Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.500.000",
+   "t": "RNA therapies for childhood cancer",
+   "d": "17 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aptadel-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Spirecut",
+   "c": "Switzerland",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1.000.000",
+   "t": "Ultrasound-guided precision instruments for hand surgery",
+   "d": "16 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/spirecut/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Alvee",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Alvee uses AI to promote health equity for patients and increase revenue for healthcare organizations.",
+   "d": "15 May 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "santéPatch",
+   "c": "UK",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "In Vitro, Proof of Concept",
+   "f": "£750.000",
+   "t": "Non-invasive vitamin and mineral monitoring",
+   "d": "10 May 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sante-patch-spv-uk-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "OmniSpirant",
+   "c": "Ireland",
+   "s": [
+    "Therapeutics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€10.000.000",
+   "t": "RNA-therapies for respiratory diseases",
+   "d": "10 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/omnispirant-limited-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MGShell",
+   "c": "Italy",
+   "s": [
+    "Drug Delivery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2.500.000",
+   "t": "Magnesium-based intravitreal drug delivery",
+   "d": "7 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/mgshell/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Digital Anamotics",
+   "c": "Spain",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€1.500.000",
+   "t": "Personalized spinal surgical guides",
+   "d": "7 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/digital-anatomics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Biointaxis",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.000.000",
+   "t": "Gene therapies for neurological disorders",
+   "d": "6 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/biointaxis-s-l-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Verigraft",
+   "c": "Sweden, Spain",
+   "s": [
+    "Personalised Medicine"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€1.000.000",
+   "t": "Personalized Tissue Transplants",
+   "d": "2 May 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/verigraft/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "MyMedicEye",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€450.000",
+   "t": "Patient-centred electronic health record",
+   "d": "30 Apr 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/my-medic-eye/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Dana Health",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€500.000",
+   "t": "Digital therapeutics for mental health during matrescence",
+   "d": "29 Apr 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/dana-a-thousand-colibris-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Pharmamel",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Sales, Licensing pPhases",
+   "f": "€4.000.000",
+   "t": "Melatonin for sepsis treatment",
+   "d": "19 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pharmamel-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Lumiris",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.300.000",
+   "t": "Hyperspectral imaging for embryo selection",
+   "d": "19 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/lumiris-spectral-solutions-s-l/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "SynFlora",
+   "c": "Spain",
+   "s": [
+    "Biotech"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€2.000.000",
+   "t": "Transforming Skin Health through Synthetic Biotics",
+   "d": "18 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/synflora/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "CASIS",
+   "c": "France",
+   "s": [
+    "Predictive Medicine"
+   ],
+   "st": "Sales, Licensing",
+   "f": "€3.000.000",
+   "t": "CArdiac Simulation & Imaging Software",
+   "d": "18 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/casis-cardiac-simulation-imaging-software/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Sutura Therapeutics",
+   "c": "United Kingdom",
+   "s": [
+    "Drug Delivery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "£1.650.000",
+   "t": "Intracellular macromolecule delivery platform",
+   "d": "12 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/sutura-therapeutics-limited/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "StromaCare",
+   "c": "France",
+   "s": [
+    "Oncology"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€6.000.000",
+   "t": "Immuno-modulating the tumor stroma",
+   "d": "11 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/stromacare/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Pregenerate",
+   "c": "Austria",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, market readiness",
+   "f": "€3.800.000",
+   "t": "Precision Arthritis Solutions",
+   "d": "10 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/pregenerate-gmbh/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "a:head bio",
+   "c": "Austria",
+   "s": [
+    "Biotech"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1.100.000",
+   "t": "Brain organoids for novel CNS drugs",
+   "d": "4 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ahead-bio-ag/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Karla Therapeutics",
+   "c": "France",
+   "s": [
+    "Drug Discovery"
+   ],
+   "st": "Proof of concept",
+   "f": "€3.000.000",
+   "t": "Antibodies against Anxiety",
+   "d": "2 Apr 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/karla-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Gray OS",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Gray OS is transforming cancer care by streamlining the journey for patients and providers.",
+   "d": "27 Mar 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Heuristik",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Sales, Licencing",
+   "f": "€300.000",
+   "t": "Patient identification with fingerprints and AI",
+   "d": "19 Mar 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/heuristik-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Keyron Medical Technology",
+   "c": "UK",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Developement, Clinical Trial",
+   "f": "€1.500.000",
+   "t": "Bariatric surgery without a single cut",
+   "d": "18 Mar 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/keyron-ltd/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Hibiscus Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Hibiscus Health is transforming care for Type 1 diabetes and other metabolic conditions.",
+   "d": "13 Mar 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Hindsait",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Hindsait uses AI for better healthcare at a lower cost.",
+   "d": "13 Mar 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Amparo Prosthetics",
+   "c": "UK",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Sales, Licensing",
+   "f": "1.500.000£",
+   "t": "Adjustable prosthetic sockets",
+   "d": "13 Mar 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/amparo-prosthetics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Swibrace",
+   "c": "Switzerland",
+   "s": [
+    "Medical Device"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€1.250.000",
+   "t": "Customized 3D-printed orthopaedic casts",
+   "d": "12 Mar 2024",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/swibrace/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Improfit.ai",
+   "c": "Spain",
+   "s": [
+    "Digital Health"
+   ],
+   "st": "Development, Market Readiness",
+   "f": "€500.000",
+   "t": "Remote training and physical therapy ",
+   "d": "11 Mar 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/improfit-ai/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Pelago",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Pelago makes substance use support approachable and accessible.",
+   "d": "28 Feb 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "BetterMeal AI",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "BetterMeal AI gives your gut the attention it deserves.",
+   "d": "14 Feb 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "HealthMe",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "HealthMe provides transparent pricing for doctors and patients.",
+   "d": "14 Feb 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "LAKKA Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "LAKKA Health wants to reinvent the wheel. Well, maybe not the wheel, but at least the standard medical devices that the industry has been using for years without any majo",
+   "d": "11 Feb 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Pramana Pharmaceuticals",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Pramana Pharmaceuticals is pioneering a paradigm shift in T1D care.",
+   "d": "7 Feb 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Kinometrix",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Kinometrix has built a precision patient safety platform utilizing big data and machine learning.",
+   "d": "31 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Personal Remedies",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Personal Remedies has partnered with Amazon so Alexa customers can access the world's first e-dietitian.",
+   "d": "31 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Enhance-d",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Enhance-d has built digital diabetes management tools to reduce decision fatigue.",
+   "d": "24 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "BodiMetrics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "BodiMetrics offers the first FDA-cleared pulse ox wearable that works with darker skin tones.",
+   "d": "17 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "DatosX",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "DatosX partners with companies across the health tech ecosystem to generate the data needed to validate digital health tech without the high costs and extensive timelines",
+   "d": "14 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Perceiv AI",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Perceiv AI uses a prognostic platform to forecast disease progression in Alzheimer's and other age-related disorders.",
+   "d": "10 Jan 2024",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Diatech Diabetes",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Diatech Diabetes is solving the problem of insulin pump failure.",
+   "d": "23 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "LumosTech",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "LumosTech has helped special ops units fix circadian rhythm disruption.",
+   "d": "23 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Dentistry.One",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Dentistry.One is making tele-dentistry a reality at scale.",
+   "d": "23 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "QuLab",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "QuLab has its origins at Tel Aviv University where Sharon Lefler developed technology focused on monitoring glucose. Tamir, who had previously worked for other companies ",
+   "d": "17 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MedCoShare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MedCoShare provides turn-key coworking spaces for independent healthcare providers.",
+   "d": "13 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Careteam",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Careteam uses human-centered tech to simplify complex care.",
+   "d": "6 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Modern Ritual Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Modern Ritual Health is fixing the broken dermatology industry.",
+   "d": "6 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Ambrosia",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ambrosia is a platform for diabetes, metabolic health, and fitness management that connects a continuous glucose monitoring device (CGM) to a smart watch or phone, allowi",
+   "d": "3 Dec 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SmartStart CGM",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "SmartStart CGM is designed to help the intensive-insulin-using population use CGM. Its content modules orientate users to the technology, developing their understanding o",
+   "d": "26 Nov 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Beyond Type 1",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Beyond Type 1 is uniting the global diabetes community.",
+   "d": "15 Nov 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sanguine Biosciences",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Sanguine Biosciences has secured $10M to fast-track the development of products critical to cell and gene therapy research and manufacturing.",
+   "d": "11 Nov 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Valera Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Valera Health aims to give 100M Americans access to high-quality mental healthcare, particularly those with severe mental illness and underserved communities. They are se",
+   "d": "7 Oct 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Miist Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Miist Therapeutics is on a mission to solve the leading cause of preventable death and disease in the world: smoking addiction.",
+   "d": "13 Sep 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Lasa Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Lasa Health uses AI to empower women living with chronic pelvic pain.",
+   "d": "9 Sep 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Iryss",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Iryss is eliminating financial fear for chronically ill patients and families.",
+   "d": "9 Sep 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Reciprocity Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Reciprocity Health is applying personal financial incentives to improve the care journey.",
+   "d": "16 Aug 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MUTU",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MUTU empowers women to lead healthy, strong, and more-confident lives after childbirth.",
+   "d": "2 Aug 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "GrayOS",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "GrayOS helps cancer centers deliver more care in fewer clicks.",
+   "d": "19 Jul 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Aidar",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Aidar is creating a new paradigm for personalized care at home.",
+   "d": "5 Jul 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Yumlish",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Yumlish's on-demand nutrition content empowers users to make informed, healthy eating choices.",
+   "d": "21 Jun 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Alerje",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Alerje's unique platform transforms allergy management for children and families.",
+   "d": "14 Jun 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "IndyGeneUS",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "IndyGeneUS uses genomics to address PCOS, endometriosis, and uterine fibroids in Black women.",
+   "d": "14 Jun 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MiSalud Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MiSalud Health brings Spanish-language, culturally-rooted virtual care to the US.",
+   "d": "7 Jun 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Augmental Technologies",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Augmental Technologies empowers parents of neurodivergent children with a care navigation app.",
+   "d": "24 May 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Joydays",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Joydays is reclaiming the joy of cookies without blood sugar spikes.",
+   "d": "17 May 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Esprit Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Esprit Health is providing telehealth in underserved global markets.",
+   "d": "17 May 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "HealthBook+",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "HealthBook+ uses data and AI to guide your next best health action.",
+   "d": "10 May 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Ampersand Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ampersand Health offers an answer.",
+   "d": "9 Apr 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Vitalize Care",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Vitalize Care is a mental health platform purpose-built for healthcare workers.",
+   "d": "5 Apr 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Precision Health Reports",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Precision Health Reports helps identify cardiometabolic disease risk.",
+   "d": "15 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "NuLife",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "NuLife wants to end the revolving door of rehab clinics.",
+   "d": "8 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "HealthTechApps",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "HealthTechApps provides mental health support to screenagers.",
+   "d": "8 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Lazurite",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Lazurite's ArthroFree System is the only FDA-cleared surgical camera for the wireless age.",
+   "d": "8 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Cityblock Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Cityblock Health is #29 on Fast Company’s List of the World’s 50 Most Innovative Companies of 2023",
+   "d": "8 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sana Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Sana Health provides anxiety relief on demand.",
+   "d": "1 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "PigPug",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "PigPug offers a unique treatment for autism in children.",
+   "d": "1 Mar 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Difinity",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Difinity is presenting a solution so seemingly simple you may be surprised it doesn’t exist yet.",
+   "d": "26 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Diagnostikare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Diagnostikare is an award-winning, virtual-first primary care platform for the population in Mexico.",
+   "d": "22 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Juna",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Juna is a virtual sexual health and testing clinic designed for Gen Z.",
+   "d": "22 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "BioticsAI",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "BioticsAI uses computer vision to improve the accuracy of prenatal ultrasounds.",
+   "d": "15 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "De Oro Devices",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "De Oro Devices makes walking confidently a reality for Parkinson's patients.",
+   "d": "15 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "RxWare",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "RxWare helps patients navigate the world of specialty pharmaceuticals",
+   "d": "8 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "One Stop Wellness",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "One Stop Wellness is a workplace program that employees love.",
+   "d": "8 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "AvoMD",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "AvoMD reimagines clinical decision support at the point of care to improve patient outcomes.",
+   "d": "1 Feb 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Canopie",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Canopie provides personalized care that screens mothers for mental health concerns.",
+   "d": "25 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Athelo Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Athelo Health transforms care for breast and gynecologic cancer patients.",
+   "d": "18 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Pear Suite",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Pear Suite is the \"Salesforce for social care.\"",
+   "d": "18 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Momentum Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Momentum Health uses a phone camera to remotely manage spinal deformities.",
+   "d": "18 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Wide Awake VR",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Wide Awake VR uses virtual reality to reimagine the patient experience for minor surgeries.",
+   "d": "18 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Clearwater",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Clearwater is your partner in developing a cost-effective, best-in-class cyber risk management and HIPAA-compliance program.",
+   "d": "18 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Quit Genius",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Quit Genius has raised millions to end addictive behaviors through digital therapeutics.",
+   "d": "14 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Cecelia Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Cecelia Health is a virtual specialty clinic for people living with chronic conditions.",
+   "d": "14 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Edamam",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Edamam uses big data to support the “food as medicine” movement.",
+   "d": "11 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MindCo",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MindCo uses virtual reality to scale behavioral health services.",
+   "d": "11 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Handl Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Handl Health helps bring price transparency to healthcare.",
+   "d": "7 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Renalis",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Renalis wants to improve pelvic health for all individuals.",
+   "d": "4 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sami",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "InsureTech startup Sami is upgrading health insurance in Brazil.",
+   "d": "4 Jan 2023",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Salvo Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Salvo Health is using virtual care to bring the best gut health tools and therapies to millions of people.",
+   "d": "28 Dec 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Enlace Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Enlace Health raised $58M to build the infrastructure for value-based healthcare.",
+   "d": "21 Dec 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "ACP",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "ACP has been proven to reduce healthcare utilization and costs by helping people avoid unnecessary and unwanted care. Medical bills are one of the top five causes of bank",
+   "d": "2 Oct 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Medebound",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Medebound is a global telehealth platform upgrading medical tourism.",
+   "d": "4 May 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Mammha",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Mammha closes gaps in maternal mental healthcare.",
+   "d": "30 Apr 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SmartTab",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "SmartTab is an ingestible remote-controlled drug delivery system.",
+   "d": "30 Apr 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "KEEP Labs",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "KEEP Labs has built the modern medicine cabinet.",
+   "d": "27 Apr 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Wise Therapeutics",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Wise Therapeutics uses research-backed mobile games to fight stress and anxiety.",
+   "d": "16 Apr 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Vheda Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Vheda Health provides Medicaid patients with iPhones to increase access to care.",
+   "d": "23 Feb 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Upside Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Upside Health transforms the way chronic pain is assessed and treated.",
+   "d": "19 Feb 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Gennev",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Gennev is improving the lives of women during and after menopause.",
+   "d": "19 Feb 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Epicured",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Epicured is the meal subscription program designed for people with chronic diseases.",
+   "d": "16 Feb 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Tellescope",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Tellescope is a company of the moment. The market is shifting from foundational virtual care offerings to more specialized, targeted — hopefully higher-impact — products.",
+   "d": "13 Feb 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Spect",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Spect is a prescribed service, ordered by a doctor, but it’s designed to extend the doctor’s reach. Their first large customer deployed the device using home health aids.",
+   "d": "23 Jan 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "AliveCor",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "AliveCor has been a pioneer in the med tech device market for a decade, introducing the world’s first single-lead ECG built for consumers. We sat down with Archana Dubey,",
+   "d": "19 Jan 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Medi-Ops",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Medi-Ops is offering a modern, tech-enabled logistics framework — not unlike what has been rolled out successfully in other supply chain sectors — and tailoring it to the",
+   "d": "9 Jan 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MindTrace",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MindTrace is a SaaS platform that organizes all of the behavioral and neuro-imaging data that is collected before, during, and after a brain surgery. Put another way, the",
+   "d": "2 Jan 2022",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Televëda",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Televëda is on a mission to eliminate social isolation and loneliness in the senior population.",
+   "d": "18 Dec 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "AgeRate",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "AgeRate helps people make smarter lifestyle decisions for longer, healthier lives.",
+   "d": "18 Dec 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Joint Academy",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Joint Academy is restoring movement for people worldwide by reinventing the standard of care for joint pain.",
+   "d": "18 Dec 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Journey",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Journey is helping employees tackle burnout and ultimately live happier and healthier lives.",
+   "d": "14 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "HealthTalk A.I",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "HealthTalk A.I. wants every patient after every visit to get the information and virtual follow-up they need to get and stay healthy.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "PayGround",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "PayGround is on a mission to eliminate the burden of bill payments for all patients.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "MOCINGBIRD",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "MOCINGBIRD is on a mission to improve medicine and clinician wellbeing by eliminating the chaos of ongoing credentialing.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Particle Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Particle Health is on a mission to dramatically change lives with access to vital medical data.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Hoy Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Hoy Health provides consumers with their primary care needs for $100 per month.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Inbox Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Inbox Health is on a mission to make patient payment experiences convenient, clear, and affordable.",
+   "d": "1 Aug 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Neolth",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Neolth provides on-demand, personalized mental health care and community for students.",
+   "d": "31 Jul 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Rose Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Rose Health provides resources for mental health at your fingertips.",
+   "d": "31 Jul 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Prospr Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Prospr Health is a new startup taking aim not only at the obesity epidemic but at the underlying issues of discipline and accountability that lead to smarter, more sustai",
+   "d": "25 Jul 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Virtuleap",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Virtuleap is using virtual reality to help train the brain.",
+   "d": "19 Jun 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Cala Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Cala Health is transforming the standard of care for chronic diseases with neuromodulation therapies.",
+   "d": "19 Jun 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Republic.co",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Republic.co are riding that wave and getting creative about cap tables. Jessica Karr, a venture partner at Republic, dropped in on a recent StartUp Health Fireside Chat t",
+   "d": "15 May 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Tickit Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Tickit Health uses communication science to collect better health data from young adults.",
+   "d": "17 Apr 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Mediktor",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Mediktor is providing an accurate AI-based medical assistant for triage and prediagnosis.",
+   "d": "27 Mar 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Patientory",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Patientory is empowering people to take charge of their own health with blockchain technology.",
+   "d": "27 Mar 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Cloudbreak",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Cloudbreak CEO Jamey Edwards has been in telemedicine for years, but his health moonshot impact is about to get a lot bigger. Thanks to a SPAC, his company has been rolle",
+   "d": "20 Mar 2021",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SomaLogic",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Boulder-based SomaLogic raised $121M in their Series A round, nearly half of this week’s total digital health funding.",
+   "d": "2 Dec 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Privy",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Privy is the first women-led feminine care company developing clinically-proven solutions for women’s health issues ranging from bladder leaks to UTIs and yeast infection",
+   "d": "14 Oct 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Caremerge",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Senior care company Caremerge has teamed up with Spiro100 to bring safe, physical activity to Caremerge communities and senior care providers who need it to supplement in",
+   "d": "10 Oct 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Babyscripts",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Babyscripts uses connected health devices and a mobile app to help women have better pregnancies. The platform gives OBGYNs a steady stream of actionable data, helping th",
+   "d": "9 Sep 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Trusty.care",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Trusty.care raised a $1.5M Seed extension from Manchester Story Ventures and angel investors. The StartUp Health company helmed by Joseph Schneier makes it easier for ret",
+   "d": "29 Aug 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Curatio Networks",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Curatio Networks secures Series A led by Rhino Ventures",
+   "d": "17 Jun 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Conversa Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Conversa Health raises $12M Series B for its digital health platform",
+   "d": "17 Jun 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "AdhereTech",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "AdhereTech is a leading provider of smart pill bottles. CEO & Founder Josh Stein shares his company’s plans for expansion in 2020. (https://startuphealth.us2.list-manage.",
+   "d": "20 May 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Ride Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Ride Health has implemented safety protocols and partnerships to expand access to care during the pandemic for some of the most vulnerable patient populations. In this fi",
+   "d": "6 May 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "RC21X",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "RC21X has performed brain health assessments for more than 600 former NFL players. Co-founders Clarence Carlos and Mark Cavicchia share what’s next for the startup. (http",
+   "d": "6 May 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "GuideWell",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "GuideWell is seeking solutions that can immediately reduce the complex stress factors COVID-19 is bringing to bear on the U.S. health system. Apply by May 8 (https://star",
+   "d": "22 Apr 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Sen-Jam",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Sen-Jam co-founder Jackie Iversen is fast-tracking drug trials in order to bring a “repurposed” COVID-19 therapy to market.",
+   "d": "11 Apr 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "Henry Health",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "Henry Health is working to increase the life expectancy of black men  through culturally-relevant mental health care.",
+   "d": "29 Jan 2020",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  },
+  {
+   "n": "SOLVE Health Tech",
+   "c": "",
+   "s": [],
+   "st": "",
+   "f": "",
+   "t": "SOLVE Health Tech is a is looking to find and support the next generation of companies that will reduce chronic care costs by billions of dollars for Medicaid patients. T",
+   "d": "3 Apr 2019",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "",
+   "src": "StartUp Health"
+  }
+ ],
+ "campanias_capital_cell": [
+  {
+   "n": "Nanogrow",
+   "d": "5 nov",
+   "f": "3,25 M€",
+   "t": "Inmunoterapia contra tumores sólidos con nanobodies (preclínico → ensayos)",
+   "dg": false
+  },
+  {
+   "n": "e-miRgency",
+   "d": "27 oct",
+   "f": "",
+   "t": "Detección de microARN sin amplificación (CNRS / Paris-Saclay, 10 años de investigación)",
+   "dg": false
+  },
+  {
+   "n": "fetaLife Technologies",
+   "d": "15 y 21 sep",
+   "f": "Objetivo 1.000.000 €, mínimo 1.500 €",
+   "t": "Placenta artificial para prematuros extremos",
+   "dg": false
+  },
+  {
+   "n": "VRAIn Medical",
+   "d": "14 y 18 sep",
+   "f": "",
+   "t": "Gemelos inmersivos 3D a partir de resonancias y TAC para traumatólogos",
+   "dg": true
+  },
+  {
+   "n": "Lucky Loop Medical",
+   "d": "3 y 8 sep",
+   "f": "Superó el objetivo inicial de 250.000 € (overfunding)",
+   "t": "Loop Brush: toma de muestras en quistes pancreáticos",
+   "dg": false
+  },
+  {
+   "n": "Cell Guidance Systems",
+   "d": "11 y 14 ago",
+   "f": "",
+   "t": "",
+   "dg": false
+  },
+  {
+   "n": "Airway Shield",
+   "d": "23 jun",
+   "f": "",
+   "t": "",
+   "dg": false
+  }
+ ]
+}
