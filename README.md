@@ -30,8 +30,12 @@ refresh/
 
 ## Tarea 1 · Refresco semanal (viernes 09:00 Atlantic/Canary)
 
-Tarea programada en Claude Code (`create_trigger`, cron `CRON_TZ=Atlantic/Canary 0 9 * * 5`,
-sesión nueva en cada ejecución, con el conector de Gmail). El prompt completo está en `refresh/PROMPT.md`. Pasos:
+Tarea programada en Claude Code: `🩺 Radar de startups — refresco semanal` (id `trig_01DKbam4XaJEgtfbxGW36DMd`,
+cron `CRON_TZ=Atlantic/Canary 0 9 * * 5`). Dispara dentro de la sesión que montó el proyecto
+(`session_01Hm2X3RKekVcHHPSewLP5Bv`), que tiene Gmail conectado; la organización no permite adjuntar conectores a
+tareas que abren sesión nueva desde la API. Si se prefiere una sesión limpia cada semana, crear la tarea desde la
+interfaz de tareas programadas de claude.ai con Gmail activado y el texto de `refresh/PROMPT.md` como prompt
+(y desactivar la actual). Pasos de cada ejecución:
 
 1. Gmail, últimos 7 días: `heidi@capitalcell.net`, `*@capitalcell.net`, `info@startuphealth.com`.
 2. Texto plano de cada correo → `refresh/work/messages.json` → parsers → candidatos.
@@ -87,3 +91,4 @@ La lista va de más reciente a más antigua. Lo que no consta en el correo queda
 
 - 2026-11-05 · Puesta en marcha. JSON de partida con 553 fichas; fusionados 2 duplicados reales
   (Paindrainer / Paindrainer AB, IRM-Life / IRM.Life) → 551. Ver `refresh/reports/2026-11-05.md`.
+  Web publicada en privado; tarea semanal creada (primera ejecución: viernes 6 nov 2026, 09:00 Canarias).
