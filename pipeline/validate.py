@@ -16,8 +16,8 @@ FIELDS = {"n": str, "c": str, "s": list, "st": str, "f": str, "t": str, "d": str
           "dg": bool, "y": str, "fo": str, "u": str, "src": str}
 # Campos opcionales del enriquecimiento (Tarea 2); todos con fuente
 ENRICH_FIELDS = {"w": str, "y_src": str, "fos": list, "fin": list, "mk": bool, "mk_src": str,
-                 "mk_note": str, "enr": str, "enr_src": list, "enr_notes": str}
-SOURCES = {"BioExpert", "StartUp Health"}
+                 "mk_note": str, "enr": str, "enr_src": list, "enr_notes": str, "ci": str}
+SOURCES = {"BioExpert", "StartUp Health", "Referencia"}
 CAMPAIGN_FIELDS = {"n": str, "d": str, "f": str, "t": str, "dg": bool}
 
 

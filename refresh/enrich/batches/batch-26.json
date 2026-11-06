@@ -1,0 +1,477 @@
+[
+ {
+  "n": "Doctolib",
+  "c": "France",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Europe's leading medical appointment booking and clinic management platform, connecting patients with doctors and enabling online consultations. Serves 80M+ patients across France, Germany, and Italy with a €5.8B valuation.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.doctolib.fr",
+   "año": "2013",
+   "captado": "$842M",
+   "ciudad": "Paris"
+  }
+ },
+ {
+  "n": "Alan",
+  "c": "France",
+  "s": [
+   "Health Insurance/Insurtech"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "France's first independent health insurer to receive a new license in three decades, offering transparent, SaaS-style health coverage. Raised €173M Series F in 2024 and is in talks for a fresh round at a €5B valuation.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://alan.com",
+   "año": "2016",
+   "captado": "€666M",
+   "ciudad": "Paris"
+  }
+ },
+ {
+  "n": "Owkin",
+  "c": "France",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "AI biotech unicorn using federated machine learning to build predictive biomedical models from multimodal patient data for drug discovery and cancer diagnostics. Achieved unicorn status with a $180M investment from Sanofi.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.owkin.com",
+   "año": "2016",
+   "captado": "$300M+",
+   "ciudad": "Paris"
+  }
+ },
+ {
+  "n": "Lifen",
+  "c": "France",
+  "s": [
+   "EHR/EMR"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Digital infrastructure platform that enables secure exchange of medical documents between hospitals, doctors, and eHealth platforms. Used by 1,500+ hospitals in France; raised $58M Series C in 2021 followed by a Series C1 extension.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.lifen.fr",
+   "año": "2015",
+   "captado": "$66M+",
+   "ciudad": "Paris"
+  }
+ },
+ {
+  "n": "Diabeloop",
+  "c": "France",
+  "s": [
+   "Medical Devices/Wearables"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Develops AI-powered closed-loop insulin delivery systems (artificial pancreas) for type 1 diabetes management. Secured a €70M Series C in 2022 to drive commercial rollout across Europe and the US.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.diabeloop.com",
+   "año": "2015",
+   "captado": "$148M",
+   "ciudad": "Grenoble"
+  }
+ },
+ {
+  "n": "Bioptimus",
+  "c": "France",
+  "s": [
+   "Genomics/Precision Medicine"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Building the world's first universal AI foundation model for biology, integrating representations at genome, protein, tissue, and whole-body scales to accelerate drug discovery and diagnostics. Raised $41M led by Cathay Innovation in 2025.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.bioptimus.com",
+   "año": "2024",
+   "captado": "$76M",
+   "ciudad": "Paris"
+  }
+ },
+ {
+  "n": "Kry / Livi",
+  "c": "Sweden",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Europe's largest digital healthcare provider, connecting patients with doctors, nurses, and psychologists via video consultation within minutes. Operates as Kry in Sweden, Norway, and Germany, and as Livi in the UK and France.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.kry.se",
+   "año": "2015",
+   "captado": "€516M",
+   "ciudad": "Stockholm"
+  }
+ },
+ {
+  "n": "Natural Cycles",
+  "c": "Sweden",
+  "s": [
+   "Wellness/Prevention"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Developer of the world's first FDA-cleared and CE-marked birth control app that uses a proprietary algorithm and basal body temperature data for hormone-free contraception. Closed a €50.8M Series C led by Lauxera Capital in 2024.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.naturalcycles.com",
+   "año": "2013",
+   "captado": "$120M+",
+   "ciudad": "Stockholm"
+  }
+ },
+ {
+  "n": "Mindler",
+  "c": "Sweden",
+  "s": [
+   "Mental Health"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Digital mental health platform offering video sessions with licensed psychologists combined with self-help iCBT programs across Sweden, Denmark, Netherlands, and the UK. Expanded into the UK via acquisition of Ieso Digital Health in 2025.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.mindlercare.com",
+   "año": "2018",
+   "captado": "€35M+",
+   "ciudad": "Stockholm"
+  }
+ },
+ {
+  "n": "Ada Health",
+  "c": "Germany",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI-powered personal health assessment platform providing personalized clinical symptom assessments and guiding users toward care. Closed a $120M Series B led by Leaps by Bayer and used by millions with B2B health system partnerships.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://ada.com",
+   "año": "2011",
+   "captado": "$120M",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "Kaia Health",
+  "c": "Germany",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Digital therapeutics company offering AI-powered, evidence-based treatments for musculoskeletal conditions via a smartphone app with patented real-time motion tracking. DiGA-listed and reimbursed in Germany; acquired by Sword Health in 2026.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.kaiahealth.com",
+   "año": "2016",
+   "captado": "$125M",
+   "ciudad": "Munich"
+  }
+ },
+ {
+  "n": "Caresyntax",
+  "c": "Germany",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Surgical intelligence and automation platform collecting and analyzing multimodal operating room data to enable AI-driven surgical precision and improve clinical outcomes. Raised $180M Series C extension in 2024 and won the 2024 German AI Prize.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.caresyntax.com",
+   "año": "2013",
+   "captado": "$310M",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "Patient21",
+  "c": "Germany",
+  "s": [
+   "Hospital Management"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Hybrid digital healthcare platform combining a patient-facing software platform with physical specialist clinics (dentistry, ophthalmology, dermatology). Raised a record-breaking €100M Series C in 2023 to expand beyond Germany.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.patient21.com",
+   "año": "2019",
+   "captado": "€166M",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "HelloBetter",
+  "c": "Germany",
+  "s": [
+   "Mental Health"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Pioneer in evidence-based digital therapeutics for mental health, offering six BfArM-approved DiGA online therapy programs fully reimbursed by German public health insurance for depression, insomnia, burnout, and panic disorders.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://hellobetter.de",
+   "año": "2015",
+   "captado": "€30M+",
+   "ciudad": "Hamburg"
+  }
+ },
+ {
+  "n": "EGYM",
+  "c": "Germany",
+  "s": [
+   "Wellness/Prevention"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "Connected fitness and corporate wellness unicorn integrating smart strength equipment, data-driven personalized training, and the EGYM Wellpass network. Raised $200M Series G at a $1.2B+ valuation in 2024 from L Catterton and Meritech.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://egym.com",
+   "año": "2010",
+   "captado": "$400M+",
+   "ciudad": "Munich"
+  }
+ },
+ {
+  "n": "Aignostics",
+  "c": "Germany",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI digital pathology company spun out of Charité – Universitätsmedizin Berlin, building foundation models (RudolfV) to extract clinical insights from tissue images for pharmaceutical biomarker discovery and cancer diagnostics.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.aignostics.com",
+   "año": "2020",
+   "captado": "$55M+",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "Vara",
+  "c": "Germany",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI-powered breast cancer screening platform integrated into Germany's national mammography program, supporting 40% of German screening centers and improving cancer detection rates by 17.6% while reducing radiologist workload by 43%.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://vara.ai",
+   "año": "2018",
+   "captado": "$20M",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "Clue (BioWink)",
+  "c": "Germany",
+  "s": [
+   "Wellness/Prevention"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Leading femtech menstrual health and cycle-tracking app with 15M+ users in 180 countries. Coined the term 'femtech', secured FDA clearance for its digital contraceptive, and is backed by Balderton Capital and Union Square Ventures.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://helloclue.com",
+   "año": "2012",
+   "captado": "€32M+",
+   "ciudad": "Berlin"
+  }
+ },
+ {
+  "n": "Flo Health",
+  "c": "United Kingdom",
+  "s": [
+   "Wellness/Prevention"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "World's #1 downloaded women's health app for period, ovulation, and pregnancy tracking with 70M+ monthly active users. Became the first purely digital consumer women's health unicorn after raising $200M Series C from General Atlantic in 2024.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://flo.health",
+   "año": "2015",
+   "captado": "$265M",
+   "ciudad": "London"
+  }
+ },
+ {
+  "n": "Huma",
+  "c": "United Kingdom",
+  "s": [
+   "Patient Engagement"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "AI-powered digital health cloud platform for remote patient monitoring, decentralized clinical trials, and real-world evidence generation. Raised $80M Series D in 2024 backed by AstraZeneca and Leaps by Bayer.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://huma.com",
+   "año": "2011",
+   "captado": "$300M+",
+   "ciudad": "London"
+  }
+ },
+ {
+  "n": "Zava",
+  "c": "United Kingdom",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Online doctor and digital prescription service providing fast, convenient medical consultations and treatment for a wide range of conditions across six European markets (UK, Germany, France, Austria, Switzerland, Ireland).",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.zavamed.com",
+   "año": "2011",
+   "captado": "$32M",
+   "ciudad": "London"
+  }
+ },
+ {
+  "n": "Medbelle",
+  "c": "United Kingdom",
+  "s": [
+   "Hospital Management"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "End-to-end digital hospital platform managing the full patient journey for elective procedures from consultation to billing and post-operative care. Provides integrated clinical and administrative management tools for healthcare professionals.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.medbelle.com",
+   "año": "2016",
+   "captado": "$7M",
+   "ciudad": "London"
+  }
+ },
+ {
+  "n": "BioBeats",
+  "c": "United Kingdom",
+  "s": [
+   "Mental Health"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "AI-driven preventive mental health company using wearables and passive data capture to build personalized stress profiles. Deploys an evidence-based psychosocial intervention engine to improve employee wellbeing.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://biobeats.com",
+   "año": "2013",
+   "captado": "$7M+",
+   "ciudad": "Oxford"
+  }
+ },
+ {
+  "n": "Oura Health",
+  "c": "Finland",
+  "s": [
+   "Medical Devices/Wearables"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "Maker of the Oura Ring, a medical-grade smart ring that tracks sleep quality, activity, heart rate variability, and daily readiness. Valued at ~$11B after raising over $900M in 2025 — the world's most valuable standalone wearable company.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://ouraring.com",
+   "año": "2013",
+   "captado": "$1.5B+",
+   "ciudad": "Oulu"
+  }
+ },
+ {
+  "n": "SOPHiA GENETICS",
+  "c": "Switzerland",
+  "s": [
+   "Genomics/Precision Medicine"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "Nasdaq-listed AI technology company (SOPH) democratizing data-driven medicine by analyzing complex genomic and multimodal data for oncology and rare disease diagnostics across 1,000+ hospitals worldwide.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.sophiagenetics.com",
+   "año": "2011",
+   "captado": "$235M+",
+   "ciudad": "Rolle"
+  }
+ }
+]

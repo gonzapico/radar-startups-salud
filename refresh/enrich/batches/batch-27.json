@@ -1,0 +1,458 @@
+[
+ {
+  "n": "Oviva",
+  "c": "Switzerland",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Leading European provider of AI-enabled digital care for obesity and chronic conditions, connecting patients with multidisciplinary care teams via app. Fully reimbursed in Germany, UK, and Switzerland; raised $220M Series D in 2026 led by Kinnevik.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://oviva.com",
+   "año": "2014",
+   "captado": "$330M+",
+   "ciudad": "Zurich"
+  }
+ },
+ {
+  "n": "DocPlanner",
+  "c": "Poland",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Global healthcare marketplace and clinic management SaaS platform operating as Doctoralia and ZnanyLekarz across 30+ markets, processing millions of monthly appointment bookings for healthcare professionals worldwide.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.docplanner.com",
+   "año": "2012",
+   "captado": "$300M+",
+   "ciudad": "Warsaw"
+  }
+ },
+ {
+  "n": "Infermedica",
+  "c": "Poland",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI-powered platform for medical symptom checking, preliminary diagnosis, and patient triage, embedded by insurers, telemedicine companies, and health systems in 30+ countries including Microsoft and Allianz.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://infermedica.com",
+   "año": "2012",
+   "captado": "$45M",
+   "ciudad": "Wrocław"
+  }
+ },
+ {
+  "n": "SkinVision",
+  "c": "Netherlands",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "CE-certified (EU MDR Class IIa) AI-powered mobile app for skin cancer detection, providing risk assessments for skin spots by combining AI with dermatologist expertise. Performed 6M+ checks for 3M+ users worldwide.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.skinvision.com",
+   "año": "2012",
+   "captado": "$25M+",
+   "ciudad": "Amsterdam"
+  }
+ },
+ {
+  "n": "LetsGetChecked",
+  "c": "Ireland",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "Virtual healthcare company providing at-home testing kits for 100+ conditions (STIs, hormones, chronic diseases), plus telehealth follow-up and pharmacy services. Achieved unicorn status with a $1B+ valuation in 2021.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.letsgetchecked.com",
+   "año": "2015",
+   "captado": "$260M",
+   "ciudad": "Dublin"
+  }
+ },
+ {
+  "n": "OncoDNA",
+  "c": "Belgium",
+  "s": [
+   "Genomics/Precision Medicine"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Precision oncology company combining comprehensive cancer biomarker testing (DNA/RNA/protein profiling) with an AI-driven treatment knowledge database to deliver personalized therapy recommendations for oncologists.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.oncodna.com",
+   "año": "2012",
+   "captado": "€35M+",
+   "ciudad": "Gosselies"
+  }
+ },
+ {
+  "n": "Healee",
+  "c": "Bulgaria",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Highly configurable white-label telehealth technology platform enabling healthcare organizations to rapidly build and deploy custom digital health and virtual care solutions. Raised $2M seed round in 2022 led by Nina Capital.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.healee.com",
+   "año": "2014",
+   "captado": "$3M",
+   "ciudad": "Sofia"
+  }
+ },
+ {
+  "n": "Corti",
+  "c": "Denmark",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI co-pilot for healthcare consultations that transcribes and analyzes patient interactions in real time to provide clinical decision support and automate documentation. Originally pioneered AI-based cardiac arrest detection in emergency calls.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.corti.ai",
+   "año": "2016",
+   "captado": "$87M",
+   "ciudad": "Copenhagen"
+  }
+ },
+ {
+  "n": "Liva Healthcare",
+  "c": "Denmark",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "European digital health coaching platform for chronic disease management (obesity, type 2 diabetes) combining AI-driven analytics with personalized human dietitian coaching. One of the largest NHS digital health providers in England.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.livahealthcare.com",
+   "año": "2014",
+   "captado": "€38M+",
+   "ciudad": "Copenhagen"
+  }
+ },
+ {
+  "n": "Sword Health",
+  "c": "Portugal",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Scale-up",
+  "f": "",
+  "t": "AI-first healthcare company delivering virtual physical therapy and musculoskeletal care using motion-sensing wearables and AI therapists, helping 500,000+ members across three continents. Valued at $3.4B and backed by Khosla Ventures and General Catalyst.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.swordhealth.com",
+   "año": "2015",
+   "captado": "$340M+",
+   "ciudad": "Porto"
+  }
+ },
+ {
+  "n": "Idoven",
+  "c": "Spain",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "AI health technology company advancing early detection and precision medicine for cardiovascular diseases, using its Willem™ platform to interpret ECG data and identify 86 cardiac electrical disturbances with clinical-grade accuracy.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.idoven.ai",
+   "año": "2019",
+   "captado": "$22M",
+   "ciudad": "Madrid"
+  }
+ },
+ {
+  "n": "Tucuvi",
+  "c": "Spain",
+  "s": [
+   "Patient Engagement"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "AI care management platform featuring LOLA, a voice AI agent certified as a Class IIb medical device that autonomously conducts clinical patient phone conversations to manage chronic conditions and post-discharge follow-up.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.tucuvi.com",
+   "año": "2019",
+   "captado": "$20M",
+   "ciudad": "Madrid"
+  }
+ },
+ {
+  "n": "Viveo Health",
+  "c": "Estonia",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Estonian GDPR- and HIPAA-compliant virtual doctor's office platform with integrated video consultations, prescriptions, referrals, and payment functions. Deployed in the Baltics, Mexico, and India; used by doctors across 42 countries.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.viveohealth.com",
+   "año": "2018",
+   "captado": "€4M",
+   "ciudad": "Tallinn"
+  }
+ },
+ {
+  "n": "Empatica",
+  "c": "Italy",
+  "s": [
+   "Medical Devices/Wearables"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Pioneer in continuous AI-powered remote health monitoring with FDA-cleared medical-grade wearables. Its EmbracePlus smartwatch generates validated digital biomarkers for epilepsy, stress, and sleep used in clinical trials worldwide.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.empatica.com",
+   "año": "2012",
+   "captado": "$42M",
+   "ciudad": "Milan"
+  }
+ },
+ {
+  "n": "Dedalus Group",
+  "c": "Italy",
+  "s": [
+   "EHR/EMR"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "Europe's leading healthcare IT company providing EHR, laboratory information systems, clinical decision support, and interoperability platforms to hospitals and national health systems across 40+ countries. Backed by Ardian private equity.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.dedalus.com",
+   "año": "1982",
+   "captado": "€3B+ (PE-backed)",
+   "ciudad": "Florence"
+  }
+ },
+ {
+  "n": "Hedia",
+  "c": "Denmark",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "AI-powered personal diabetes assistant app providing real-time, personalized insulin dosing recommendations for type 1 and type 2 diabetes patients, recognized within Denmark's Digital Health Prescription program.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.hedia.co",
+   "año": "2015",
+   "captado": "$11.7M",
+   "ciudad": "Copenhagen"
+  }
+ },
+ {
+  "n": "Lifecare",
+  "c": "Norway",
+  "s": [
+   "Medical Devices/Wearables"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "Public medical sensor company (Euronext Oslo: LIFE) developing next-generation miniaturized implantable nanobiosensors (Sencell) for long-term continuous glucose monitoring in humans and pets with diabetes.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://lifecare.no",
+   "año": "2006",
+   "captado": "NOK ~100M",
+   "ciudad": "Bergen"
+  }
+ },
+ {
+  "n": "Symptoma",
+  "c": "Austria",
+  "s": [
+   "Health Analytics/AI"
+  ],
+  "st": "Growth",
+  "f": "",
+  "t": "AI-based clinical decision support and symptom checker used by patients and hospital physicians for differential diagnosis and triage. Deployed in European hospital systems and integrated into clinical workflows for patient admission.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.symptoma.com",
+   "año": "2013",
+   "captado": "$10M+",
+   "ciudad": "Vienna"
+  }
+ },
+ {
+  "n": "Quibim",
+  "c": "Spain",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Medical imaging AI company developing tools to extract quantitative biomarkers from MRI, CT, and PET scans for life sciences and healthcare providers. Partners with leading pharma companies for imaging-based drug development.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://quibim.com",
+   "año": "2015",
+   "captado": "€17M",
+   "ciudad": "Valencia"
+  }
+ },
+ {
+  "n": "Babylon Health",
+  "c": "United Kingdom",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "AI-driven digital health company offering virtual GP consultations and AI symptom checking globally. Raised $600M+ and went public via SPAC before winding down European operations and selling UK assets to eMed in 2023.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.babylonhealth.com",
+   "año": "2013",
+   "captado": "$600M+",
+   "ciudad": "London"
+  }
+ },
+ {
+  "n": "TeleClinic",
+  "c": "Germany",
+  "s": [
+   "Telemedicine"
+  ],
+  "st": "Mature",
+  "f": "",
+  "t": "Germany's pioneering on-demand telemedicine platform, the first to receive approval for exclusive remote treatment under German law. Offers reimbursable online consultations and digital prescriptions; acquired by Zur Rose Group in 2020.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.teleclinic.com",
+   "año": "2015",
+   "captado": "€30M+",
+   "ciudad": "Munich"
+  }
+ },
+ {
+  "n": "Medikura (XO Life)",
+  "c": "Germany",
+  "s": [
+   "Pharmacy/Medication"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Digital infrastructure platform for drug safety and real-world patient insights, enabling patients to manage medication side effects and supporting more targeted therapies through structured data collection.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://www.medikura.com",
+   "año": "2017",
+   "captado": "$5M",
+   "ciudad": "Munich"
+  }
+ },
+ {
+  "n": "nyra health",
+  "c": "Austria",
+  "s": [
+   "Digital Therapeutics"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "AI-based digital platform for neurological rehabilitation connecting patients and clinical staff, integrated into standard hospital care in Austria. Raised a €20M Series A in 2026 attracting international investors for European expansion.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://nyra.health",
+   "año": "2021",
+   "captado": "€20M",
+   "ciudad": "Vienna"
+  }
+ },
+ {
+  "n": "Methinksai",
+  "c": "Spain",
+  "s": [
+   "Diagnostics"
+  ],
+  "st": "Early Stage",
+  "f": "",
+  "t": "Medical imaging AI company developing software for stroke diagnosis from non-contrast CT scans, enabling faster treatment decisions for the second leading cause of death globally.",
+  "d": "Apr 2026",
+  "src": "Referencia",
+  "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+  "_referencia": {
+   "web": "https://methinks.ai",
+   "año": "2019",
+   "captado": "€5M",
+   "ciudad": "Barcelona"
+  }
+ }
+]

@@ -195,6 +195,7 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 .enr .li svg { width: 12px; height: 12px; display: block; }
 .enr .note { font-style: italic; color: var(--ink-3); }
 .mk { display: inline-block; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-radius: 2px; text-decoration: none; }
+.mk .mk-note { text-transform: none; letter-spacing: 0; font-family: var(--body); font-weight: 400; font-size: 11.5px; }
 .mk.yes { background: var(--ok-soft); color: var(--ok); }
 .mk.no { background: var(--tag); color: var(--ink-2); }
 .card-foot { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 2px; }
@@ -405,7 +406,7 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
     }
     if (s.mk === true || s.mk === false) {
       const label = s.mk ? 'En mercado' : 'Sin producto en mercado';
-      const inner = `<span class="mk ${s.mk ? 'yes' : 'no'}">${label}${s.mk_note ? ' · ' + esc(s.mk_note) : ''}</span>`;
+      const inner = `<span class="mk ${s.mk ? 'yes' : 'no'}">${label}${s.mk_note ? ` <span class="mk-note">· ${esc(s.mk_note)}</span>` : ''}</span>`;
       enr.push(`<div>${isUrl(s.mk_src) ? `<a href="${esc(s.mk_src)}" target="_blank" rel="noopener" title="Fuente" style="text-decoration:none">${inner}</a>` : inner}</div>`);
     }
     if (s.enr_notes) enr.push(`<div class="note">${esc(s.enr_notes)}</div>`);

@@ -1,0 +1,418 @@
+[
+ {
+  "n": "OSMO Medtech",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Fluid volume: The crucial factor in heart failure care",
+  "d": "12 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/osmo-medtech/",
+  "_previo": "unsure",
+  "_nota_previa": "Sin resultados en búsqueda. El dominio osmo-medtech.com existe pero solo muestra 'Coming Soon', sin datos para confirmar identidad."
+ },
+ {
+  "n": "OWL Lifesciences",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Brain Models with Perfusion",
+  "d": "30 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/owl-lifesciences-2/",
+  "_previo": "unsure",
+  "_nota_previa": "Solo un directorio (village.ai) con web owl-lifesciences.com, que no resuelve. No se pudo confirmar pitch ni país."
+ },
+ {
+  "n": "Vacuum Cancer",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "A vacuum cleaner for the tumour microenvironment",
+  "d": "29 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vacuum-cancer-2/",
+  "_previo": "unsure",
+  "_nota_previa": "Ningún resultado con este nombre. Posible correspondencia con Fosca Biotech (Francia, dispositivo que filtra el microentorno tumoral, según Crunchbase), no conf"
+ },
+ {
+  "n": "IBH",
+  "c": "Spain",
+  "s": [
+   "Elderly Care",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€700,000",
+  "t": "Beyond health monitoring to comprehensive elderly care",
+  "d": "13 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ibh-inteligencia-para-el-bienestar-humano/",
+  "_previo": "notfound",
+  "_nota_previa": "Nombre genérico. La ficha BioExpert exige login y no se encontró web oficial probando dominios plausibles. Se agotó el cupo de búsquedas web antes de investigar"
+ },
+ {
+  "n": "Longevity Hub",
+  "c": "Spain",
+  "s": [
+   "Longevity",
+   "Digital Health"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€400,000",
+  "t": "Converting longevity science into actual healthy lifespan increases ",
+  "d": "29 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/longevity-hub/",
+  "_previo": "notfound",
+  "_nota_previa": "Nombre genérico. longevityhub.com y longevityhub.health están aparcados, y la ficha BioExpert exige login. Se agotó el cupo de búsquedas web antes de investigar"
+ },
+ {
+  "n": "HemaVision",
+  "c": "France",
+  "s": [
+   "Hematology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Preventing cell therapy batch failure",
+  "d": "24 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/hemavision/",
+  "_previo": "unsure",
+  "_nota_previa": "El registro francés tiene una HEMAVISION (SIREN 934072224, creada el 2024-10-02 en Dijon, código 71.12B, presidente Andrei Constantinescu), pero no se encontró "
+ },
+ {
+  "n": "Nataly",
+  "c": "Spain",
+  "s": [
+   "Gynecology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Lifesaving quantification of postpartum hemorrhage",
+  "d": "23 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nataly/",
+  "_previo": "notfound",
+  "_nota_previa": "Nombre genérico: nataly.es y nataly.health son de homónimos sin relación. La ficha BioExpert exige login. Se agotó el cupo de búsquedas web antes de investigarl"
+ },
+ {
+  "n": "Bypa Medical Solutions",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Improving survival rates for cardiogenic shock from 40% to 70%",
+  "d": "21 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bypa-medical-solutions/",
+  "_previo": "notfound",
+  "_nota_previa": "No se encontró web oficial (los dominios plausibles no resuelven). La consulta al registro francés falló por cortes de conexión y se agotó el cupo de búsquedas "
+ },
+ {
+  "n": "kurae health",
+  "c": "Spain",
+  "s": [
+   "Dermatology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€800,000",
+  "t": "Remote visual monitoring of diabetic foot ulcers",
+  "d": "26 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kurae-health/",
+  "_previo": "unsure",
+  "_nota_previa": "kurae.es ('kurae health') es un pasaporte de salud con QR y seguimiento; no menciona úlceras de pie diabético ni monitorización visual por IA. Coincide el nombr"
+ },
+ {
+  "n": "Biometriks",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,500,000",
+  "t": "Healing the brain with neuromodulation",
+  "d": "23 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biometriks-health/",
+  "_previo": "unsure",
+  "_nota_previa": "Resultados de búsqueda apuntan a Biometriks Health (plataforma de neuromodulación TRIVIUM para daño cerebral, País Vasco), pero solo a través de LinkedIn, que n"
+ },
+ {
+  "n": "MoAskin Therapeutics",
+  "c": "Spain",
+  "s": [
+   "Dermatology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Treating psoriasis without broad immunosuppresion or side effects",
+  "d": "15 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/moaskin-therapeutics/",
+  "_previo": "notfound",
+  "_nota_previa": "Sin rastro verificable. El dominio moaskin.com corresponde a 'Moä Skincare' (cosmética, 'Launching soon'), sin relación confirmada con una terapéutica para psor"
+ },
+ {
+  "n": "Dheart",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€650,000",
+  "t": "Is an 80% reduction in response time to cardiac events possible? ",
+  "d": "10 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/",
+  "_previo": "notfound",
+  "_nota_previa": "Sin rastro de 'Dheart / Escuchando al corazón' en España. Dominios probados sin éxito: dheart.es y www.dheart.es (502), dheart.app, d-heart.es (502); dheart.com"
+ },
+ {
+  "n": "Humanithics",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Medical Devices"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,300,000",
+  "t": "Genetic identification in minutes",
+  "d": "20 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/humanithics-dnaid/",
+  "_previo": "notfound",
+  "_nota_previa": "Sin resultados para Humanithics ni DNAid. Dominios probados: humanithics.com y humanithics.org (conexión reiniciada), humanithics.es y humanithics.eu (certifica"
+ },
+ {
+  "n": "VitalDoc",
+  "c": "Spain",
+  "s": [
+   "Healthcare Adminsitration",
+   "AI"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€250,000",
+  "t": "Will this be the definitive healthcare management platform?",
+  "d": "5 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vitaldoc-europe-sl/",
+  "_previo": "unsure",
+  "_nota_previa": "No se encontró rastro de 'VitalDoc Europe SL'. vitaldoc.eu es un dominio aparcado. El único homónimo es Vitaldoc (Chile, vitaldoc.cl: salud híbrida en farmacias"
+ },
+ {
+  "n": "Percevia",
+  "c": "Brazil, Spain",
+  "s": [
+   "Infectious Diseases",
+   "Diagnostics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€2,000,000",
+  "t": "Five-Minute Sepsis Diagnosis",
+  "d": "23 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/percevia-diagnostics/",
+  "_previo": "notfound",
+  "_nota_previa": "percevia.com responde con error HTTP 520 y otros dominios probados (.com.br, .es, perceviadx.com) no responden. No se pudieron hacer búsquedas porque se agotó e"
+ },
+ {
+  "n": "Cebiotex",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Bioengineering"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,500,000",
+  "t": "Nanofiber Drug‑Delivery Platform for Solid Tumours",
+  "d": "18 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cebiotex-sl/",
+  "_previo": "unsure",
+  "_nota_previa": "La web (cebiotex.com / cebiotex.es) corta la conexión en todos los intentos y no se pudo buscar porque se agotó el límite de búsquedas web. No se confirmó con d"
+ },
+ {
+  "n": "Brain Innovations",
+  "c": "Belgium",
+  "s": [
+   "Allergology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€6,000,000",
+  "t": "Short Course Immunotherapies for Allergies",
+  "d": "11 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/alexeia/",
+  "_previo": "unsure",
+  "_nota_previa": "El slug de BioExpert es 'alexeia', lo que sugiere otro nombre. braininnovations.eu es de Brain Innovations s.r.l. (Roma, Parkinson), que no encaja con el pitch "
+ },
+ {
+  "n": "Systol Dynamics",
+  "c": "Spain",
+  "s": [
+   "Ophthalmology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Restoring Sight in Retinitis Pigmentosa",
+  "d": "6 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/eyelumina/",
+  "_previo": "unsure",
+  "_nota_previa": "El único 'Systol Dynamics' encontrado es una medtech francesa de asistencia ventricular (VAD, cardiología), que no cuadra con el pitch (retinosis pigmentaria), "
+ },
+ {
+  "n": "Baseline Bio",
+  "c": "USA",
+  "s": [
+   "Metabolic Diseases",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "$1,500,000",
+  "t": "An Oral Drug for Diabetes Management ()",
+  "d": "29 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/baseline-bio-therapeutics-inc/",
+  "_previo": "notfound",
+  "_nota_previa": "Las búsquedas de 'Baseline Bio' y 'Baseline Bio Therapeutics' con diabetes y fármaco oral no dieron resultados relevantes. baselinebio.com es un dominio en vent"
+ },
+ {
+  "n": "Electroducer",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€4,000,000",
+  "t": "Safer Easier, Cheaper Pacing Devices ()",
+  "d": "26 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/electroducer/",
+  "_previo": "notfound",
+  "_nota_previa": "electroducer.com pertenece a una persona ajena ('I make computers work with speech and text'); electroducer.fr y .eu no responden. Se agotó el cupo de búsquedas"
+ },
+ {
+  "n": "Inn’Pulse",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "A Portable Pocket-Sized Defibrillator ()",
+  "d": "26 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/innpulse/",
+  "_previo": "notfound",
+  "_nota_previa": "innpulse.com es un dominio aparcado; innpulse.fr da 404 e inn-pulse.fr no responde. Se agotó el cupo de búsquedas web antes de buscar en prensa. Pendiente de re"
+ },
+ {
+  "n": "Teleph0s",
+  "c": "Malta",
+  "s": [
+   "Neurology",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,500,000",
+  "t": "Clinical Mental Health Scoring Tools ()",
+  "d": "9 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/teleph0s/",
+  "_previo": "unsure",
+  "_nota_previa": "Existe https://teleph0s.com/ ('Telephōs Intelligence – Clinical Assessment Platform'), coherente con el pitch, pero la página se renderiza por JS y no confirma "
+ },
+ {
+  "n": "Flavii Therapeutics",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Pharmacology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Targeting CNS Pathologies ()",
+  "d": "19 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/flavii-therapeutics/",
+  "_previo": "unsure",
+  "_nota_previa": "Probable web: https://flaviitherapeutics.com/ (Flavii Therapeutics S.L., terapias epigenéticas para el SNC, spin-off de la Universidad de Barcelona fundada en o"
+ },
+ {
+  "n": "Time is Brain",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, market Readiness",
+  "f": "€2,500,000",
+  "t": "Stroke Diagnosis and Monitoring ()",
+  "d": "17 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/time-is-brain/",
+  "_previo": "notfound",
+  "_nota_previa": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; timeisbrain.es/.com y otras variantes no"
+ },
+ {
+  "n": "Akrivision",
+  "c": "France",
+  "s": [
+   "Ophthalmology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€550,000",
+  "t": "Rethinking Eye Drop Administration ()",
+  "d": "12 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/akrivision-technologies/",
+  "_previo": "notfound",
+  "_nota_previa": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; akrivision.com/.fr/-technologies.com no "
+ },
+ {
+  "n": "CleanOS",
+  "c": "Italy",
+  "s": [
+   "Oral Health",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phase",
+  "f": "€2,200,000",
+  "t": "Custom Smart Toothbrushes ()",
+  "d": "1 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cleanos/",
+  "_previo": "notfound",
+  "_nota_previa": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; cleanos.com es un dominio aparcado; clea"
+ }
+]

@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-05",
- "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026)",
- "total_startups": 551,
+ "generado": "2026-11-06",
+ "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026); Referencia: https://ia.gonzapico.com/salud_digital/startups_europe/ (Perplexity, abr 2026)",
+ "total_startups": 600,
  "bioexpert": 391,
  "startup_health": 160,
  "bioexpert_con_ficha_completa": 308,
@@ -12847,6 +12847,1329 @@
    "fo": "",
    "u": "",
    "src": "StartUp Health"
+  },
+  {
+   "n": "Doctolib",
+   "c": "France",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Europe's leading medical appointment booking and clinic management platform, connecting patients with doctors and enabling online consultations. Serves 80M+ patients across France, Germany, and Italy with a €5.8B valuation.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Paris",
+   "w": "https://www.doctolib.fr",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "$842M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Alan",
+   "c": "France",
+   "s": [
+    "Health Insurance/Insurtech"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "France's first independent health insurer to receive a new license in three decades, offering transparent, SaaS-style health coverage. Raised €173M Series F in 2024 and is in talks for a fresh round at a €5B valuation.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2016",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Paris",
+   "w": "https://alan.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series F)",
+     "a": "€666M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Owkin",
+   "c": "France",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "AI biotech unicorn using federated machine learning to build predictive biomedical models from multimodal patient data for drug discovery and cancer diagnostics. Achieved unicorn status with a $180M investment from Sanofi.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2016",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Paris",
+   "w": "https://www.owkin.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "$300M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Lifen",
+   "c": "France",
+   "s": [
+    "EHR/EMR"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Digital infrastructure platform that enables secure exchange of medical documents between hospitals, doctors, and eHealth platforms. Used by 1,500+ hospitals in France; raised $58M Series C in 2021 followed by a Series C1 extension.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Paris",
+   "w": "https://www.lifen.fr",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$66M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Diabeloop",
+   "c": "France",
+   "s": [
+    "Medical Devices/Wearables"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Develops AI-powered closed-loop insulin delivery systems (artificial pancreas) for type 1 diabetes management. Secured a €70M Series C in 2022 to drive commercial rollout across Europe and the US.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Grenoble",
+   "w": "https://www.diabeloop.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$148M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Bioptimus",
+   "c": "France",
+   "s": [
+    "Genomics/Precision Medicine"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Building the world's first universal AI foundation model for biology, integrating representations at genome, protein, tissue, and whole-body scales to accelerate drug discovery and diagnostics. Raised $41M led by Cathay Innovation in 2025.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2024",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Paris",
+   "w": "https://www.bioptimus.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$76M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Kry / Livi",
+   "c": "Sweden",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Europe's largest digital healthcare provider, connecting patients with doctors, nurses, and psychologists via video consultation within minutes. Operates as Kry in Sweden, Norway, and Germany, and as Livi in the UK and France.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Stockholm",
+   "w": "https://www.kry.se",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "€516M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Natural Cycles",
+   "c": "Sweden",
+   "s": [
+    "Wellness/Prevention"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Developer of the world's first FDA-cleared and CE-marked birth control app that uses a proprietary algorithm and basal body temperature data for hormone-free contraception. Closed a €50.8M Series C led by Lauxera Capital in 2024.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Stockholm",
+   "w": "https://www.naturalcycles.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$120M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Mindler",
+   "c": "Sweden",
+   "s": [
+    "Mental Health"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Digital mental health platform offering video sessions with licensed psychologists combined with self-help iCBT programs across Sweden, Denmark, Netherlands, and the UK. Expanded into the UK via acquisition of Ieso Digital Health in 2025.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2018",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Stockholm",
+   "w": "https://www.mindlercare.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "€35M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Ada Health",
+   "c": "Germany",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI-powered personal health assessment platform providing personalized clinical symptom assessments and guiding users toward care. Closed a $120M Series B led by Leaps by Bayer and used by millions with B2B health system partnerships.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2011",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://ada.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$120M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Kaia Health",
+   "c": "Germany",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Digital therapeutics company offering AI-powered, evidence-based treatments for musculoskeletal conditions via a smartphone app with patented real-time motion tracking. DiGA-listed and reimbursed in Germany; acquired by Sword Health in 2026.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2016",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Munich",
+   "w": "https://www.kaiahealth.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$125M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Caresyntax",
+   "c": "Germany",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Surgical intelligence and automation platform collecting and analyzing multimodal operating room data to enable AI-driven surgical precision and improve clinical outcomes. Raised $180M Series C extension in 2024 and won the 2024 German AI Prize.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://www.caresyntax.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$310M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Patient21",
+   "c": "Germany",
+   "s": [
+    "Hospital Management"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Hybrid digital healthcare platform combining a patient-facing software platform with physical specialist clinics (dentistry, ophthalmology, dermatology). Raised a record-breaking €100M Series C in 2023 to expand beyond Germany.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2019",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://www.patient21.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "€166M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "HelloBetter",
+   "c": "Germany",
+   "s": [
+    "Mental Health"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Pioneer in evidence-based digital therapeutics for mental health, offering six BfArM-approved DiGA online therapy programs fully reimbursed by German public health insurance for depression, insomnia, burnout, and panic disorders.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Hamburg",
+   "w": "https://hellobetter.de",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "€30M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "EGYM",
+   "c": "Germany",
+   "s": [
+    "Wellness/Prevention"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "Connected fitness and corporate wellness unicorn integrating smart strength equipment, data-driven personalized training, and the EGYM Wellpass network. Raised $200M Series G at a $1.2B+ valuation in 2024 from L Catterton and Meritech.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2010",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Munich",
+   "w": "https://egym.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series G)",
+     "a": "$400M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Aignostics",
+   "c": "Germany",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI digital pathology company spun out of Charité – Universitätsmedizin Berlin, building foundation models (RudolfV) to extract clinical insights from tissue images for pharmaceutical biomarker discovery and cancer diagnostics.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2020",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://www.aignostics.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$55M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Vara",
+   "c": "Germany",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI-powered breast cancer screening platform integrated into Germany's national mammography program, supporting 40% of German screening centers and improving cancer detection rates by 17.6% while reducing radiologist workload by 43%.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2018",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://vara.ai",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$20M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Clue (BioWink)",
+   "c": "Germany",
+   "s": [
+    "Wellness/Prevention"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Leading femtech menstrual health and cycle-tracking app with 15M+ users in 180 countries. Coined the term 'femtech', secured FDA clearance for its digital contraceptive, and is backed by Balderton Capital and Union Square Ventures.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Berlin",
+   "w": "https://helloclue.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "€32M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Flo Health",
+   "c": "United Kingdom",
+   "s": [
+    "Wellness/Prevention"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "World's #1 downloaded women's health app for period, ovulation, and pregnancy tracking with 70M+ monthly active users. Became the first purely digital consumer women's health unicorn after raising $200M Series C from General Atlantic in 2024.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "London",
+   "w": "https://flo.health",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "$265M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Huma",
+   "c": "United Kingdom",
+   "s": [
+    "Patient Engagement"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "AI-powered digital health cloud platform for remote patient monitoring, decentralized clinical trials, and real-world evidence generation. Raised $80M Series D in 2024 backed by AstraZeneca and Leaps by Bayer.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2011",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "London",
+   "w": "https://huma.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series D)",
+     "a": "$300M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Zava",
+   "c": "United Kingdom",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Online doctor and digital prescription service providing fast, convenient medical consultations and treatment for a wide range of conditions across six European markets (UK, Germany, France, Austria, Switzerland, Ireland).",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2011",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "London",
+   "w": "https://www.zavamed.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$32M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Medbelle",
+   "c": "United Kingdom",
+   "s": [
+    "Hospital Management"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "End-to-end digital hospital platform managing the full patient journey for elective procedures from consultation to billing and post-operative care. Provides integrated clinical and administrative management tools for healthcare professionals.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2016",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "London",
+   "w": "https://www.medbelle.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$7M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "BioBeats",
+   "c": "United Kingdom",
+   "s": [
+    "Mental Health"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "AI-driven preventive mental health company using wearables and passive data capture to build personalized stress profiles. Deploys an evidence-based psychosocial intervention engine to improve employee wellbeing.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Oxford",
+   "w": "https://biobeats.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$7M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Oura Health",
+   "c": "Finland",
+   "s": [
+    "Medical Devices/Wearables"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "Maker of the Oura Ring, a medical-grade smart ring that tracks sleep quality, activity, heart rate variability, and daily readiness. Valued at ~$11B after raising over $900M in 2025 — the world's most valuable standalone wearable company.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Oulu",
+   "w": "https://ouraring.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series D)",
+     "a": "$1.5B+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "SOPHiA GENETICS",
+   "c": "Switzerland",
+   "s": [
+    "Genomics/Precision Medicine"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "Nasdaq-listed AI technology company (SOPH) democratizing data-driven medicine by analyzing complex genomic and multimodal data for oncology and rare disease diagnostics across 1,000+ hospitals worldwide.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2011",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Rolle",
+   "w": "https://www.sophiagenetics.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Public)",
+     "a": "$235M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Oviva",
+   "c": "Switzerland",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Leading European provider of AI-enabled digital care for obesity and chronic conditions, connecting patients with multidisciplinary care teams via app. Fully reimbursed in Germany, UK, and Switzerland; raised $220M Series D in 2026 led by Kinnevik.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2014",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Zurich",
+   "w": "https://oviva.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series D)",
+     "a": "$330M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "DocPlanner",
+   "c": "Poland",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Global healthcare marketplace and clinic management SaaS platform operating as Doctoralia and ZnanyLekarz across 30+ markets, processing millions of monthly appointment bookings for healthcare professionals worldwide.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Warsaw",
+   "w": "https://www.docplanner.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "$300M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Infermedica",
+   "c": "Poland",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI-powered platform for medical symptom checking, preliminary diagnosis, and patient triage, embedded by insurers, telemedicine companies, and health systems in 30+ countries including Microsoft and Allianz.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Wrocław",
+   "w": "https://infermedica.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$45M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "SkinVision",
+   "c": "Netherlands",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "CE-certified (EU MDR Class IIa) AI-powered mobile app for skin cancer detection, providing risk assessments for skin spots by combining AI with dermatologist expertise. Performed 6M+ checks for 3M+ users worldwide.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Amsterdam",
+   "w": "https://www.skinvision.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$25M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "LetsGetChecked",
+   "c": "Ireland",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "Virtual healthcare company providing at-home testing kits for 100+ conditions (STIs, hormones, chronic diseases), plus telehealth follow-up and pharmacy services. Achieved unicorn status with a $1B+ valuation in 2021.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Dublin",
+   "w": "https://www.letsgetchecked.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series D)",
+     "a": "$260M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "OncoDNA",
+   "c": "Belgium",
+   "s": [
+    "Genomics/Precision Medicine"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Precision oncology company combining comprehensive cancer biomarker testing (DNA/RNA/protein profiling) with an AI-driven treatment knowledge database to deliver personalized therapy recommendations for oncologists.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Gosselies",
+   "w": "https://www.oncodna.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series C)",
+     "a": "€35M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Healee",
+   "c": "Bulgaria",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Highly configurable white-label telehealth technology platform enabling healthcare organizations to rapidly build and deploy custom digital health and virtual care solutions. Raised $2M seed round in 2022 led by Nina Capital.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2014",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Sofia",
+   "w": "https://www.healee.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Seed)",
+     "a": "$3M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Corti",
+   "c": "Denmark",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI co-pilot for healthcare consultations that transcribes and analyzes patient interactions in real time to provide clinical decision support and automate documentation. Originally pioneered AI-based cardiac arrest detection in emergency calls.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2016",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Copenhagen",
+   "w": "https://www.corti.ai",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$87M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Liva Healthcare",
+   "c": "Denmark",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "European digital health coaching platform for chronic disease management (obesity, type 2 diabetes) combining AI-driven analytics with personalized human dietitian coaching. One of the largest NHS digital health providers in England.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2014",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Copenhagen",
+   "w": "https://www.livahealthcare.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "€38M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Sword Health",
+   "c": "Portugal",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Scale-up",
+   "f": "",
+   "t": "AI-first healthcare company delivering virtual physical therapy and musculoskeletal care using motion-sensing wearables and AI therapists, helping 500,000+ members across three continents. Valued at $3.4B and backed by Khosla Ventures and General Catalyst.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Porto",
+   "w": "https://www.swordhealth.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series E)",
+     "a": "$340M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Idoven",
+   "c": "Spain",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "AI health technology company advancing early detection and precision medicine for cardiovascular diseases, using its Willem™ platform to interpret ECG data and identify 86 cardiac electrical disturbances with clinical-grade accuracy.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2019",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Madrid",
+   "w": "https://www.idoven.ai",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$22M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Tucuvi",
+   "c": "Spain",
+   "s": [
+    "Patient Engagement"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "AI care management platform featuring LOLA, a voice AI agent certified as a Class IIb medical device that autonomously conducts clinical patient phone conversations to manage chronic conditions and post-discharge follow-up.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2019",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Madrid",
+   "w": "https://www.tucuvi.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$20M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Viveo Health",
+   "c": "Estonia",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Estonian GDPR- and HIPAA-compliant virtual doctor's office platform with integrated video consultations, prescriptions, referrals, and payment functions. Deployed in the Baltics, Mexico, and India; used by doctors across 42 countries.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2018",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Tallinn",
+   "w": "https://www.viveohealth.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Seed)",
+     "a": "€4M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Empatica",
+   "c": "Italy",
+   "s": [
+    "Medical Devices/Wearables"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Pioneer in continuous AI-powered remote health monitoring with FDA-cleared medical-grade wearables. Its EmbracePlus smartwatch generates validated digital biomarkers for epilepsy, stress, and sleep used in clinical trials worldwide.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2012",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Milan",
+   "w": "https://www.empatica.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series B)",
+     "a": "$42M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Dedalus Group",
+   "c": "Italy",
+   "s": [
+    "EHR/EMR"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "Europe's leading healthcare IT company providing EHR, laboratory information systems, clinical decision support, and interoperability platforms to hospitals and national health systems across 40+ countries. Backed by Ardian private equity.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "1982",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Florence",
+   "w": "https://www.dedalus.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "€3B+ (PE-backed)",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Hedia",
+   "c": "Denmark",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "AI-powered personal diabetes assistant app providing real-time, personalized insulin dosing recommendations for type 1 and type 2 diabetes patients, recognized within Denmark's Digital Health Prescription program.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Copenhagen",
+   "w": "https://www.hedia.co",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$11.7M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Lifecare",
+   "c": "Norway",
+   "s": [
+    "Medical Devices/Wearables"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "Public medical sensor company (Euronext Oslo: LIFE) developing next-generation miniaturized implantable nanobiosensors (Sencell) for long-term continuous glucose monitoring in humans and pets with diabetes.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2006",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Bergen",
+   "w": "https://lifecare.no",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Public)",
+     "a": "NOK ~100M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Symptoma",
+   "c": "Austria",
+   "s": [
+    "Health Analytics/AI"
+   ],
+   "st": "Growth",
+   "f": "",
+   "t": "AI-based clinical decision support and symptom checker used by patients and hospital physicians for differential diagnosis and triage. Deployed in European hospital systems and integrated into clinical workflows for patient admission.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Vienna",
+   "w": "https://www.symptoma.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "$10M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Quibim",
+   "c": "Spain",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Medical imaging AI company developing tools to extract quantitative biomarkers from MRI, CT, and PET scans for life sciences and healthcare providers. Partners with leading pharma companies for imaging-based drug development.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Valencia",
+   "w": "https://quibim.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "€17M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Babylon Health",
+   "c": "United Kingdom",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "AI-driven digital health company offering virtual GP consultations and AI symptom checking globally. Raised $600M+ and went public via SPAC before winding down European operations and selling UK assets to eMed in 2023.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2013",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "London",
+   "w": "https://www.babylonhealth.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "$600M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "TeleClinic",
+   "c": "Germany",
+   "s": [
+    "Telemedicine"
+   ],
+   "st": "Mature",
+   "f": "",
+   "t": "Germany's pioneering on-demand telemedicine platform, the first to receive approval for exclusive remote treatment under German law. Offers reimbursable online consultations and digital prescriptions; acquired by Zur Rose Group in 2020.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2015",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Munich",
+   "w": "https://www.teleclinic.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Growth/Late Stage)",
+     "a": "€30M+",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Medikura (XO Life)",
+   "c": "Germany",
+   "s": [
+    "Pharmacy/Medication"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Digital infrastructure platform for drug safety and real-world patient insights, enabling patients to manage medication side effects and supporting more targeted therapies through structured data collection.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2017",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Munich",
+   "w": "https://www.medikura.com",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Seed)",
+     "a": "$5M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "nyra health",
+   "c": "Austria",
+   "s": [
+    "Digital Therapeutics"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "AI-based digital platform for neurological rehabilitation connecting patients and clinical staff, integrated into standard hospital care in Austria. Raised a €20M Series A in 2026 attracting international investors for European expansion.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2021",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Vienna",
+   "w": "https://nyra.health",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Series A)",
+     "a": "€20M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
+  },
+  {
+   "n": "Methinksai",
+   "c": "Spain",
+   "s": [
+    "Diagnostics"
+   ],
+   "st": "Early Stage",
+   "f": "",
+   "t": "Medical imaging AI company developing software for stroke diagnosis from non-contrast CT scans, enabling faster treatment decisions for the second leading cause of death globally.",
+   "d": "Apr 2026",
+   "dg": true,
+   "y": "2019",
+   "fo": "",
+   "u": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "src": "Referencia",
+   "ci": "Barcelona",
+   "w": "https://methinks.ai",
+   "y_src": "https://ia.gonzapico.com/salud_digital/startups_europe/",
+   "fin": [
+    {
+     "r": "Total captado (Seed)",
+     "a": "€5M",
+     "src": "https://ia.gonzapico.com/salud_digital/startups_europe/"
+    }
+   ],
+   "enr_notes": "Datos de la web de referencia de Gon (Perplexity, abril 2026), pendientes de contrastar."
   }
  ],
  "campanias_capital_cell": [
@@ -12899,5 +14222,6 @@
    "t": "",
    "dg": false
   }
- ]
+ ],
+ "referencia": 49
 }
