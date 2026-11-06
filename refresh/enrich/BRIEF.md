@@ -11,7 +11,10 @@ en el mismo orden, incluidas las no encontradas). Nada más: no toques `startups
    y el sector del lote. Nombres cortos o genéricos (Amy, Samira, Iguana, Tinnitus, VitalSigns…) tienen homónimos:
    si no puedes confirmarlo con dos señales (p. ej. pitch + país, o pitch + nombre de fundador que aparece en la
    ficha BioExpert), marca `match: "unsure"` y no rellenes datos. Si no hay rastro, `match: "notfound"`.
-   Herramientas: `WebSearch` (nombre + palabras del pitch; añade país o sector) para localizar; y para ABRIR
+   Herramientas: para LOCALIZAR usa primero `python3 /home/user/startup-radar/pipeline/search.py "consulta"`
+   desde Bash (buscador vía proxy, sin cupo); `WebSearch` tiene un cupo compartido de 200 por turno entre todos
+   los agentes, resérvalo para cuando search.py no dé nada. Consulta típica: nombre + palabras del pitch, y
+   añade país o sector si hay homónimos. Para ABRIR
    páginas usa SIEMPRE, desde Bash, `python3 /home/user/startup-radar/pipeline/fetch.py URL` (la herramienta
    WebFetch está bloqueada en este entorno; `fetch.py` sale por el proxy y devuelve el texto de la página).
    Las fichas de BioExpert (`u`) exigen login y no se pueden leer: no las abras. Abre como mínimo la web
