@@ -104,6 +104,7 @@ def merge(data, candidates, campaigns):
     data["total_startups"] = len(startups)
     data["bioexpert"] = sum(1 for s in startups if s.get("src") == "BioExpert")
     data["startup_health"] = sum(1 for s in startups if s.get("src") == "StartUp Health")
+    data["referencia"] = sum(1 for s in startups if s.get("src") == "Referencia")
     data["bioexpert_con_ficha_completa"] = sum(1 for s in startups if s.get("src") == "BioExpert" and s.get("c"))
     return added, completed, skipped, camp_added, camp_skipped
 
@@ -112,7 +113,8 @@ def write_report(path, added, completed, skipped, camp_added, camp_skipped, erro
     lines = [f"# Refresco del radar · {date.today().isoformat()}", ""]
     lines.append(f"Fuentes revisadas: {sources or 'n/d'}")
     lines.append(f"Total tras el refresco: {data.get('total_startups')} startups "
-                 f"(BioExpert {data.get('bioexpert')}, StartUp Health {data.get('startup_health')}), "
+                 f"(BioExpert {data.get('bioexpert')}, StartUp Health {data.get('startup_health')}"
+                 + (f", Referencia {data.get('referencia')}" if data.get("referencia") else "") + "), "
                  f"{len(data.get('campanias_capital_cell', []))} campañas Capital Cell.")
     lines += ["", f"## Startups añadidas ({len(added)})", ""]
     for s in added or []:
@@ -127,7 +129,7 @@ def write_report(path, added, completed, skipped, camp_added, camp_skipped, erro
     if not completed:
         lines.append("- Ninguna")
     lines += ["", f"## Ya existentes, sin cambios ({len(skipped)})", ""]
-    lines.append(", ".join(f"{n}" for n, _ in skipped) if skipped else "- Ninguna")
+    lines.append(", ".join(dict.fromkeys(n for n, _ in skipped)) if skipped else "- Ninguna")
     lines += ["", f"## Campañas Capital Cell añadidas ({len(camp_added)})", ""]
     for c in camp_added or []:
         lines.append(f"- **{c['n']}** · {c.get('d')} · {c.get('f')} · {c.get('t')}")
