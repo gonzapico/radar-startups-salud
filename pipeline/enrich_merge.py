@@ -181,6 +181,11 @@ def apply(entry, rec, log):
             rejected("producto en mercado sin fuente")
 
     notes = (entry.get("notes") or "").strip()
+    pending = "pendientes de contrastar."
+    if rec.get("src") == "Referencia" and pending in rec.get("enr_notes", ""):
+        # la ficha de referencia ya se ha contrastado con fuentes: retirar el aviso
+        rec["enr_notes"] = rec["enr_notes"].replace("Datos de la web de referencia de Gon (Perplexity, abril 2026), " + pending,
+                                                    "Ficha de la web de referencia (Perplexity, abril 2026) contrastada con fuentes.").strip()
     if notes:
         rec["enr_notes"] = (rec.get("enr_notes", "") + " " + notes).strip()
         if re.search(r"discrepan|difier|contradic|conflict", notes, re.IGNORECASE):

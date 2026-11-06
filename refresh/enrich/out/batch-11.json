@@ -1,0 +1,783 @@
+[
+ {
+  "n": "Smart Immune",
+  "match": "sure",
+  "w": "https://www.smart-immune.com/",
+  "w_src": "https://www.biospace.com/smart-immune-treats-adult-acute-leukemia-patient-at-final-dose-level-in-phase-i-ii-reset-02-trial",
+  "y": "2017",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=830784062",
+  "fos": [
+   {
+    "n": "Karine Rossignol",
+    "role": "CEO y cofundadora",
+    "src": "https://www.biospace.com/smart-immune-treats-adult-acute-leukemia-patient-at-final-dose-level-in-phase-i-ii-reset-02-trial"
+   },
+   {
+    "n": "Marina Cavazzana",
+    "role": "cofundadora",
+    "src": "https://fortune.com/2023/04/16/gates-foundation-backs-smart-immune-cancer-trial-leukemia-patients-chemotherapy"
+   },
+   {
+    "n": "Isabelle André",
+    "role": "cofundadora",
+    "src": "https://www.institutimagine.org/en/isabelle-andre-director-research-institut-imagine-joins-french-ministry-higher-education-research"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención EIC Accelerator",
+    "a": "€2.5M",
+    "d": "2023-03",
+    "src": "https://fortune.com/2023/04/16/gates-foundation-backs-smart-immune-cancer-trial-leukemia-patients-chemotherapy"
+   },
+   {
+    "r": "Inversión de capital (Gates Foundation)",
+    "a": "$5M",
+    "d": "2023-04",
+    "src": "https://fortune.com/2023/04/16/gates-foundation-backs-smart-immune-cancer-trial-leukemia-patients-chemotherapy"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biospace.com/smart-immune-treats-adult-acute-leukemia-patient-at-final-dose-level-in-phase-i-ii-reset-02-trial",
+  "mk_note": "SMART101 en ensayos de fase I/II (2024)",
+  "notes": "La web oficial (smart-immune.com) no se pudo abrir (error TLS); enlazada desde la nota de prensa de BioSpace. Año 2017 = date_creation en el registro francés (SIREN 830784062, 2017-07-01). Redressement judiciaire abierto el 06/03/2025 (anuncio legal Le Figaro) y, según sentencia del 30/06/2025, se adoptó un plan de cesión total y se convirtió en liquidación judicial (Cour de cassation/TAE Paris): la empresa probablemente ya no opera como entidad independiente. CORDIS: subvención EIC de €2.495.937,50; Fortune menciona además un compromiso de capital EIC de hasta €15M (no consta como cerrado). Endpoints (2023) informaba de una Serie A objetivo de ~€50M sin cierre confirmado.",
+  "fuentes": [
+   "https://www.biospace.com/smart-immune-treats-adult-acute-leukemia-patient-at-final-dose-level-in-phase-i-ii-reset-02-trial",
+   "https://fortune.com/2023/04/16/gates-foundation-backs-smart-immune-cancer-trial-leukemia-patients-chemotherapy",
+   "https://www.institutimagine.org/en/isabelle-andre-director-research-institut-imagine-joins-french-ministry-higher-education-research",
+   "https://recherche-entreprises.api.gouv.fr/search?q=830784062",
+   "https://cordis.europa.eu/project/id/190102812",
+   "https://annonces-legales.lefigaro.fr/annonces-legales/smart-immune-procedures-collectives/",
+   "https://www.courdecassation.fr/decision/69d96f6bcdc6046d47d0fac2"
+  ]
+ },
+ {
+  "n": "Olgram",
+  "match": "sure",
+  "w": "https://www.olgram.fr/",
+  "w_src": "https://www.olgram.fr/",
+  "y": "2019",
+  "y_src": "https://www.olgram.fr/company/history/",
+  "fos": [
+   {
+    "n": "Maryvonne Hiance",
+    "role": "presidenta y cofundadora",
+    "src": "https://www.olgram.fr/company/team/",
+    "li": "https://fr.linkedin.com/in/maryvonne-hiance-06490b12",
+    "li_src": "https://www.olgram.fr/company/team/"
+   },
+   {
+    "n": "Pierre Rocheteau",
+    "role": "CEO y cofundador",
+    "src": "https://www.olgram.fr/company/team/",
+    "li": "https://fr.linkedin.com/in/pierre-rocheteau-7a11773b",
+    "li_src": "https://www.olgram.fr/company/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "2M",
+    "d": "2020-03",
+    "src": "https://www.olgram.fr/company/history/"
+   },
+   {
+    "r": "Seed",
+    "a": "3M",
+    "d": "2023-03",
+    "src": "https://www.olgram.fr/company/history/"
+   },
+   {
+    "r": "Subvención pública (i-Démo, Bpifrance/France 2030)",
+    "a": "€2.6M",
+    "d": "2024-06",
+    "src": "https://www.lejournaldesentreprises.com/article/olgram-decroche-26-millions-deuros-pour-son-traitement-de-limmunodepression-2097487"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.lejournaldesentreprises.com/article/olgram-decroche-26-millions-deuros-pour-son-traitement-de-limmunodepression-2097487",
+  "mk_note": "desarrollo preclínico; lanzamiento previsto 2029",
+  "notes": "La web no indica moneda en las rondas pre-seed (2M) y seed (3M). Importe i-Démo tomado de Le Journal des Entreprises (resultado de búsqueda; la web oficial solo menciona la concesión en junio 2024). Premio i-Lab 2019 (Bpifrance) sin importe. Dominio .com no válido; la web es olgram.fr.",
+  "fuentes": [
+   "https://www.olgram.fr/",
+   "https://www.olgram.fr/company/team/",
+   "https://www.olgram.fr/company/history/",
+   "https://www.lejournaldesentreprises.com/article/olgram-decroche-26-millions-deuros-pour-son-traitement-de-limmunodepression-2097487"
+  ]
+ },
+ {
+  "n": "VB Tech",
+  "match": "sure",
+  "w": "https://www.virtualbraintech.com/",
+  "w_src": "https://www.virtualbraintech.com/",
+  "y": "2021",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=vb%20tech",
+  "fos": [
+   {
+    "n": "Viktor Jirsa",
+    "role": "cofundador y CSO",
+    "src": "https://www.virtualbraintech.com/team/index.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.virtualbraintech.com/team/index.html",
+  "mk_note": "VEP en validación clínica y regulatoria",
+  "notes": "Nombre completo Virtual Brain Technologies (VB-TECH SAS, SIREN 902377191, Aix-en-Provence, creada 2021-08-05 según registro). Serge De Senti CEO desde enero 2026 (no consta como fundador). Hay referencias (LinkedIn, no usable) a un primer cliente (BC Children's Hospital) con licencia anual, en contradicción parcial con 'en validación'. La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://www.virtualbraintech.com/",
+   "https://www.virtualbraintech.com/team/index.html",
+   "https://recherche-entreprises.api.gouv.fr/search?q=vb%20tech",
+   "https://www.virtualbraintech.com/news/index.html"
+  ]
+ },
+ {
+  "n": "Bioingenium",
+  "match": "sure",
+  "w": "https://www.bioingenium.net/",
+  "w_src": "https://www.bioingenium.net/",
+  "y": "2008",
+  "y_src": "https://www.bioingenium.net/",
+  "fos": [
+   {
+    "n": "David Resina",
+    "role": "fundador y director general",
+    "src": "https://www.bioingenium.net/team/",
+    "li": "https://www.linkedin.com/in/davidresina/",
+    "li_src": "https://www.bioingenium.net/team/"
+   }
+  ],
+  "notes": "bioingenium.com es un dominio aparcado; la web real es bioingenium.net. La web dice 'fundada en 2008 por cuatro científicos' pero solo nombra a David Resina como fundador. CDMO de servicios (no producto sanitario): >150 clientes en 20 países y facturación de 1 M€ en 2022 (PCB). Inversión de €1,5M en planta de Cornellà con apoyo de ENISA/ACCIÓ (importe del apoyo no publicado).",
+  "fuentes": [
+   "https://www.bioingenium.net/",
+   "https://www.bioingenium.net/team/",
+   "https://www.pcb.ub.edu/en/bioingenium-invests-e1-5m-in-a-new-production-plant/"
+  ]
+ },
+ {
+  "n": "MDsim",
+  "match": "sure",
+  "w": "https://mdsim.health/",
+  "w_src": "https://mdsim.health/",
+  "y": "2022",
+  "y_src": "https://en.paperjam.lu/article/mdsim-a-startup-working-to-preserve-our-spines-raises-eu2-3m-luxembourg",
+  "fos": [
+   {
+    "n": "Roger Assaker",
+    "role": "CEO y cofundador",
+    "src": "https://mdsim.health/company/",
+    "li": "https://www.linkedin.com/in/rogerassaker/",
+    "li_src": "https://mdsim.health/company/"
+   },
+   {
+    "n": "Richard Assaker",
+    "role": "CMO y cofundador",
+    "src": "https://mdsim.health/company/",
+    "li": "https://www.linkedin.com/in/richard-assaker-b8061b21/",
+    "li_src": "https://mdsim.health/company/"
+   },
+   {
+    "n": "Dany Assaker",
+    "role": "cofundador",
+    "src": "https://mdsim.health/company/",
+    "li": "https://www.linkedin.com/in/dany-assaker-aa82541/",
+    "li_src": "https://mdsim.health/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€2.3m",
+    "src": "https://en.paperjam.lu/article/mdsim-a-startup-working-to-preserve-our-spines-raises-eu2-3m-luxembourg"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://mdsim.health/news/",
+  "mk_note": "SPINEsim no es aún producto sanitario ni para uso clínico",
+  "notes": "Paperjam cita €2.3m en el titular pero €2.8m en el cuerpo (Kadmos Capital, Astorg Philanthropy); fecha exacta de la ronda no verificada. Año 2022 de Paperjam (la web solo dice 'fundada por tres hermanos').",
+  "fuentes": [
+   "https://mdsim.health/",
+   "https://mdsim.health/company/",
+   "https://mdsim.health/news/",
+   "https://en.paperjam.lu/article/mdsim-a-startup-working-to-preserve-our-spines-raises-eu2-3m-luxembourg",
+   "https://med-tech.world/news/mdsim-raises-2-3m-seed-funding-ai-spine-care-platform/"
+  ]
+ },
+ {
+  "n": "APeT Holding",
+  "match": "sure",
+  "w": "https://apetholding.com/",
+  "w_src": "https://apetholding.com/",
+  "fos": [
+   {
+    "n": "Lekhram Changoer",
+    "role": "director y cofundador",
+    "src": "https://apetholding.com/managements/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://apetholding.com/",
+  "mk_note": "tratamientos en desarrollo clínico; plataforma FLOTEX-C",
+  "notes": "APeT Holding B.V. (IJsselstein, NL); plataforma de liberación controlada gastrorretentiva FLOTEX-C para fármacos y nutracéuticos. La web no indica año de fundación ni enlaza LinkedIn.",
+  "fuentes": [
+   "https://apetholding.com/",
+   "https://apetholding.com/about/",
+   "https://apetholding.com/managements/",
+   "https://apetholding.com/drug-delivery/"
+  ]
+ },
+ {
+  "n": "Succipro",
+  "match": "sure",
+  "w": "https://www.succipro.com/",
+  "w_src": "https://www.succipro.com/en/",
+  "y": "2022",
+  "y_src": "https://www.succipro.com/en/about-us/",
+  "fos": [
+   {
+    "n": "Isabel Huber",
+    "role": "CEO y cofundadora",
+    "src": "https://www.succipro.com/en/about-us/",
+    "li": "https://www.linkedin.com/in/isabel-huber-08591451/",
+    "li_src": "https://www.succipro.com/en/about-us/"
+   },
+   {
+    "n": "Sonia Fernández-Veledo",
+    "role": "directora científica y cofundadora",
+    "src": "https://www.succipro.com/en/about-us/",
+    "li": "https://www.linkedin.com/in/sonia-fernandez-veledo-5971b04b/",
+    "li_src": "https://www.succipro.com/en/about-us/"
+   },
+   {
+    "n": "Joan Vendrell",
+    "role": "CMO y cofundador",
+    "src": "https://www.succipro.com/en/about-us/",
+    "li": "https://www.linkedin.com/in/joan-josep-vendrell-ortega-00659987/",
+    "li_src": "https://www.succipro.com/en/about-us/"
+   }
+  ],
+  "notes": "Spin-off de IRB CatSud (antes IISPV) y URV. No se encontraron rondas cerradas publicadas.",
+  "fuentes": [
+   "https://www.succipro.com/en/",
+   "https://www.succipro.com/en/about-us/"
+  ]
+ },
+ {
+  "n": "Embryoxite",
+  "match": "sure",
+  "w": "https://www.embryoxite.life/",
+  "w_src": "https://www.embryoxite.life/",
+  "fos": [
+   {
+    "n": "Delfina Vilieri",
+    "role": "fundadora y CEO",
+    "src": "https://www.embryoxite.life/",
+    "li": "https://www.linkedin.com/in/delfina-vilieri/",
+    "li_src": "https://www.embryoxite.life/"
+   },
+   {
+    "n": "Iván Anduaga Marchetti",
+    "role": "fundador y COO",
+    "src": "https://www.embryoxite.life/",
+    "li": "https://www.linkedin.com/in/iv%C3%A1n-anduaga-marchetti-9087159/",
+    "li_src": "https://www.embryoxite.life/"
+   },
+   {
+    "n": "Paula Silvestre",
+    "role": "fundadora",
+    "src": "https://www.embryoxite.life/",
+    "li": "https://www.linkedin.com/in/ana-paula-sacur-silvestre-7b149518/",
+    "li_src": "https://www.embryoxite.life/"
+   },
+   {
+    "n": "Federico Díaz",
+    "role": "fundador",
+    "src": "https://www.embryoxite.life/",
+    "li": "https://www.linkedin.com/in/federicodiaz81/",
+    "li_src": "https://www.embryoxite.life/"
+   },
+   {
+    "n": "Mario Gadán",
+    "role": "fundador",
+    "src": "https://www.embryoxite.life/",
+    "li": "https://www.linkedin.com/in/mariogadan/",
+    "li_src": "https://www.embryoxite.life/"
+   }
+  ],
+  "notes": "La web es una SPA: equipo y enlaces de LinkedIn extraídos del bundle JS de la propia web (https://www.embryoxite.life/assets/main-C1zF6_qw.js). El lote indica USA, pero la web no indica país y los nombres del equipo sugieren origen argentino (no confirmado). Sin año ni rondas publicadas.",
+  "fuentes": [
+   "https://www.embryoxite.life/",
+   "https://www.embryoxite.life/assets/main-C1zF6_qw.js",
+   "https://www.f6s.com/company/embryoxite-life"
+  ]
+ },
+ {
+  "n": "Mikrobiomik",
+  "match": "sure",
+  "w": "https://mikrobiomik.net/",
+  "w_src": "https://mikrobiomik.net/",
+  "y": "2018",
+  "y_src": "https://mikrobiomik.net/en/mikrobiomik/",
+  "fos": [
+   {
+    "n": "Guillermo Marco-Gardoqui",
+    "role": "cofundador (consejo)",
+    "src": "https://mikrobiomik.net/en/mikrobiomik/"
+   },
+   {
+    "n": "Antonio Martínez-Martínez",
+    "role": "cofundador (consejo)",
+    "src": "https://mikrobiomik.net/en/mikrobiomik/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://mikrobiomik.net/eutegra-supera-los-200-tratamientos-administrados/",
+  "mk_note": "EUTEGRA (MBK-01) autorizada en España (SoHO, feb 2026); >200 tratamientos en >40 hospitales",
+  "notes": "Mikrobiomik Healthcare Company S.L. (Derio). EUTEGRA es terapia biológica (no producto sanitario) autorizada bajo el Reglamento SoHO (UE 2024/1938). mikrobiomik.com redirige a una asociación alemana homónima no relacionada. No se encontraron rondas en fuentes admitidas.",
+  "fuentes": [
+   "https://mikrobiomik.net/",
+   "https://mikrobiomik.net/en/mikrobiomik/",
+   "https://mikrobiomik.net/eutegra-mbk01-obtiene-autorizacion-en-espana/",
+   "https://mikrobiomik.net/eutegra-supera-los-200-tratamientos-administrados/",
+   "https://www.asebio.com/en/news-events/news/first-orally-administered-biologic-medicine-based-intestinal-microbiota-fiction-or"
+  ]
+ },
+ {
+  "n": "Tomo",
+  "match": "sure",
+  "w": "https://www.jointomo.com/",
+  "w_src": "https://www.jointomo.com/",
+  "y": "2020",
+  "y_src": "https://www.jointomo.com/notre-histoire",
+  "fos": [
+   {
+    "n": "Arthur Maisonnier",
+    "role": "fundador",
+    "src": "https://www.jointomo.com/notre-equipe"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.ch-vendome.fr/plateforme-de-pair-aidance-tomo/",
+  "mk_note": "plataforma de pair-aidance desplegada en hospitales (CH Vendôme-Montoire)",
+  "notes": "Servicio digital (no producto sanitario certificado). Fundada en julio de 2020; incubada en TechCare (París). La web no enlaza LinkedIn personales.",
+  "fuentes": [
+   "https://www.jointomo.com/",
+   "https://www.jointomo.com/notre-equipe",
+   "https://www.jointomo.com/notre-histoire",
+   "https://www.ch-vendome.fr/plateforme-de-pair-aidance-tomo/"
+  ]
+ },
+ {
+  "n": "SPyDiag",
+  "match": "sure",
+  "w": "https://spydiag.com/",
+  "w_src": "https://spydiag.com/",
+  "y": "2020",
+  "y_src": "https://spydiag.com/societe/",
+  "fos": [
+   {
+    "n": "Antoine Touzé",
+    "role": "cofundador y CSO",
+    "src": "https://spydiag.com/equipe/"
+   },
+   {
+    "n": "Etienne Brochot",
+    "role": "cofundador y CMO",
+    "src": "https://spydiag.com/equipe/"
+   },
+   {
+    "n": "Pauline Gaboriaud",
+    "role": "cofundadora y CTO",
+    "src": "https://spydiag.com/equipe/"
+   },
+   {
+    "n": "Isabelle Bourguin",
+    "role": "cofundadora, QA/RA",
+    "src": "https://spydiag.com/equipe/"
+   },
+   {
+    "n": "Edouard Sèche",
+    "role": "cofundador, asesor",
+    "src": "https://spydiag.com/equipe/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://spydiag.com/societe/",
+  "mk_note": "UriFastBK en ensayo clínico y preparación de marcado CE IVDR; BKNeutrol preclínico",
+  "notes": "Creada en Tours a inicios de 2020. Bertrand de Castelnau es CEO/presidente desde 2024 (no fundador). Los iconos de LinkedIn del equipo tienen href vacío.",
+  "fuentes": [
+   "https://spydiag.com/",
+   "https://spydiag.com/equipe/",
+   "https://spydiag.com/societe/",
+   "https://spydiag.com/investors-partners/"
+  ]
+ },
+ {
+  "n": "ReACT Therapeutics",
+  "match": "sure",
+  "w": "https://react-therapeutics.com/",
+  "w_src": "https://react-therapeutics.com/",
+  "y": "2023",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=react%20therapeutics",
+  "fos": [
+   {
+    "n": "Emile Roussel",
+    "role": "cofundador (presidente SAS)",
+    "src": "https://react-therapeutics.com/notre-projet"
+   },
+   {
+    "n": "Lise Clément-Demange",
+    "role": "cofundadora",
+    "src": "https://react-therapeutics.com/notre-projet"
+   },
+   {
+    "n": "Renaud Vaillant",
+    "role": "cofundador",
+    "src": "https://react-therapeutics.com/notre-projet"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://react-therapeutics.com/",
+  "mk_note": "molécula ValOMé en desarrollo",
+  "notes": "La web devolvió HTTP 429 en dos intentos; fundadores y 'creada en enero 2023' tomados del fragmento de búsqueda de la propia web (react-therapeutics.com/notre-projet). Registro francés: SIREN 948391123, Grenoble, creada 2023-01-23, presidente Emile Roussel. No se pudo comprobar LinkedIn en la web.",
+  "fuentes": [
+   "https://react-therapeutics.com/",
+   "https://react-therapeutics.com/notre-projet",
+   "https://recherche-entreprises.api.gouv.fr/search?q=react%20therapeutics"
+  ]
+ },
+ {
+  "n": "Steminov",
+  "match": "sure",
+  "w": "https://steminov.com/",
+  "w_src": "https://steminov.com/",
+  "y": "2019",
+  "y_src": "https://steminov.com/about-us/",
+  "fos": [
+   {
+    "n": "Julie Hutin",
+    "role": "CEO fundadora",
+    "src": "https://steminov.com/about-us/"
+   },
+   {
+    "n": "Danièle Bensoussan",
+    "role": "fundadora científica",
+    "src": "https://steminov.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (France 2030, junto con CHRU de Nancy)",
+    "a": "€5.2 million",
+    "d": "2024-06",
+    "src": "https://steminov.com/press/"
+   },
+   {
+    "r": "Ronda de financiación",
+    "a": "€10.6 million",
+    "d": "2025-09",
+    "src": "https://steminov.com/press/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://steminov.com/therapeutic/",
+  "mk_note": "WhartSep preparado para fase IIa (Q1-2027)",
+  "notes": "Spin-off del CHRU de Nancy y la Universidad de Lorena. La subvención de €5.2M es conjunta con el CHRU. La web solo enlaza el LinkedIn corporativo.",
+  "fuentes": [
+   "https://steminov.com/",
+   "https://steminov.com/about-us/",
+   "https://steminov.com/press/",
+   "https://steminov.com/therapeutic/"
+  ]
+ },
+ {
+  "n": "Dooctoor Tech",
+  "match": "sure",
+  "w": "https://dooctoortech.com/",
+  "w_src": "https://dooctoortech.com/",
+  "y": "2021",
+  "y_src": "https://elreferente.es/startup/dooctoor-tech/",
+  "mk": true,
+  "mk_src": "https://dooctoortech.com/",
+  "mk_note": "app/WebApp disponible para descarga (no consta como producto sanitario)",
+  "notes": "Startup madrileña 'fundada por una mujer' (El Referente) sin nombre de la fundadora en fuentes admitidas; la web no muestra equipo. El Referente indica capital social de 50.000€ (no es una ronda). Premio Empowerment Edition 2024 de La Nave.",
+  "fuentes": [
+   "https://dooctoortech.com/",
+   "https://dooctoortech.com/nosotros/",
+   "https://elreferente.es/startup/dooctoor-tech/",
+   "https://apps.apple.com/es/app/dooctoor/id1609023314"
+  ]
+ },
+ {
+  "n": "24 Genetics",
+  "match": "sure",
+  "w": "https://24genetics.com/",
+  "w_src": "https://24genetics.com/",
+  "y": "2017",
+  "y_src": "https://cordis.europa.eu/project/id/875806/reporting/es",
+  "fin": [
+   {
+    "r": "Subvención pública (H2020 SME Instrument)",
+    "a": "€ 50 000,00",
+    "d": "2019-08",
+    "src": "https://cordis.europa.eu/project/id/875806/reporting/es"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://24genetics.com/about-24genetics/",
+  "mk_note": "tests de ADN a la venta en >100 países",
+  "notes": "Año de CORDIS ('established in 2017'); la web no lo indica. Fundador Nacho Esteban solo aparece en LinkedIn (no usable). Capital Cell muestra una campaña con 353.503€ recaudados sobre objetivo de 350.000€ (fecha no visible) y menciona una ronda previa en 2021; búsqueda cita una ronda de €1.2M vía Capital Cell (Born2Invest, página 404) no verificada. Test genético de consumo, no necesariamente producto sanitario.",
+  "fuentes": [
+   "https://24genetics.com/",
+   "https://24genetics.com/about-24genetics/",
+   "https://cordis.europa.eu/project/id/875806/reporting/es",
+   "https://capitalcell.com/en/campaign/24genetics/"
+  ]
+ },
+ {
+  "n": "Robopedics",
+  "match": "sure",
+  "w": "https://www.robopedics.com/",
+  "w_src": "https://www.robopedics.com/",
+  "fos": [
+   {
+    "n": "Iván Martínez",
+    "role": "CEO y fundador",
+    "src": "https://www.robopedics.com/english/about-us-english"
+   },
+   {
+    "n": "Dionís Guzmán",
+    "role": "CMO y fundador",
+    "src": "https://www.robopedics.com/english/about-us-english",
+    "li": "https://www.linkedin.com/in/dionisguzman/",
+    "li_src": "https://www.robopedics.com/english/about-us-english"
+   },
+   {
+    "n": "Marc Serra",
+    "role": "BDM y fundador",
+    "src": "https://www.robopedics.com/english/about-us-english"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Crowdfunding equity (Capital Cell)",
+    "a": "312.000 euros",
+    "d": "2022",
+    "src": "https://elreferente.es/inversiones/robopedics-cierra-exito-primera-ronda-financiacion-300-000-euros/"
+   },
+   {
+    "r": "Ronda (lead Mondragón Corporación)",
+    "a": "1,3M€",
+    "d": "2023",
+    "src": "https://elreferente.es/startups/robopedics-desarrolla-una-pierna-bionica-que-permite-a-personas-con-hemiplejia-volver-a-caminar-de-forma-autonoma/"
+   },
+   {
+    "r": "Ronda (lead SETT)",
+    "a": "1,9M€",
+    "d": "2026",
+    "src": "https://elreferente.es/startups/robopedics-desarrolla-una-pierna-bionica-que-permite-a-personas-con-hemiplejia-volver-a-caminar-de-forma-autonoma/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://elreferente.es/startups/robopedics-desarrolla-una-pierna-bionica-que-permite-a-personas-con-hemiplejia-volver-a-caminar-de-forma-autonoma/",
+  "mk_note": "busca financiación para investigación clínica; ventas previstas desde mediados de 2027",
+  "notes": "La web enlaza dos LinkedIn distintos para Iván Martínez (ivanmartinezv / ivan-martinez-supply-chain) y dos para Marc Serra (marc-serra-axial / marc-serra-bartra-141185); no se asignan por ambigüedad. Las rondas de 2023 y 2026 son declaraciones de la empresa en El Referente ('importe aprox.'). Año de fundación no confirmado en fuentes admitidas.",
+  "fuentes": [
+   "https://www.robopedics.com/",
+   "https://www.robopedics.com/english/home-en",
+   "https://www.robopedics.com/english/about-us-english",
+   "https://elreferente.es/inversiones/robopedics-cierra-exito-primera-ronda-financiacion-300-000-euros/",
+   "https://elreferente.es/startups/robopedics-desarrolla-una-pierna-bionica-que-permite-a-personas-con-hemiplejia-volver-a-caminar-de-forma-autonoma/"
+  ]
+ },
+ {
+  "n": "Medical Plasmas",
+  "match": "sure",
+  "w": "https://medicalplasmas.com/",
+  "w_src": "https://medicalplasmas.com/",
+  "fin": [
+   {
+    "r": "Ronda (lead Clave Capital, con CDTI Innvierte)",
+    "a": "1.520.000€",
+    "d": "2022",
+    "src": "https://elreferente.es/inversiones/medical-plasmas-cierra-ronda-financiacion-152m-liderada-clave-capital/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://elreferente.es/inversiones/medical-plasmas-cierra-ronda-financiacion-152m-liderada-clave-capital/",
+  "mk_note": "2022: pendiente ensayo clínico y marcado CE de PlasmAction",
+  "notes": "Medical Plasmas S.L. (Navarra, Innovation Factory Universidad de Navarra). Investigación liderada por Ana Megía Macías y Daniel Cortázar, pero ninguna fuente admitida los identifica como fundadores. Estado CE actual no verificado (dato de mercado de 2022).",
+  "fuentes": [
+   "https://medicalplasmas.com/",
+   "https://medicalplasmas.com/en/the-company/",
+   "https://elreferente.es/inversiones/medical-plasmas-cierra-ronda-financiacion-152m-liderada-clave-capital/",
+   "https://medicalplasmas.com/en/plasmactionmed/"
+  ]
+ },
+ {
+  "n": "NeoTargets",
+  "match": "sure",
+  "w": "https://neotargets.com/",
+  "w_src": "https://neotargets.com/",
+  "fos": [
+   {
+    "n": "Julian Walfridsson",
+    "role": "CSO y fundador",
+    "src": "https://neotargets.com/about/",
+    "li": "https://www.linkedin.com/in/julian-walfridsson-9071702/",
+    "li_src": "https://neotargets.com/about/"
+   },
+   {
+    "n": "Mikael Altun",
+    "role": "fundador científico",
+    "src": "https://neotargets.com/about/",
+    "li": "https://www.linkedin.com/in/mikael-altun-ba6b0041/",
+    "li_src": "https://neotargets.com/about/"
+   }
+  ],
+  "notes": "NeoTargets AB (org.nr 559353-1527, Solna). Plataforma de descubrimiento de dianas oncológicas con IA. PitchBook indica fundación en 2021 (fuente no admitida). CEO Thomas Binzer (no fundador).",
+  "fuentes": [
+   "https://neotargets.com/",
+   "https://neotargets.com/about/"
+  ]
+ },
+ {
+  "n": "INNITIUS",
+  "match": "sure",
+  "w": "https://www.innitius.com/",
+  "w_src": "https://www.innitius.com/",
+  "y": "2017",
+  "y_src": "https://elreferente.es/innovadores/innitius-desarrolla-un-dispositivo-que-diagnostica-el-riesgo-de-parto-prematuro/",
+  "fos": [
+   {
+    "n": "Rubén Molina",
+    "role": "CEO y cofundador",
+    "src": "https://www.innitius.com/company/",
+    "li": "https://www.linkedin.com/in/molinaruben/",
+    "li_src": "https://www.innitius.com/company/"
+   },
+   {
+    "n": "Francisca Molina",
+    "role": "CMO y cofundadora",
+    "src": "https://www.innitius.com/company/",
+    "li": "https://www.linkedin.com/in/francisca-sonia-molina-garc%C3%ADa-21873535/",
+    "li_src": "https://www.innitius.com/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión Fundación Botín (Mind the Gap)",
+    "a": "500.000 euros",
+    "d": "2018",
+    "src": "https://elreferente.es/innovadores/innitius-desarrolla-un-dispositivo-que-diagnostica-el-riesgo-de-parto-prematuro/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.innitius.com/",
+  "mk_note": "CerviSense sin marcado CE ni FDA; estudio pivotal aprobado por AEMPS (2025)",
+  "notes": "Spin-off de la Universidad de Granada y el SAS; sede actual en Derio (Bizkaia). Fecha de la inversión Botín = año del artículo (2018, 'recientemente'). Ronda de 1,8M€ citada en búsqueda como abierta, no como cerrada.",
+  "fuentes": [
+   "https://www.innitius.com/",
+   "https://www.innitius.com/company/",
+   "https://elreferente.es/innovadores/innitius-desarrolla-un-dispositivo-que-diagnostica-el-riesgo-de-parto-prematuro/",
+   "https://femtechinsider.com/innitius-receives-regulatory-approval-for-pivotal-study-of-preterm-labor-diagnostic-device/"
+  ]
+ },
+ {
+  "n": "Intelligent Implants",
+  "match": "sure",
+  "w": "https://intelligentimplants.ie/",
+  "w_src": "https://intelligentimplants.ie/",
+  "fos": [
+   {
+    "n": "Martin Larsson",
+    "role": "CEO y cofundador",
+    "src": "https://intelligentimplants.ie/intelligent-implants-completes-e62m-first-tranche-of-series-a/"
+   },
+   {
+    "n": "Rory K.J. Murphy",
+    "role": "cofundador",
+    "src": "https://intelligentimplants.ie/intelligent-implants-completes-e62m-first-tranche-of-series-a/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención EIC (Horizon Europe)",
+    "a": "€ 2 500 000,00",
+    "d": "2022-04",
+    "src": "https://cordis.europa.eu/project/id/190159768"
+   },
+   {
+    "r": "Serie A (primer tramo)",
+    "a": "€6,2M",
+    "d": "2024-09",
+    "src": "https://intelligentimplants.ie/intelligent-implants-completes-e62m-first-tranche-of-series-a/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://intelligentimplants.ie/about-us/",
+  "mk_note": "SmartFuse en I+D, no disponible para venta",
+  "notes": "El lote indica Irlanda; la empresa se presenta como 'Sweden-based' (Gotemburgo) con sede también en Cork; el beneficiario CORDIS es Intelligent Implants Sweden AB. El tramo de Serie A incluye conversión de deuda convertible. Fecha de la subvención = inicio del proyecto CORDIS. Un informe de eiceu.com indica registro en Mölndal en 2018 (fuente no confirmada).",
+  "fuentes": [
+   "https://intelligentimplants.ie/",
+   "https://intelligentimplants.ie/about-us/",
+   "https://intelligentimplants.ie/news/",
+   "https://intelligentimplants.ie/intelligent-implants-completes-e62m-first-tranche-of-series-a/",
+   "https://cordis.europa.eu/project/id/190159768"
+  ]
+ },
+ {
+  "n": "Theralia",
+  "match": "sure",
+  "w": "https://www.theralia.com/",
+  "w_src": "https://www.theralia.com/for-investors/",
+  "notes": "Theralia AB (Suecia): plataforma TOUCAN de antibióticos dirigidos. La web actual es un placeholder ('new digital experience on its way'); la página /for-investors (vista en buscador) da 404. Según LiU (feb 2025), TOUCAN Technology, cofundada por Frank Hernandez, iba a transferirse a Theralia AB; no consta que Hernandez sea fundador de Theralia.",
+  "fuentes": [
+   "https://www.theralia.com/",
+   "https://www.theralia.com/for-investors/",
+   "https://liu.se/en/news-item/vr-grant-for-research-in-precision-drugs"
+  ]
+ },
+ {
+  "n": "Metablue Solution",
+  "match": "sure",
+  "w": "https://www.metabluesolution.com/",
+  "w_src": "https://www.metabluesolution.com/",
+  "notes": "Metablue Solution, Lda (Braga, NIF 509713807); dispositivo OTITEST para evaluar infecciones de oído. Participa en el proyecto 'Health from Portugal' (PRR), importe no verificado. Sin fundadores, año ni evidencia de comercialización en fuentes admitidas (registros privados indican ~15 años de antigüedad).",
+  "fuentes": [
+   "https://www.metabluesolution.com/",
+   "https://www.metabluesolution.com/generic.html",
+   "https://www.healthportugal.com/en/entity/metablue-solution/"
+  ]
+ },
+ {
+  "n": "AdrenoMed",
+  "match": "sure",
+  "w": "https://adrenomed.com/",
+  "w_src": "https://adrenomed.com/",
+  "y": "2009",
+  "y_src": "https://adrenomed.com/",
+  "fos": [
+   {
+    "n": "Gerald Moeller",
+    "role": "cofundador y ex-CEO (presidente del consejo)",
+    "src": "https://adrenomed.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie E",
+    "a": "EUR 22.2 million",
+    "d": "2020-11",
+    "src": "https://adrenomed.com/financing-22-million/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://adrenomed.com/",
+  "mk_note": "enibarcimab en fase clínica (fase II completada; FDA Fast Track 2024)",
+  "notes": "Batch indica 'Personalised Medicine'; la empresa es biofarmacéutica en fase clínica (sepsis/shock séptico). Tracxn cita como fundadores a Andreas Bergmann, Bernd Wegener y Frauke Hein (fuente no admitida, no verificado).",
+  "fuentes": [
+   "https://adrenomed.com/",
+   "https://adrenomed.com/financing-22-million/"
+  ]
+ }
+]

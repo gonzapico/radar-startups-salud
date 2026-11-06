@@ -1,0 +1,717 @@
+[
+ {
+  "n": "StromaCare",
+  "match": "sure",
+  "w": "https://www.stroma.care/",
+  "w_src": "https://ala.associates/appointment/stromacare-appoints-georges-rawadi-as-ceo/",
+  "fos": [
+   {
+    "n": "Ana Hennino",
+    "role": "cofundadora y CSO",
+    "src": "https://www.1stoncology.com/blog/stromacare-has-raised-1-500-0001234640990/"
+   },
+   {
+    "n": "Pierre-Olivier Goineau",
+    "role": "cofundador y CEO (2022)",
+    "src": "https://www.1stoncology.com/blog/stromacare-has-raised-1-500-0001234640990/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de capital (Sham Innovation Santé, Kréaxi, Crédit Agricole Création)",
+    "a": "€1,500,000",
+    "d": "2022-05",
+    "src": "https://www.1stoncology.com/blog/stromacare-has-raised-1-500-0001234640990/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://ala.associates/appointment/stromacare-appoints-georges-rawadi-as-ceo/",
+  "mk_note": "anticuerpo monoclonal en fase preclínica (2024)",
+  "notes": "La web oficial stroma.care no se pudo abrir (fallo TLS en varios intentos); dominios stromacare.com/.fr también fallan. Georges Rawadi nombrado CEO en feb. 2024 (no fundador). Año de fundación no confirmado en fuente abierta.",
+  "fuentes": [
+   "https://www.1stoncology.com/blog/stromacare-has-raised-1-500-0001234640990/",
+   "https://ala.associates/appointment/stromacare-appoints-georges-rawadi-as-ceo/"
+  ]
+ },
+ {
+  "n": "Pregenerate",
+  "match": "sure",
+  "w": "https://www.pregenerate.net/",
+  "w_src": "https://www.aws.at/service/cases/gefoerderte-projekte-auswahl/deeptech/seedfinancing/2023-aws-seedfinancing/pregenerate/",
+  "fin": [
+   {
+    "r": "aws Seedfinancing (financiación pública austriaca)",
+    "a": "",
+    "d": "2023",
+    "src": "https://www.aws.at/service/cases/gefoerderte-projekte-auswahl/deeptech/seedfinancing/2023-aws-seedfinancing/pregenerate/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.aws.at/service/cases/gefoerderte-projekte-auswahl/deeptech/seedfinancing/2023-aws-seedfinancing/pregenerate/",
+  "mk_note": "chip Optimate OA en desarrollo; estudio clínico y certificación IVDR previstos hasta 2025",
+  "notes": "aws cita a Julie Rosser (CEO) y Syed Faheem Ali (COO) como impulsores de la idea pero no los llama fundadores; no se listan como fundadores. Importe aws no indicado. pregenerate.net devuelve 403; pregenerate.com está a la venta. Un resultado de búsqueda de FFG (projekte.ffg.at/partner/12629, 403 al abrir) nombra la empresa 'Pregenerate GmbH in Liqu.' (posible liquidación): no verificado. Año no confirmado (un directorio no admitido indica 2019).",
+  "fuentes": [
+   "https://www.aws.at/service/cases/gefoerderte-projekte-auswahl/deeptech/seedfinancing/2023-aws-seedfinancing/pregenerate/",
+   "https://projekte.ffg.at/partner/12629",
+   "https://www.derstandard.at/story/2000125739302"
+  ]
+ },
+ {
+  "n": "a:head bio",
+  "match": "sure",
+  "w": "https://aheadbio.com/",
+  "w_src": "https://www.eu-startups.com/directory/ahead-bio/",
+  "y": "2019",
+  "y_src": "https://www.eu-startups.com/directory/ahead-bio/",
+  "fos": [
+   {
+    "n": "Jürgen Knoblich",
+    "role": "cofundador (director científico de IMBA)",
+    "src": "https://idw-online.de/en/news720258"
+   },
+   {
+    "n": "Madeline Lancaster",
+    "role": "cofundadora",
+    "src": "https://idw-online.de/en/news720258"
+   },
+   {
+    "n": "Oliver Szolar",
+    "role": "socio fundador y CEO",
+    "src": "https://idw-online.de/en/news720258"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://idw-online.de/en/news720258",
+  "mk_note": "descubrimiento de fármacos SNC con organoides cerebrales; sin producto",
+  "notes": "La web oficial es una app JS sin texto legible ni páginas de equipo (404); sin LinkedIn enlazado. Nota de prensa ago. 2019: 'recently incorporated', financiada sustancialmente por red-stars.com data AG (importe no indicado). eu-startups da financiación total 'entre €2.5M y 5M' sin detalle de rondas.",
+  "fuentes": [
+   "https://aheadbio.com/",
+   "https://idw-online.de/en/news720258",
+   "https://www.viennabiocenter.org/about/news/a-head-launched-to-transform-cns-drug-discovery/",
+   "https://www.eu-startups.com/directory/ahead-bio/"
+  ]
+ },
+ {
+  "n": "Karla Therapeutics",
+  "match": "sure",
+  "w": "https://karla-tx.com/",
+  "w_src": "https://karla-tx.com/",
+  "y": "2022",
+  "y_src": "https://www.biopole-clermont.com/en/entreprise/karla-therapeutics/",
+  "fos": [
+   {
+    "n": "Fulvio D'Acquisto",
+    "role": "cofundador científico",
+    "src": "https://karla-tx.com/team/prof-fulvio-dacquisto-co-founder/"
+   },
+   {
+    "n": "Simon Loiodice",
+    "role": "cofundador y CEO",
+    "src": "https://karla-tx.com/team/simon-loiodice/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://karla-tx.com/",
+  "mk_note": "inmunoterapia para enfermedades neuropsiquiátricas en desarrollo",
+  "notes": "Año tomado del Biopôle Clermont-Limagne (la web oficial no lo indica). Sin LinkedIn personal enlazado en la web.",
+  "fuentes": [
+   "https://karla-tx.com/",
+   "https://karla-tx.com/team/prof-fulvio-dacquisto-co-founder/",
+   "https://karla-tx.com/team/simon-loiodice/",
+   "https://www.biopole-clermont.com/en/entreprise/karla-therapeutics/"
+  ]
+ },
+ {
+  "n": "Heuristik",
+  "match": "sure",
+  "w": "https://heuristik.com/",
+  "w_src": "https://heuristik.com/",
+  "fos": [
+   {
+    "n": "Antxon Caballero",
+    "role": "fundador y CEO",
+    "src": "https://www.biometricupdate.com/202606/heuristik-targets-healthcare-biometrics-with-ai-built-for-clinical-conditions"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed (SETT, Fundalogy, Lemon, Venturade y business angels)",
+    "a": "1,5M €",
+    "d": "2026",
+    "src": "https://elreferente.es/startups/heuristik-solucion-software-para-identificar-y-gestionar-pacientes-combinando-huellas-dactilares-e-ia/"
+   },
+   {
+    "r": "Inversión de Fundalogy (Fundación Unicaja)",
+    "a": "",
+    "d": "2026-01",
+    "src": "https://capital-riesgo.es/es/articles/fundalogy-respalda-a-la-startup-de-identificaci-n-y-gesti-n-inteligente-de-pacientes-heuristik/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://elreferente.es/startups/heuristik-solucion-software-para-identificar-y-gestionar-pacientes-combinando-huellas-dactilares-e-ia/",
+  "mk_note": "software implantado en varios hospitales de Europa, México y Boston",
+  "notes": "La web oficial no nombra al fundador; fundador/CEO según Biometric Update (jun. 2026). Financiación total difiere: El Referente 2025 '1,3M€', El Referente 2026 '5,3M€' y 'cinco millones' (mayormente no dilutiva), Biometric Update '€3.2M'; SETT invirtió >€540.000 según Biometric Update. Año no indicado en fuentes abiertas (El Referente: 'hace cinco/seis años'). heuristik.es da 502; la web es heuristik.com.",
+  "fuentes": [
+   "https://heuristik.com/",
+   "https://heuristik.com/our-story",
+   "https://elreferente.es/startups/heuristik-solucion-software-para-identificar-y-gestionar-pacientes-combinando-huellas-dactilares-e-ia/",
+   "https://elreferente.es/startups/heuristik-el-software-para-evitar-los-errores-de-identificacion-de-pacientes/",
+   "https://capital-riesgo.es/es/articles/fundalogy-respalda-a-la-startup-de-identificaci-n-y-gesti-n-inteligente-de-pacientes-heuristik/",
+   "https://www.biometricupdate.com/202606/heuristik-targets-healthcare-biometrics-with-ai-built-for-clinical-conditions"
+  ]
+ },
+ {
+  "n": "Keyron Medical Technology",
+  "match": "sure",
+  "w": "https://keyron.com/",
+  "w_src": "https://keyron.com/",
+  "y": "2016",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/search/companies?q=keyron",
+  "fos": [
+   {
+    "n": "Giorgio Castagneto Gissey",
+    "role": "fundador y CEO",
+    "src": "https://keyron.com/team/"
+   },
+   {
+    "n": "Marco Castagneto",
+    "role": "cofundador y CSO",
+    "src": "https://keyron.com/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión de LIFTT (ronda no especificada)",
+    "a": "",
+    "d": "2021-12",
+    "src": "https://www.liftt.com/en/portfolio-item/keyron-en/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://keyron.com/",
+  "mk_note": "ForePass con evidencia preclínica; busca Serie A",
+  "notes": "Companies House: KEYRON LTD (10326527) constituida el 11 ago. 2016. Tracxn (resultado de búsqueda) dice 2006: discrepancia. La web enlaza LinkedIn de otros miembros del equipo pero no de los fundadores. Importe LIFTT no publicado; perfiles de terceros (Caplight, FundedIQ) dan cifras distintas no verificadas.",
+  "fuentes": [
+   "https://keyron.com/",
+   "https://keyron.com/team/",
+   "https://keyron.com/investors/",
+   "https://www.liftt.com/en/portfolio-item/keyron-en/",
+   "https://find-and-update.company-information.service.gov.uk/search/companies?q=keyron"
+  ]
+ },
+ {
+  "n": "Amparo Prosthetics",
+  "match": "sure",
+  "w": "https://www.amparo-prosthetics.com/",
+  "w_src": "https://www.amparo-prosthetics.com/",
+  "y": "2016",
+  "y_src": "https://hpi.de/en/school-of-design-thinking/in-der-praxis/amparo.html",
+  "fos": [
+   {
+    "n": "Lucas Paes de Melo",
+    "role": "cofundador",
+    "src": "https://hpi.de/en/school-of-design-thinking/in-der-praxis/amparo.html"
+   },
+   {
+    "n": "Wesley Teerlink",
+    "role": "cofundador",
+    "src": "https://hpi.de/en/school-of-design-thinking/in-der-praxis/amparo.html"
+   },
+   {
+    "n": "Felix Dietrich",
+    "role": "cofundador",
+    "src": "https://hpi.de/en/school-of-design-thinking/in-der-praxis/amparo.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión de Save the Children Global Ventures",
+    "a": "",
+    "d": "2026-01",
+    "src": "https://www.amparo-prosthetics.com/blog/news-1/save-the-children-global-ventures-invests-in-amparo-prosthetics-to-expand-access-for-children-in-crisis-4"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.amparo-prosthetics.com/blog/news-1/2025-year-in-review-a-landmark-year-of-innovation-expansion-and-global-impact-5",
+  "mk_note": "encajes Resilience/Pediatric/Trust y Majicast vendidos vía distribuidores en varios países",
+  "notes": "Año y fundadores solo constan en el resultado de búsqueda de la página HPI (hoy 404 al abrir); la web oficial no los indica. CEO actual: Frederico Carpinteiro (no consta como fundador). País: el lote dice UK; HPI la sitúa como proyecto HPI D-School (Alemania)/Penn State y la web menciona PT 2030 (Portugal); en Companies House no aparece una entidad activa clara. Importe de SCGV no publicado.",
+  "fuentes": [
+   "https://www.amparo-prosthetics.com/",
+   "https://www.amparo-prosthetics.com/blog/news-1",
+   "https://www.amparo-prosthetics.com/blog/news-1/save-the-children-global-ventures-invests-in-amparo-prosthetics-to-expand-access-for-children-in-crisis-4",
+   "https://www.amparo-prosthetics.com/blog/news-1/2025-year-in-review-a-landmark-year-of-innovation-expansion-and-global-impact-5",
+   "https://hpi.de/en/school-of-design-thinking/in-der-praxis/amparo.html",
+   "https://opedge.com/news_2016-07-01_39/"
+  ]
+ },
+ {
+  "n": "Swibrace",
+  "match": "sure",
+  "w": "https://swibrace.com/",
+  "w_src": "https://swibrace.com/fr/a-propos/",
+  "y": "2017",
+  "y_src": "https://www.startupticker.ch/en/companies/swibrace-sa",
+  "fos": [
+   {
+    "n": "Frédéric Schuind",
+    "role": "fundador y presidente del consejo",
+    "src": "https://swibrace.com/fr/a-propos/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Préstamo sin intereses (Stiftung Seed Capital Freiburg)",
+    "a": "100'000 Franken",
+    "d": "2019-07",
+    "src": "https://www.startupticker.ch/en/news/100-000-franken-fur-swibrace"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://swibrace.com/fr/a-propos/",
+  "mk_note": "producto sanitario clase I (MDR) con certificado de conformidad; venta autorizada en Suiza y UE",
+  "notes": "CEO actual Damien Vallélian (no consta como fundador). Solo LinkedIn corporativo enlazado.",
+  "fuentes": [
+   "https://swibrace.com/fr/",
+   "https://swibrace.com/fr/a-propos/",
+   "https://www.startupticker.ch/en/companies/swibrace-sa",
+   "https://www.startupticker.ch/en/news/100-000-franken-fur-swibrace"
+  ]
+ },
+ {
+  "n": "Improfit.ai",
+  "match": "sure",
+  "w": "https://improfit.ai/",
+  "w_src": "https://improfit.ai/",
+  "y": "2021",
+  "y_src": "https://elreferente.es/startup/Improfit/",
+  "fos": [
+   {
+    "n": "Andreu Casadellà",
+    "role": "fundador y CEO",
+    "src": "https://improfit.ai/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Operación de inversión",
+    "a": "565.000 €",
+    "d": "2023-02",
+    "src": "https://elreferente.es/startup/Improfit/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://improfit.ai/",
+  "mk_note": "plataforma con licencias y centros que ya la usan; no consta marcado CE",
+  "notes": "Sociedad: Wellfit Tec, S.L. El Referente lista además una ronda de 25.953,72€ (18/11/2023); no está claro si 565.000€ es una ronda o el total. Otro resultado de búsqueda indica 2020 como año: discrepancia.",
+  "fuentes": [
+   "https://improfit.ai/",
+   "https://elreferente.es/startup/Improfit/"
+  ]
+ },
+ {
+  "n": "Veravas",
+  "match": "sure",
+  "w": "https://veravas.com/",
+  "w_src": "https://veravas.com/",
+  "fos": [
+   {
+    "n": "John Forrest",
+    "role": "cofundador, CEO y presidente ejecutivo",
+    "src": "https://veravas.com/leadership/",
+    "li": "https://www.linkedin.com/in/john-forrest-25b2265/",
+    "li_src": "https://veravas.com/leadership/"
+   },
+   {
+    "n": "Josh Soldo",
+    "role": "cofundador y CSO",
+    "src": "https://veravas.com/leadership/",
+    "li": "https://www.linkedin.com/in/joshua-soldo-4655265/",
+    "li_src": "https://veravas.com/leadership/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.clinicallab.com/first-blood-test-to-detect-alzheimer-s-related-tau-pathology-28265",
+  "mk_note": "VeraBIND Tau disponible comercialmente como LDT en laboratorio CLIA/CAP (abr. 2025)",
+  "notes": "Un resultado de búsqueda (news-press.com, oct. 2026) indica que Michael Willoughby pasa a CEO y Forrest sigue en el consejo; no verificado. Año no confirmado en fuente admitida. Con sede en Austin, Texas.",
+  "fuentes": [
+   "https://veravas.com/",
+   "https://veravas.com/leadership/",
+   "https://www.clinicallab.com/first-blood-test-to-detect-alzheimer-s-related-tau-pathology-28265",
+   "https://www.news-press.com/press-release/story/135067/veravas-names-michael-willoughby-chief-executive-officer/"
+  ]
+ },
+ {
+  "n": "Neotiv",
+  "match": "sure",
+  "w": "https://neotiv.com/",
+  "w_src": "https://www.htgf.de/en/pre-series-a-neotiv/",
+  "y": "2017",
+  "y_src": "https://www.htgf.de/en/pre-series-a-neotiv/",
+  "fos": [
+   {
+    "n": "Chris Rehse",
+    "role": "cofundador y CEO",
+    "src": "https://www.htgf.de/en/pre-series-a-neotiv/"
+   },
+   {
+    "n": "David Berron",
+    "role": "cofundador y CSO",
+    "src": "https://www.htgf.de/en/pre-series-a-neotiv/"
+   },
+   {
+    "n": "Emrah Düzel",
+    "role": "cofundador y CMO",
+    "src": "https://www.htgf.de/en/pre-series-a-neotiv/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-Serie A (Capricorn, HTGF, bmp/IBG y otros)",
+    "a": "10 million euros",
+    "d": "2022-11",
+    "src": "https://www.htgf.de/en/pre-series-a-neotiv/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.htgf.de/en/pre-series-a-neotiv/",
+  "mk_note": "neotivCare con marcado CE clase I; usado en programas de atención",
+  "notes": "neotiv GmbH, Magdeburg (spin-off OVGU/DZNE). La web oficial es JS y no devuelve texto ni enlaces; no se pudo comprobar LinkedIn. Tracxn/FundedIQ la etiquetan como 'Seed' de $10M: discrepancia de tipo de ronda/moneda.",
+  "fuentes": [
+   "https://neotiv.com/",
+   "https://www.htgf.de/en/pre-series-a-neotiv/"
+  ]
+ },
+ {
+  "n": "VIBEcare",
+  "match": "sure",
+  "w": "https://www.vibecare.org/",
+  "w_src": "https://www.vibecare.org/",
+  "fos": [
+   {
+    "n": "Indira Paharia",
+    "role": "cofundadora y CEO",
+    "src": "https://www.vibecare.org/about"
+   },
+   {
+    "n": "David S. Brody",
+    "role": "cofundador y CMO",
+    "src": "https://www.vibecare.org/about"
+   },
+   {
+    "n": "Kirstan Vandersluis",
+    "role": "cofundador y CTO",
+    "src": "https://www.vibecare.org/about"
+   },
+   {
+    "n": "Kim Walter",
+    "role": "cofundadora y CCO",
+    "src": "https://www.vibecare.org/about"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.vibecare.org/patients",
+  "mk_note": "servicio de salud conductual virtual disponible vía médicos de atención primaria (no es dispositivo)",
+  "notes": "Denver, Colorado. Sin LinkedIn personal enlazado; año no indicado.",
+  "fuentes": [
+   "https://www.vibecare.org/",
+   "https://www.vibecare.org/about",
+   "https://www.vibecare.org/patients"
+  ]
+ },
+ {
+  "n": "CAREgivers Insight",
+  "match": "sure",
+  "w": "https://www.caregiversinsight.com/",
+  "w_src": "https://www.caregiversinsight.com/",
+  "fos": [
+   {
+    "n": "Christopher Jue",
+    "role": "cofundador",
+    "src": "https://www.caregiversinsight.com/about-us/"
+   },
+   {
+    "n": "Thomas Moore",
+    "role": "cofundador",
+    "src": "https://www.caregiversinsight.com/about-us/"
+   }
+  ],
+  "notes": "App móvil para cuidadores; sin evidencia clara de producto sanitario comercializado. Sin LinkedIn personal enlazado; año no indicado.",
+  "fuentes": [
+   "https://www.caregiversinsight.com/",
+   "https://www.caregiversinsight.com/about-us/"
+  ]
+ },
+ {
+  "n": "CX Precision Medicine",
+  "match": "sure",
+  "w": "https://cxprecisionm.com/",
+  "w_src": "https://cxprecisionm.com/",
+  "fos": [
+   {
+    "n": "Sid O'Bryant",
+    "role": "fundador científico",
+    "src": "https://cxprecisionm.com/about-cxpm/"
+   }
+  ],
+  "notes": "Fort Worth, Texas; tecnología licenciada de UNTHSC. La CEO Danguole Altman no consta como fundadora. Estado comercial de NeuroFirst Memory no claro (otros tests en desarrollo). Sin LinkedIn enlazado del fundador.",
+  "fuentes": [
+   "https://cxprecisionm.com/",
+   "https://cxprecisionm.com/about-cxpm/",
+   "https://cxprecisionm.com/neurofirst-memory/"
+  ]
+ },
+ {
+  "n": "Stem Pharm",
+  "match": "sure",
+  "w": "https://www.stempharm.com/",
+  "w_src": "https://www.stempharm.com/",
+  "y": "2015",
+  "y_src": "https://wisconsinctc.org/client-successes/stem-pharm/",
+  "fos": [
+   {
+    "n": "Connie Lebakken",
+    "role": "cofundadora y COO",
+    "src": "https://www.stempharm.com/news/",
+    "li": "https://www.linkedin.com/in/connie-lebakken-aab75184/",
+    "li_src": "https://www.stempharm.com/team"
+   },
+   {
+    "n": "Bill Murphy",
+    "role": "cofundador y CSO",
+    "src": "https://www.stempharm.com/news/",
+    "li": "https://www.linkedin.com/in/william-murphy-83352013/",
+    "li_src": "https://www.stempharm.com/team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención NIH SBIR Fase II (NIA)",
+    "a": "$2.5 million",
+    "d": "2026-09",
+    "src": "https://www.stempharm.com/news/"
+   },
+   {
+    "r": "Subvención NIH SBIR (NIEHS)",
+    "a": "$1.7M",
+    "d": "2021-03",
+    "src": "https://www.stempharm.com/news/"
+   },
+   {
+    "r": "Subvención NIH SBIR Fase II (NINDS)",
+    "a": "$1.5M",
+    "d": "2020-08",
+    "src": "https://www.stempharm.com/news/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.stempharm.com/news/",
+  "mk_note": "descubrimiento de fármacos (Alzheimer) en fase de investigación",
+  "notes": "Madison, Wisconsin. Vende modelos de organoides para investigación, pero no producto sanitario. CEO Steven Visuri no consta como fundador.",
+  "fuentes": [
+   "https://www.stempharm.com/",
+   "https://www.stempharm.com/team",
+   "https://www.stempharm.com/news/",
+   "https://wisconsinctc.org/client-successes/stem-pharm/"
+  ]
+ },
+ {
+  "n": "Boomerang Ventures",
+  "match": "sure",
+  "w": "https://www.boomerang.vc/",
+  "w_src": "https://www.boomerang.vc/",
+  "fos": [
+   {
+    "n": "Oscar Moralez",
+    "role": "fundador y socio director",
+    "src": "https://www.boomerang.vc/about"
+   }
+  ],
+  "notes": "No es una startup sino un estudio de venture/fondo de inversión en salud; el pitch se refiere a su inversión en SynchNeuro (monitor continuo de glucosa no invasivo basado en el cerebro), que sería la startup relevante.",
+  "fuentes": [
+   "https://www.boomerang.vc/",
+   "https://www.boomerang.vc/about"
+  ]
+ },
+ {
+  "n": "Access TeleCare",
+  "match": "sure",
+  "w": "https://accesstelecare.com/",
+  "w_src": "https://accesstelecare.com/",
+  "y": "2004",
+  "y_src": "https://accesstelecare.com/about-us/",
+  "fos": [
+   {
+    "n": "Chris Gallagher",
+    "role": "fundador (médico)",
+    "src": "https://accesstelecare.com/about-us/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://accesstelecare.com/about-us/",
+  "mk_note": "telemedicina hospitalaria en uso; socio de 1 de cada 5 hospitales de EE. UU. (servicio, no dispositivo)",
+  "notes": "Fundada en 2004 como Specialists on Call por un grupo de médicos; CEO actual Joshua DeTillio. Empresa madura, no startup temprana.",
+  "fuentes": [
+   "https://accesstelecare.com/",
+   "https://accesstelecare.com/about-us/"
+  ]
+ },
+ {
+  "n": "Ciatrix",
+  "match": "sure",
+  "w": "https://www.ciatrix.com/",
+  "w_src": "https://www.ciatrix.com/",
+  "fos": [
+   {
+    "n": "Zdenko Grajcar",
+    "role": "fundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/ciatrix-revolutionizing-brain-health-through-the-science-of-movement"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://clinicaltrials.gov/study/NCT06989242",
+  "mk_note": "dispositivo de terapia de movimiento en ensayo de viabilidad (NCT06989242)",
+  "notes": "La web oficial no lista equipo ni fundadores; fundador según blog de StartUp Health. Estado del ensayo solo visto en resultados de búsqueda (no reclutando a jul. 2025).",
+  "fuentes": [
+   "https://www.ciatrix.com/",
+   "https://www.ciatrix.com/our-mission",
+   "https://www.startuphealth.com/startup-health-blog/ciatrix-revolutionizing-brain-health-through-the-science-of-movement",
+   "https://clinicaltrials.gov/study/NCT06989242"
+  ]
+ },
+ {
+  "n": "Imaginostics",
+  "match": "sure",
+  "w": "https://imaginostics.com/",
+  "w_src": "https://imaginostics.com/",
+  "y": "2018",
+  "y_src": "https://www.startuphealth.com/startup-health-blog/the-remarkable-journey-of-imaginostics-imaging-diagnostics-beyond-geographic-and-scientific-frontiers",
+  "fos": [
+   {
+    "n": "Valerie Gharagouzloo",
+    "role": "cofundadora y CEO",
+    "src": "https://www.startuphealth.com/startup-health-blog/the-remarkable-journey-of-imaginostics-imaging-diagnostics-beyond-geographic-and-scientific-frontiers"
+   },
+   {
+    "n": "Codi Gharagouzloo",
+    "role": "cofundador (I+D)",
+    "src": "https://www.startuphealth.com/startup-health-blog/the-remarkable-journey-of-imaginostics-imaging-diagnostics-beyond-geographic-and-scientific-frontiers"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/the-remarkable-journey-of-imaginostics-imaging-diagnostics-beyond-geographic-and-scientific-frontiers",
+  "mk_note": "FDA Breakthrough Device Designation (oct. 2024); llegada al mercado prevista en ~2 años",
+  "notes": "La web oficial es JS (solo título legible); año y fundadores del blog de StartUp Health (fundada jul. 2018). Subvención NIH R43 (~$916K) solo vista en resultados de búsqueda; no incluida.",
+  "fuentes": [
+   "https://imaginostics.com/",
+   "https://www.startuphealth.com/startup-health-blog/the-remarkable-journey-of-imaginostics-imaging-diagnostics-beyond-geographic-and-scientific-frontiers"
+  ]
+ },
+ {
+  "n": "SmartCare Health",
+  "match": "sure",
+  "w": "https://smartcarehlth.com/",
+  "w_src": "https://smartcarehlth.com/",
+  "mk": true,
+  "mk_src": "https://smartcarehlth.com/",
+  "mk_note": "servicio de monitorización remota (RPM) reembolsable por Medicare ofrecido a consultas",
+  "notes": "Florida. La web no nombra fundadores ni año (dice '20 años de experiencia' junto a empresa hermana).",
+  "fuentes": [
+   "https://smartcarehlth.com/",
+   "https://smartcarehlth.com/about-smart-care"
+  ]
+ },
+ {
+  "n": "Predictive Healthcare",
+  "match": "sure",
+  "w": "https://predictivehealthcare.ai/",
+  "w_src": "https://predictivehealthcare.ai/",
+  "y": "2021",
+  "y_src": "https://predictivehealthcare.ai/who-we-are/",
+  "fos": [
+   {
+    "n": "Talal Ali Ahmad",
+    "role": "fundador y CEO",
+    "src": "https://predictivehealthcare.ai/who-we-are/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://predictivehealthcare.ai/who-we-are/",
+  "mk_note": "MyHealthPal listado en la FDA como dispositivo clase I (listing, no clearance)",
+  "notes": "Boston, Massachusetts. Financiación (~$250K según PitchBook) solo en resultados de búsqueda; no incluida.",
+  "fuentes": [
+   "https://predictivehealthcare.ai/",
+   "https://predictivehealthcare.ai/who-we-are/",
+   "https://predictivehealthcare.ai/news/",
+   "https://www.startuphealth.com/startup-health-blog/2023/11/16/predictive-healthcare-helps-anticipate-and-prevent-surgical-site-infections"
+  ]
+ },
+ {
+  "n": "Kernel Flow",
+  "match": "sure",
+  "w": "https://www.kernel.com/",
+  "w_src": "https://www.kernel.com/",
+  "y": "2016",
+  "y_src": "https://www.kernel.com/about",
+  "fos": [
+   {
+    "n": "Bryan Johnson",
+    "role": "fundador",
+    "src": "https://www.kernel.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (liderada por General Catalyst)",
+    "a": "$53 million",
+    "d": "2020-07",
+    "src": "https://techcrunch.com/2020/07/09/kernel-raises-53-million-for-its-non-invasive-neuroscience-as-a-service-technology/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.kernel.com/",
+  "mk_note": "sistemas solo para investigación; no destinados a diagnóstico",
+  "notes": "Kernel Flow es un producto de la empresa Kernel. Fuente de la Serie C solo vista en resultado de búsqueda (TechCrunch).",
+  "fuentes": [
+   "https://www.kernel.com/",
+   "https://www.kernel.com/about",
+   "https://techcrunch.com/2020/07/09/kernel-raises-53-million-for-its-non-invasive-neuroscience-as-a-service-technology/"
+  ]
+ },
+ {
+  "n": "Punto Health",
+  "match": "sure",
+  "w": "https://www.puntohealth.com/",
+  "w_src": "https://www.puntohealth.com/",
+  "y": "2023",
+  "y_src": "https://femtechinsider.com/punto-health-raises-e2-3m-for-ai-powered-dementia-care-platform/",
+  "fos": [
+   {
+    "n": "Anna Muñoz Farré",
+    "role": "cofundadora y CEO",
+    "src": "https://www.puntohealth.com/about-us"
+   },
+   {
+    "n": "Jack Eckersley",
+    "role": "cofundador y CTO",
+    "src": "https://www.puntohealth.com/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (co-liderada por Shilling VC y Plus Partners)",
+    "a": "€2.3 million",
+    "d": "2025-12",
+    "src": "https://femtechinsider.com/punto-health-raises-e2-3m-for-ai-powered-dementia-care-platform/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.puntohealth.com/about-us",
+  "mk_note": "producto de evaluación en proceso regulatorio como clase IIa (SaMD); PuntoCare es herramienta de apoyo, no dispositivo",
+  "notes": "Londres y Barcelona. Sin LinkedIn personal enlazado.",
+  "fuentes": [
+   "https://www.puntohealth.com/",
+   "https://www.puntohealth.com/about-us",
+   "https://femtechinsider.com/punto-health-raises-e2-3m-for-ai-powered-dementia-care-platform/"
+  ]
+ }
+]

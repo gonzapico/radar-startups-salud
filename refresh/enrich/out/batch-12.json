@@ -1,0 +1,548 @@
+[
+ {
+  "n": "Pancryos",
+  "match": "sure",
+  "w": "https://pancryos.com/",
+  "w_src": "https://pancryos.com/",
+  "y": "2017",
+  "y_src": "https://empiri.dk/virksomhed/39019965",
+  "fos": [
+   {
+    "n": "Jacqueline Ameri",
+    "role": "cofundadora y CEO",
+    "src": "https://www.mercadofinanciero.com/comunicados/noticia-comunicado-pancryos-announces-exclusive-global-license-agreement-for-first-in-class-macroencapsulation-device-20220524131625.html"
+   },
+   {
+    "n": "Henrik Semb",
+    "role": "cofundador",
+    "src": "https://www.mercadofinanciero.com/comunicados/noticia-comunicado-pancryos-announces-exclusive-global-license-agreement-for-first-in-class-macroencapsulation-device-20220524131625.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.mercadofinanciero.com/comunicados/noticia-comunicado-pancryos-announces-exclusive-global-license-agreement-for-first-in-class-macroencapsulation-device-20220524131625.html",
+  "mk_note": "preclínico (PanINSULA, 2022)",
+  "notes": "La web oficial indica que la empresa está en 'reestructuración estratégica'. El registro (empiri.dk, CVR 39019965) la da como disuelta tras quiebra (Opløst efter konkurs), cesada 15-09-2026; fundada 16-10-2017. Un resultado de búsqueda menciona un préstamo convertible de DKK 10M de BII (bii.dk/?p=2742), pero la página abierta no lo mostraba: no incluido.",
+  "fuentes": [
+   "https://pancryos.com/",
+   "https://www.mercadofinanciero.com/comunicados/noticia-comunicado-pancryos-announces-exclusive-global-license-agreement-for-first-in-class-macroencapsulation-device-20220524131625.html",
+   "https://empiri.dk/virksomhed/39019965",
+   "https://bii.dk/?p=2742"
+  ]
+ },
+ {
+  "n": "Systemilec Wealth",
+  "match": "sure",
+  "w": "https://sabelec.eu/",
+  "w_src": "https://sabelec.eu/en/home/",
+  "y": "2020",
+  "y_src": "https://sabelec.eu/en/about-us/?lang=en",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Subvención pública (Hazitek estratégico, Gobierno Vasco/FEDER, proyecto OSASUNKM0)",
+    "a": "",
+    "d": "2023",
+    "src": "https://sabelec.eu/en/rd/?lang=en"
+   }
+  ],
+  "notes": "Marca comercial SABELEC® de Systemilec Wealth S.L. (Donostia). La web lista a Maria Herrero como CEO & CTO pero no la identifica como fundadora; sin fundadores confirmados. Certificación ISO 13485:2016; no se encontró evidencia de marcado CE ni de ventas. Importe de la subvención Hazitek no indicado.",
+  "fuentes": [
+   "https://sabelec.eu/en/home/",
+   "https://sabelec.eu/en/about-us/?lang=en",
+   "https://sabelec.eu/en/rd/?lang=en"
+  ]
+ },
+ {
+  "n": "AbilyCare",
+  "match": "sure",
+  "y": "2021",
+  "y_src": "https://startuprise.co.uk/companies/abilycare/",
+  "fos": [
+   {
+    "n": "Marc Van Der Cruyssen",
+    "role": "cofundador y CEO",
+    "src": "https://startuprise.co.uk/companies/abilycare/"
+   }
+  ],
+  "notes": "Identidad: nombre + pitch (medición de marcha y equilibrio) + Francia (Orgeval). La web oficial (abilycare.com) no se pudo abrir (certificado TLS no válido), por lo que no se confirma w ni LinkedIn desde la web. Año y fundador solo de directorio (startuprise); un resultado de búsqueda (newsletter Erganeo, no abierto) habla de fundación en sept. 2019 por seis socios, y un perfil Malt cita a Eric Dorveaux como cofundador y CEO: posible discrepancia/cambio de dirección no verificado. Ensayo clínico NCT06535477 (PARACHUTE, 2024) con su dispositivo; sin evidencia clara de comercialización.",
+  "fuentes": [
+   "https://startuprise.co.uk/companies/abilycare/",
+   "https://jobs.makesense.org/en/projects/abilycare-1881"
+  ]
+ },
+ {
+  "n": "Nanobots Therapeutics",
+  "match": "sure",
+  "y": "2023",
+  "y_src": "https://ibecbarcelona.eu/the-ibec-and-icrea-launch-the-spin-off-nanobots-therapeutics-to-develop-a-new-nanotherapy-modality-in-the-field-of-oncology/",
+  "fos": [
+   {
+    "n": "Samuel Sánchez",
+    "role": "fundador académico y CSO",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "n": "Marc Ramis",
+    "role": "cofundador",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "n": "Gonzalo Fernández-Miranda",
+    "role": "cofundador",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "n": "Andrés G. Fernández",
+    "role": "cofundador",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "n": "Daniel Oliver",
+    "role": "cofundador",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "n": "Isaac Cabezas",
+    "role": "cofundador",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "€478,000",
+    "d": "2023-09",
+    "src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/"
+   },
+   {
+    "r": "Seed (primer tramo)",
+    "a": "960.000 euros",
+    "d": "2024-12",
+    "src": "https://capital-riesgo.es/es/articles/la-startup-catalana-nanobots-therapeutics-capta-1-mill-n-en-el-primer-tramo-de-una-ronda-seed/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/",
+  "mk_note": "preclínico",
+  "notes": "Spin-off de IBEC e ICREA constituida el 17-01-2023. Web oficial no confirmada (nanobotstherapeutics.com devolvió 502), sin w. El seed se cita también como '€1 millón' contando €100k de programa público (ACCIÓ); fecha del seed según URL de nota ACCIÓ (20241201).",
+  "fuentes": [
+   "https://ibecbarcelona.eu/the-ibec-and-icrea-launch-the-spin-off-nanobots-therapeutics-to-develop-a-new-nanotherapy-modality-in-the-field-of-oncology/",
+   "https://ibecbarcelona.eu/nanobots-therapeutics-successfully-closes-a-pre-seed-funding-round-of-e478000/",
+   "https://capital-riesgo.es/es/articles/la-startup-catalana-nanobots-therapeutics-capta-1-mill-n-en-el-primer-tramo-de-una-ronda-seed/",
+   "https://www.accio.gencat.cat/ca/accio/premsa-comunicacio/cercador-premsa-actualitat/article/20241201-startup-catalana-nanobots-therapeutics-capta-1-milio-euros-primer-tram-ronda-inversio"
+  ]
+ },
+ {
+  "n": "ZeCardio",
+  "match": "sure",
+  "w": "https://zecardiotherapeutics.com/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/zecardio-therapeutics/5170",
+  "y": "2019",
+  "y_src": "https://startupshub.catalonia.com/startup/barcelona/zecardio-therapeutics/5170",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Ronda (crowdfunding Capital Cell)",
+    "a": "800.000 euros",
+    "src": "https://capital-riesgo.es/en/articles/zecardio-therapeutics-cierra-con-xito-una-ronda-de-inversi-n-de-800-000-en-capital-cell/"
+   }
+  ],
+  "notes": "La web oficial no se pudo abrir (connection reset). Davide D'Amico figura como CEO, sin fuente que lo diga fundador. Fecha de la ronda no visible en el artículo; Seedtable (no abierto) da pre-seed de $870k en mayo 2020 y PitchBook $885K: difieren del importe en prensa. Un resultado (Signalbase) menciona Serie A de 1,5M sin confirmar.",
+  "fuentes": [
+   "https://startupshub.catalonia.com/startup/barcelona/zecardio-therapeutics/5170",
+   "https://capital-riesgo.es/en/articles/zecardio-therapeutics-cierra-con-xito-una-ronda-de-inversi-n-de-800-000-en-capital-cell/"
+  ]
+ },
+ {
+  "n": "PainFreeze",
+  "match": "notfound",
+  "notes": "Sin rastro de una startup polaca con ese nombre. Homónimo: PainFreeze/PainFreeze II, spray vapocoolant de Nuance Medical (EE. UU., FDA K232674), que no es la misma empresa.",
+  "fuentes": [
+   "https://fda.innolitics.com/device/K232674"
+  ]
+ },
+ {
+  "n": "CREATe Therapeutics",
+  "match": "sure",
+  "w": "https://createtherapeutics.com/",
+  "w_src": "https://createtherapeutics.com/",
+  "fos": [
+   {
+    "n": "Tamás Kitka",
+    "role": "cofundador y director general",
+    "src": "https://www.vrgtherapeutics.com/news-articles/press-release-3"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.vrgtherapeutics.com/news-articles/press-release-3",
+  "mk_note": "preclínico (prueba de concepto in vivo, 2025)",
+  "notes": "Spin-off de VRG Therapeutics (Budapest). La web solo enlaza la página de empresa en LinkedIn, no perfiles personales. Sin año de fundación ni rondas propias encontradas (la Serie A de €5M de 2023 es de la matriz VRG).",
+  "fuentes": [
+   "https://createtherapeutics.com/",
+   "https://www.vrgtherapeutics.com/news-articles/press-release-3",
+   "https://hungarianbiotech.org/members/create-therapeutics"
+  ]
+ },
+ {
+  "n": "AtmosR",
+  "match": "sure",
+  "w": "https://atmosr.com/",
+  "w_src": "https://atmosr.com/",
+  "fos": [
+   {
+    "n": "Xenia Proton de la Chapelle",
+    "role": "fundadora y CEO",
+    "src": "https://atmosr.com/"
+   },
+   {
+    "n": "Nathan Beckouche",
+    "role": "cofundador y CSO",
+    "src": "https://atmosr.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Horizon Europe, proyecto RespirOndine)",
+    "a": "€ 75 000,00",
+    "src": "https://cordis.europa.eu/project/id/101114473"
+   }
+  ],
+  "notes": "Fecha de la subvención no visible en CORDIS. PitchBook (no abierto) indica fundación 2019; no confirmado en la web oficial. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://atmosr.com/",
+   "https://cordis.europa.eu/project/id/101114473"
+  ]
+ },
+ {
+  "n": "Avirca Solutions",
+  "match": "sure",
+  "y": "2016",
+  "y_src": "https://alhambraventure.com/un-cinturon-para-evitar-fracturas-de-cadera/",
+  "fos": [
+   {
+    "n": "Carlos Jesús Pérez Márquez",
+    "role": "fundador y CEO",
+    "src": "https://alhambraventure.com/un-cinturon-para-evitar-fracturas-de-cadera/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.andaluciaemprende.es/empresas/avirca-solutions-prottech/",
+  "mk_note": "prototipo (fuentes 2016-2018)",
+  "notes": "Producto: cinturón airbag PROTTECH. Andalucía Emprende cita como web http://www.prottech.es (no resuelve) y menciona a Eduardo Dueñas y Marcos Ortega como 'socios', no explícitamente cofundadores. Constituida en febrero de 2016. No se encontró web oficial operativa ni rondas cerradas.",
+  "fuentes": [
+   "https://www.andaluciaemprende.es/empresas/avirca-solutions-prottech/",
+   "https://alhambraventure.com/un-cinturon-para-evitar-fracturas-de-cadera/",
+   "https://conectandosayalonga.es/brand/2983-avirca-solutions"
+  ]
+ },
+ {
+  "n": "Matria Health",
+  "match": "sure",
+  "w": "https://matria-health-technologies.com/",
+  "w_src": "https://matria-health-technologies.com/",
+  "fos": [],
+  "mk": false,
+  "mk_src": "https://matria-health-technologies.com/team-2/",
+  "mk_note": "preclínico; dispositivo ILITEE en preparación de investigación clínica (2025)",
+  "notes": "Antes HEMOSQUID (creada en el periodo 2015-2020 según la web), renombrada Matria Health Technologies en 2024; sin año exacto. Equipo: Franck Ott (CEO) y Stéphane Lavallée (presidente), sin indicar fundadores. La página de equipo enlaza perfiles de LinkedIn de Ott, Cappelletti y Lavallée, pero no se incluyen al no ser fundadores confirmados.",
+  "fuentes": [
+   "https://matria-health-technologies.com/",
+   "https://matria-health-technologies.com/team-2/",
+   "https://mtec-sc.org/life-sciences/matria-health-technologies"
+  ]
+ },
+ {
+  "n": "MediaValue",
+  "match": "sure",
+  "w": "https://mediaforvalue.com/",
+  "w_src": "https://elreferente.es/startup/media-for-value/",
+  "y": "2022",
+  "y_src": "https://elreferente.es/startup/media-for-value/",
+  "fos": [],
+  "mk": true,
+  "mk_src": "https://mediaforvalue.com/",
+  "mk_note": "software comercializado (intranet para farmacias, con precio y prueba); no es producto sanitario",
+  "notes": "Media for Value S.L. (Zaragoza). Un resultado de búsqueda cita a Alberto Gómez Ureña como CEO y cofundador, pero no se abrió/confirmó la fuente: no incluido. El Referente indica valoración de 1.400.000€ (2023), sin rondas cerradas detalladas.",
+  "fuentes": [
+   "https://mediaforvalue.com/",
+   "https://elreferente.es/startup/media-for-value/"
+  ]
+ },
+ {
+  "n": "EVerZom",
+  "match": "sure",
+  "w": "https://everzom.com/",
+  "w_src": "https://everzom.com/",
+  "y": "2019",
+  "y_src": "https://everzom.com/about-us/",
+  "fos": [
+   {
+    "n": "Jeanne Volatron",
+    "role": "cofundadora y CEO",
+    "src": "https://www.biospace.com/press-releases/everzom-raises-10m-to-develop-exosome-based-biotherapies-for-inflammatory-diseases"
+   },
+   {
+    "n": "Florence Gazeau",
+    "role": "cofundadora (asesora científica)",
+    "src": "https://everzom.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención EIC Accelerator (no dilutiva)",
+    "a": "€2.5 million",
+    "src": "https://everzom.com/2026/07/01/winner-eic-accelerator/"
+   },
+   {
+    "r": "Subvención pública (France 2030, Bpifrance)",
+    "a": "€3 million",
+    "d": "2025-06",
+    "src": "https://www.biospace.com/press-releases/everzom-raises-10m-to-develop-exosome-based-biotherapies-for-inflammatory-diseases"
+   },
+   {
+    "r": "Ronda de financiación",
+    "a": "€10 million",
+    "d": "2025-10",
+    "src": "https://www.biospace.com/press-releases/everzom-raises-10m-to-develop-exosome-based-biotherapies-for-inflammatory-diseases"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biospace.com/press-releases/everzom-raises-10m-to-develop-exosome-based-biotherapies-for-inflammatory-diseases",
+  "mk_note": "preclínico; primer ensayo clínico (EVerGel) previsto",
+  "notes": "Fecha del EIC Accelerator no clara (la URL del post es 2026/07/01). La nota de prensa sitúa la entrada en clínica en 2026; la web dice 'early 2027'. Nicolas Rousseau figura en la web como CEO/CBO, sin fuente abierta que lo diga fundador. Ronda inicial de €1.1M citada en búsquedas no verificada. Sede: París (web) vs Strasbourg (nota de prensa).",
+  "fuentes": [
+   "https://everzom.com/",
+   "https://everzom.com/about-us/",
+   "https://everzom.com/2026/07/01/winner-eic-accelerator/",
+   "https://www.biospace.com/press-releases/everzom-raises-10m-to-develop-exosome-based-biotherapies-for-inflammatory-diseases"
+  ]
+ },
+ {
+  "n": "Viraschutz",
+  "match": "sure",
+  "w": "https://www.viraschutz.com/",
+  "w_src": "https://www.viraschutz.com/about-us/",
+  "fos": [],
+  "mk": true,
+  "mk_src": "https://www.viraschutz.com/about-us/",
+  "mk_note": "recubrimiento antimicrobiano en el mercado (no es producto sanitario)",
+  "notes": "Sede en Milán. La web dice que el proyecto empezó en 2019 tras 3 años de I+D; no es fecha de constitución. Sin fundadores ni rondas encontrados.",
+  "fuentes": [
+   "https://www.viraschutz.com/",
+   "https://www.viraschutz.com/about-us/"
+  ]
+ },
+ {
+  "n": "E Process Med",
+  "match": "unsure",
+  "notes": "Existe una empresa 'E Process Med' de salud digital/software clínico con IA (e-processmed.com, error 500), pero no se pudo confirmar país ni el producto de diagnóstico de infecciones respiratorias (URTI).",
+  "fuentes": [
+   "https://theorg.com/org/e-process-med"
+  ]
+ },
+ {
+  "n": "Translational Pharma Solutions.",
+  "match": "notfound",
+  "notes": "Sin resultados fuera de la ficha BioExpert.",
+  "fuentes": []
+ },
+ {
+  "n": "VB Devices",
+  "match": "sure",
+  "w": "https://vbdevices.com/",
+  "w_src": "https://vbdevices.com/en/",
+  "fos": [
+   {
+    "n": "Enric Roche",
+    "role": "cofundador (cirujano vascular, CMO)",
+    "src": "https://eurecat.org/en/vb-devices-eurecat-develop-device-to-eliminate-varicose-veins/"
+   },
+   {
+    "n": "Federico Grego",
+    "role": "cofundador (CEO)",
+    "src": "https://eurecat.org/en/vb-devices-eurecat-develop-device-to-eliminate-varicose-veins/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (H2020, proyecto VARIXIO, GA 887677)",
+    "a": "€ 50 000,00",
+    "src": "https://cordis.europa.eu/project/id/887677"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://varixio.com/",
+  "mk_note": "VARIXIO usado en clínica (testimonio de Ippocrate Vein Clinic, Italia)",
+  "notes": "Vascular Barcelona Devices S.L. La web menciona financiación ENISA y ayudas ICEX (2023) sin importes. Un resultado de LinkedIn cita fundación en 2016, no usable como fuente; sin año confirmado. Fecha de la subvención H2020 no visible.",
+  "fuentes": [
+   "https://vbdevices.com/en/",
+   "https://vbdevices.com/en/varixio/",
+   "https://varixio.com/",
+   "https://eurecat.org/en/vb-devices-eurecat-develop-device-to-eliminate-varicose-veins/",
+   "https://cordis.europa.eu/project/id/887677"
+  ]
+ },
+ {
+  "n": "Arjuna Therpeutics",
+  "match": "sure",
+  "w": "https://arjunatherapeutics.com/",
+  "w_src": "https://biobase.whitefordresearch.com/companies/arjuna-therapeutics",
+  "y": "2019",
+  "y_src": "https://biobase.whitefordresearch.com/companies/arjuna-therapeutics",
+  "fos": [
+   {
+    "n": "Arturo López Quintela",
+    "role": "fundador científico",
+    "src": "https://bioneex.com/stories/arjuna-therapeutics-develops-an-innovative-approach-to-cancer-treatments"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed / crowdfunding (Capital Cell)",
+    "a": "EUR1.5 million",
+    "d": "2022-12",
+    "src": "https://biobase.whitefordresearch.com/companies/arjuna-therapeutics"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://bioneex.com/stories/arjuna-therapeutics-develops-an-innovative-approach-to-cancer-treatments",
+  "mk_note": "preclínico (Ag5)",
+  "notes": "Nombre real: Arjuna Therapeutics (Galicia). La web oficial no se pudo abrir (connection reset); año y ronda proceden de un perfil agregador (Whiteford, que cita a JETRO). CEO: Ross Breckenridge (no consta como fundador). Estaba levantando Serie A de $10M (no cerrada).",
+  "fuentes": [
+   "https://biobase.whitefordresearch.com/companies/arjuna-therapeutics",
+   "https://bioneex.com/stories/arjuna-therapeutics-develops-an-innovative-approach-to-cancer-treatments"
+  ]
+ },
+ {
+  "n": "Prolira",
+  "match": "sure",
+  "w": "https://prolira.com/",
+  "w_src": "https://hollandcapital.nl/en/project/prolira/",
+  "y": "2015",
+  "y_src": "https://hollandcapital.nl/en/dankzij-investering-in-prolira-bv-door-holland-venture-en-health-innovations-wordt-snelle-detectie-van-delirium-delier-mogelijk/",
+  "fos": [
+   {
+    "n": "Rutger van Merkerk",
+    "role": "cofundador y CEO",
+    "src": "https://hollandcapital.nl/en/dankzij-investering-in-prolira-bv-door-holland-venture-en-health-innovations-wordt-snelle-detectie-van-delirium-delier-mogelijk/"
+   },
+   {
+    "n": "Annemarie Willems",
+    "role": "cofundadora y CCO",
+    "src": "https://hollandcapital.nl/en/dankzij-investering-in-prolira-bv-door-holland-venture-en-health-innovations-wordt-snelle-detectie-van-delirium-delier-mogelijk/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión (Holland Venture, Health Innovations y business angels)",
+    "a": "",
+    "d": "2016-09",
+    "src": "https://hollandcapital.nl/en/dankzij-investering-in-prolira-bv-door-holland-venture-en-health-innovations-wordt-snelle-detectie-van-delirium-delier-mogelijk/"
+   },
+   {
+    "r": "Capital de crecimiento (Holland Capital, Borski Fund, ROM Regio Utrecht, Health Innovations, Oost NL)",
+    "a": "€5 million",
+    "d": "2023-08",
+    "src": "https://hollandcapital.nl/en/project/prolira/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://hollandcapital.nl/en/project/prolira/",
+  "mk_note": "DeltaScan suministrado a hospitales",
+  "notes": "Prolira B.V. (KvK 62355155) fue declarada en quiebra el 06-08-2024 (faillissementsdossier.nl); la web oficial ya no carga. Fecha de la inversión de 2023 inferida de 'en cartera desde agosto 2023'.",
+  "fuentes": [
+   "https://hollandcapital.nl/en/project/prolira/",
+   "https://hollandcapital.nl/en/dankzij-investering-in-prolira-bv-door-holland-venture-en-health-innovations-wordt-snelle-detectie-van-delirium-delier-mogelijk/",
+   "https://www.faillissementsdossier.nl/faillissement/1831323/prolira-b-v"
+  ]
+ },
+ {
+  "n": "Neocortex Digital",
+  "match": "sure",
+  "w": "https://neocortexdigital.com/",
+  "w_src": "https://neocortexdigital.com/",
+  "y": "2021",
+  "y_src": "https://neocortexdigital.com/about/",
+  "fos": [],
+  "mk": false,
+  "mk_src": "https://neocortexdigital.com/about/",
+  "mk_note": "dispositivos en investigación, sin uso clínico declarado",
+  "notes": "Neocortex Digital S.L. constituida en mayo de 2021 (Madrid). La web lista consejo y equipo (Christine Lutz, Juan Alonso, etc.) pero no identifica fundadores.",
+  "fuentes": [
+   "https://neocortexdigital.com/",
+   "https://neocortexdigital.com/about/"
+  ]
+ },
+ {
+  "n": "EKTAH",
+  "match": "sure",
+  "w": "https://www.ektah.com/",
+  "w_src": "https://www.ektah.com/",
+  "fos": [],
+  "notes": "Web mínima: 'Rétablir les mécanismes biologiques de la satiété', domiciliada en la Université Bourgogne Europe (Dijon). Sin año, fundadores ni rondas encontrados.",
+  "fuentes": [
+   "https://www.ektah.com/",
+   "https://www.ektah.com/en"
+  ]
+ },
+ {
+  "n": "KeyZell",
+  "match": "sure",
+  "w": "https://keyzell.com/",
+  "w_src": "https://keyzell.com/",
+  "y": "2020",
+  "y_src": "https://keyzell.com/quienes-somos/",
+  "fos": [
+   {
+    "n": "Tony Solanes",
+    "role": "cofundador, co-CEO y CBO",
+    "src": "https://keyzell.com/quienes-somos/"
+   },
+   {
+    "n": "Nabil Hajji",
+    "role": "cofundador y científico",
+    "src": "https://keyzell.com/quienes-somos/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://keyzell.com/equipo-directivo/",
+  "mk_note": "fármaco LZ-167 preparando ensayos clínicos",
+  "notes": "KeyZell Biotech. José Esteban del Corral Sánchez figura como CEO, sin indicación de fundador. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://keyzell.com/",
+   "https://keyzell.com/quienes-somos/",
+   "https://keyzell.com/equipo-directivo/"
+  ]
+ },
+ {
+  "n": "mSurgery",
+  "match": "sure",
+  "w": "https://msurgery.net/",
+  "w_src": "https://msurgery.net/en/about-us/",
+  "fos": [],
+  "notes": "mSurgery es un producto de VECTORPIPE S.L. (pie de la web). Sin año, fundadores ni rondas encontrados; la web ofrece el producto a hospitales pero sin clientes nombrados.",
+  "fuentes": [
+   "https://msurgery.net/en/technology/",
+   "https://msurgery.net/en/about-us/",
+   "https://msurgery.net/en/hospitals/"
+  ]
+ },
+ {
+  "n": "eDevice",
+  "match": "sure",
+  "w": "https://edevice.com/",
+  "w_src": "https://edevice.com/",
+  "y": "2002",
+  "y_src": "https://edevice.com/",
+  "fos": [],
+  "mk": true,
+  "mk_src": "https://edevice.com/telecardiology-solution/",
+  "mk_note": "TwoCan Pulse (telemonitorización de insuficiencia cardiaca) reembolsado por la seguridad social en Francia",
+  "notes": "Empresa consolidada de conectividad IoT (Mérignac), no una startup; 'Since 2002' en la web. Sin fundadores ni rondas encontrados.",
+  "fuentes": [
+   "https://edevice.com/",
+   "https://edevice.com/about-us/",
+   "https://edevice.com/telecardiology-solution/"
+  ]
+ }
+]

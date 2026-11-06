@@ -1,0 +1,592 @@
+[
+ {
+  "n": "Innovotex",
+  "match": "sure",
+  "w": "https://www.innovotexinc.com/",
+  "w_src": "https://www.innovotexinc.com/",
+  "fos": [
+   {
+    "n": "Krystle Karoscik",
+    "role": "cofundadora, CEO y consejera",
+    "src": "https://www.innovotexinc.com/"
+   },
+   {
+    "n": "Jonathan Arambula",
+    "role": "cofundador, CTO y presidente ejecutivo",
+    "src": "https://www.innovotexinc.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.innovotexinc.com/",
+  "mk_note": "fármaco; NOVO-111 en fase preclínica, previsto pasar a ensayos clínicos",
+  "notes": "Web oficial: InnovoTEX (Austin), conjugados macrociclo-fármaco (NOVO-111). Año de fundación no encontrado. Signalbase reporta un seed de $750K sin fecha (página no legible al abrirla): no incluido en fin. Algunas fuentes (búsqueda) citan a Jonathan Sessler como fundador; no confirmado en la web oficial.",
+  "fuentes": [
+   "https://www.innovotexinc.com/",
+   "https://www.trysignalbase.com/news/funding/innovotex-raises-750k-seed-funding"
+  ]
+ },
+ {
+  "n": "Bsure",
+  "match": "sure",
+  "w": "https://www.bsuremedical.com/",
+  "w_src": "https://www.bsuremedical.com/",
+  "y": "2021",
+  "y_src": "https://www.bsuremedical.com/over-ons/organisatie/",
+  "fos": [
+   {
+    "n": "Jaume Alijotas Reig",
+    "role": "cofundador y director científico (CSO)",
+    "src": "https://www.bsuremedical.com/over-ons/organisatie/"
+   },
+   {
+    "n": "Simó Schwartz",
+    "role": "cofundador, comité científico",
+    "src": "https://www.bsuremedical.com/over-ons/organisatie/"
+   },
+   {
+    "n": "Frank Niessen",
+    "role": "cofundador, comité científico",
+    "src": "https://www.bsuremedical.com/over-ons/organisatie/"
+   },
+   {
+    "n": "Tom Decates",
+    "role": "cofundador, COO y comité científico",
+    "src": "https://www.bsuremedical.com/over-ons/organisatie/"
+   },
+   {
+    "n": "Menno Marien",
+    "role": "cofundador y CEO",
+    "src": "https://www.bsuremedical.com/over-ons/organisatie/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.bsuremedical.com/over-ons/organisatie/",
+  "mk_note": "test de ADN para fillers en el mercado desde 2021; IVD CE autodeclarado (IVDD 98/79/EEC)",
+  "notes": "Bsure Medical B.V. (Ámsterdam) y Bsure Medical S.L. (Cornellà de Llobregat). Fundada en enero de 2021 como spin-off del VHIR, que la web también lista como cofundador (institución). Fagron Genomics figura como inversor y socio estratégico, sin importe ni fecha. La web solo enlaza el LinkedIn de la empresa, ningún perfil personal.",
+  "fuentes": [
+   "https://www.bsuremedical.com/",
+   "https://www.bsuremedical.com/over-ons/organisatie/"
+  ]
+ },
+ {
+  "n": "CTX Lab",
+  "match": "sure",
+  "w": "https://www.ctxlab.fr/",
+  "w_src": "https://satt-paris-saclay.fr/en/start-upfactory/ctx-lab/",
+  "y": "2021",
+  "y_src": "https://www.ctxlab.fr/",
+  "fos": [
+   {
+    "n": "Marc Sénéchal",
+    "role": "fundador y presidente (CEO)",
+    "src": "https://www.ctxlab.fr/notre-histoire/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.ctxlab.fr/",
+  "mk_note": "dispositivo antibiótico-free en desarrollo; pronto en investigación clínica",
+  "notes": "SATT Paris-Saclay indica creación en octubre de 2021 (coincide). Le Journal des Entreprises (no se pudo abrir: conexión reiniciada) indicaría unos 700.000 € reunidos y marcado CE esperado en 2027; sin desglose de rondas, no incluido en fin. Rémi Collin figura como director industrial, no como fundador.",
+  "fuentes": [
+   "https://www.ctxlab.fr/",
+   "https://www.ctxlab.fr/notre-histoire/",
+   "https://satt-paris-saclay.fr/en/start-upfactory/ctx-lab/",
+   "https://www.lejournaldesentreprises.com/article/ctx-lab-veut-changer-le-quotidien-des-femmes-souffrant-dinfections-urinaires-2090762"
+  ]
+ },
+ {
+  "n": "SoleCooler",
+  "match": "sure",
+  "w": "https://solecooler.com/",
+  "w_src": "https://solecooler.com/",
+  "y": "2019",
+  "y_src": "https://solecooler.com/a-propos/",
+  "fos": [
+   {
+    "n": "Bruno Aubert",
+    "role": "fundador y director técnico",
+    "src": "https://solecooler.com/a-propos/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://solecooler.com/",
+  "mk_note": "WarnFeet (plantilla para pie diabético) en fase de investigación; investigación clínica desde 2025",
+  "notes": "ClimFeet (plantilla térmica, no sanitaria) se comercializa desde 2023. La web indica una Serie A en curso (2026), no cerrada. La página about enlaza perfiles de LinkedIn del equipo, pero el enlace atribuible a Bruno Aubert (slug 'innovation-for-the-environment') no lleva su nombre; no se incluye para no deducir.",
+  "fuentes": [
+   "https://solecooler.com/",
+   "https://solecooler.com/a-propos/"
+  ]
+ },
+ {
+  "n": "biaNergy",
+  "match": "sure",
+  "w": "https://www.bianergy.com/",
+  "w_src": "https://www.bianergy.com/imprint/",
+  "notes": "biaNergy es marca de Nicola B.V. (KVK 89207017, La Haya), coincide con la ficha BioExpert 'nicola-bv'. Tecnología de transferencia inalámbrica de energía (MRT-E); la web no menciona aplicaciones cardiacas; el perfil de Bpifrance la sitúa en Bruselas y cita marcapasos entre los dispositivos alimentables. La web habla de 'the founder' sin nombrarlo. Año de fundación no encontrado (el copyright '2021-2026' no es fecha de fundación).",
+  "fuentes": [
+   "https://www.bianergy.com/",
+   "https://www.bianergy.com/company/",
+   "https://www.bianergy.com/imprint/",
+   "https://cms.prod.eqt.cloud.bpifrance.fr/en/company/nicola-bv-bianergy-electricity-air"
+  ]
+ },
+ {
+  "n": "Serendo Therapeutics",
+  "match": "sure",
+  "w": "https://serendotx.com/",
+  "w_src": "https://serendotx.com/",
+  "y": "2024",
+  "y_src": "https://www.allabolag.se/foretag/serendo-therapeutics-ab/helsingborg/forskning/2KJ6RP7I5YE3M",
+  "fos": [
+   {
+    "n": "Ulrika Norin",
+    "role": "fundadora y CEO",
+    "src": "https://serendotx.com/team-advisors/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Vinnova)",
+    "a": "SEK 483 980",
+    "d": "2025-11",
+    "src": "https://www.vinnova.se/en/p/groundbreaking-immunomodulation--towards-safer-and-more-targeted-treatments-for-autoimmune-diseases"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.vinnova.se/en/p/groundbreaking-immunomodulation--towards-safer-and-more-targeted-treatments-for-autoimmune-diseases",
+  "mk_note": "inhibidores de EA2 en desarrollo preclínico",
+  "notes": "Registro: Serendo Therapeutics AB (559511-6731), registrada el 2024-12-17 en Helsingborg. La fecha de la subvención Vinnova es el inicio del proyecto (nov 2025 - may 2026). Ganadora del AbbVie Scandinavia Golden Ticket 2026 (incubación en KI Innovation, sin importe).",
+  "fuentes": [
+   "https://serendotx.com/",
+   "https://serendotx.com/team-advisors/",
+   "https://serendotx.com/news/",
+   "https://www.vinnova.se/en/p/groundbreaking-immunomodulation--towards-safer-and-more-targeted-treatments-for-autoimmune-diseases",
+   "https://www.allabolag.se/foretag/serendo-therapeutics-ab/helsingborg/forskning/2KJ6RP7I5YE3M",
+   "https://nordiclifescience.org/serendotx-wins-abbvie-scandinavia-golden-ticket-2026/"
+  ]
+ },
+ {
+  "n": "Biotactical",
+  "match": "sure",
+  "w": "https://www.biotactical.nl/",
+  "w_src": "https://leidenbiosciencepark.nl/company/biotactical/",
+  "y": "2023",
+  "y_src": "https://tracxn.com/d/companies/biotactical/__oELJZDvsgNqBt35xjJMOZLdO6ErI5AXXtQ4R5PEcqIQ",
+  "fos": [
+   {
+    "n": "Justin Chotoe",
+    "role": "fundador",
+    "src": "https://tracxn.com/d/companies/biotactical/__oELJZDvsgNqBt35xjJMOZLdO6ErI5AXXtQ4R5PEcqIQ"
+   }
+  ],
+  "notes": "Test rápido de esterilidad para ATMP (terapias celulares y génicas), Oegstgeest / Leiden Bio Science Park. La web oficial no se pudo abrir (certificado SSL caducado), así que año y fundador vienen solo del fragmento de búsqueda de Tracxn, sin confirmar en la web oficial. Tracxn indica que no ha levantado financiación. biotactical.com es un dominio en venta, no es la empresa.",
+  "fuentes": [
+   "https://leidenbiosciencepark.nl/company/biotactical/",
+   "https://www.rapidmicrobiology.com/supplier/biotactical",
+   "https://tracxn.com/d/companies/biotactical/__oELJZDvsgNqBt35xjJMOZLdO6ErI5AXXtQ4R5PEcqIQ"
+  ]
+ },
+ {
+  "n": "Embryomic",
+  "match": "sure",
+  "w": "https://www.embryomic.com/",
+  "w_src": "https://www.embryomic.com/",
+  "y": "2022",
+  "y_src": "https://www.embryomic.com/about/",
+  "fos": [
+   {
+    "n": "Robert Brennan",
+    "role": "socio fundador y CEO",
+    "src": "https://www.embryomic.com/about/"
+   },
+   {
+    "n": "Ray Iles",
+    "role": "socio fundador y director científico (CSO)",
+    "src": "https://www.embryomic.com/about/"
+   }
+  ],
+  "notes": "Empresa del grupo MetaProme, laboratorio en el DCU Innovation Campus (Dublín) desde 2024. Test PMT-BC presentado en la web, sin evidencia clara de marcado CE ni de venta: mk omitido. Nota de prensa de septiembre de 2025 (PDF) no leída.",
+  "fuentes": [
+   "https://www.embryomic.com/",
+   "https://www.embryomic.com/about/",
+   "https://www.embryomic.com/press-release/"
+  ]
+ },
+ {
+  "n": "Innovare Genetics",
+  "match": "sure",
+  "w": "https://www.innovaregenetics.com/",
+  "w_src": "https://www.innovaregenetics.com/legal-notice/",
+  "notes": "Sociedad: AI INNOVARE GROUP S.L.U. (coincide con la ficha BioExpert), Madrid. La web presenta el software como Research Use Only (no validado clínicamente, no para diagnóstico): no es un producto sanitario en mercado, mk omitido. Registro mercantil: administradora única Nuria Jiménez Nieto (no consta como fundadora) y ampliación de capital el 2026-03-27 hasta 20.000 € (+17.000 €). Aparece en la cartera de LvlUp Ventures, sin importe. Año de fundación y fundadores no encontrados.",
+  "fuentes": [
+   "https://www.innovaregenetics.com/",
+   "https://www.innovaregenetics.com/about/",
+   "https://www.innovaregenetics.com/legal-notice/",
+   "https://filings.es/spain/company/ai-innovare-group-sl-b56484165",
+   "https://www.lvlup.vc/portfolio-company-database/ai-innovare-group-slu"
+  ]
+ },
+ {
+  "n": "ReST",
+  "match": "sure",
+  "w": "https://www.rest-therapeutics.com/",
+  "w_src": "https://www.rest-therapeutics.com/",
+  "y": "2020",
+  "y_src": "https://bioct.org/member/rest-therapeutics/",
+  "fos": [
+   {
+    "n": "Gilles Rubinstenn",
+    "role": "fundador, presidente del consejo y director de innovación",
+    "src": "https://www.rest-therapeutics.com/team/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://bioct.org/member/rest-therapeutics/",
+  "mk_note": "RST-01 (PTSD) en fase preclínica",
+  "notes": "Fundada en París en 2020 y ahora en New Haven (CT), según BioCT. La página About de la web oficial muestra una cronología con '2015 Foundation of ReST Therapeutics' y supuestos hitos ('First Clinical Trials', 'Global Expansion'), en lo que parece texto de plantilla sin editar. Discrepancia no resuelta: 2015 (web) frente a 2020 (BioCT). El equipo indica que Rubinstenn trabaja en ReST desde 2018.",
+  "fuentes": [
+   "https://www.rest-therapeutics.com/",
+   "https://www.rest-therapeutics.com/about/",
+   "https://www.rest-therapeutics.com/team/",
+   "https://bioct.org/member/rest-therapeutics/"
+  ]
+ },
+ {
+  "n": "MedSanix",
+  "match": "unsure",
+  "notes": "El dominio medsanix.com existe pero no se pudo abrir (el certificado SSL no corresponde al dominio). Hay una marca de la UE 'MEDSANIX ONE HEALTH SOLUTIONS' a nombre de BARSILEN, S.L., y MEDSANIX es también el nombre comercial de un biocida de ácido láctico en ECHA. Posible vínculo con 4Mediks (Súria, fundada en 2024), pero solo aparece en LinkedIn, que no es fuente válida. Sin confirmar.",
+  "fuentes": [
+   "https://www.trademarkelite.com/europe/trademark/trademark-detail/019248858/MEDSANIX-ONE-HEALTH-SOLUTIONS",
+   "https://chemicalsinourlife.echa.europa.eu/fr/web/guest/information-on-chemicals/biocidal-products/-/disbp/factsheet/EU-0029286-0000/authorisationid",
+   "https://startupshub.catalonia.com/startup/barcelona/4mediks/7512"
+  ]
+ },
+ {
+  "n": "Virion X",
+  "match": "sure",
+  "w": "https://www.virionx.com/",
+  "w_src": "https://www.virionx.com/",
+  "y": "2025",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/company/16265591",
+  "notes": "Companies House: VIRION X LTD (16265591), constituida el 20-02-2025 en la University of Sussex (Brighton); la web firma como 'Virion X Limited'. Vende pseudotipos virales y ensayos (servicios de I+D, no producto sanitario): mk omitido. La web lista a Edward Wright (CSO) y George Hooper (CEO) sin indicar que sean fundadores.",
+  "fuentes": [
+   "https://www.virionx.com/",
+   "https://virionx.com/the-team/",
+   "https://find-and-update.company-information.service.gov.uk/company/16265591"
+  ]
+ },
+ {
+  "n": "Methys Dx",
+  "match": "sure",
+  "w": "https://methysdx.com/",
+  "w_src": "https://methysdx.com/en/",
+  "fos": [
+   {
+    "n": "Valérie Taly",
+    "role": "cofundadora, presidenta y directora científica (CSO)",
+    "src": "https://methysdx.com/en/methys-dx-2/"
+   }
+  ],
+  "notes": "Kits M*Detect comercializados en formato RUO (no para diagnóstico) mediante un acuerdo de distribución con CliniSciences (01/12/2025): no son producto sanitario, mk omitido. Campaña de crowdfunding en Capital Cell abierta (no cerrada). Grand Prix i-Lab 2023 (sin importe). Año de fundación no encontrado.",
+  "fuentes": [
+   "https://methysdx.com/en/",
+   "https://methysdx.com/en/methys-dx-2/",
+   "https://methysdx.com/en/produits/",
+   "https://methysdx.com/en/news/"
+  ]
+ },
+ {
+  "n": "Airway Shield",
+  "match": "sure",
+  "w": "https://airwayshield.com/",
+  "w_src": "https://airwayshield.com/",
+  "y": "2020",
+  "y_src": "https://elreferente.es/actualidad/tras-iniciar-con-exito-la-comercializacion-en-espana-airway-shield-abre-su-ronda-de-financiacion/",
+  "fos": [
+   {
+    "n": "Julio Alonso",
+    "role": "fundador y CEO",
+    "src": "https://airwayshield.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública NEOTEC 2022 (CDTI)",
+    "a": "",
+    "d": "2022-05",
+    "src": "https://airwayshield.com/grants/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://elreferente.es/actualidad/tras-iniciar-con-exito-la-comercializacion-en-espana-airway-shield-abre-su-ronda-de-financiacion/",
+  "mk_note": "dispositivo de clase I con marcado CE; FDA STeP; comercialización en España desde enero de 2026",
+  "notes": "La ronda de 800.000 € (320.000 € comprometidos; Capital Cell) estaba abierta hasta el 31 de julio y no consta cerrada. El importe NEOTEC no figura en la web. Hay además subvenciones de SODERCAN (2023, 2025) y de Proyectos Multi-país, sin importes. Otros perfiles hablan de unos $1,44M levantados (sin verificar). Sede en Santander.",
+  "fuentes": [
+   "https://airwayshield.com/",
+   "https://airwayshield.com/grants/",
+   "https://elreferente.es/actualidad/tras-iniciar-con-exito-la-comercializacion-en-espana-airway-shield-abre-su-ronda-de-financiacion/"
+  ]
+ },
+ {
+  "n": "IDP Pharma",
+  "match": "sure",
+  "w": "https://www.idp-pharma.com/",
+  "w_src": "https://www.idp-pharma.com/",
+  "y": "2015",
+  "y_src": "https://www.pcb.ub.edu/wp-content/uploads/2023/07/NdP-IDP-Pharma-ENG.pdf",
+  "fos": [
+   {
+    "n": "Santiago Esteban",
+    "role": "cofundador",
+    "src": "https://www.pcb.ub.edu/wp-content/uploads/2023/07/NdP-IDP-Pharma-ENG.pdf"
+   },
+   {
+    "n": "Laura Nevola",
+    "role": "cofundadora",
+    "src": "https://www.pcb.ub.edu/wp-content/uploads/2023/07/NdP-IDP-Pharma-ENG.pdf"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.idp-pharma.com/",
+  "mk_note": "fármaco IDP-121 en ensayos fase I/Ib",
+  "notes": "La web oficial no se pudo abrir (conexión reiniciada, dos intentos). Año y fundadores vienen del fragmento de búsqueda de la nota de prensa del Parc Científic de Barcelona (el PDF no se pudo convertir a texto); la fase clínica viene del fragmento de búsqueda de la web oficial. Pendiente de confirmar abriendo la web.",
+  "fuentes": [
+   "https://www.idp-pharma.com/",
+   "https://www.idp-pharma.com/pipeline/",
+   "https://www.pcb.ub.edu/wp-content/uploads/2023/07/NdP-IDP-Pharma-ENG.pdf"
+  ]
+ },
+ {
+  "n": "CanChip",
+  "match": "sure",
+  "w": "https://canchip.org/",
+  "w_src": "https://canchip.org/",
+  "y": "2023",
+  "y_src": "https://canchip.org/about/",
+  "fos": [
+   {
+    "n": "Ghazaleh Madani",
+    "role": "fundadora y CEO",
+    "src": "https://canchip.org/about/"
+   },
+   {
+    "n": "Omid Nejati",
+    "role": "cofundador y director científico",
+    "src": "https://canchip.org/about/"
+   }
+  ],
+  "notes": "CanChip GmbH (Potsdam), modelos tumor-on-chip (servicio preclínico, no producto sanitario). La web dice que está cofinanciada por la UE, sin importe. Premio especial del Brandenburg Innovation Prize 2025.",
+  "fuentes": [
+   "https://canchip.org/",
+   "https://canchip.org/about/",
+   "https://www.companyhouse.de/en/CanChip-GmbH-Potsdam"
+  ]
+ },
+ {
+  "n": "Osta Therapeutics",
+  "match": "sure",
+  "mk": false,
+  "mk_src": "https://www.biospace.com/press-releases/osta-therapeutics-strengthens-leadership-team-with-two-industry-experts-supporting-its-goal-of-addressing-antibiotic-resistance",
+  "mk_note": "OSTA27 (A. baumannii resistente a carbapenémicos) en desarrollo preclínico",
+  "notes": "Biotech de Lyon con fármacos 'On-Site-Target-Activated' contra bacterias multirresistentes (encaja con el pitch). No se confirmó la web oficial (osta-therapeutics.com da 502). Una oferta de empleo en Taleez (ilegible al abrirla) indicaría creación el 1/11/2022 y búsqueda de 3 M€. Jacques Samarut es el CEO, no consta como fundador.",
+  "fuentes": [
+   "https://www.biospace.com/press-releases/osta-therapeutics-strengthens-leadership-team-with-two-industry-experts-supporting-its-goal-of-addressing-antibiotic-resistance",
+   "https://www.mednous.com/appointment/osta-therapeutics-appoints-executives-antibiotic-resistance-strategy",
+   "https://taleez.com/apply/ceo-dans-le-secteur-de-la-biotech-osta-therapeutics"
+  ]
+ },
+ {
+  "n": "Avipero Bio",
+  "match": "sure",
+  "w": "https://www.avipero.com/",
+  "w_src": "https://www.avipero.com/",
+  "y": "2009",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/company/SC353945",
+  "fos": [
+   {
+    "n": "Rehab AlJamal-Naylor",
+    "role": "fundadora y CEO",
+    "src": "https://www.avipero.com/about-us",
+    "li": "https://www.linkedin.com/in/rehab-aljamal-naylor-01547716",
+    "li_src": "https://www.avipero.com/about-us"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.avipero.com/about-us",
+  "mk_note": "AVI001 es un producto en investigación, no aprobado",
+  "notes": "El año 2009 es la constitución de Avipero Limited (Escocia, SC353945). Avipero Bio (Delaware, EE. UU.) no tiene fecha encontrada. La web se presenta como 'clinical-stage', mientras que el lote dice preclínico.",
+  "fuentes": [
+   "https://www.avipero.com/",
+   "https://www.avipero.com/about-us",
+   "https://find-and-update.company-information.service.gov.uk/company/SC353945"
+  ]
+ },
+ {
+  "n": "Real Research",
+  "match": "sure",
+  "w": "https://real-research.com/",
+  "w_src": "https://real-research.com/",
+  "y": "2017",
+  "y_src": "https://partnerservices.eismea.eu/partner/real-research-sa",
+  "fos": [
+   {
+    "n": "Marcin Krzykawski",
+    "role": "cofundador y CEO",
+    "src": "https://real-research.com/team/",
+    "li": "https://www.linkedin.com/in/marcin-krzykawski",
+    "li_src": "https://real-research.com/team/"
+   },
+   {
+    "n": "Renata Krzykawska",
+    "role": "cofundadora y COO",
+    "src": "https://real-research.com/team/",
+    "li": "https://www.linkedin.com/in/renata-krzykawska",
+    "li_src": "https://real-research.com/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Fondos UE, Lesser Poland Entrepreneurship Center)",
+    "a": "1 461 957,33 PLN",
+    "d": "",
+    "src": "https://real-research.com/grants/"
+   },
+   {
+    "r": "Subvención pública (Fondos UE, Lesser Poland Entrepreneurship Center)",
+    "a": "742 786,70 PLN",
+    "d": "",
+    "src": "https://real-research.com/grants/"
+   },
+   {
+    "r": "Subvención pública (NCBR con Augere Health Food Fund)",
+    "a": "1 600 000 PLN",
+    "d": "",
+    "src": "https://real-research.com/grants/"
+   },
+   {
+    "r": "Subvención pública (PARP)",
+    "a": "200 000 PLN",
+    "d": "",
+    "src": "https://real-research.com/grants/"
+   },
+   {
+    "r": "Subvención pública (PARP, COVID-19)",
+    "a": "54 000 PLN",
+    "d": "",
+    "src": "https://real-research.com/grants/"
+   }
+  ],
+  "notes": "Las subvenciones salen de la página Grants (importe = contribución de fondos UE), que no da fechas. LifeGel (hidrogel 3D) es producto de investigación, no producto sanitario: mk omitido. La web oficial no indica el año; 2017 sale del catálogo EIC y de Life Science Open Space.",
+  "fuentes": [
+   "https://real-research.com/",
+   "https://real-research.com/team/",
+   "https://real-research.com/grants/",
+   "https://partnerservices.eismea.eu/partner/real-research-sa",
+   "https://www.lifescienceopenspace.com/organizations/RealResearchSpzoo5f777319/331711"
+  ]
+ },
+ {
+  "n": "Missia Care",
+  "match": "sure",
+  "w": "https://www.missia.care/",
+  "w_src": "https://www.missia.care/",
+  "y": "2023",
+  "y_src": "https://www.missia.care/en/qui-sommes-nous",
+  "fos": [
+   {
+    "n": "Sébastien Gilabert",
+    "role": "fundador y CEO",
+    "src": "https://www.missia.care/en/qui-sommes-nous"
+   }
+  ],
+  "notes": "Teleasistencia con IA para mayores, sin cámaras. La web ofrece acceso anticipado y una prueba de 3 meses por 99 €; no se presenta como producto sanitario, así que mk queda omitido. Fundada en agosto de 2023.",
+  "fuentes": [
+   "https://www.missia.care/",
+   "https://www.missia.care/en/qui-sommes-nous",
+   "https://www.missia.care/en/decouvrir-missia"
+  ]
+ },
+ {
+  "n": "FEN EP",
+  "match": "sure",
+  "w": "https://fen-ep.com/",
+  "w_src": "https://fen-ep.com/",
+  "y": "2014",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/search/companies?q=FEN+EP+LIMITED",
+  "mk": false,
+  "mk_src": "https://fen-ep.com/",
+  "mk_note": "dispositivo patentado aún por desarrollar; prueba de concepto académica completada",
+  "notes": "Companies House: FEN EP LIMITED (09051203), constituida el 21-05-2014 en Cambridge. Gust da mayo de 2014 y la web fenepandpefa.com (502). La web oficial no identifica fundadores: Mark Treherne es CEO y Richard Saumarez, CSO e inventor del dispositivo. Gust la describe como 'clinical-stage' y que busca £1,4M.",
+  "fuentes": [
+   "https://fen-ep.com/",
+   "https://fen-ep.com/about/",
+   "https://gust.com/companies/fen-ep",
+   "https://find-and-update.company-information.service.gov.uk/search/companies?q=FEN+EP+LIMITED"
+  ]
+ },
+ {
+  "n": "Vectiopep",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Kaido Kurrikoff",
+    "role": "cofundador",
+    "src": "https://news.err.ee/1609330347/vectiopep-raises-450-000-to-develop-novel-cancer-treatment-technology"
+   },
+   {
+    "n": "Piret Arukuusk",
+    "role": "cofundadora",
+    "src": "https://news.err.ee/1609330347/vectiopep-raises-450-000-to-develop-novel-cancer-treatment-technology"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de inversores (sindicato liderado por Ivo Remmelg y Dag Nurm, más UniTartu Ventures)",
+    "a": "€450,000",
+    "d": "2024-05",
+    "src": "https://tradewithestonia.com/vectiopep-raised-e450-000-for-innovative-cancer-treatment-development/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://news.err.ee/1609330347/vectiopep-raises-450-000-to-develop-novel-cancer-treatment-technology",
+  "mk_note": "inmunoterapia preclínica; objetivo llegar a fase clínica",
+  "notes": "Spin-off de la Universidad de Tartu. No se encontró web oficial (vectiopep.com es un dominio aparcado en venta). Las cifras de €1,2M y de una subvención de €499.695 solo aparecen en posts de LinkedIn: no se usan.",
+  "fuentes": [
+   "https://news.err.ee/1609330347/vectiopep-raises-450-000-to-develop-novel-cancer-treatment-technology",
+   "https://tradewithestonia.com/vectiopep-raised-e450-000-for-innovative-cancer-treatment-development/",
+   "https://ut.ee/en/content/vectiopep-raises-eu450000-develop-novel-cancer-treatment-technology"
+  ]
+ },
+ {
+  "n": "Cementic",
+  "match": "sure",
+  "w": "https://cementic.com/",
+  "w_src": "https://cementic.com/",
+  "y": "2016",
+  "y_src": "https://biotech-finances.com/en/articles/cementic-eradicating-bacteria-dentistry-e72d40c2",
+  "fos": [
+   {
+    "n": "Samir Raddi",
+    "role": "cofundador y presidente",
+    "src": "https://biotech-finances.com/en/articles/cementic-eradicating-bacteria-dentistry-e72d40c2"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ampliación de capital",
+    "a": "€1.2M",
+    "d": "2022",
+    "src": "https://biotech-finances.com/en/articles/cementic-eradicating-bacteria-dentistry-e72d40c2"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://biotech-finances.com/en/articles/cementic-eradicating-bacteria-dentistry-e72d40c2",
+  "mk_note": "cemento endodóntico (DM clase III) pendiente de ensayo clínico y marcado CE",
+  "notes": "Web en construcción. Aviso legal: CEMENTIC SAS, RCS Évry 819 806 092, presidente Samir Raddi. Startup Intros dice 'fundada en 2021' frente a 2016 en BiotechFinances (mayo de 2024): discrepancia. Thierry Cauche (CEO) aparece como cofundador de origen en el artículo, pero no se le llama fundador explícitamente. En 2024 planeaban levantar 5-6 M€.",
+  "fuentes": [
+   "https://cementic.com/",
+   "https://biotech-finances.com/en/articles/cementic-eradicating-bacteria-dentistry-e72d40c2",
+   "https://startupintros.com/orgs/cementic",
+   "https://www.medstartr.com/profile/44062"
+  ]
+ }
+]

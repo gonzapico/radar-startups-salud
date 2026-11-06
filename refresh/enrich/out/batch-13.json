@@ -1,0 +1,775 @@
+[
+ {
+  "n": "Ysotope",
+  "match": "sure",
+  "y": "2022",
+  "y_src": "https://valenciaplaza.com/valenciaplaza/juan-roig-invertira-en-las-startups-isotope-y-okticket",
+  "fin": [
+   {
+    "r": "Seed (inversión de Juan Roig vía Angels, anunciada)",
+    "d": "2022-10",
+    "src": "https://valenciaplaza.com/valenciaplaza/juan-roig-invertira-en-las-startups-isotope-y-okticket"
+   }
+  ],
+  "notes": "Razón social Ysotope Theranostics (Madrid). ysotope.com es un dominio en venta: no se halló web oficial operativa. Valencia Plaza cita al equipo (Carlos Langeber, Natalia Benito, Dr. Raúl Herance) sin llamarlos fundadores; no se incluyen. Importe de la inversión de Angels no divulgado (prensa estima ~300.000€ por ticket típico, no dato concreto). Directorios discrepan en sede (Madrid vs Barcelona) y año (2022 vs 2023).",
+  "fuentes": [
+   "https://ysotope.com",
+   "https://valenciaplaza.com/valenciaplaza/juan-roig-invertira-en-las-startups-isotope-y-okticket",
+   "https://startups.one.gob.es/companies/ysotope_theranostics",
+   "https://datacommons.dealroom.co/companies/ysotope_theranostics"
+  ]
+ },
+ {
+  "n": "Kairos Discovery",
+  "match": "sure",
+  "w": "https://www.kairos-discovery.com/",
+  "w_src": "https://www.kairos-discovery.com/",
+  "y": "2022",
+  "y_src": "https://www.kairos-discovery.com/about-us",
+  "fos": [
+   {
+    "n": "Alexandre Bancet",
+    "role": "fundador y CEO",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "David Neves",
+    "role": "cofundador, responsable de I+D preclínica",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Alexandre Arnaud",
+    "role": "cofundador, química y calidad",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Jean-Guillaume Lafay",
+    "role": "cofundador, presidente del consejo",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Jean-Marie Grumel",
+    "role": "cofundador, consejero",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Stéphane Legastelois",
+    "role": "cofundador, consejero",
+    "src": "https://www.kairos-discovery.com/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€1.2M",
+    "d": "2023-05",
+    "src": "https://nordic9.com/news/kairos-discovery-raises-12m-from-health-angels-rhone-alpes-33-californie-bpifrance/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.kairos-discovery.com/",
+  "mk_note": "preclínico (inhibidor bivalente de CK2α)",
+  "notes": "La web indica constitución en octubre de 2022. La página de equipo muestra enlaces 'Linkedin' pero no se extrajeron URLs de LinkedIn en el HTML. Agregadores dan totales distintos ($1.3M vs $1.67M).",
+  "fuentes": [
+   "https://www.kairos-discovery.com/",
+   "https://www.kairos-discovery.com/about-us",
+   "https://nordic9.com/news/kairos-discovery-raises-12m-from-health-angels-rhone-alpes-33-californie-bpifrance/",
+   "https://www.satt.fr/wp-content/uploads/2023/05/CP-Kairos-Discovery-Levee-de-fonds-de-12ME-PULSALYS.pdf"
+  ]
+ },
+ {
+  "n": "Batea Oncology",
+  "match": "sure",
+  "w": "https://bateaoncology.com/",
+  "w_src": "https://bateaoncology.com/",
+  "y": "2024",
+  "y_src": "https://biotech-spain.com/en/articles/unirisco-and-xesgalicia-invest-in-batea-oncology/",
+  "fos": [
+   {
+    "n": "Jorge Barbazán",
+    "role": "cofundador y CSO",
+    "src": "https://bateaoncology.com/",
+    "li": "https://www.linkedin.com/in/jorgebarbazan/",
+    "li_src": "https://bateaoncology.com/"
+   },
+   {
+    "n": "Sonia Martínez Arca",
+    "role": "cofundadora y CEO",
+    "src": "https://bateaoncology.com/",
+    "li": "https://www.linkedin.com/in/sonia-mart%C3%ADnez-arca-40627721/",
+    "li_src": "https://bateaoncology.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda con Unirisco y Xesgalicia",
+    "d": "2025-09",
+    "src": "https://biotech-spain.com/en/articles/unirisco-and-xesgalicia-invest-in-batea-oncology/"
+   },
+   {
+    "r": "Seed (business angels)",
+    "a": "€750,000",
+    "d": "2025-12",
+    "src": "https://finder.techleap.nl/news/feed/batea-oncology-closes-750k-seed-round-for-glioblastoma-treatment-device"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://bateaoncology.com/",
+  "mk_note": "GlioHook, producto sanitario clase III en fase preclínica; ensayo piloto previsto 2026",
+  "notes": "Bajo el encabezado 'Founders' de la web aparecen también asesores (Eladio Crego, Rafael López, Miguel Abal, Alba Ferreirós, Lorena Alonso); solo se incluyen CEO y CSO. La web decía ensayo Fase I en 2025; la prensa (2025-09) habla de 2026. El seed de €750k procede de un resultado de búsqueda (techleap, 403 al abrir); podría ser la misma ronda que la de Unirisco/Xesgalicia.",
+  "fuentes": [
+   "https://bateaoncology.com/",
+   "https://biotech-spain.com/en/articles/unirisco-and-xesgalicia-invest-in-batea-oncology/",
+   "https://finder.techleap.nl/news/feed/batea-oncology-closes-750k-seed-round-for-glioblastoma-treatment-device"
+  ]
+ },
+ {
+  "n": "Dianosic",
+  "match": "sure",
+  "w": "https://www.dianosic.com/",
+  "w_src": "https://www.dianosic.com/",
+  "y": "2017",
+  "y_src": "https://www.dianosic.com/about-us-3/",
+  "fos": [
+   {
+    "n": "Marc Augustin",
+    "role": "cofundador y presidente",
+    "src": "https://www.dianosic.com/about-us-3/"
+   },
+   {
+    "n": "Philippe Bastide",
+    "role": "cofundador y CEO",
+    "src": "https://www.dianosic.com/about-us-3/"
+   },
+   {
+    "n": "Christian Debry",
+    "role": "cofundador (jefe ORL, CHU Estrasburgo)",
+    "src": "https://www.dianosic.com/about-us-3/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Primera ronda (capital + no dilutiva)",
+    "a": "€1.5M",
+    "d": "2020-04",
+    "src": "https://ala.associates/funding/dianosic-closes-first-funding-round-of-e1-5m/"
+   },
+   {
+    "r": "Ronda (capital + no dilutiva)",
+    "a": "€4.7M",
+    "d": "2023-02",
+    "src": "https://ala.associates/funding/dianosic-raises-e4-7m-to-bring-treatment-device-for-chronic-rhinitis-into-clinical-trial/"
+   },
+   {
+    "r": "Ronda de capital liderada por Aptar",
+    "a": "€7.8 million",
+    "d": "2025",
+    "src": "https://www.dianosic.com/about-us-3/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://ala.associates/funding/dianosic-closes-first-funding-round-of-e1-5m/",
+  "mk_note": "Balón intranasal CAVI-T con marcado CE (feb. 2020) y registro FDA; plataforma de fármacos en preclínica/Fase I",
+  "notes": "Discrepancias de importes: web 'Our Journey' dice €2M (2020) y €6M (2023) frente a €1.5M y €4.7M en notas de prensa; Le Journal des Entreprises habla de 7 millones para la ronda de Aptar frente a €7.8M en la web. La web enlaza perfiles vía bit.ly, no linkedin.com directo; no se incluyen.",
+  "fuentes": [
+   "https://www.dianosic.com/",
+   "https://www.dianosic.com/about-us-3/",
+   "https://ala.associates/funding/dianosic-closes-first-funding-round-of-e1-5m/",
+   "https://ala.associates/funding/dianosic-raises-e4-7m-to-bring-treatment-device-for-chronic-rhinitis-into-clinical-trial/",
+   "https://aptar.com/news-events/aptar-pharma-and-dianosic-announce-exclusive-partnership-to-advance-the-active-resorbable-intranasal-scaffold-platform-for-the-treatment-of-chronic-allergic-rhinitis-and-chronic-rhinosinusitis/"
+  ]
+ },
+ {
+  "n": "Preapharm",
+  "match": "sure",
+  "w": "https://preapharm.com/",
+  "w_src": "https://preapharm.com/a-propos/",
+  "y": "2022",
+  "y_src": "https://preapharm.com/a-propos/",
+  "fos": [
+   {
+    "n": "Sophie Blervaque",
+    "role": "cofundadora",
+    "src": "https://preapharm.com/a-propos/"
+   },
+   {
+    "n": "Thierry Sarda",
+    "role": "cofundador",
+    "src": "https://preapharm.com/a-propos/"
+   },
+   {
+    "n": "Clément Rivalin",
+    "role": "cofundador (presidente)",
+    "src": "https://preapharm.com/a-propos/"
+   }
+  ],
+  "notes": "Medtech de Marsella; plataforma Ordolink (dispensación de medicamentos franceses en África francófona) en servicio, pero no es producto sanitario: no se rellena 'mk'. La web cita inversión de APTEED sin importe.",
+  "fuentes": [
+   "https://preapharm.com/",
+   "https://preapharm.com/a-propos/",
+   "https://www.marseille-innov.org/preapharm/",
+   "https://www.businews.fr/Preapharm-rapproche-l-Afrique-de-la-France-dans-l-acces-aux-medicaments_a4695.html"
+  ]
+ },
+ {
+  "n": "DyCare",
+  "match": "sure",
+  "w": "https://dycare.com/",
+  "w_src": "https://dycare.com/en/home/",
+  "y": "2015",
+  "y_src": "https://compasslist.com/insights/backed-by-pharmas-doctors-medtech-startup-dycare-is-expanding-fast-across-europe",
+  "fos": [
+   {
+    "n": "Silvia Raga",
+    "role": "cofundadora y CEO",
+    "src": "https://compasslist.com/insights/backed-by-pharmas-doctors-medtech-startup-dycare-is-expanding-fast-across-europe"
+   },
+   {
+    "n": "Ricardo Jauregui",
+    "role": "cofundador y CTO",
+    "src": "https://compasslist.com/insights/backed-by-pharmas-doctors-medtech-startup-dycare-is-expanding-fast-across-europe"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda liderada por Board Advisors AG y Viopas Venture Consulting",
+    "a": "€1,3 millones",
+    "d": "2022-02",
+    "src": "https://emprendedores.es/casos-de-exito/silvia-raga-ceo-de-dycare-la-salud-digital-es-ahora-un-must-en-nuestras-vidas/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://compasslist.com/insights/backed-by-pharmas-doctors-medtech-startup-dycare-is-expanding-fast-across-europe",
+  "mk_note": "Plataformas certificadas como producto sanitario en la UE y comercializadas (ReHub, Lynx)",
+  "notes": "Año y fundadores de prensa (CompassList, 2019); la página 'about' de dycare.com devolvió 429 dos veces. CompassList cita >€2M de financiación pública/privada antes de 2019 (SME Instrument, Enisa, H2020) sin desglose fechado.",
+  "fuentes": [
+   "https://dycare.com/en/home/",
+   "https://compasslist.com/insights/backed-by-pharmas-doctors-medtech-startup-dycare-is-expanding-fast-across-europe",
+   "https://emprendedores.es/casos-de-exito/silvia-raga-ceo-de-dycare-la-salud-digital-es-ahora-un-must-en-nuestras-vidas/",
+   "https://www.webcapitalriesgo.com/dycare-cierra-una-ronda-de-e13m-liderada-por-board-advisors-y-viopas-ventures-consulting/"
+  ]
+ },
+ {
+  "n": "ANKIAL",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Rodrigue Rossignol",
+    "role": "fundador (con tres socios), CEO",
+    "src": "https://www.u-bordeaux.fr/actualites/les-deux-laureats-du-programme-spark-luttent-contre-les-maladies-rares"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.u-bordeaux.fr/actualites/les-deux-laureats-du-programme-spark-luttent-contre-les-maladies-rares",
+  "mk_note": "candidato a fármaco en desarrollo preclínico",
+  "notes": "ANKIAL Pharma (Burdeos), activador mitocondrial para miocardiopatía hipertrófica. No se encontró web oficial (ankial.com no resuelve). Rossignol recibió €75.000 del programa SPARK 2023 (financiación al proyecto/investigador, no a la empresa). PitchBook (resultado de búsqueda) indica fundación 2023 y estado 'Out of Business' (mayo 2026), no confirmado; año no incluido por falta de fuente admitida abierta.",
+  "fuentes": [
+   "https://www.u-bordeaux.fr/actualites/les-deux-laureats-du-programme-spark-luttent-contre-les-maladies-rares",
+   "https://pitchbook.com/profiles/company/517219-03"
+  ]
+ },
+ {
+  "n": "SuperGiz",
+  "match": "sure",
+  "w": "https://supergiz.es/",
+  "w_src": "https://supergiz.es/",
+  "notes": "SuperGiz Salud SL. El proyecto nació en junio de 2017 dentro del colectivo Autofabricantes (web); no consta el año de constitución de la sociedad. Equipo en web: Luis Carlos González (director ejecutivo) y Francisco Díaz Montero (director de operaciones), sin mención de fundadores. Más de 40 usuarios usan la prótesis, pero la web dice que están terminando la certificación para el marcado CE: no se rellena 'mk'.",
+  "fuentes": [
+   "https://supergiz.es/",
+   "https://supergiz.es/proyecto/",
+   "https://autofabricantes.org/investigacion/supergiz/"
+  ]
+ },
+ {
+  "n": "Aptadel Therapeutics",
+  "match": "sure",
+  "w": "https://www.aptadeltx.com/",
+  "w_src": "https://www.aptadeltx.com/en/",
+  "y": "2020",
+  "y_src": "https://inforcapital.com/news/aptadel-therapeutics-secures-two-million-euros-and-prepares-for-a-new-round-to-advance-its-project-towards-clinical-phases/",
+  "fos": [
+   {
+    "n": "Oscar Martínez-Tirado",
+    "role": "fundador académico y CSO",
+    "src": "https://www.aptadeltx.com/en/",
+    "li": "https://www.linkedin.com/in/oscar-martinez-tirado-36982b84/",
+    "li_src": "https://www.aptadeltx.com/en/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención/donación Little Warrior Foundation",
+    "a": "$500,000",
+    "d": "2025-01",
+    "src": "https://www.aptadeltx.com/aptadel-therapeutics-has-secured-500000-from-a-us-based-childrens-foundation-little-warrior-foundation/"
+   },
+   {
+    "r": "Ronda puente (Newsight Tech Angels, Little Warrior Foundation)",
+    "a": "€2 million",
+    "d": "2026-03",
+    "src": "https://inforcapital.com/news/aptadel-therapeutics-secures-two-million-euros-and-prepares-for-a-new-round-to-advance-its-project-towards-clinical-phases/"
+   },
+   {
+    "r": "Subvención Little Warrior Foundation",
+    "a": "$680,000",
+    "d": "2026",
+    "src": "https://www.littlewarrior.org/blog/aptadel-grant-2026"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://inforcapital.com/news/aptadel-therapeutics-secures-two-million-euros-and-prepares-for-a-new-round-to-advance-its-project-towards-clinical-phases/",
+  "mk_note": "preclínico (ADEL-101, sarcoma de Ewing)",
+  "notes": "Spin-off de IDIBELL. Gisela Lorente (CEO) y Nadia Pons (COO) en la web sin mención de fundadoras. InforCapital expresa la ronda puente como €2M y $2.0M a la vez. La web no indica año de fundación.",
+  "fuentes": [
+   "https://www.aptadeltx.com/en/",
+   "https://inforcapital.com/news/aptadel-therapeutics-secures-two-million-euros-and-prepares-for-a-new-round-to-advance-its-project-towards-clinical-phases/",
+   "https://ntangels.com/archives/532",
+   "https://www.littlewarrior.org/blog/aptadel-grant-2026",
+   "https://www.aptadeltx.com/aptadel-therapeutics-has-secured-500000-from-a-us-based-childrens-foundation-little-warrior-foundation/"
+  ]
+ },
+ {
+  "n": "Spirecut",
+  "match": "sure",
+  "w": "https://spirecut.com/",
+  "w_src": "https://spirecut.com/",
+  "fos": [
+   {
+    "n": "Frédéric Schuind",
+    "role": "fundador y CEO",
+    "src": "https://spirecut.com/about-us/",
+    "li": "https://www.linkedin.com/in/frederic-schuind/",
+    "li_src": "https://spirecut.com/about-us/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://spirecut.com/resources/",
+  "mk_note": "Sono-Instruments con certificación CE, ISO 13485 y registro FDA; comercializados",
+  "notes": "Sede actual en Muttenz (antes Friburgo). No se encontró año de fundación en fuente abierta.",
+  "fuentes": [
+   "https://spirecut.com/",
+   "https://spirecut.com/about-us/",
+   "https://spirecut.com/resources/",
+   "https://ggba.swiss/en/spirecut-opens-switzerlands-first-center-of-excellence-for-ultrasound-guided-hand-surgery/"
+  ]
+ },
+ {
+  "n": "santéPatch",
+  "match": "sure",
+  "w": "https://www.santepatch.co/",
+  "w_src": "https://news.thefirstdispatch.com/story/335810/santpatch-the-next-generation-of-wearable-technology-designed-to-measure-nutrient-and-mineral-levels-in-realtime-launches-crowdfunding-campaign-on-kickstarter.html",
+  "notes": "La nota de prensa (2021) cita la web santepatch.co, que no respondió (502) al abrirla; tampoco santepatch.com. La idea es de Yasar Tunc ('brainchild'), sin término explícito de fundador: no se incluye. Campaña Kickstarter lanzada en julio 2021 con objetivo $80,000; no consta si se cerró con éxito. Sin web operativa verificada.",
+  "fuentes": [
+   "https://news.thefirstdispatch.com/story/335810/santpatch-the-next-generation-of-wearable-technology-designed-to-measure-nutrient-and-mineral-levels-in-realtime-launches-crowdfunding-campaign-on-kickstarter.html",
+   "https://www.kicktraq.com/projects/1203319238/santepatchthe-wearable-micro-patch-to-monitor-nutrients"
+  ]
+ },
+ {
+  "n": "OmniSpirant",
+  "match": "sure",
+  "w": "https://www.omnispirant.com/",
+  "w_src": "https://www.omnispirant.com/",
+  "y": "2016",
+  "y_src": "https://www.omnispirant.com/about/",
+  "fos": [
+   {
+    "n": "Gerry McCauley",
+    "role": "fundador y CEO",
+    "src": "https://www.omnispirant.com/about/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.omnispirant.com/",
+  "mk_note": "preclínico (exosomas inhalados OS001/OS003)",
+  "notes": "Galway (Irlanda). No se encontraron rondas cerradas en fuentes abiertas.",
+  "fuentes": [
+   "https://www.omnispirant.com/",
+   "https://www.omnispirant.com/about/",
+   "https://www.einpresswire.com/article/736023029/omnispirant-therapeutics-granted-us-patent-for-novel-rna-delivery-and-regenerative-gene-therapy-platform"
+  ]
+ },
+ {
+  "n": "MGShell",
+  "match": "sure",
+  "w": "https://www.mgshell.com/",
+  "w_src": "https://www.mgshell.com/",
+  "fos": [
+   {
+    "n": "Marco Ferroni",
+    "role": "cofundador y CEO",
+    "src": "https://www.mgshell.com/about-us/"
+   },
+   {
+    "n": "Francesco De Gaetano",
+    "role": "cofundador y CTO",
+    "src": "https://www.mgshell.com/about-us/"
+   },
+   {
+    "n": "Matteo Cereda",
+    "role": "cofundador y asesor clínico",
+    "src": "https://www.mgshell.com/about-us/"
+   },
+   {
+    "n": "Federica Boschetti",
+    "role": "cofundadora y asesora científica",
+    "src": "https://www.mgshell.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Crowdfunding de capital (Capital Cell)",
+    "a": "1.138.215€",
+    "src": "https://capitalcell.com/en/campaign/mgshell/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/mgshell/",
+  "mk_note": "preclínico (plataforma i3D)",
+  "notes": "Spin-off del Politecnico di Milano. Fecha exacta de la campaña Capital Cell no clara en la página (aparecen 2024 y 2025). Año de fundación no encontrado.",
+  "fuentes": [
+   "https://www.mgshell.com/",
+   "https://www.mgshell.com/about-us/",
+   "https://capitalcell.com/en/campaign/mgshell/"
+  ]
+ },
+ {
+  "n": "Digital Anamotics",
+  "match": "sure",
+  "w": "https://www.digitalanatomics.com/",
+  "w_src": "https://www.digitalanatomics.com/en/",
+  "y": "2020",
+  "y_src": "https://capitalcell.com/en/campaign/digital-anatomics/",
+  "fos": [
+   {
+    "n": "Alberto Aguilar",
+    "role": "cofundador y director general",
+    "src": "https://www.digitalanatomics.com/en/our-company/"
+   },
+   {
+    "n": "Alejandro Reyero",
+    "role": "cofundador y CTO",
+    "src": "https://www.digitalanatomics.com/en/our-company/"
+   },
+   {
+    "n": "Javier Reyero",
+    "role": "cofundador, responsable de software",
+    "src": "https://www.digitalanatomics.com/en/our-company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Crowdfunding de capital (Capital Cell)",
+    "a": "611.907€",
+    "src": "https://capitalcell.com/en/campaign/digital-anatomics/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://capitalcell.com/en/campaign/digital-anatomics/",
+  "mk_note": "Guías TOR JIG usadas en >300 cirugías con hospitales",
+  "notes": "El nombre correcto es Digital Anatomics (en el lote figura 'Anamotics'). Año 2020 de la ficha Capital Cell ('In 2020, we began our journey'); la web no lo indica. Fecha de la campaña no clara (2024/2025).",
+  "fuentes": [
+   "https://www.digitalanatomics.com/en/",
+   "https://www.digitalanatomics.com/en/our-company/",
+   "https://capitalcell.com/en/campaign/digital-anatomics/"
+  ]
+ },
+ {
+  "n": "Biointaxis",
+  "match": "sure",
+  "w": "https://www.biointaxis.com/",
+  "w_src": "https://www.biointaxis.com/",
+  "fos": [
+   {
+    "n": "Antoni Matilla Dueñas",
+    "role": "cofundador y CEO",
+    "src": "https://www.biointaxis.com/"
+   },
+   {
+    "n": "Ivelisse Sánchez",
+    "role": "cofundadora y CSO",
+    "src": "https://www.biointaxis.com/"
+   },
+   {
+    "n": "Jaime Melendo",
+    "role": "cofundador y consejero",
+    "src": "https://www.biointaxis.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención NEOTEC (CDTI)",
+    "d": "2019",
+    "src": "https://www.biointaxis.com/"
+   },
+   {
+    "r": "Subvención RETOS-COLABORACIÓN (MICINN)",
+    "d": "2019",
+    "src": "https://www.biointaxis.com/"
+   },
+   {
+    "r": "Subvención PERTE Salud de Vanguardia (FRATAXAV)",
+    "d": "2023",
+    "src": "https://www.biointaxis.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biointaxis.com/",
+  "mk_note": "preclínico (terapia génica para ataxia de Friedreich)",
+  "notes": "Spin-off del IGTP (Badalona). Importes de las subvenciones no indicados en la web; las fechas son las de la convocatoria/expediente. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://www.biointaxis.com/"
+  ]
+ },
+ {
+  "n": "Verigraft",
+  "match": "sure",
+  "y": "2014",
+  "y_src": "https://www.investingothenburg.com/news/all-news/biotech-company-verigraft-secures-major-investment",
+  "fin": [
+   {
+    "r": "Subvención Eurostars (proyecto PREPPER)",
+    "a": "€1.2 million",
+    "d": "2025-02",
+    "src": "https://tech.eu/2025/02/14/swedish-biotech-verigraft-secures-1-2m-from-eurostars-to-advance-3d-printed-arterial-grafts/"
+   },
+   {
+    "r": "Crowdfunding de capital (Capital Cell)",
+    "a": "EUR 0.5 million",
+    "src": "https://www.investingothenburg.com/news/all-news/biotech-company-verigraft-secures-major-investment"
+   },
+   {
+    "r": "Ampliación de capital de accionista existente",
+    "a": "SEK 110 million (approx. EUR 10 million)",
+    "d": "2026-03",
+    "src": "https://www.investingothenburg.com/news/all-news/biotech-company-verigraft-secures-major-investment"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://pharmasource.global/content/biotech-profile/verigraft-first-industrially-scalable-personalised-tissue-therapy-platform-advances-to-pivotal-phase-ii/",
+  "mk_note": "P-TEV en ensayo pivotal Fase II/III",
+  "notes": "Antes NovaHep (Gotemburgo). verigraft.com no respondió (connection reset, 3 intentos): web no verificada. Fundadores no encontrados; Petter Björquist es CEO. Otra fuente (pulse.bot) cita $10M de inversores existentes (2026-03), posiblemente la misma ronda de SEK 110M. PharmaSource cita ~€18M en total; PitchBook $25.3M. Un listado da 2004 como fundación.",
+  "fuentes": [
+   "https://www.investingothenburg.com/news/all-news/biotech-company-verigraft-secures-major-investment",
+   "https://tech.eu/2025/02/14/swedish-biotech-verigraft-secures-1-2m-from-eurostars-to-advance-3d-printed-arterial-grafts/",
+   "https://pharmasource.global/content/biotech-profile/verigraft-first-industrially-scalable-personalised-tissue-therapy-platform-advances-to-pivotal-phase-ii/",
+   "https://www.pulse.bot/biotech/deals/verigraft-secures-10m-financing-from-existing-investors-to-launch-pivotal-phase-iiiii-trial-12a421ea-ab5d-4598-90ab-bd51ca0cc09c"
+  ]
+ },
+ {
+  "n": "MyMedicEye",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Yael Azagury",
+    "role": "fundadora y CEO",
+    "src": "https://www.cbinsights.com/company/my-medic-eye"
+   }
+  ],
+  "notes": "Sociedad AZAGUPER S.L. (Barcelona). mymediceye.com está en venta (HugeDomains): sin web operativa. UOC (2023) la presenta como corresponsable del proyecto; el título de fundadora proviene de CB Insights (resultado de búsqueda). Año: CB Insights 2020 vs Catalonia Startup Hub 2021; no se incluye. App en iOS/Android con >3.000 descargas (2023), desarrollada con fondos propios; no es producto sanitario.",
+  "fuentes": [
+   "https://www.uoc.edu/es/news/2023/205-my-medic-eye-app-para-gobernar-la-informacion-medica",
+   "https://www.mymediceye.com",
+   "https://www.cbinsights.com/company/my-medic-eye",
+   "https://startupshub.catalonia.com/startup/barcelona/my-medic-eye/5997"
+  ]
+ },
+ {
+  "n": "Dana Health",
+  "match": "sure",
+  "w": "https://dana-app.com/",
+  "w_src": "https://dana-app.com/quienes-somos/",
+  "y": "2020",
+  "y_src": "https://elreferente.es/startup/dana/",
+  "fos": [
+   {
+    "n": "Verónica Montesinos",
+    "role": "cofundadora y CEO",
+    "src": "https://dana-app.com/quienes-somos/"
+   },
+   {
+    "n": "Sven Mulfinger",
+    "role": "cofundador",
+    "src": "https://dana-app.com/quienes-somos/"
+   }
+  ],
+  "notes": "Sociedad A Thousand Colibris S.L. (Barcelona). La web dice que Dana tiene fines solo educativos (no es producto sanitario); ensayo clínico MamaConecta (NCT06442774) en curso. Año 2020 de El Referente (registro); la web no lo indica.",
+  "fuentes": [
+   "https://dana-app.com/",
+   "https://dana-app.com/quienes-somos/",
+   "https://elreferente.es/startup/dana/",
+   "https://ctv.veeva.com/study/mamaconecta-digital-tool-for-maternal-mental-health"
+  ]
+ },
+ {
+  "n": "Pharmamel",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Germaine Escames",
+    "role": "cofundadora (creadora, catedrática UGR)",
+    "src": "https://www.eldebate.com/espana/andalucia/20240510/empresa-granadina-cotizara-bolsa-financiara-farmaco-contra-primera-causa-muerte-hospitalaria_195741.html"
+   },
+   {
+    "n": "Darío Acuña",
+    "role": "cofundador (creador, catedrático UGR)",
+    "src": "https://www.eldebate.com/espana/andalucia/20240510/empresa-granadina-cotizara-bolsa-financiara-farmaco-contra-primera-causa-muerte-hospitalaria_195741.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.eldebate.com/espana/andalucia/20240510/empresa-granadina-cotizara-bolsa-financiara-farmaco-contra-primera-causa-muerte-hospitalaria_195741.html",
+  "mk_note": "melatonina IV para sepsis tras Fase II; Fase III pendiente",
+  "notes": "Spin-off de la Universidad de Granada; CEO Ramón García Vizcaíno. pharmamel.com redirige a mel13.com (marca de cosmética); no se confirmó vínculo, así que no se pone web. Campaña Capital Cell 2023 superó el 120% del mínimo (capital-riesgo.es) y un agregador cita ~€2,3M; importe cerrado no confirmado, no se incluye. En 2024 buscaba €6M y salida a bolsa (no confirmada).",
+  "fuentes": [
+   "https://www.eldebate.com/espana/andalucia/20240510/empresa-granadina-cotizara-bolsa-financiara-farmaco-contra-primera-causa-muerte-hospitalaria_195741.html",
+   "https://capital-riesgo.es/en/articles/exito-de-pharmamel-en-su-campa-a-de-ampliaci-n-de-capital-a-trav-s-de-capital-cell-/",
+   "https://www.pharmamel.com",
+   "https://capitalcell.com/en/campaign/pharmamel/"
+  ]
+ },
+ {
+  "n": "Lumiris",
+  "match": "sure",
+  "w": "https://www.lumiris.tech/",
+  "w_src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/",
+  "y": "2023",
+  "y_src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/",
+  "fos": [
+   {
+    "n": "Samuel Ojosnegros",
+    "role": "cofundador y CEO",
+    "src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/"
+   },
+   {
+    "n": "Anna Seriola",
+    "role": "cofundadora y CSO",
+    "src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de inversión",
+    "a": "€1.5 million",
+    "d": "2024-12",
+    "src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/",
+  "mk_note": "preclínico; fase clínica prevista, mercado en ~3 años",
+  "notes": "Lumiris Spectral Solutions, spin-off del IBEC. lumiris.tech no respondió (connection reset): web citada desde IBEC. IBEC indica €6M acumulados desde 2023; El Economista (2026, vía IBEC) habla de 8 millones captados. Inversión de Pelliga (family office de los fundadores de IVI) en 2025 sin importe.",
+  "fuentes": [
+   "https://ibecbarcelona.eu/lumiris-the-ibec-spin-off-that-has-raised-e6-million-to-transform-assisted-reproduction/",
+   "https://ibecbarcelona.eu/tag/spin-off/",
+   "https://app.dealroom.co/news/feed/pelliga-invests-in-lumiris-startup"
+  ]
+ },
+ {
+  "n": "SynFlora",
+  "match": "sure",
+  "w": "https://synflora.com/",
+  "w_src": "https://synflora.com/",
+  "fos": [
+   {
+    "n": "Marc Güell Cargol",
+    "role": "cofundador y responsable científico",
+    "src": "https://synflora.com/the-team/"
+   },
+   {
+    "n": "Nastassia Knödlseder",
+    "role": "cofundadora y CEO",
+    "src": "https://synflora.com/the-team/"
+   },
+   {
+    "n": "María José Fábrega",
+    "role": "cofundadora y CSO",
+    "src": "https://synflora.com/the-team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención UPF INNOValora",
+    "a": "30,000€",
+    "src": "https://ellipse.prbb.org/marc-guell-we-must-better-exploit-the-talent-and-excellence-that-barcelona-has-in-terms-of-knowledge-transfer/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://techcrunch.com/2024/02/27/synflora/",
+  "mk_note": "I+D/preclínico",
+  "notes": "Spin-off de la UPF. Una búsqueda menciona EIC Transition de €2.5M, sin fuente abierta verificada: no se incluye. Un listado indica constitución formal prevista en 2026; año no confirmado.",
+  "fuentes": [
+   "https://synflora.com/",
+   "https://synflora.com/the-team/",
+   "https://ellipse.prbb.org/marc-guell-we-must-better-exploit-the-talent-and-excellence-that-barcelona-has-in-terms-of-knowledge-transfer/",
+   "https://techcrunch.com/2024/02/27/synflora/"
+  ]
+ },
+ {
+  "n": "CASIS",
+  "match": "sure",
+  "w": "https://casis.fr/",
+  "w_src": "https://casis.fr/",
+  "y": "2016",
+  "y_src": "https://casis.fr/our-history/",
+  "fos": [
+   {
+    "n": "Jean-Joseph Christophe",
+    "role": "cofundador y CEO",
+    "src": "https://cardio2.h5mag.com/mar2020/casis",
+    "li": "https://www.linkedin.com/in/jean-joseph-christophe-044b6619/",
+    "li_src": "https://casis.fr/our-team/"
+   },
+   {
+    "n": "Alain Lalande",
+    "role": "cofundador (inventor de QIR)",
+    "src": "https://cardio2.h5mag.com/mar2020/casis"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Primera ronda (BFC Angels)",
+    "d": "2019-04",
+    "src": "https://www.franceangels.org/en/article/bfc-angels-choisit-daccompagner-casis/"
+   },
+   {
+    "r": "Segunda ronda (BFC Angels)",
+    "d": "2024-01",
+    "src": "https://www.franceangels.org/en/article/soutenue-par-les-bfc-angels-casis-vise-linternational/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://casis.fr/our-history/",
+  "mk_note": "QIR con marcado CE clase IIa (2017); la web lista también FDA, PMDA, TFDA, ANVISA",
+  "notes": "Quetigny (Dijon). Importes de las rondas no publicados.",
+  "fuentes": [
+   "https://casis.fr/",
+   "https://casis.fr/our-history/",
+   "https://casis.fr/our-team/",
+   "https://casis.fr/regulatory/",
+   "https://cardio2.h5mag.com/mar2020/casis",
+   "https://www.franceangels.org/en/article/bfc-angels-choisit-daccompagner-casis/",
+   "https://www.franceangels.org/en/article/soutenue-par-les-bfc-angels-casis-vise-linternational/"
+  ]
+ },
+ {
+  "n": "Sutura Therapeutics",
+  "match": "sure",
+  "y": "2020",
+  "y_src": "https://www.alderleypark.co.uk/news/2023/6/1/sutura-therapeutics-completes-seed-investment-round-to-develop-its-peptide-based-peptigo-technology-platform",
+  "fin": [
+   {
+    "r": "Seed",
+    "d": "2023-06",
+    "src": "https://www.alderleypark.co.uk/news/2023/6/1/sutura-therapeutics-completes-seed-investment-round-to-develop-its-peptide-based-peptigo-technology-platform"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.alderleypark.co.uk/news/2023/6/1/sutura-therapeutics-completes-seed-investment-round-to-develop-its-peptide-based-peptigo-technology-platform",
+  "mk_note": "plataforma PeptiGo en desarrollo",
+  "notes": "Sutura Therapeutics Limited (Birkenhead/Alderley Park). No se encontró web oficial (suturatherapeutics.com, 502). Año ('incorporated in 2020') y seed proceden del resultado de búsqueda de Alderley Park (página 404 al abrir); importe no indicado. Endole indica sociedad en liquidación y PitchBook 'Out of Business' (no confirmado). Mark Beards nombrado CEO en 2020; fundadores no encontrados.",
+  "fuentes": [
+   "https://www.alderleypark.co.uk/news/2023/6/1/sutura-therapeutics-completes-seed-investment-round-to-develop-its-peptide-based-peptigo-technology-platform",
+   "https://www.newswire.com/news/sutura-therapeutics-appoints-mark-beards-as-chief-executive-officer-21121663",
+   "https://open.endole.co.uk/insight/brand/277116-sutura-therapeutics"
+  ]
+ }
+]

@@ -1,0 +1,525 @@
+[
+ {
+  "n": "SmartStart CGM",
+  "match": "sure",
+  "w": "https://smartstart.health/",
+  "w_src": "https://smartstart.health/",
+  "fos": [
+   {
+    "n": "Melissa Holloway",
+    "role": "fundadora y CEO",
+    "src": "https://smartstart.health/team",
+    "li": "http://uk.linkedin.com/in/mpfholloway",
+    "li_src": "https://smartstart.health/team"
+   }
+  ],
+  "notes": "Empresa: SmartStart Health Ltd (Reino Unido). La web anuncia 'Innovate UK Smart Grant 2024' sin importe; StartUp Health cita financiación del Diabetes Center Berne Innovation Challenge 2021 sin importe. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://smartstart.health/",
+   "https://smartstart.health/team",
+   "https://www.startuphealth.com/startup-health-blog/2023/11/22/smartstart-bridges-the-knowledge-gap-for-people-with-type-1-diabetes"
+  ]
+ },
+ {
+  "n": "Beyond Type 1",
+  "match": "sure",
+  "w": "https://beyondtype1.org/",
+  "w_src": "https://beyondtype1.org/who-we-are/",
+  "y": "2015",
+  "y_src": "https://beyondtype1.org/who-we-are/",
+  "fos": [
+   {
+    "n": "Nick Jonas",
+    "role": "cofundador",
+    "src": "https://beyondtype1.org/who-we-are/"
+   },
+   {
+    "n": "Juliet de Baubigny",
+    "role": "cofundadora",
+    "src": "https://beyondtype1.org/who-we-are/"
+   }
+  ],
+  "notes": "Organización sin ánimo de lucro, no startup. La web dice 'co-founded by Nick Jonas, Juliet De Baubigny, and fellow diabetes change-makers' (otros cofundadores sin nombrar). Solo enlaza LinkedIn de la organización.",
+  "fuentes": [
+   "https://beyondtype1.org/",
+   "https://beyondtype1.org/who-we-are/",
+   "https://ncdalliance.org/about/our-network/partenaires/beyond-type-1"
+  ]
+ },
+ {
+  "n": "Sanguine Biosciences",
+  "match": "sure",
+  "w": "https://sanguinebio.com/",
+  "w_src": "https://studies.sanguinebio.com/startup-health-2020/",
+  "fos": [
+   {
+    "n": "Brian Neman",
+    "role": "fundador y CEO",
+    "src": "https://studies.sanguinebio.com/startup-health-2020/"
+   },
+   {
+    "n": "Gerald Lee",
+    "role": "cofundador",
+    "src": "https://studies.sanguinebio.com/startup-health-2020/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "financiación de deuda (credit financing, Catalio Capital Management)",
+    "a": "$10M",
+    "d": "2023-11",
+    "src": "https://www.startuphealth.com/startup-health-blog/2023/11/07/startup-health-insights-sanguine-biosciences-secures-10m-week-of-nov-7-2023"
+   }
+  ],
+  "notes": "sanguinebio.com devuelve 403 al abrirla; datos tomados de su subdominio studies.sanguinebio.com (entrevista StartUp Health 2020). En 2019 ganó una subvención NSF (sin importe). Año de fundación no encontrado.",
+  "fuentes": [
+   "https://studies.sanguinebio.com/startup-health-2020/",
+   "https://www.startuphealth.com/startup-health-blog/2023/11/07/startup-health-insights-sanguine-biosciences-secures-10m-week-of-nov-7-2023"
+  ]
+ },
+ {
+  "n": "Valera Health",
+  "match": "sure",
+  "w": "https://www.valerahealth.com/",
+  "w_src": "https://www.valerahealth.com/",
+  "fos": [
+   {
+    "n": "Thomas Tsang",
+    "role": "fundador (Dr.)",
+    "src": "https://www.valerahealth.com/what-we-care-about/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.valerahealth.com/",
+  "mk_note": "servicio de salud mental virtual en funcionamiento (no es producto sanitario)",
+  "notes": "Año de fundación y rondas no encontrados (búsquedas sin resultados). La web solo enlaza LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.valerahealth.com/",
+   "https://www.valerahealth.com/what-we-care-about/"
+  ]
+ },
+ {
+  "n": "Miist Therapeutics",
+  "match": "sure",
+  "w": "https://www.miisttherapeutics.com/",
+  "w_src": "https://www.miisttherapeutics.com/",
+  "fos": [
+   {
+    "n": "Dalton Signor",
+    "role": "cofundador y CEO",
+    "src": "https://www.miisttherapeutics.com/",
+    "li": "https://www.linkedin.com/in/dalton-signor/",
+    "li_src": "https://www.miisttherapeutics.com/"
+   },
+   {
+    "n": "Eric Ezerins",
+    "role": "cofundador, responsable de tecnología",
+    "src": "https://www.miisttherapeutics.com/",
+    "li": "https://www.linkedin.com/in/eric-ezerins/",
+    "li_src": "https://www.miisttherapeutics.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$7M",
+    "d": "2025-02",
+    "src": "https://www.startuphealth.com/startup-health-blog/miist-therapeutics-raises-7m-in-seed-funding-startup-health-insights-week-of-feb-11-2025"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.miisttherapeutics.com/",
+  "mk_note": "fase clínica (MST-01 tabaquismo, MST-02 migraña)",
+  "notes": "La web actual se centra en micropartículas inhaladas (migraña, dolor...) pero mantiene MST-01 para adicción al tabaco. Año de fundación no confirmado: un directorio (startupintros/Dealroom vía búsqueda) da 2019 y otro 2022; no se abrieron.",
+  "fuentes": [
+   "https://www.miisttherapeutics.com/",
+   "https://www.startuphealth.com/startup-health-blog/miist-therapeutics-raises-7m-in-seed-funding-startup-health-insights-week-of-feb-11-2025"
+  ]
+ },
+ {
+  "n": "Lasa Health",
+  "match": "sure",
+  "w": "https://www.lasahealth.com/",
+  "w_src": "https://www.lasahealth.com/",
+  "y": "2022",
+  "y_src": "https://www.lasahealth.com/team",
+  "fos": [
+   {
+    "n": "Margaret Melville",
+    "role": "cofundadora y CEO",
+    "src": "https://www.lasahealth.com/team"
+   },
+   {
+    "n": "Chris Fortuna",
+    "role": "cofundador y CTO",
+    "src": "https://www.lasahealth.com/team"
+   }
+  ],
+  "notes": "La página de equipo solo enlaza LinkedIn de la empresa. Rondas no encontradas.",
+  "fuentes": [
+   "https://www.lasahealth.com/",
+   "https://www.lasahealth.com/team"
+  ]
+ },
+ {
+  "n": "Iryss",
+  "match": "sure",
+  "w": "https://iryss.finance/",
+  "w_src": "https://iryss.finance/",
+  "fos": [
+   {
+    "n": "Jeff McCormack",
+    "role": "cofundador y CEO",
+    "src": "https://iryss.finance/about-company/"
+   },
+   {
+    "n": "Thuan Pham",
+    "role": "cofundador y CTO",
+    "src": "https://iryss.finance/about-company/"
+   }
+  ],
+  "notes": "parsers.vc (resultado de búsqueda) cita como cofundadores a Jeff McCormack y Garnet Heraman; la web oficial lista a McCormack y Thuan Pham. Sin enlaces a LinkedIn en la web. Año y rondas no encontrados.",
+  "fuentes": [
+   "https://iryss.finance/",
+   "https://iryss.finance/about-company/",
+   "https://parsers.vc/startup/iryss.finance/"
+  ]
+ },
+ {
+  "n": "Reciprocity Health",
+  "match": "sure",
+  "w": "https://www.reciprocityhealth.com/",
+  "w_src": "https://www.reciprocityhealth.com/",
+  "y": "2020",
+  "y_src": "https://www.reciprocityhealth.com/",
+  "fos": [
+   {
+    "n": "Matt Swanson",
+    "role": "cofundador y CEO",
+    "src": "https://www.reciprocityhealth.com/our-team"
+   },
+   {
+    "n": "Jon Silvon",
+    "role": "cofundador y COO",
+    "src": "https://www.reciprocityhealth.com/our-team"
+   }
+  ],
+  "notes": "Producto: TheraPay. Solo LinkedIn de empresa en la web. Rondas no encontradas.",
+  "fuentes": [
+   "https://www.reciprocityhealth.com/",
+   "https://www.reciprocityhealth.com/our-team",
+   "https://www.reciprocityhealth.com/about"
+  ]
+ },
+ {
+  "n": "MUTU",
+  "match": "sure",
+  "w": "https://mutusystem.com/",
+  "w_src": "https://mutusystem.com/en-us/",
+  "fos": [
+   {
+    "n": "Wendy Powell",
+    "role": "fundadora y CEO",
+    "src": "https://mutusystem.com/en-us/about-wendy/",
+    "li": "https://www.linkedin.com/in/mutuceo/",
+    "li_src": "https://mutusystem.com/en-us/about-wendy/"
+   }
+  ],
+  "notes": "MUTU System (Planet Mutu Ltd, Reino Unido). La web dice que el programa existe 'since 2009' y el copyright es '2010-2026'; no indica año de fundación de la empresa, por eso no se rellena. Rondas no encontradas.",
+  "fuentes": [
+   "https://mutusystem.com/en-us/",
+   "https://mutusystem.com/en-us/about-wendy/",
+   "https://mutusystem.com/en-us/about/"
+  ]
+ },
+ {
+  "n": "GrayOS",
+  "match": "sure",
+  "y": "2019",
+  "y_src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/",
+  "fos": [
+   {
+    "n": "André Diamant",
+    "role": "cofundador y CEO",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   },
+   {
+    "n": "Marc-André Renaud",
+    "role": "cofundador",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   },
+   {
+    "n": "Louis-Martin Rousseau",
+    "role": "cofundador",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   },
+   {
+    "n": "Nadia Lahrichi",
+    "role": "cofundadora",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   },
+   {
+    "n": "Jan Seuntjens",
+    "role": "cofundador",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "inversión StartUp Health",
+    "a": "no revelado",
+    "d": "2020",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   },
+   {
+    "r": "ronda de business angels (equity)",
+    "a": "$1.25M CAD ($1M USD)",
+    "d": "2021-08",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   }
+  ],
+  "notes": "GrayOS es el producto de Gray Oncology Solutions (Montreal, Canadá). Web oficial (grayoncology.com, supuesta) no se pudo abrir (502), por lo que no se rellena w. BetaKit dice a la vez que Diamant lanzó la empresa con 'two co-founders and three founding advisers' y nombra a cinco 'founders'; posible inclusión de asesores fundadores. BetaKit cita además subvenciones federales y provinciales (sin importe), total $2M.",
+  "fuentes": [
+   "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+  ]
+ },
+ {
+  "n": "Aidar",
+  "match": "sure",
+  "w": "https://aidar.com/",
+  "w_src": "https://aidar.com/",
+  "fos": [
+   {
+    "n": "Sathya Elumalai",
+    "role": "cofundador",
+    "src": "https://techcrunch.com/2022/10/21/aidar-health-aims-to-provide-physicians-with-consistent-patient-vitals/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2022/10/21/aidar-health-aims-to-provide-physicians-with-consistent-patient-vitals/",
+  "mk_note": "MouthLab con FDA 510(k) clase II (2021); 800+ usuarios activos en 2022",
+  "notes": "Aidar Health, Inc. La web actual (aidar.com) se enfoca en residencias/CMS; no se encontró página de equipo (aidar.com/about da 404). Año y rondas no encontrados.",
+  "fuentes": [
+   "https://aidar.com/",
+   "https://techcrunch.com/2022/10/21/aidar-health-aims-to-provide-physicians-with-consistent-patient-vitals/",
+   "https://medtechinnovator.org/a-promise-to-my-mother-building-a-better-future-for-chronic-care-featuring-aidar-health/"
+  ]
+ },
+ {
+  "n": "Yumlish",
+  "match": "sure",
+  "w": "https://yumlish.com/",
+  "w_src": "https://yumlish.com/",
+  "fos": [
+   {
+    "n": "Shireen Abdullah",
+    "role": "fundadora",
+    "src": "https://yumlish.com/about/"
+   }
+  ],
+  "notes": "Su página de Facebook (resultado de búsqueda, no fuente admitida) dice que se lanzó en 2018 en Dallas, TX; no se rellena año. Hoy se presenta como programa de prevención de diabetes por SMS para comunidades de bajos ingresos.",
+  "fuentes": [
+   "https://yumlish.com/",
+   "https://yumlish.com/about/"
+  ]
+ },
+ {
+  "n": "Alerje",
+  "match": "sure",
+  "w": "https://alerje.com/",
+  "w_src": "https://alerje.com/",
+  "y": "2016",
+  "y_src": "https://alerje.com/about/",
+  "fos": [
+   {
+    "n": "Javier Evelyn",
+    "role": "fundador y CEO",
+    "src": "https://alerje.com/about/",
+    "li": "https://www.linkedin.com/in/javierevelyn/",
+    "li_src": "https://alerje.com/about/"
+   }
+  ],
+  "notes": "Detroit (según startupintros). La web cita subvención NSF Phase I (2021) y financiación NSF Phase II y contratos DOD, sin importes. Inc.com indica que el autoinyector Omniject fue adquirido por SemPresto; la web dice que en 2025 transfirió el dispositivo a un socio estratégico y se centra en la plataforma FAIT.",
+  "fuentes": [
+   "https://alerje.com/",
+   "https://alerje.com/about/",
+   "https://www.inc.com/elisa-miller-out/founder-javier-evelyn-alerje-sempresto-food-allergies-lifesaving-startup-chloe-capital/91317659"
+  ]
+ },
+ {
+  "n": "IndyGeneUS",
+  "match": "sure",
+  "w": "https://indygeneus.bio/",
+  "w_src": "https://www.hitlab.org/validating-indygeneusbio-leader-genomic-intelligence/",
+  "notes": "Hoy IndyGeneUS Bio: biobanco genómico de poblaciones africanas e indígenas. La web oficial no se pudo abrir (connection reset, 3 intentos). El foco en PCOS/endometriosis/miomas del pitch no se confirmó en fuentes abiertas. Sin fundadores, año ni rondas confirmados.",
+  "fuentes": [
+   "https://www.hitlab.org/validating-indygeneusbio-leader-genomic-intelligence/"
+  ]
+ },
+ {
+  "n": "MiSalud Health",
+  "match": "sure",
+  "w": "https://www.misaludhealth.com/",
+  "w_src": "https://www.misaludhealth.com/",
+  "fos": [
+   {
+    "n": "Bismarck Lepe",
+    "role": "cofundador y CEO",
+    "src": "https://www.misaludhealth.com/our-story"
+   },
+   {
+    "n": "Wendy Johansson",
+    "role": "cofundadora y COO",
+    "src": "https://www.misaludhealth.com/our-story"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.misaludhealth.com/our-story",
+  "mk_note": "servicio de atención virtual en uso (100.000+ usuarios; cliente Taylor Farms); no es producto sanitario",
+  "notes": "Año y rondas no encontrados. La web solo enlaza LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.misaludhealth.com/",
+   "https://www.misaludhealth.com/our-story"
+  ]
+ },
+ {
+  "n": "Augmental Technologies",
+  "match": "sure",
+  "w": "https://www.tracto.app/",
+  "w_src": "https://www.tracto.app/",
+  "fos": [
+   {
+    "n": "Herman Lintvelt",
+    "role": "cofundador y CEO",
+    "src": "https://ventureburn.com/2022/07/sa-founders-off-to-the-us-with-app-for-neurodivergent-kids/"
+   },
+   {
+    "n": "Michael van der Linde",
+    "role": "cofundador, responsable de producto",
+    "src": "https://ventureburn.com/2022/07/sa-founders-off-to-the-us-with-app-for-neurodivergent-kids/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "business angels",
+    "a": "$130 000",
+    "d": "",
+    "src": "https://ventureburn.com/2022/07/sa-founders-off-to-the-us-with-app-for-neurodivergent-kids/"
+   },
+   {
+    "r": "inversión StartUp Health",
+    "a": "no revelado",
+    "d": "2022-05",
+    "src": "https://ventureburn.com/2022/07/sa-founders-off-to-the-us-with-app-for-neurodivergent-kids/"
+   }
+  ],
+  "notes": "Startup sudafricana; producto: app Tracto (web tracto.app, © Augmental Technologies). Ventureburn dice que empezaron a investigar en 2018 y que 'un año después' nació la empresa; no se rellena año por ser deducción. Fecha de la ronda angel no indicada.",
+  "fuentes": [
+   "https://www.tracto.app/",
+   "https://ventureburn.com/2022/07/sa-founders-off-to-the-us-with-app-for-neurodivergent-kids/"
+  ]
+ },
+ {
+  "n": "Joydays",
+  "match": "sure",
+  "w": "https://getjoydays.com/",
+  "w_src": "https://getjoydays.com/",
+  "fos": [
+   {
+    "n": "Amy Cohn",
+    "role": "fundadora",
+    "src": "https://getjoydays.com/blogs/news/meet-joydays-all-the-sweet-without-the-spike"
+   }
+  ],
+  "notes": "Galletas de bajo índice glucémico, lanzadas a finales de 2022 (no es año de fundación). No es producto sanitario. Año y rondas no encontrados.",
+  "fuentes": [
+   "https://getjoydays.com/",
+   "https://getjoydays.com/blogs/news/meet-joydays-all-the-sweet-without-the-spike",
+   "https://www.startuphealth.com/startup-health-blog/meet-joydays-all-the-sweet-without-the-spike"
+  ]
+ },
+ {
+  "n": "Esprit Health",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Robert Condon",
+    "role": "fundador y CEO",
+    "src": "https://hlth.com/event-recordings/hlth22/sessions/startup-health-fest-transforming-care-in-underserved-global-markets-h22"
+   }
+  ],
+  "notes": "Londres y Nairobi; atención primaria y seguro vía móvil en mercados emergentes. esprit.health respondió sin contenido legible; web no confirmada. Fundador tomado de resultado de búsqueda (HLTH 2022, panel StartUp Health), no abierto. Año y rondas no encontrados.",
+  "fuentes": [
+   "https://hlth.com/event-recordings/hlth22/sessions/startup-health-fest-transforming-care-in-underserved-global-markets-h22",
+   "https://clip.africa.com/esprit-health-providing-digital-healthcare-to-millions-in-underserved-global-markets-startup-health"
+  ]
+ },
+ {
+  "n": "HealthBook+",
+  "match": "sure",
+  "w": "https://www.healthbookplus.ai/",
+  "w_src": "https://www.healthbookplus.ai/",
+  "y": "2022",
+  "y_src": "https://www.healthbookplus.ai/about-us",
+  "fos": [
+   {
+    "n": "Chris Turner",
+    "role": "cofundador y CCO",
+    "src": "https://www.healthbookplus.ai/about-us",
+    "li": "https://www.linkedin.com/in/chriseturner/",
+    "li_src": "https://www.healthbookplus.ai/about-us"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.healthbookplus.ai/about-us",
+  "mk_note": "plataforma comercializada (45 clientes); asistente PaiGE disponible desde 2025; no consta como producto sanitario",
+  "notes": "La web habla de 'our founders' pero solo marca a Chris Turner como cofundador; Kirk Elder figura como CEO sin indicar fundador. Rondas no encontradas.",
+  "fuentes": [
+   "https://www.healthbookplus.ai/",
+   "https://www.healthbookplus.ai/about-us",
+   "https://www.prnewswire.com/news-releases/healthbook-launches-paige-a-groundbreaking-ai-health-assistant-bridging-the-gap-between-patient-visits-302500192.html"
+  ]
+ },
+ {
+  "n": "Ampersand Health",
+  "match": "unsure",
+  "notes": "Pitch del lote sin contenido ('offers an answer'). Candidata: Ampersand Health (Londres, terapias digitales para enfermedades inflamatorias, ampersandhealth.co.uk; cofundadores Nader Alaghband, Gareth Parkes, Bu Hayee; Tracxn da 2017), pero no se pudo confirmar su vínculo con StartUp Health ni una segunda señal.",
+  "fuentes": [
+   "https://ampersandhealth.co.uk/",
+   "https://ampersandhealth.co.uk/team-page/"
+  ]
+ },
+ {
+  "n": "Vitalize Care",
+  "match": "sure",
+  "notes": "Coinciden nombre y pitch (app de salud mental para profesionales sanitarios, respaldada por YC y StartUp Health según ofertas de empleo y App Store, vistas solo en búsqueda). vitalizecare.com devuelve 403 y vitalizecare.co 502; la ficha YC 'vitalize-care' redirige a 'Vitalize' (optimización de plantillas para hospitales): posible pivote o cambio de nombre. Sin datos confirmados.",
+  "fuentes": [
+   "https://www.ycombinator.com/companies/vitalize",
+   "https://apps.apple.com/us/app/vitalize-care/id1622031494?l=ko"
+  ]
+ },
+ {
+  "n": "Precision Health Reports",
+  "match": "sure",
+  "w": "https://precisionhealthreports.com/",
+  "w_src": "https://precisionhealthreports.com/",
+  "mk": true,
+  "mk_src": "https://precisionhealthreports.com/about-us",
+  "mk_note": "informes de riesgo cardiometabólico comercializados a profesionales; no consta como producto sanitario",
+  "notes": "Matthew Martin figura como CEO (LinkedIn enlazado en about-us) pero la web no dice que sea fundador; no se incluye. Año y rondas no encontrados.",
+  "fuentes": [
+   "https://precisionhealthreports.com/",
+   "https://precisionhealthreports.com/about-us"
+  ]
+ },
+ {
+  "n": "NuLife",
+  "match": "sure",
+  "notes": "Es NuLife Virtual (plataforma virtual de tratamiento de adicciones; artículo de StartUp Health en Medium, 403 al abrir). No confundir con NuLife Behavioral Health (centros físicos). Responsible.com (búsqueda) cita a J.D. Meints como emprendedor que la construye, sin decir 'fundador'. nulifevirtual.com con certificado inválido; web no confirmada.",
+  "fuentes": [
+   "https://medium.com/startuphealth/nulife-virtual-puts-addiction-treatment-and-recovery-in-the-palm-of-your-hand-6a7be7847867",
+   "https://responsible.com/news/nulife-virtual-puts-addiction-treatment-and-recovery-in-the-palm-of-your-hand/",
+   "https://pitchbook.com/profiles/company/471613-06"
+  ]
+ }
+]

@@ -1,0 +1,303 @@
+[
+ {
+  "n": "HealthTechApps",
+  "match": "sure",
+  "fos": [
+   {"n": "Noe Foster", "role": "cofundadora", "src": "https://www.hawaiibusiness.com/improving-mental-health-innovative-tech-app/"},
+   {"n": "Kyle N. Chang", "role": "cofundador", "src": "https://www.hawaiibusiness.com/improving-mental-health-innovative-tech-app/"}
+  ],
+  "notes": "Identidad: pitch 'screenagers' + app MindKloud (Honolulu, Hawái). healthtechapps.com responde pero sin contenido legible y mindkloud.com da HTTP 500, así que la web no está confirmada. Un agregador (bouncewatch) da 2012 como año de fundación, pero no es fuente admitida: año sin rellenar. Foster ganó en 2022 una subvención del acelerador de la American Heart Association en Hawái, importe no indicado.",
+  "fuentes": ["https://www.hawaiibusiness.com/improving-mental-health-innovative-tech-app/", "https://www.healthtechapps.com/", "https://www.mindkloud.com/"]
+ },
+ {
+  "n": "Lazurite",
+  "match": "sure",
+  "w": "https://lazurite.co/", "w_src": "https://lazurite.co/",
+  "y": "2015", "y_src": "https://lazurite.co/lazurites-arthrofree-wireless-camera-system-for-minimally-invasive-surgery-receives-fda-market-clearance/",
+  "fos": [
+   {"n": "Eugene Malinskiy", "role": "cofundador y CEO", "src": "https://lazurite.co/lazurites-arthrofree-wireless-camera-system-for-minimally-invasive-surgery-receives-fda-market-clearance/"}
+  ],
+  "mk": true, "mk_src": "https://lazurite.co/lazurites-arthrofree-wireless-camera-system-for-minimally-invasive-surgery-receives-fda-market-clearance/", "mk_note": "ArthroFree con FDA 510(k) (K213860), marzo 2022; equipo comercial evaluando en hospitales",
+  "notes": "Antes se llamaba Indago; el fabricante en la FDA figura como Lazurite Holdings, LLC (Cleveland, OH). En marzo de 2022 decía haber captado 'más de $18 millones' acumulados; es un total sin desglose por rondas, por eso no va en fin. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://lazurite.co/", "https://lazurite.co/lazurites-arthrofree-wireless-camera-system-for-minimally-invasive-surgery-receives-fda-market-clearance/", "https://www.510kdatabase.net/k213860/"]
+ },
+ {
+  "n": "Cityblock Health",
+  "match": "sure",
+  "w": "https://www.cityblock.com/", "w_src": "https://www.cityblock.com/about",
+  "fos": [
+   {"n": "Toyin Ajayi", "role": "fundadora y CEO", "src": "https://www.cityblock.com/about", "li": "https://www.linkedin.com/in/toyin-ajayi/", "li_src": "https://www.cityblock.com/about"}
+  ],
+  "fin": [
+   {"r": "Ronda tardía (Serie D según CB Insights)", "a": "$400 million", "d": "2021-09", "src": "https://www.statnews.com/2021/09/03/cityblock-health-series-d-valuation/"}
+  ],
+  "mk": true, "mk_src": "https://www.cityblock.com/about", "mk_note": "servicio asistencial operativo: atiende a cientos de miles de pacientes (no es producto sanitario)",
+  "notes": "Wikipedia y agregadores dicen que se fundó en 2017, nacida de Sidewalk Labs, cofundada por Iyah Romm y Bay Gross; no son fuentes admitidas, así que ni el año ni esos cofundadores van en los campos. Según STAT, cuatro meses antes de la ronda de $400M hubo otra de $192M, sin fecha exacta. HHM Global habla de una Serie C de $160M, pero la página no cargó y no se pudo fechar.",
+  "fuentes": ["https://www.cityblock.com/", "https://www.cityblock.com/about", "https://www.statnews.com/2021/09/03/cityblock-health-series-d-valuation/", "https://www.cbinsights.com/research/cityblock-health-series-d-funding/"]
+ },
+ {
+  "n": "Sana Health",
+  "match": "sure",
+  "w": "https://www.sana.io/", "w_src": "https://www.sana.io/about",
+  "y": "2016", "y_src": "https://www.sana.io/about",
+  "fos": [
+   {"n": "Richard Hanbury", "role": "fundador y CEO", "src": "https://www.sana.io/richard"}
+  ],
+  "mk": true, "mk_src": "https://www.sana.io/", "mk_note": "dispositivo audiovisual con autorización FDA para dolor neuropático; no autorizado para TEPT",
+  "notes": "La página de equipo solo dice 'CEO'; lo de fundador sale de sana.io/richard ('Founder and CEO'), visto en el resultado de búsqueda porque al abrirla solo se leyó el menú. MTEC indica '$25m raised to date' y una extensión de Serie A en curso mediante SAFE, sin fechas: no va en fin. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://www.sana.io/", "https://www.sana.io/about", "https://www.sana.io/richard", "https://mtec-sc.org/members/sana-health-inc"]
+ },
+ {
+  "n": "PigPug",
+  "match": "sure",
+  "w": "https://pigpug.co/", "w_src": "https://pigpug.co/",
+  "fos": [
+   {"n": "Vitali Karpeichyk", "role": "cofundador y CEO", "src": "https://pigpug.co/team/", "li": "https://www.linkedin.com/in/vitali-karpeichyk/", "li_src": "https://pigpug.co/team/"},
+   {"n": "Andrei Pliachko", "role": "cofundador, CAO e investigador cerebral", "src": "https://pigpug.co/team/", "li": "https://www.linkedin.com/in/neurorama/", "li_src": "https://pigpug.co/team/"},
+   {"n": "Juan Ricardo Diaz", "role": "cofundador, experto en neurofeedback", "src": "https://pigpug.co/team/", "li": "https://www.linkedin.com/in/juanrdiaz/", "li_src": "https://pigpug.co/team/"}
+  ],
+  "notes": "La empresa ahora opera como MindMuscle (https://mindmuscle.health/), según pigpug.co/mindmuscle/. Producto: neurofeedback con EEG para niños con TDAH y autismo, sede en Nueva York. El LinkedIn de Pliachko (slug 'neurorama') se asigna solo por el orden de los enlaces en la página de equipo, que coincide con el resto de miembros. Mercado sin aclarar: hay 'Pre Order' y MindMuscle dice haber ayudado a casi 100 niños.",
+  "fuentes": ["https://pigpug.co/", "https://pigpug.co/team/", "https://pigpug.co/mindmuscle/", "https://mindmuscle.health/"]
+ },
+ {
+  "n": "Difinity",
+  "match": "sure",
+  "w": "https://www.difinity.ca/", "w_src": "https://www.difinity.ca/",
+  "y": "2019", "y_src": "https://www.startuphealth.com/startup-health-blog/difinity-solutions-introduces-the-first-modular-multi-dose-emergency-medication-delivery-system",
+  "fos": [
+   {"n": "David Kim", "role": "cofundador y CEO", "src": "https://www.startuphealth.com/startup-health-blog/difinity-solutions-introduces-the-first-modular-multi-dose-emergency-medication-delivery-system", "li": "https://www.linkedin.com/in/davidshkim1/", "li_src": "https://www.difinity.ca/"},
+   {"n": "Damien Tak", "role": "cofundador y CTO", "src": "https://www.startuphealth.com/startup-health-blog/difinity-solutions-introduces-the-first-modular-multi-dose-emergency-medication-delivery-system"}
+  ],
+  "fin": [
+   {"r": "Primera ronda", "a": "", "d": "2022", "src": "https://www.startuphealth.com/startup-health-blog/difinity-solutions-introduces-the-first-modular-multi-dose-emergency-medication-delivery-system"}
+  ],
+  "mk": false, "mk_src": "https://www.difinity.ca/", "mk_note": "prototipo de autoinyector en pruebas; prevén presentar a FDA, UE y Health Canada",
+  "notes": "Es Difinity Solutions (Canadá): autoinyector modular multidosis con cápsulas (naloxona, epinefrina). StartUp Health dice que 'se lanzó' en 2019. La web oficial da los cargos: David Kim CEO, Damien Tak CTO. No se encontró un perfil de LinkedIn de Tak enlazado desde la web. PitchBook (no admitida) indica $4.45M captados en total.",
+  "fuentes": ["https://www.difinity.ca/", "https://www.startuphealth.com/startup-health-blog/difinity-solutions-introduces-the-first-modular-multi-dose-emergency-medication-delivery-system"]
+ },
+ {
+  "n": "Diagnostikare",
+  "match": "sure",
+  "w": "https://diagnostikare.com/", "w_src": "https://diagnostikare.com/",
+  "y": "2019", "y_src": "https://diagnostikare.com/",
+  "fos": [
+   {"n": "Rodrigo López Schietekat", "role": "fundador y director médico", "src": "https://www.crunchbase.com/person/rodrigo-l%C3%B3pez-schietekat-m-d"}
+  ],
+  "mk": true, "mk_src": "https://diagnostikare.com/", "mk_note": "servicio de salud digital operativo (CORA por WhatsApp) con clientes y más del 95% de retención; ISO 13485 por AENOR",
+  "notes": "La web dice 'Operando desde 2019' y 'Pioneros... desde 2019', sin hablar de fundación expresamente. El fundador solo consta en el título de su perfil público de Crunchbase, sin abrirlo; la web no muestra equipo (/nosotros da 410). TheOrg cita a Rafael López Schietekat como fundador, pero no es fuente admitida. Philips Foundation anunció en septiembre de 2025 una inversión de impacto de 2 millones de dólares repartida entre Mamotest y Diagnostikare, sin desglose: no va en fin.",
+  "fuentes": ["https://diagnostikare.com/", "https://www.crunchbase.com/person/rodrigo-l%C3%B3pez-schietekat-m-d", "https://consultarse.org/2025/09/22/philips-foundation-invierte-2-mdd-en-plataformas-digitales-que-agilizan-diagnosticos-de-salud-para-mexico/"]
+ },
+ {
+  "n": "Juna",
+  "match": "sure",
+  "fos": [
+   {"n": "Peter Arian", "role": "fundador y CEO", "src": "https://insider.fitt.co/startup-qa-juna-ceo-peter-arian/"}
+  ],
+  "mk": true, "mk_src": "https://insider.fitt.co/startup-qa-juna-ceo-peter-arian/", "mk_note": "en 2022 ya repartía kits de test de ITS en casa entre estudiantes",
+  "notes": "Sin web oficial confirmada. En 2022 el CEO usaba el correo peter@heyjuna.com, pero hoy heyjuna.com vende semaglutida por telemedicina y no se puede asegurar que sea la misma empresa (¿giro de negocio?). Fitt Insider dice que arrancó en marzo de 2022. Un estudio de diseño (jaszglobal) da 2021 como año de fundación y 'formerly Salk', sin verificar.",
+  "fuentes": ["https://insider.fitt.co/startup-qa-juna-ceo-peter-arian/", "https://heyjuna.com/", "https://jaszglobal.com/projects/juna.html"]
+ },
+ {
+  "n": "BioticsAI",
+  "match": "sure",
+  "w": "https://www.biotics.ai/", "w_src": "https://www.biotics.ai/",
+  "y": "2021", "y_src": "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/",
+  "fos": [
+   {"n": "Robhy Bustami", "role": "cofundador y CEO", "src": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"},
+   {"n": "Salman Khan", "role": "cofundador", "src": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"},
+   {"n": "Chaskin Saroff", "role": "cofundador", "src": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"},
+   {"n": "Hisham Elgammal", "role": "cofundador", "src": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"}
+  ],
+  "fin": [
+   {"r": "Pre-seed (Techstars Boston y Startmate de Blackbird)", "a": "", "d": "", "src": "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/"}
+  ],
+  "mk": true, "mk_src": "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/", "mk_note": "autorización FDA del software de IA para ecografía fetal (anunciada en enero de 2026)",
+  "notes": "El año sale de TechCrunch ('in 2021 to launch BioticsAI'); la web oficial no lo da. Ganó Startup Battlefield en TechCrunch Disrupt 2023. TechCrunch menciona la pre-seed en septiembre de 2023, sin importe ni fecha de cierre. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://www.biotics.ai/", "https://techcrunch.com/2023/09/19/bioticsai-wants-to-improve-prenatal-ultrasound-scans-with-ai/", "https://techcrunch.com/2026/01/19/biotics-ai-battlefield-2023-gains-fda-approval-for-its-ai-powered-fetal-ultrasound-product/"]
+ },
+ {
+  "n": "De Oro Devices",
+  "match": "sure",
+  "w": "https://www.getnexstride.com/", "w_src": "https://www.getnexstride.com/newsroom/de-oro-devices-makes-walking-confidently-a-reality-for-parkinsons-patients/",
+  "fos": [
+   {"n": "Sidney Collin", "role": "fundadora y CEO", "src": "https://techfundingnews.com/female-led-startup-gets-2-8m-encounter-with-retired-engineer-led-to-building-gadget-fighting-parkinsons-disease-walk/"}
+  ],
+  "fin": [
+   {"r": "Seed", "a": "$2.8M", "d": "2022-06", "src": "https://techfundingnews.com/female-led-startup-gets-2-8m-encounter-with-retired-engineer-led-to-building-gadget-fighting-parkinsons-disease-walk/"}
+  ],
+  "mk": true, "mk_src": "https://www.getnexstride.com/", "mk_note": "NexStride a la venta ('Buy NexStride Now'); $500 según TFN, también vía Veterans Affairs",
+  "notes": "La web es la del producto NexStride ('a De Oro product'). La ronda Seed la lideró True Wealth Ventures, con AARP y StartUp Health entre otros. La web atribuye el desarrollo a Sidney Collin junto a Jack Brill, un paciente; no consta que Brill sea cofundador. Año de fundación no encontrado.",
+  "fuentes": ["https://www.getnexstride.com/", "https://www.getnexstride.com/newsroom/de-oro-devices-makes-walking-confidently-a-reality-for-parkinsons-patients/", "https://techfundingnews.com/female-led-startup-gets-2-8m-encounter-with-retired-engineer-led-to-building-gadget-fighting-parkinsons-disease-walk/"]
+ },
+ {
+  "n": "RxWare",
+  "match": "sure",
+  "w": "https://rxware.io/", "w_src": "https://rxware.io/",
+  "fos": [
+   {"n": "Yishai Knobel", "role": "cofundador y CEO", "src": "https://www.lftechnology.com/blogs/the-gateway-to-specialty-patient-journey"}
+  ],
+  "mk": true, "mk_src": "https://rxware.io/", "mk_note": "plataforma de software comercializada a fabricantes de medicamentos especializados (no es producto sanitario)",
+  "notes": "La web oficial no muestra equipo. El cargo de Knobel sale del fragmento de búsqueda de la página de LF Technology, que al abrirla tenía poco texto. No se encontraron rondas ni año.",
+  "fuentes": ["https://rxware.io/", "https://www.lftechnology.com/blogs/the-gateway-to-specialty-patient-journey"]
+ },
+ {
+  "n": "One Stop Wellness",
+  "match": "sure",
+  "w": "https://www.onestopwellness.com/", "w_src": "https://www.onestopwellness.com/",
+  "fos": [
+   {"n": "Romy Antoine", "role": "fundador y CEO", "src": "https://www.onestopwellness.com/about/"}
+  ],
+  "mk": true, "mk_src": "https://www.onestopwellness.com/", "mk_note": "programa de bienestar laboral a la venta 'desde $3 PEPM' (no es producto sanitario)",
+  "notes": "No hay año de fundación ni rondas en la web. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://www.onestopwellness.com/", "https://www.onestopwellness.com/about/"]
+ },
+ {
+  "n": "AvoMD",
+  "match": "sure",
+  "w": "https://www.avomd.com/", "w_src": "https://www.avomd.com/about",
+  "fos": [
+   {"n": "Joongheum Park", "role": "fundador, presidente ejecutivo y CPO", "src": "https://www.avomd.com/about", "li": "https://www.linkedin.com/in/joongheum-pj%E2%80%8B-park-md-931070137/", "li_src": "https://www.avomd.com/about"},
+   {"n": "Yair Saperstein", "role": "fundador y CEO", "src": "https://www.avomd.com/about", "li": "https://www.linkedin.com/in/yair-saperstein/", "li_src": "https://www.avomd.com/about"},
+   {"n": "Laurence Coman", "role": "fundador y COO", "src": "https://www.avomd.com/about", "li": "https://www.linkedin.com/in/laurence-coman/", "li_src": "https://www.avomd.com/about"}
+  ],
+  "fin": [
+   {"r": "Seed", "a": "$5 million", "d": "", "src": "https://fundraiseinsider.com/blog/avomd-secures-5m-seed-funding-to-revolutionize-clinical-app-development/"},
+   {"r": "Serie A", "a": "10 million US dollars", "d": "2026-04", "src": "https://www.asiae.co.kr/en/article/2026041710405316412"}
+  ],
+  "mk": true, "mk_src": "https://fundraiseinsider.com/blog/avomd-secures-5m-seed-funding-to-revolutionize-clinical-app-development/", "mk_note": "software en uso por hospitales; cerca de $1M de ingresos recurrentes anuales cuando cerró la seed",
+  "notes": "Ahora usa la marca 'Avo'. Fundraise Insider no fecha bien la seed (lleva fecha de septiembre de 2026); Founder Lodge e Indexed.vc, que no son fuentes admitidas, la sitúan el 2023-06-26. Indexed.vc da 2019 como año de fundación, y Present of AI menciona una seed de $3M en julio de 2021: ni lo uno ni lo otro se ha verificado.",
+  "fuentes": ["https://www.avomd.com/", "https://www.avomd.com/about", "https://fundraiseinsider.com/blog/avomd-secures-5m-seed-funding-to-revolutionize-clinical-app-development/", "https://www.asiae.co.kr/en/article/2026041710405316412"]
+ },
+ {
+  "n": "Canopie",
+  "match": "sure",
+  "w": "https://www.canopie.health/", "w_src": "https://www.canopie.health/",
+  "fos": [
+   {"n": "Anne Wanlund", "role": "fundadora y CEO", "src": "https://www.canopie.health/about"}
+  ],
+  "fin": [
+   {"r": "Seed", "a": "$3.7M", "d": "2024-09", "src": "https://www.canopie.health/post/canopie-secures-3-7m-in-funding-with-seed-round-to-expand-access-to-preventive-maternal-health-care"}
+  ],
+  "mk": true, "mk_src": "https://www.canopie.health/post/canopie-secures-3-7m-in-funding-with-seed-round-to-expand-access-to-preventive-maternal-health-care", "mk_note": "plataforma en uso con aseguradoras como GuideWell (caso de estudio con afiliadas)",
+  "notes": "La ronda Seed la colideraron Beta Boom y Aeroflow Health. Indexed.vc da 2022 como año de fundación, pero no es fuente admitida. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://www.canopie.health/", "https://www.canopie.health/about", "https://www.canopie.health/post/canopie-secures-3-7m-in-funding-with-seed-round-to-expand-access-to-preventive-maternal-health-care", "https://www.betaboom.com/magazine/article/canopie-raises-3-7-million-in-seed-round"]
+ },
+ {
+  "n": "Athelo Health",
+  "match": "sure",
+  "w": "https://athelohealth.com/", "w_src": "https://athelohealth.com/blog/qampa-with-breast-cancer-survivor-gemma-corby",
+  "notes": "La web oficial (athelohealth.com) devuelve 404 ahora mismo, tanto en la portada como en about y team: posible cierre o inactividad. El dominio sale en los resultados de búsqueda con contenido de blog propio. El vídeo de StartUp Health en YouTube presenta a Jessica Thurmond como 'Co-CEO & Co-founder'; no se ha podido confirmar en una fuente admitida, por eso no va en fos. Crunchbase cita como inversores a 1501 Health y StartUp Health (ronda 'Non-equity Assistance'); PitchBook, $225K en total. Ninguna de las dos cosas se ha verificado.",
+  "fuentes": ["https://athelohealth.com/", "https://www.wellmadehealth.com/client-stories/athelo-health", "https://www.crunchbase.com/organization/athenax/financial_details", "https://www.youtube.com/watch?v=fvL3FMWLRAM"]
+ },
+ {
+  "n": "Pear Suite",
+  "match": "sure",
+  "w": "https://www.pearsuite.com/", "w_src": "https://www.pearsuite.com/",
+  "y": "2021", "y_src": "https://www.pearsuite.com/about/",
+  "fos": [
+   {"n": "Colby Takeda", "role": "cofundador y CEO", "src": "https://www.pearsuite.com/about/"},
+   {"n": "Nick Lockett", "role": "cofundador y CTO", "src": "https://www.pearsuite.com/about/"}
+  ],
+  "fin": [
+   {"r": "Serie A", "a": "$7.6M", "d": "2025-10", "src": "https://www.pearsuite.com/post/pear-suite-secures-series-a-funding-to-power-community-health-workers-nationwide/"}
+  ],
+  "mk": true, "mk_src": "https://www.pearsuite.com/about/", "mk_note": "plataforma operativa con más de 100 organizaciones comunitarias (no es producto sanitario)",
+  "notes": "La web dice que 'empezó en 2021'. Tiene sede en Los Ángeles. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": ["https://www.pearsuite.com/", "https://www.pearsuite.com/about/", "https://www.pearsuite.com/post/pear-suite-secures-series-a-funding-to-power-community-health-workers-nationwide/"]
+ },
+ {
+  "n": "Momentum Health",
+  "match": "sure",
+  "w": "https://momentum.health/", "w_src": "https://momentum.health/",
+  "fos": [
+   {"n": "Philippe Miller", "role": "cofundador y CEO", "src": "https://momentum.health/about"},
+   {"n": "Evan Dimentberg", "role": "cofundador y COO", "src": "https://momentum.health/about"},
+   {"n": "Frank De Wijk", "role": "cofundador y CTO", "src": "https://momentum.health/about"},
+   {"n": "Jean Ouellet", "role": "cofundador y CMO", "src": "https://momentum.health/about"}
+  ],
+  "mk": true, "mk_src": "https://momentum.health/", "mk_note": "Momentum Spine con FDA 510(k) K232023 y licencia MDEL en Canadá; a la venta en EE. UU. y Canadá",
+  "notes": "No se encontraron año de fundación ni rondas. La web no enlaza perfiles de LinkedIn.",
+  "fuentes": ["https://momentum.health/", "https://momentum.health/about", "https://radaislice.com/fda/K232023"]
+ },
+ {
+  "n": "Wide Awake VR",
+  "match": "sure",
+  "w": "https://www.wideawakevr.com/", "w_src": "https://www.wideawakevr.com/",
+  "fos": [
+   {"n": "James Clarkson", "role": "cofundador y CMO", "src": "https://www.wideawakevr.com/the-team/"},
+   {"n": "David Wheeler", "role": "cofundador y CEO", "src": "https://www.wideawakevr.com/the-team/"},
+   {"n": "Joe Gough", "role": "cofundador y presidente", "src": "https://www.wideawakevr.com/the-team/"}
+  ],
+  "notes": "Marca WAVR; la empresa en LinkedIn es 'WAVR Wide Awake VR Inc'. No se encontraron año, rondas ni pruebas claras de comercialización (hay una página 'Pay Online', pero la de socios está vacía).",
+  "fuentes": ["https://www.wideawakevr.com/", "https://www.wideawakevr.com/the-team/", "https://www.wideawakevr.com/partners/"]
+ },
+ {
+  "n": "Clearwater",
+  "match": "sure",
+  "w": "https://clearwatersecurity.com/", "w_src": "https://clearwatersecurity.com/",
+  "fos": [
+   {"n": "Bob Chaput", "role": "fundador y CEO (en 2018)", "src": "https://clearwatersecurity.com/company-news/clearwater-compliance-named-fastest-growing-firm-consulting-magazine-2/"}
+  ],
+  "fin": [
+   {"r": "Inversión de capital riesgo (Altaris Capital Partners)", "a": "no divulgado", "d": "2018-01", "src": "https://clearwatersecurity.com/company-news/clearwater-compliance-named-fastest-growing-firm-consulting-magazine-2/"}
+  ],
+  "mk": true, "mk_src": "https://clearwatersecurity.com/", "mk_note": "software y servicios de ciberseguridad y cumplimiento HIPAA comercializados (no es producto sanitario)",
+  "notes": "Empresa consolidada, antes Clearwater Compliance (Nashville), con 'dos décadas' de experiencia según su web; no es una startup en fase temprana. Chaput ya es ex-CEO según su web personal. Altaris la vendió a Sunstone Partners según un post de LinkedIn, que no se usa como fuente. No consta el año de fundación.",
+  "fuentes": ["https://clearwatersecurity.com/", "https://clearwatersecurity.com/about-us/", "https://clearwatersecurity.com/company-news/clearwater-compliance-named-fastest-growing-firm-consulting-magazine-2/", "https://bobchaput.com/about/"]
+ },
+ {
+  "n": "Quit Genius",
+  "match": "sure",
+  "w": "https://www.pelagohealth.com/", "w_src": "https://www.pelagohealth.com/company/news/remeet-pelago-well-funded-quit-genius-rebrands-to-make-addiction-treatment-more-accessible/",
+  "y": "2017", "y_src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/",
+  "fos": [
+   {"n": "Yusuf Sherwani", "role": "cofundador y CEO", "src": "https://www.pelagohealth.com/blog/quit-genius-raises-64m-in-oversubscribed-series-b-funding-round/"},
+   {"n": "Maroof Ahmed", "role": "cofundador y COO", "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"},
+   {"n": "Sarim Siddiqui", "role": "cofundador y responsable de producto", "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"}
+  ],
+  "fin": [
+   {"r": "Serie B", "a": "$64M", "d": "2021-07", "src": "https://www.pelagohealth.com/blog/quit-genius-raises-64m-in-oversubscribed-series-b-funding-round/"},
+   {"r": "Serie C", "a": "$58 million", "d": "2024-03", "src": "https://www.pelagohealth.com/company/press-release/pelago-announces-58-million-series-c-funding-to-strengthen-leadership-in-substance-use-management/"}
+  ],
+  "mk": true, "mk_src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/", "mk_note": "clínica virtual con más de 100 clientes empresariales",
+  "notes": "Ahora se llama Pelago. TechCrunch da $151M captados en total y fundación en 2017; la web oficial no da el año. Pasó por Y Combinator.",
+  "fuentes": ["https://www.pelagohealth.com/", "https://www.pelagohealth.com/company/news/remeet-pelago-well-funded-quit-genius-rebrands-to-make-addiction-treatment-more-accessible/", "https://www.pelagohealth.com/blog/quit-genius-raises-64m-in-oversubscribed-series-b-funding-round/", "https://www.pelagohealth.com/company/press-release/pelago-announces-58-million-series-c-funding-to-strengthen-leadership-in-substance-use-management/", "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/", "https://www.builtinnyc.com/articles/quit-genius-raises-64m-series-b"]
+ },
+ {
+  "n": "Cecelia Health",
+  "match": "sure",
+  "w": "https://www.ceceliahealth.com/", "w_src": "https://www.ceceliahealth.com/",
+  "y": "2009", "y_src": "https://www.ceceliahealth.com/about-us/cecelias-story/",
+  "fos": [
+   {"n": "David Weingard", "role": "fundador", "src": "https://www.ceceliahealth.com/about-us/cecelias-story/"}
+  ],
+  "fin": [
+   {"r": "Serie B", "a": "$13 Million", "d": "2020-08", "src": "https://www.ceceliahealth.com/press-releases/"}
+  ],
+  "mk": true, "mk_src": "https://www.ceceliahealth.com/about-us/cecelias-story/", "mk_note": "consulta médica virtual de especialidad operando a nivel nacional en EE. UU.",
+  "notes": "Antes se llamaba Fit4D. Startup Intros dice que Fit4D se fundó en 2006, frente a 2009 en la web oficial: discrepancia sin resolver (fuente no admitida). La Serie B sale del listado de notas de prensa de su web, visto en el resultado de búsqueda. Tracxn y Owler, que no son fuentes admitidas, citan una ronda de $16.1M en junio de 2025.",
+  "fuentes": ["https://www.ceceliahealth.com/", "https://www.ceceliahealth.com/about-us/", "https://www.ceceliahealth.com/about-us/cecelias-story/", "https://www.ceceliahealth.com/press-releases/"]
+ },
+ {
+  "n": "Edamam",
+  "match": "sure",
+  "w": "https://www.edamam.com/", "w_src": "https://www.edamam.com/",
+  "fos": [
+   {"n": "Victor Penev", "role": "fundador y CEO", "src": "https://www.digitalwebsolutions.com/interview/victor-penev/"}
+  ],
+  "mk": true, "mk_src": "https://www.digitalwebsolutions.com/interview/victor-penev/", "mk_note": "APIs de datos nutricionales comercializadas a grandes plataformas (no es producto sanitario)",
+  "notes": "La página 'about' de la web da 403 o sale vacía. Startup Intros, que no es fuente admitida, da 2011 como año de fundación, en Nueva York. No se encontraron rondas.",
+  "fuentes": ["https://www.edamam.com/", "https://www.edamam.com/about/company/", "https://www.digitalwebsolutions.com/interview/victor-penev/"]
+ },
+ {
+  "n": "MindCo",
+  "match": "sure",
+  "w": "https://mindcohealth.com/", "w_src": "https://mindcohealth.com/",
+  "fos": [
+   {"n": "Emilio Goldenhersch", "role": "cofundador", "src": "https://www.coreangels.com/startup/mindco-health"},
+   {"n": "Nicolas Rosencovich", "role": "cofundador", "src": "https://www.coreangels.com/startup/mindco-health"}
+  ],
+  "notes": "Es MindCo Health (antes MindCotine): terapia de exposición con mindfulness en realidad virtual (VR-MET) para dejar de fumar y reducir el estrés. COREangels figura como inversor, sin importe ni fecha. La web no enlaza perfiles de LinkedIn. No se encontraron año ni pruebas claras de comercialización (la web solo ofrece programas para empleadores y aseguradoras).",
+  "fuentes": ["https://mindcohealth.com/", "https://www.coreangels.com/startup/mindco-health"]
+ }
+]

@@ -1,0 +1,655 @@
+[
+ {
+  "n": "Alvee",
+  "match": "sure",
+  "w": "https://alvee.ai/",
+  "w_src": "https://alvee.ai/about",
+  "y": "2021",
+  "y_src": "https://www.startuphealth.com/startup-health-blog/2023/07/13/alvees-ai-data-platform-gives-payors-providers-tools-to-advance-health-equity",
+  "fos": [
+   {
+    "n": "Nicole Cook",
+    "role": "fundadora y CEO",
+    "src": "https://alvee.ai/about"
+   }
+  ],
+  "fin": [],
+  "notes": "Nombre comercial Alvee Health (alvee.io/alveehealth.com redirigen a alvee.ai). La web no indica año; StartUp Health dice que la lanzó en julio de 2021 y TechCrunch Battlefield indica 2021. TechCrunch muestra $805,000 'Money Raised' (acumulado a 1 ene 2025, sin desglose de rondas), por eso no se lista ronda. Sin LinkedIn personal enlazado en la web.",
+  "fuentes": [
+   "https://alvee.ai/",
+   "https://alvee.ai/about",
+   "https://www.startuphealth.com/startup-health-blog/2023/07/13/alvees-ai-data-platform-gives-payors-providers-tools-to-advance-health-equity",
+   "https://techcrunch.com/startup-battlefield/company/alvee-health/"
+  ]
+ },
+ {
+  "n": "Gray OS",
+  "match": "sure",
+  "w": "https://gray-os.com/",
+  "w_src": "https://www.mcgill.ca/dobson/article/revolutionizing-cancer-care-logistics",
+  "y": "2019",
+  "y_src": "https://www.mcgill.ca/dobson/article/revolutionizing-cancer-care-logistics",
+  "fos": [
+   {
+    "n": "André Diamant",
+    "role": "cofundador y CEO",
+    "src": "https://gray-os.com/company"
+   },
+   {
+    "n": "Marc-André Renaud",
+    "role": "cofundador y CTO",
+    "src": "https://gray-os.com/company"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de ángeles (equity)",
+    "a": "CAD $1.25M",
+    "d": "2021-08",
+    "src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/",
+  "mk_note": "software GrayOS en uso en hospital canadiense (CHUM); no es dispositivo médico",
+  "notes": "Empresa: Gray Oncology Solutions (Montreal), producto GrayOS. BetaKit y District 3 citan también como fundadores a Louis-Martin Rousseau, Nadia Lahrichi y Jan Seuntjens; la web oficial los presenta como 'Founding Advisors'. BetaKit equipara CAD $1.25M a USD $1M. La web solo enlaza LinkedIn de empresa.",
+  "fuentes": [
+   "https://gray-os.com/",
+   "https://gray-os.com/company",
+   "https://www.mcgill.ca/dobson/article/revolutionizing-cancer-care-logistics",
+   "https://reporter.mcgill.ca/using-ai-to-help-cancer-patients/",
+   "https://betakit.com/healthcare-scheduling-platform-gray-oncology-draws-1-25-million-from-angel-investors/",
+   "https://www.district3.co/success-stories/gray-oncology"
+  ]
+ },
+ {
+  "n": "Hibiscus Health",
+  "match": "sure",
+  "w": "https://hibiscushealth.com/",
+  "w_src": "https://hibiscushealth.com/about",
+  "fos": [
+   {
+    "n": "Kavi Misri",
+    "role": "fundador y CEO",
+    "src": "https://hibiscushealth.com/about"
+   }
+  ],
+  "fin": [],
+  "notes": "La web actual se presenta como cribado de riesgo cardiometabólico (no específicamente diabetes tipo 1). CB Insights (solo resultado de búsqueda) cita a Sean Duffy como fundador y una ronda de $2M (dic 2023): no verificado, no incluido. Sin año de fundación en fuentes abiertas. Sin LinkedIn personal enlazado.",
+  "fuentes": [
+   "https://hibiscushealth.com/",
+   "https://hibiscushealth.com/about",
+   "https://www.startuphealth.com/startup-health-blog/2024/01/18/hibiscus-health-is-combining-the-latest-tech-tools-to-transform-diabetes-health"
+  ]
+ },
+ {
+  "n": "Hindsait",
+  "match": "sure",
+  "w": "https://hindsait.com/",
+  "w_src": "https://hindsait.com/about-us",
+  "y": "2013",
+  "y_src": "https://hindsait.com/about-us",
+  "fos": [
+   {
+    "n": "Pinaki Dasgupta",
+    "role": "fundador y CEO",
+    "src": "https://hindsait.com/about-us"
+   }
+  ],
+  "fin": [],
+  "notes": "Financiación: solo referencias en agregadores (Owler, PitchBook, CB Insights: aceleradoras SAP.iO, Hartford InsurTech Hub) sin importes verificables. Sin LinkedIn personal enlazado.",
+  "fuentes": [
+   "https://hindsait.com/",
+   "https://hindsait.com/about-us"
+  ]
+ },
+ {
+  "n": "Pelago",
+  "match": "sure",
+  "w": "https://pelagohealth.com/",
+  "w_src": "https://pelagohealth.com/",
+  "y": "2017",
+  "y_src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/",
+  "fos": [
+   {
+    "n": "Yusuf Sherwani",
+    "role": "cofundador y CEO",
+    "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"
+   },
+   {
+    "n": "Maroof Ahmed",
+    "role": "cofundador (COO)",
+    "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"
+   },
+   {
+    "n": "Sarim Siddiqui",
+    "role": "cofundador (jefe de producto)",
+    "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C",
+    "a": "$58M",
+    "d": "2024-03",
+    "src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/",
+  "mk_note": "clínica virtual con más de 100 clientes empresariales (servicio, no dispositivo)",
+  "notes": "Antes Quit Genius. TechCrunch: total $151M; Serie B de $64M unos dos años y medio antes (sin fecha exacta en la fuente). Multiples.vc (búsqueda) da $153M en 6 rondas. Página de equipo no accesible (500/404); sin LinkedIn personal.",
+  "fuentes": [
+   "https://pelagohealth.com/",
+   "https://techcrunch.com/2024/03/28/yc-backed-pelago-a-virtual-clinic-for-addiction-treatment-raises-58m-series-c/"
+  ]
+ },
+ {
+  "n": "BetterMeal AI",
+  "match": "sure",
+  "w": "https://www.pillarbiome.com/",
+  "w_src": "https://www.pillarbiome.com/",
+  "fos": [
+   {
+    "n": "Swathi Arulguppe Nagendra",
+    "role": "fundadora y CEO",
+    "src": "https://www.pillarbiome.com/"
+   }
+  ],
+  "fin": [],
+  "notes": "bettermeal.ai devuelve 404. CB Insights (resultado de búsqueda, no abierto) indica cambio de nombre de BetterMeal AI a PillarBiome; la web de PillarBiome (microbioma intestinal) tiene la misma fundadora. Ni la web ni fi.co confirman explícitamente el cambio de nombre. Año: buscadores citan 2020, no verificado.",
+  "fuentes": [
+   "https://www.pillarbiome.com/",
+   "https://fi.co/insight/bettermeal-ai-your-personal-ai-nutritionist"
+  ]
+ },
+ {
+  "n": "HealthMe",
+  "match": "sure",
+  "w": "https://www.healthme.ai/",
+  "w_src": "https://www.healthme.ai/about/",
+  "y": "2016",
+  "y_src": "https://www.healthme.ai/about/",
+  "fos": [
+   {
+    "n": "Michael Havig",
+    "role": "fundador y CEO (cirujano ortopédico)",
+    "src": "https://www.healthme.ai/about/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.newswire.com/news/healthme-announces-new-partnership-with-kansas-city-orthopedic-alliance-22027257",
+  "mk_note": "plataforma de precios/pago en uso por clínicas (KCOA, 2023); no es dispositivo",
+  "notes": "healthmedocs.com redirige a healthme.ai (HealthMe Technology, Inc., Naples, Florida). La nota de Newswire escribe 'Michael Having' (errata). Sin LinkedIn personal enlazado.",
+  "fuentes": [
+   "https://www.healthme.ai/",
+   "https://www.healthme.ai/about/",
+   "https://www.newswire.com/news/healthme-announces-new-partnership-with-kansas-city-orthopedic-alliance-22027257"
+  ]
+ },
+ {
+  "n": "LAKKA Health",
+  "match": "sure",
+  "w": "https://www.lakkahealth.com/",
+  "w_src": "https://www.lakkahealth.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "LAKKA Health Oy (Tampere, Finlandia); producto Siiring, tensiómetro de dedo miniaturizado. La web cita a Sami Lakka como CEO, sin indicar que sea fundador: no incluido. Sin año ni rondas verificables (beca de la Fundación Gates mencionada solo en LinkedIn, no usado).",
+  "fuentes": [
+   "https://www.lakkahealth.com/",
+   "https://www.lakkahealth.com/company"
+  ]
+ },
+ {
+  "n": "Pramana Pharmaceuticals",
+  "match": "sure",
+  "w": "https://www.pramanapharma.com/",
+  "w_src": "https://www.pramanapharma.com/",
+  "fos": [
+   {
+    "n": "Diane Alexander",
+    "role": "cofundadora y CEO",
+    "src": "https://www.biospace.com/press-releases/pramana-pharmaceuticals-awarded-usd-1-million-from-the-alzheimers-association"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención no dilutiva (Alzheimer's Association)",
+    "a": "USD $1 million",
+    "d": "2026-01",
+    "src": "https://www.biospace.com/press-releases/pramana-pharmaceuticals-awarded-usd-1-million-from-the-alzheimers-association"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biospace.com/press-releases/pramana-pharmaceuticals-awarded-usd-1-million-from-the-alzheimers-association",
+  "mk_note": "fármaco en desarrollo IND-enabling (PRM-914)",
+  "notes": "Vancouver (Canadá). StartUp Health: reunión fundacional en 2015 e investigación bajo la marca Pramana desde 2016; no hay año de fundación explícito. CB Insights (búsqueda) cita a Venky Soundararajan como fundador. El foco actual es Alzheimer/neurodegeneración, no solo DT1. La web no tiene página de equipo accesible.",
+  "fuentes": [
+   "https://www.pramanapharma.com/",
+   "https://www.startuphealth.com/startup-health-blog/2023/08/17/pramanas-biotech-discoveries-could-spark-a-revolution-in-type-1-diabetes-management",
+   "https://www.biospace.com/press-releases/pramana-pharmaceuticals-awarded-usd-1-million-from-the-alzheimers-association"
+  ]
+ },
+ {
+  "n": "Kinometrix",
+  "match": "sure",
+  "w": "https://kinometrix.com/",
+  "w_src": "https://kinometrix.com/about-us/",
+  "fos": [
+   {
+    "n": "Devina Desai",
+    "role": "fundadora y CEO",
+    "src": "https://kinometrix.com/about-us/",
+    "li": "https://www.linkedin.com/in/devina-h-desai/",
+    "li_src": "https://kinometrix.com/about-us/"
+   }
+  ],
+  "fin": [],
+  "notes": "Producto K-FRAS (riesgo de caídas). La web menciona una subvención del Commonwealth Commercialization Fund (VIPC) y cartera de Angel Star Ventures, sin importes. Año de fundación discrepante en buscadores (2018 vs 2021), no verificado. CB Insights cita también a Shantanu Nigam como fundador (no verificado).",
+  "fuentes": [
+   "https://kinometrix.com/",
+   "https://kinometrix.com/about-us/"
+  ]
+ },
+ {
+  "n": "Personal Remedies",
+  "match": "sure",
+  "w": "https://personalremedies.com/",
+  "w_src": "https://personalremedies.com/",
+  "fos": [
+   {
+    "n": "Mory Bahar",
+    "role": "fundador, presidente y CEO",
+    "src": "https://sessionize.com/MoryBahar",
+    "li": "https://www.linkedin.com/in/morybahar",
+    "li_src": "https://personalremedies.com/teams-partners"
+   },
+   {
+    "n": "George Sprenkle",
+    "role": "cofundador y CFO",
+    "src": "https://personalremedies.com/teams-partners",
+    "li": "https://www.linkedin.com/in/george-sprenkle",
+    "li_src": "https://personalremedies.com/teams-partners"
+   }
+  ],
+  "fin": [],
+  "notes": "La web llama a Mory Bahar 'President & CEO'; su condición de fundador consta en su perfil de Sessionize. Los enlaces de LinkedIn de la página de equipo no tienen texto; se asignan por el nombre en la URL. Nota de prensa 2018 (EIN Presswire) sobre su API. Sin año de fundación verificado.",
+  "fuentes": [
+   "https://personalremedies.com/",
+   "https://personalremedies.com/teams-partners",
+   "https://sessionize.com/MoryBahar",
+   "https://www.einpresswire.com/article/450708609/personal-remedies-releases-an-open-api-for-chronic-care-management"
+  ]
+ },
+ {
+  "n": "Enhance-d",
+  "match": "sure",
+  "w": "https://www.enhance-d.com/",
+  "w_src": "https://www.enhance-d.com/about",
+  "fos": [
+   {
+    "n": "Sam Scott",
+    "role": "cofundador, CEO y director científico",
+    "src": "https://www.enhance-d.com/about",
+    "li": "https://www.linkedin.com/in/sam-scott-phd-620a97a2/",
+    "li_src": "https://www.enhance-d.com/about"
+   },
+   {
+    "n": "Henry Aspden",
+    "role": "cofundador y CTO",
+    "src": "https://www.enhance-d.com/about",
+    "li": "https://www.linkedin.com/in/henryaspden/",
+    "li_src": "https://www.enhance-d.com/about"
+   },
+   {
+    "n": "Fede Fontana",
+    "role": "cofundador",
+    "src": "https://www.enhance-d.com/about"
+   },
+   {
+    "n": "Felipe Maturana",
+    "role": "cofundador",
+    "src": "https://www.enhance-d.com/about"
+   },
+   {
+    "n": "Fabio Saviozzi",
+    "role": "cofundador",
+    "src": "https://www.enhance-d.com/about"
+   }
+  ],
+  "fin": [],
+  "notes": "Sociedad: Sestante Analytics AG (pie de la web). StartUp Health (2023) daba a Felipe Mattioni Maturana como CTO y a Fabio Saviozzi como CCO; la web actual pone a Henry Aspden como CTO. Los cofundadores dejaron sus empleos en octubre de 2022 (no es año de fundación explícito).",
+  "fuentes": [
+   "https://www.enhance-d.com/",
+   "https://www.enhance-d.com/about",
+   "https://www.startuphealth.com/startup-health-blog/2023/05/03/enhance-d-delivers-digital-diabetes-management-tools-previously-reserved-for-elite-athletes"
+  ]
+ },
+ {
+  "n": "BodiMetrics",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Neil Friedman",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/2023/11/02/bodimetrics-introduces-the-first-fda-cleared-pulse-ox-wearable-that-works-with-darker-skin"
+   },
+   {
+    "n": "Mark Goettling",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/2023/11/02/bodimetrics-introduces-the-first-fda-cleared-pulse-ox-wearable-that-works-with-darker-skin"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/2023/11/02/bodimetrics-introduces-the-first-fda-cleared-pulse-ox-wearable-that-works-with-darker-skin",
+  "mk_note": "anillo circul pro con FDA 510(k); venta en Walmart, Amazon, etc.",
+  "notes": "bodimetrics.com responde pero sin contenido legible (página dinámica), por lo que no se confirma la web ni LinkedIn. Año de fundación no verificado.",
+  "fuentes": [
+   "https://www.startuphealth.com/startup-health-blog/2023/11/02/bodimetrics-introduces-the-first-fda-cleared-pulse-ox-wearable-that-works-with-darker-skin",
+   "https://www.bodimetrics.com"
+  ]
+ },
+ {
+  "n": "DatosX",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Robin Roberts",
+    "role": "cofundador, CEO y presidente",
+    "src": "https://www.wpunj.edu/articles/news/2025-02-26/50-alumni-under-50-robin-roberts-01-ms-04/"
+   }
+  ],
+  "fin": [],
+  "notes": "datosX Digital Health Labs, escisión de Novartis (independiente desde octubre de 2023 según StartUp Health). datosx.com es otra empresa (consultora). Un directorio apunta a datosxdhl.com, pero la página no muestra contenido legible: web sin confirmar.",
+  "fuentes": [
+   "https://startuphealth.com/startup-health-blog/2024/01/11/datosx-accelerates-innovation-by-validating-digital-health-technologies",
+   "https://www.wpunj.edu/articles/news/2025-02-26/50-alumni-under-50-robin-roberts-01-ms-04/",
+   "https://www.datosx.com/index.html",
+   "https://datosxdhl.com"
+  ]
+ },
+ {
+  "n": "Perceiv AI",
+  "match": "sure",
+  "w": "https://www.perceiv.ai/",
+  "w_src": "https://www.perceiv.ai/about-us",
+  "y": "2018",
+  "y_src": "https://betakit.com/perceiv-ai-raises-1-5-million-to-better-predict-the-progression-of-diseases/",
+  "fos": [
+   {
+    "n": "Christian Dansereau",
+    "role": "fundador y CEO",
+    "src": "https://www.perceiv.ai/about-us",
+    "li": "https://www.linkedin.com/in/cdansereau/",
+    "li_src": "https://www.perceiv.ai/about-us"
+   },
+   {
+    "n": "César Laurent",
+    "role": "fundador y CTO",
+    "src": "https://www.perceiv.ai/about-us",
+    "li": "https://www.linkedin.com/in/cesarlaurent/",
+    "li_src": "https://www.perceiv.ai/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Primera ronda de capital riesgo",
+    "a": "$1.5 million",
+    "d": "2022-12",
+    "src": "https://betakit.com/perceiv-ai-raises-1-5-million-to-better-predict-the-progression-of-diseases/"
+   }
+  ],
+  "notes": "Montreal. La web no da año; BetaKit dice 2018 (buscadores citan también 2017). BetaKit: casi medio millón en subvenciones en 2019-2020 (sin desglose). Los enlaces de LinkedIn de la web pasan por redirección de Google. Solicitada designación Breakthrough de la FDA según BetaKit.",
+  "fuentes": [
+   "https://www.perceiv.ai/",
+   "https://www.perceiv.ai/about-us",
+   "https://betakit.com/perceiv-ai-raises-1-5-million-to-better-predict-the-progression-of-diseases/",
+   "https://www.prnewswire.com/news-releases/perceiv-ai-announces-an-investment-of-1-5m-from-strategic-and-institutional-investors-to-support-the-expansion-of-its-prognostic-platform-foresighttm-301697838.html"
+  ]
+ },
+ {
+  "n": "Diatech Diabetes",
+  "match": "sure",
+  "y": "2018",
+  "y_src": "https://eng.famu.fsu.edu/news/grit-and-determination-were-key-diatech-diabetes-engineering-alumni-entrepreneurs",
+  "fos": [
+   {
+    "n": "John Wilcox",
+    "role": "cofundador y CEO",
+    "src": "https://www.breakthrought1d.org/for-the-media/press-releases/deka-research-development-completes-acquisition-of-diatech-diabetes-core-assets-and-ip/"
+   },
+   {
+    "n": "Luis E. Blanco",
+    "role": "cofundador y CTO",
+    "src": "https://www.breakthrought1d.org/for-the-media/press-releases/deka-research-development-completes-acquisition-of-diatech-diabetes-core-assets-and-ip/"
+   },
+   {
+    "n": "Nick Cooper",
+    "role": "cofundador",
+    "src": "https://eng.famu.fsu.edu/news/grit-and-determination-were-key-diatech-diabetes-engineering-alumni-entrepreneurs"
+   },
+   {
+    "n": "JC Gray",
+    "role": "cofundador",
+    "src": "https://eng.famu.fsu.edu/news/grit-and-determination-were-key-diatech-diabetes-engineering-alumni-entrepreneurs"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (NIH/NIDDK)",
+    "a": "$300,000",
+    "d": "2021",
+    "src": "https://eng.famu.fsu.edu/news/grit-and-determination-were-key-diatech-diabetes-engineering-alumni-entrepreneurs"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.breakthrought1d.org/for-the-media/press-releases/diatech-diabetes-receives-jdrf-award-to-advance-novel-software-platform-for-monitoring-insulin-pump-infusion-set-failure/",
+  "mk_note": "SmartFusion en fase preclínica (2023)",
+  "notes": "En octubre de 2025 DEKA Research & Development adquirió sus activos principales y PI; el dominio diatechdiabetes.com redirige a esa nota de Breakthrough T1D, por lo que no hay web propia. Premio Breakthrough T1D (IDDP) en junio de 2023 sin importe publicado. La nota de 2023 solo nombra a Wilcox y Blanco como cofundadores; FAMU-FSU (2021) cita cuatro.",
+  "fuentes": [
+   "https://www.breakthrought1d.org/for-the-media/press-releases/deka-research-development-completes-acquisition-of-diatech-diabetes-core-assets-and-ip/",
+   "https://www.breakthrought1d.org/for-the-media/press-releases/diatech-diabetes-receives-jdrf-award-to-advance-novel-software-platform-for-monitoring-insulin-pump-infusion-set-failure/",
+   "https://eng.famu.fsu.edu/news/grit-and-determination-were-key-diatech-diabetes-engineering-alumni-entrepreneurs"
+  ]
+ },
+ {
+  "n": "LumosTech",
+  "match": "sure",
+  "w": "https://lumos.tech/",
+  "w_src": "https://lumos.tech/pages/about",
+  "fos": [
+   {
+    "n": "Biquan Luo",
+    "role": "fundadora y CEO",
+    "src": "https://lumos.tech/pages/about"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://lumos.tech/",
+  "mk_note": "Lumos Mask a la venta en su tienda online (producto de consumo)",
+  "notes": "Nacida en Stanford. Stanford Daily (2015) presentaba a Vanessa Burns como CEO de LumosTech; buscadores la citan como cofundadora, no confirmado en fuente abierta. Sin año explícito en la web. No se encontró fuente sobre 'special ops'.",
+  "fuentes": [
+   "https://lumos.tech/",
+   "https://lumos.tech/pages/about",
+   "https://stanforddaily.com/2015/08/18/stanford-developed-sleep-mask-claims-to-cure-jet-lag/"
+  ]
+ },
+ {
+  "n": "Dentistry.One",
+  "match": "sure",
+  "w": "https://dentistry.one/",
+  "w_src": "https://dentistry.one/pages/about-us",
+  "fos": [
+   {
+    "n": "Brant Herman",
+    "role": "fundador y CEO",
+    "src": "https://dentistry.one/pages/about-us"
+   },
+   {
+    "n": "Bob Bellhouse",
+    "role": "fundador y COO",
+    "src": "https://dentistry.one/pages/about-us"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://dentistry.one/",
+  "mk_note": "servicio de teleodontología operativo cubierto por seguros",
+  "notes": "Lanzada por MouthWatch en 2023 (Dentistry33, 2 mar 2023); no se da año de fundación como empresa. Sin LinkedIn personal enlazado.",
+  "fuentes": [
+   "https://dentistry.one/",
+   "https://dentistry.one/pages/about-us",
+   "https://www.dentistry33.com/companies/news/1974/mouthwatch-introduces-dentistry-one.html"
+  ]
+ },
+ {
+  "n": "QuLab",
+  "match": "sure",
+  "w": "https://www.qulabmedical.com/",
+  "w_src": "https://www.qulabmedical.com/",
+  "y": "2016",
+  "y_src": "https://www.breakthrought1d.org/for-the-media/press-releases/qulab-medical-receives-award-from-jdrf-to-advance-development-of-minimally-invasive-dual-continual-glucose-and-ketone-monitoring-patch-for-t1d/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/2023/12/14/qulabs-nanotechnology-monitors-multiple-metabolites-on-one-minimally-invasive-patch",
+  "mk_note": "parche multimetabolito en desarrollo",
+  "notes": "QuLab Medical Ltd (Herzliya, Israel); la web solo muestra 'Coming soon'. Idan Tamir es CEO (StartUp Health) y Sharon Lefler desarrolló la tecnología en la Universidad de Tel Aviv, pero ninguna fuente abierta los califica de fundadores. Premio Breakthrough T1D (junio 2023) sin importe.",
+  "fuentes": [
+   "https://www.qulabmedical.com/",
+   "https://www.startuphealth.com/startup-health-blog/2023/12/14/qulabs-nanotechnology-monitors-multiple-metabolites-on-one-minimally-invasive-patch",
+   "https://www.breakthrought1d.org/for-the-media/press-releases/qulab-medical-receives-award-from-jdrf-to-advance-development-of-minimally-invasive-dual-continual-glucose-and-ketone-monitoring-patch-for-t1d/",
+   "https://thesiliconreview.com/magazine/profile/qulab-medical-innovator-revolutionizing-diabetes-prevention/"
+  ]
+ },
+ {
+  "n": "MedCoShare",
+  "match": "sure",
+  "w": "https://www.medcoshare.com/",
+  "w_src": "https://www.medcoshare.com/our-team",
+  "fos": [
+   {
+    "n": "Ronak Vyas",
+    "role": "cofundador y CEO",
+    "src": "https://www.medcoshare.com/our-team",
+    "li": "https://www.linkedin.com/in/ronakv/",
+    "li_src": "https://www.medcoshare.com/our-team"
+   },
+   {
+    "n": "Greg Goldmacher",
+    "role": "cofundador",
+    "src": "https://www.medcoshare.com/our-team"
+   },
+   {
+    "n": "Anthony Khan",
+    "role": "cofundador y COO",
+    "src": "https://www.medcoshare.com/our-team"
+   },
+   {
+    "n": "Amit Mundade",
+    "role": "cofundador",
+    "src": "https://www.medcoshare.com/our-team"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.inquirer.com/business/health/medical-offices-philadelphia-startup-medcoshare-appointments-coworking-ama-20200805.html",
+  "mk_note": "primer espacio abierto en Fishtown (Filadelfia), 2020; no es dispositivo",
+  "notes": "El enlace de LinkedIn de la web no tiene texto; se asigna a Ronak Vyas por la URL. Primer contrato de alquiler en enero de 2020 (StartUp Health); sin año de fundación explícito. StartUp Health menciona inversores iniciales y una campaña sin importes.",
+  "fuentes": [
+   "https://www.medcoshare.com/",
+   "https://www.medcoshare.com/our-team",
+   "https://www.startuphealth.com/startup-health-blog/2023/10/12/medcoshare-is-revitalizing-independent-healthcare-practices-through-medical-co-working-spaces",
+   "https://www.inquirer.com/business/health/medical-offices-philadelphia-startup-medcoshare-appointments-coworking-ama-20200805.html"
+  ]
+ },
+ {
+  "n": "Careteam",
+  "match": "sure",
+  "w": "https://www.getcareteam.com/",
+  "w_src": "https://www.getcareteam.com/about/about-us",
+  "fos": [
+   {
+    "n": "Alexandra T. Greenhill",
+    "role": "fundadora, CEO y directora médica",
+    "src": "https://www.newventuresbc.com/where-are-they-now-careteam-is-now-used-by-large-health-organizations-in-bc-and-ontario/",
+    "li": "https://www.linkedin.com/in/atgreenhill/",
+    "li_src": "https://www.getcareteam.com/about/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Premio (Vancity Social Venture, New Ventures BC)",
+    "a": "$17,000",
+    "d": "2018",
+    "src": "https://www.newventuresbc.com/where-are-they-now-careteam-is-now-used-by-large-health-organizations-in-bc-and-ontario/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.newventuresbc.com/where-are-they-now-careteam-is-now-used-by-large-health-organizations-in-bc-and-ontario/",
+  "mk_note": "SaaS vendido a organizaciones sanitarias de BC y Ontario",
+  "notes": "Careteam Technologies (Vancouver). Otros posibles cofundadores (Rob Attwell, COO, enlazado en la web; Kevin Lysyk) solo en TheOrg/MarketScreener, no incluidos. Año: Gust (búsqueda) indica oct. 2016, no verificado. CB Insights da $1.58M total vs otra fuente $4.47M.",
+  "fuentes": [
+   "https://www.getcareteam.com/",
+   "https://www.getcareteam.com/about/about-us",
+   "https://www.newventuresbc.com/where-are-they-now-careteam-is-now-used-by-large-health-organizations-in-bc-and-ontario/"
+  ]
+ },
+ {
+  "n": "Modern Ritual Health",
+  "match": "sure",
+  "w": "https://modernritual.com/",
+  "w_src": "https://modernritual.com/pages/about-mr",
+  "fos": [
+   {
+    "n": "Elianna Goldstein",
+    "role": "cofundadora",
+    "src": "https://modernritual.com/pages/about-mr",
+    "li": "https://www.linkedin.com/in/ekg919/",
+    "li_src": "https://modernritual.com/pages/about-mr"
+   },
+   {
+    "n": "Beth Goldstein",
+    "role": "cofundadora (dermatóloga)",
+    "src": "https://modernritual.com/pages/about-mr"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://modernritual.com/",
+  "mk_note": "servicio de dermatología virtual para proveedores en funcionamiento",
+  "notes": "getmr.com redirige a modernritual.com (© SKINVEST). El enlace LinkedIn de Elianna se asigna por orden/URL. Año discrepante en buscadores (2018 vs 2020), no verificado; la web cita 2018 como año del diagnóstico del padre. CB Insights (búsqueda): $900K en mayo 2023, no verificado.",
+  "fuentes": [
+   "https://modernritual.com/",
+   "https://modernritual.com/pages/about-mr"
+  ]
+ },
+ {
+  "n": "Ambrosia",
+  "match": "sure",
+  "w": "https://www.ambrosiasys.com/",
+  "w_src": "https://www.ambrosiasys.com/",
+  "y": "2016",
+  "y_src": "https://www.ambrosiasys.com/",
+  "fos": [
+   {
+    "n": "Piyush Gupta",
+    "role": "fundador y CEO",
+    "src": "https://www.startuphealth.com/startup-health-blog/2023/11/30/ambrosia-systems-is-designing-an-affordable-non-invasive-cgm-for-low-resource-settings"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/2023/11/30/ambrosia-systems-is-designing-an-affordable-non-invasive-cgm-for-low-resource-settings",
+  "mk_note": "transmisor BluCon y apps en uso en todo el mundo; tienda en su web",
+  "notes": "Ambrosia Systems, Inc. (San Francisco). Sin LinkedIn personal enlazado (solo de empresa).",
+  "fuentes": [
+   "https://www.ambrosiasys.com/",
+   "https://www.ambrosiasys.com/about-us-2/",
+   "https://www.startuphealth.com/startup-health-blog/2023/11/30/ambrosia-systems-is-designing-an-affordable-non-invasive-cgm-for-low-resource-settings"
+  ]
+ }
+]

@@ -1,0 +1,713 @@
+[
+ {
+  "n": "NeuroEM",
+  "match": "sure",
+  "w": "https://www.neuroem.com/",
+  "w_src": "https://www.neuroem.com/",
+  "fos": [
+   {
+    "n": "Gary Arendash",
+    "role": "fundador y científico emérito",
+    "src": "https://www.neuroem.com/about-neuroem"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (rondas iniciales de una ampliación de $5M)",
+    "a": "$1.33M",
+    "d": "2025-06",
+    "src": "https://www.biospace.com/press-releases/neuroem-therapeuticsr-closes-initial-rounds-in-5-million-equity-raise-to-commercialize-drug-free-alzheimers-treatment"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biospace.com/press-releases/neuroem-therapeuticsr-closes-initial-rounds-in-5-million-equity-raise-to-commercialize-drug-free-alzheimers-treatment",
+  "mk_note": "primer producto (gorro de uso domiciliario) en desarrollo; Breakthrough Device FDA, no aprobado",
+  "notes": "NeuroEM Therapeutics, Inc. (Tampa, EE. UU.). La web no indica año de fundación (solo que el hallazgo de Arendash fue en 2009). La web solo enlaza el LinkedIn de empresa, no perfiles personales. Lanzó la filial Wavium en 2025 (según búsqueda, no verificado).",
+  "fuentes": [
+   "https://www.neuroem.com/",
+   "https://www.neuroem.com/about-neuroem",
+   "https://www.neuroem.com/neuroem-story",
+   "https://www.biospace.com/press-releases/neuroem-therapeuticsr-closes-initial-rounds-in-5-million-equity-raise-to-commercialize-drug-free-alzheimers-treatment",
+   "https://www.startuphealth.com/startup-health-blog/neuroem-uses-radio-frequencies-to-reverse-cognitive-decline-from-alzheimers"
+  ]
+ },
+ {
+  "n": "InsulinSaver",
+  "match": "sure",
+  "w": "https://insulinsaver.se/",
+  "w_src": "https://insulinsaver.se/",
+  "fos": [
+   {
+    "n": "Hanna Dahl",
+    "role": "cofundadora",
+    "src": "https://insulinsaver.se/"
+   },
+   {
+    "n": "Oskar Dahl",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/goodbye-wasted-insulin-insulinsaver-helps-people-with-diabetes-keep-their-medications-effective"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://insulinsaver.se/",
+  "mk_note": "sensor de temperatura y bolsa a la venta en su tienda online; StartUp Health indica marcado CE",
+  "notes": "InsulinSaver AB (Suecia). Año de fundación no encontrado en la web. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://insulinsaver.se/",
+   "https://insulinsaver.se/info/",
+   "https://www.startuphealth.com/startup-health-blog/goodbye-wasted-insulin-insulinsaver-helps-people-with-diabetes-keep-their-medications-effective"
+  ]
+ },
+ {
+  "n": "C. Light Technologies",
+  "match": "sure",
+  "w": "https://www.clighttechnologies.com/",
+  "w_src": "https://www.clighttechnologies.com/",
+  "fos": [
+   {
+    "n": "Christy Sheehy-Bensinger",
+    "role": "cofundadora y CEO",
+    "src": "https://www.clighttechnologies.com/",
+    "li": "https://www.linkedin.com/in/christy-k-sheehy-bensinger-phd-2b547037/",
+    "li_src": "https://www.clighttechnologies.com/"
+   },
+   {
+    "n": "Joe Xing",
+    "role": "cofundador y CTO",
+    "src": "https://www.clighttechnologies.com/",
+    "li": "https://www.linkedin.com/in/joe-xing-ai/",
+    "li_src": "https://www.clighttechnologies.com/"
+   },
+   {
+    "n": "Jacqueline Theis",
+    "role": "cofundadora (en la web figura como CMO)",
+    "src": "https://ipira.berkeley.edu/c-light-technologies-inc",
+    "li": "https://www.linkedin.com/in/jacqueline-theis-od-faao/",
+    "li_src": "https://www.clighttechnologies.com/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.ophthalmologytimes.com/view/fda-clears-c-light-to-market-retinal-eye-movement-monitor-retitrack-",
+  "mk_note": "Retitrack con 510(k) FDA (mayo 2023) como monitor de movimiento ocular; uso en Alzheimer no aprobado",
+  "notes": "Spin-off de UC Berkeley. Año de fundación no confirmado: CB Insights/StartupIntros (resultados de búsqueda) dicen 2014; un artículo de evangelist.org sugiere 2015. Financiación sin importes verificables (inversión ADDF, 'seed funding milestone' en 2023). Dominio clighttech.com con certificado caducado; la web vigente es clighttechnologies.com (enlazada por StartUp Health).",
+  "fuentes": [
+   "https://www.clighttechnologies.com/",
+   "https://ipira.berkeley.edu/c-light-technologies-inc",
+   "https://www.ophthalmologytimes.com/view/fda-clears-c-light-to-market-retinal-eye-movement-monitor-retitrack-",
+   "https://www.startuphealth.com/startup-health-blog/startup-health-announces-first-companies-to-join-alzheimers-moonshot-community"
+  ]
+ },
+ {
+  "n": "Esya Labs",
+  "match": "sure",
+  "w": "https://www.esyalabs.com/",
+  "w_src": "https://www.esyalabs.com/",
+  "y": "2018",
+  "y_src": "https://cen.acs.org/analytical-chemistry/diagnostics/Yamuna-Krishnan-goal-Find-drugs-for-neurodegenerative-diseases/98/i9",
+  "fos": [
+   {
+    "n": "Dhivya Venkat",
+    "role": "cofundadora y CEO",
+    "src": "https://polsky.uchicago.edu/2021/03/08/esya-labs-leads-paradigm-shift-in-alzheimers-using-novel-biomarkers-and-ai-for-revolutionary-360-perspective-of-disease/"
+   },
+   {
+    "n": "Yamuna Krishnan",
+    "role": "cofundadora y CSO",
+    "src": "https://polsky.uchicago.edu/2021/03/08/esya-labs-leads-paradigm-shift-in-alzheimers-using-novel-biomarkers-and-ai-for-revolutionary-360-perspective-of-disease/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "more than $1 million",
+    "d": "",
+    "src": "https://polsky.uchicago.edu/2021/03/08/esya-labs-leads-paradigm-shift-in-alzheimers-using-novel-biomarkers-and-ai-for-revolutionary-360-perspective-of-disease/"
+   }
+  ],
+  "notes": "Spin-off de la Universidad de Chicago (lab de Krishnan). Año solo visto en fragmento de búsqueda de C&EN (no abierto). Ronda seed: Polsky (marzo 2021) dice 'last year' sin fecha exacta; Dealroom/Caplight (búsqueda) citan $2.0M seed / $2.1M total. Ofrece ensayos de investigación (servicio para pharma); sin evidencia clara de producto sanitario en mercado.",
+  "fuentes": [
+   "https://www.esyalabs.com/",
+   "https://www.esyalabs.com/resources.html",
+   "https://polsky.uchicago.edu/2021/03/08/esya-labs-leads-paradigm-shift-in-alzheimers-using-novel-biomarkers-and-ai-for-revolutionary-360-perspective-of-disease/",
+   "https://cen.acs.org/analytical-chemistry/diagnostics/Yamuna-Krishnan-goal-Find-drugs-for-neurodegenerative-diseases/98/i9",
+   "https://www.startuphealth.com/startup-health-blog/esya-labs-is-putting-a-new-spin-on-brain-health-diagnostics"
+  ]
+ },
+ {
+  "n": "ALZpath",
+  "match": "sure",
+  "w": "https://alzpath.bio/",
+  "w_src": "https://alzpath.bio/",
+  "y": "2020",
+  "y_src": "https://dealroom.co/news/146875-alzpath-files-for-10-4m-series-a-to-scale-blood-based-alzheimers-tests/",
+  "fos": [
+   {
+    "n": "Jerre Stead",
+    "role": "cofundador y presidente del consejo",
+    "src": "https://alzpath.bio/about/"
+   },
+   {
+    "n": "Eric Reiman",
+    "role": "cofundador",
+    "src": "https://alzpath.bio/about/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://alzpath.bio/roche-receives-fda-clearance-for-elecsys-ptau217-advancing-alzheimers-disease-assessment-across-primary-and-specialty-care/",
+  "mk_note": "su anticuerpo pTau217 se usa en tests en sangre disponibles, vía licencias (Roche, Quanterix, Abbott)",
+  "notes": "Año 2020 solo en fragmento de Dealroom (página 403). Dealroom indica una solicitud ante la SEC (ago. 2026) para levantar $10.411.219 en Serie A (no consta cierre); agregadores (Fundup, The Company Check) citan Serie A de $8.41M en jul. 2026: no verificado en fuente admitida. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://alzpath.bio/",
+   "https://alzpath.bio/about/",
+   "https://alzpath.bio/roche-receives-fda-clearance-for-elecsys-ptau217-advancing-alzheimers-disease-assessment-across-primary-and-specialty-care/",
+   "https://dealroom.co/news/146875-alzpath-files-for-10-4m-series-a-to-scale-blood-based-alzheimers-tests/"
+  ]
+ },
+ {
+  "n": "MindAhead",
+  "match": "sure",
+  "w": "https://mindahead.info/",
+  "w_src": "https://mindahead.info/about/",
+  "fos": [
+   {
+    "n": "Nina Kiwit",
+    "role": "cofundadora y CEO",
+    "src": "https://www.startuphealth.com/startup-health-blog/mindahead-offers-digital-alzheimers-therapy-through-a-clinical-trial-backed-behavior-activation-program"
+   },
+   {
+    "n": "Manuel Kraus",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/mindahead-offers-digital-alzheimers-therapy-through-a-clinical-trial-backed-behavior-activation-program"
+   },
+   {
+    "n": "Pasquale Fedele",
+    "role": "cofundador y CTO",
+    "src": "https://www.startuphealth.com/startup-health-blog/mindahead-offers-digital-alzheimers-therapy-through-a-clinical-trial-backed-behavior-activation-program"
+   },
+   {
+    "n": "Patrick Fissler",
+    "role": "cofundador y CSO",
+    "src": "https://www.startuphealth.com/startup-health-blog/mindahead-offers-digital-alzheimers-therapy-through-a-clinical-trial-backed-behavior-activation-program"
+   }
+  ],
+  "fin": [],
+  "notes": "Berlín (Alemania). La web oficial (mindahead.info) devuelve 403 al proxy: la URL se confirmó por resultado de búsqueda (página 'About us') y no se pudo comprobar si enlaza LinkedIn. StartUp Health menciona una inversión de RoX (Roche Pharma) sin importe. Un perfil (búsqueda) la describe como producto sanitario clase I en iOS/Android y en proceso DiGA: no verificado, por eso no se rellena mk.",
+  "fuentes": [
+   "https://mindahead.info/about/",
+   "https://www.startuphealth.com/startup-health-blog/mindahead-offers-digital-alzheimers-therapy-through-a-clinical-trial-backed-behavior-activation-program",
+   "https://seedblink.com/blog/2024-02-29-mindahead-treating-dementia-and-cognitive-health-issues-through-technology"
+  ]
+ },
+ {
+  "n": "Chekkit Health",
+  "match": "sure",
+  "w": "https://chekkitapp.com/",
+  "w_src": "https://chekkitapp.com/about",
+  "y": "2018",
+  "y_src": "https://chekkitapp.com/about-us.html",
+  "fos": [
+   {
+    "n": "Dare Odumade",
+    "role": "fundador y CEO",
+    "src": "https://chekkitapp.com/about"
+   },
+   {
+    "n": "David Ehigiator",
+    "role": "cofundador y CTO",
+    "src": "https://chekkitapp.com/about"
+   }
+  ],
+  "fin": [],
+  "notes": "Chekkit (Lagos, Nigeria); plataforma de trazabilidad antifalsificación, no producto sanitario. Año 2018 tomado del fragmento de búsqueda de chekkitapp.com/about-us.html (la página dio error 500); Tracxn y CB Insights también dicen 2018. StartUp Health (feb. 2024) dice que han levantado 'one million dollars' sin detalle de ronda; Tracxn cita $500K. Tracxn y BusinessDay nombran otros cofundadores (p. ej. Oluwatosin Adelowo) que no figuran en la web actual.",
+  "fuentes": [
+   "https://chekkitapp.com/",
+   "https://chekkitapp.com/about",
+   "https://chekkitapp.com/about-us.html",
+   "https://www.startuphealth.com/startup-health-blog/2024/02/22/chekkit-health-tackles-the-problem-of-counterfeit-drugs-with-a-more-integrated-supply-chain"
+  ]
+ },
+ {
+  "n": "Minutia",
+  "match": "sure",
+  "y": "2021",
+  "y_src": "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market",
+  "fos": [
+   {
+    "n": "Katy Digovich",
+    "role": "cofundadora y CEO",
+    "src": "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market"
+   },
+   {
+    "n": "Matthias Hebrok",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market"
+   },
+   {
+    "n": "Tuan Vo-Dinh",
+    "role": "cofundador",
+    "src": "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market",
+  "mk_note": "ensayo clínico fase 1/2 liderado por investigador",
+  "notes": "No se pudo confirmar web oficial (minutia.bio y minutiabio.com dan 502; Bakar Labs de Berkeley también 502). Un listado (Foundernest, búsqueda) menciona Serie A en sept. 2024 sin importe: no verificado. Financiación NIH (R44) según búsqueda.",
+  "fuentes": [
+   "https://www.startuphealth.com/startup-health-blog/minutia-is-using-nanosensors-and-machine-learning-to-bring-cell-based-cures-for-type-1-diabetes-to-market"
+  ]
+ },
+ {
+  "n": "RetiSpec",
+  "match": "sure",
+  "w": "https://www.retispec.com/",
+  "w_src": "https://www.retispec.com/",
+  "y": "2016",
+  "y_src": "https://www.marsdd.com/research-and-insights/how-retispec-wrote-its-own-success-story/",
+  "fos": [
+   {
+    "n": "Eliav Shaked",
+    "role": "cofundador y CEO",
+    "src": "https://www.retispec.com/team"
+   },
+   {
+    "n": "Roy Kirshon",
+    "role": "cofundador y COO",
+    "src": "https://www.retispec.com/team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$10M USD",
+    "d": "2024-07",
+    "src": "https://www.prnewswire.com/news-releases/retispec-closes-10m-usd-to-advance-commercialization-of-its-ai-driven-eye-test-for-detection-of-alzheimers-disease-302207203.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.retispec.com/",
+  "mk_note": "la web dice que está desarrollando la detección en el punto de atención",
+  "notes": "Toronto (Canadá). Año 2016 tomado de fragmento de MaRS (y StartupIntros), no de la web oficial. La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://www.retispec.com/",
+   "https://www.retispec.com/team",
+   "https://www.retispec.com/news",
+   "https://www.prnewswire.com/news-releases/retispec-closes-10m-usd-to-advance-commercialization-of-its-ai-driven-eye-test-for-detection-of-alzheimers-disease-302207203.html",
+   "https://www.marsdd.com/research-and-insights/how-retispec-wrote-its-own-success-story/"
+  ]
+ },
+ {
+  "n": "PreventScripts",
+  "match": "sure",
+  "w": "https://www.preventscripts.com/",
+  "w_src": "https://www.preventscripts.com/",
+  "fos": [
+   {
+    "n": "Brandi Harless",
+    "role": "cofundadora y CEO",
+    "src": "https://www.preventscripts.com/company",
+    "li": "https://www.linkedin.com/in/brandiharless/",
+    "li_src": "https://www.preventscripts.com/company"
+   },
+   {
+    "n": "Jay Campbell",
+    "role": "cofundador y CTO",
+    "src": "https://www.preventscripts.com/company",
+    "li": "https://www.linkedin.com/in/cocoadev/",
+    "li_src": "https://www.preventscripts.com/company"
+   },
+   {
+    "n": "Natalie Davis",
+    "role": "cofundadora y CMO",
+    "src": "https://www.preventscripts.com/company",
+    "li": "https://www.linkedin.com/in/nataliehodgemd",
+    "li_src": "https://www.preventscripts.com/company"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Financiación (tipo no especificado)",
+    "a": "$1.5 Million",
+    "d": "2023-10",
+    "src": "https://www.businesswire.com/news/home/20231024090074/en/A-Surging-Epidemic-Metabolic-Disease-Rates-Soar-in-Middle-America-%E2%80%93-PreventScripts-Secures-1.5-Million-Funding-to-Arm-Physicians-with-New-Tools"
+   }
+  ],
+  "notes": "Paducah, Kentucky (EE. UU.). Plataforma software, no producto sanitario. Importe tomado del titular de BusinessWire (página 403). Tracxn (búsqueda) indica fundación en 2014 y $1.65M en total; no verificado en web oficial. LinkedIn de cada cofundador asignado por orden en la página de equipo (Natalie Davis = Natalie Hodge en la URL).",
+  "fuentes": [
+   "https://www.preventscripts.com/",
+   "https://www.preventscripts.com/company",
+   "https://www.businesswire.com/news/home/20231024090074/en/A-Surging-Epidemic-Metabolic-Disease-Rates-Soar-in-Middle-America-%E2%80%93-PreventScripts-Secures-1.5-Million-Funding-to-Arm-Physicians-with-New-Tools",
+   "https://www.bizjournals.com/tampabay/bizwomen/news/latest-news/2023/11/preventscripts-raises-1-5-million-round-of-funding.html?page=all"
+  ]
+ },
+ {
+  "n": "ViewMind",
+  "match": "sure",
+  "w": "https://www.viewmind.com/",
+  "w_src": "https://www.viewmind.com/",
+  "fos": [
+   {
+    "n": "Mark Edwards",
+    "role": "cofundador, CEO y presidente",
+    "src": "https://www.viewmind.com/about"
+   },
+   {
+    "n": "Matías Shulz",
+    "role": "cofundador y CPO",
+    "src": "https://www.viewmind.com/about"
+   },
+   {
+    "n": "Gerardo Fernández",
+    "role": "cofundador y CSO",
+    "src": "https://www.viewmind.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Capital riesgo",
+    "a": "$6 million",
+    "d": "2024",
+    "src": "https://cites-gss.com/en/viewmind-was-the-second-most-significant-investment-in-latin-america-in-2024/"
+   },
+   {
+    "r": "Subvención/premio ADDF Diagnostics Accelerator",
+    "a": "$1.4 million",
+    "d": "",
+    "src": "https://media.startuphealth.com/p/mark-edwards-has-spent-a-career-chasing-the-next-category-now-it-s-brain-health"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.viewmind.com/about",
+  "mk_note": "NeuroScan exento de 510(k) en EE. UU. y en >20 clínicas (2025); Atlas registrado en mercados LATAM",
+  "notes": "Origen en la UNS/CONICET (Argentina); ViewMind Inc. Año de fundación no encontrado (la web habla de 20 años de investigación). La ronda de $6M figura como del primer trimestre de 2024 en Cites. Busca aún clearance FDA para Atlas. La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://www.viewmind.com/",
+   "https://www.viewmind.com/about",
+   "https://cites-gss.com/en/viewmind-was-the-second-most-significant-investment-in-latin-america-in-2024/",
+   "https://media.startuphealth.com/p/mark-edwards-has-spent-a-career-chasing-the-next-category-now-it-s-brain-health"
+  ]
+ },
+ {
+  "n": "Mindr",
+  "match": "sure",
+  "w": "https://www.mindr.us/",
+  "w_src": "https://www.mindr.us/",
+  "fos": [
+   {
+    "n": "Adam Schultz",
+    "role": "cofundador y CEO",
+    "src": "https://www.mindr.us/about-us"
+   },
+   {
+    "n": "Ariana Myers",
+    "role": "cofundadora y COO",
+    "src": "https://www.mindr.us/about-us"
+   },
+   {
+    "n": "Inna Marquard",
+    "role": "cofundadora y asesora científica jefa",
+    "src": "https://www.mindr.us/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención (NC IDEA MICRO, primavera 2026)",
+    "a": "$10,000",
+    "d": "2026",
+    "src": "https://www.mindr.us/cognitive-wellness-guides-and-articles/mindr-awarded-nc-idea-micro-grant-to-accelerate-brain-health-innovation"
+   }
+  ],
+  "notes": "Ojo homónimo: mindr.com es otra empresa (Consumer Safety Technology). Mindr (mindr.us) es app de coaching basada en el estudio FINGER, Carolina del Norte; no consta como producto sanitario. Prueba de concepto de 90 días en 2022. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://www.mindr.us/",
+   "https://www.mindr.us/about-us",
+   "https://www.mindr.us/cognitive-wellness-guides-and-articles/mindr-awarded-nc-idea-micro-grant-to-accelerate-brain-health-innovation",
+   "https://startup-health-now.blubrry.net/2024/08/30/bridging-the-gap-how-mindr-is-bringing-alzheimers-research-to-life/"
+  ]
+ },
+ {
+  "n": "Medwise.ai",
+  "match": "sure",
+  "w": "https://medwise.ai/",
+  "w_src": "https://medwise.ai/",
+  "y": "2019",
+  "y_src": "https://www.finance-yorkshire.com/case-studies/medwise-ai",
+  "fos": [
+   {
+    "n": "Keith Tsui",
+    "role": "cofundador y CEO",
+    "src": "https://www.finance-yorkshire.com/case-studies/medwise-ai"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "more than £1m",
+    "d": "2024-07",
+    "src": "https://www.finance-yorkshire.com/case-studies/medwise-ai"
+   }
+  ],
+  "notes": "Leeds (Reino Unido). Finance Yorkshire dice que invirtió £800,000 de su Seedcorn Fund en la ronda; un resumen de búsqueda de Prolific North cita £400,000 (página 403, no verificado). Luis Ulloa aparece junto a Tsui en Finance Yorkshire pero sin rol de fundador explícito. La web es la app; no tiene página de equipo con LinkedIn.",
+  "fuentes": [
+   "https://medwise.ai/",
+   "https://www.finance-yorkshire.com/case-studies/medwise-ai",
+   "https://www.prolificnorth.co.uk/news/yorkshire-healthtech-secures-ps1m-new-funding/"
+  ]
+ },
+ {
+  "n": "Panasonic Well",
+  "match": "sure",
+  "w": "https://well.panasonic.com/",
+  "w_src": "https://na.panasonic.com/news/panasonic-holdings-introduces-panasonicwell",
+  "fos": [],
+  "fin": [],
+  "notes": "No es una startup: es una organización de innovación/incubadora dentro de Panasonic Holdings, dirigida por Yoky Matsuoka. El registro corresponde a la convocatoria del Family Wellness Innovation Challenge (>$1M en premios). well.panasonic.com dio 502; la URL raíz no se pudo abrir.",
+  "fuentes": [
+   "https://na.panasonic.com/news/panasonic-holdings-introduces-panasonicwell",
+   "https://news.panasonic.com/global/stories/17192",
+   "https://femtechinsider.com/panasonic-well-family-wellness-innovation-challenge/"
+  ]
+ },
+ {
+  "n": "Moneta",
+  "match": "sure",
+  "w": "https://www.moneta.health/",
+  "w_src": "https://www.moneta.health/",
+  "fos": [
+   {
+    "n": "Paul Campbell",
+    "role": "fundador y CEO",
+    "src": "https://www.moneta.health/about"
+   },
+   {
+    "n": "Jen Flexman",
+    "role": "cofundadora y asesora estratégica",
+    "src": "https://www.moneta.health/about"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.moneta.health/",
+  "mk_note": "servicio de rehabilitación cognitiva disponible, reembolsado por Medicare y seguros (servicio, no dispositivo)",
+  "notes": "Moneta Health (EE. UU.). Año de fundación y rondas no encontrados. La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://www.moneta.health/",
+   "https://www.moneta.health/about"
+  ]
+ },
+ {
+  "n": "ADmit Therapeutics",
+  "match": "sure",
+  "w": "https://admit-therapeutics.com/",
+  "w_src": "https://admit-therapeutics.com/en/",
+  "fos": [
+   {
+    "n": "Marta Barrachina",
+    "role": "cofundadora y CEO",
+    "src": "https://admit-therapeutics.com/en/team/",
+    "li": "https://es.linkedin.com/in/marta-barrachina-61b78934",
+    "li_src": "https://admit-therapeutics.com/en/team/"
+   },
+   {
+    "n": "Ramón Reñé",
+    "role": "cofundador y miembro del consejo médico asesor",
+    "src": "https://admit-therapeutics.com/en/team/"
+   },
+   {
+    "n": "Jordi Gascón",
+    "role": "cofundador y miembro del consejo médico asesor",
+    "src": "https://admit-therapeutics.com/en/team/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://admit-therapeutics.com/en/the-map-ad-test-obtains-the-ce-ivdr-mark-the-first-prognostic-test-for-alzheimers-disease-dementia/",
+  "mk_note": "MAP-AD Test con marcado CE-IVDR (sept. 2025), en comercialización",
+  "notes": "ADmit Therapeutics S.L. (Barcelona, España). Año de fundación y rondas no encontrados. LinkedIn de Barrachina asignado por orden en la página de equipo.",
+  "fuentes": [
+   "https://admit-therapeutics.com/en/",
+   "https://admit-therapeutics.com/en/team/",
+   "https://admit-therapeutics.com/en/admit/",
+   "https://admit-therapeutics.com/en/the-map-ad-test-obtains-the-ce-ivdr-mark-the-first-prognostic-test-for-alzheimers-disease-dementia/"
+  ]
+ },
+ {
+  "n": "Neurosteer",
+  "match": "sure",
+  "w": "https://www.neurosteer.com/",
+  "w_src": "https://www.neurosteer.com/",
+  "y": "2015",
+  "y_src": "https://www.neurosteer.com/about-us",
+  "fos": [
+   {
+    "n": "Nathan Intrator",
+    "role": "fundador",
+    "src": "https://www.neurosteer.com/about-us"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.neurosteer.com/about-us",
+  "mk_note": "FDA clearance como dispositivo clase II",
+  "notes": "Neurosteer Inc. (Nueva York/California/Israel); tecnología de la Universidad de Tel Aviv. Rondas no encontradas. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://www.neurosteer.com/",
+   "https://www.neurosteer.com/about-us",
+   "https://www.prnewswire.com/news-releases/neurosteer-announces-fda-clearance-of-the-neurosteer-eeg-brain-monitoring-platform-301668471.html"
+  ]
+ },
+ {
+  "n": "Sinaptica Therapeutics",
+  "match": "sure",
+  "w": "https://sinapticatx.com/",
+  "w_src": "https://sinapticatx.com/",
+  "fos": [
+   {
+    "n": "Giacomo Koch",
+    "role": "cofundador científico",
+    "src": "https://sinapticatx.com/meet-the-team/",
+    "li": "https://www.linkedin.com/in/giacomo-koch-5a571a45/",
+    "li_src": "https://sinapticatx.com/"
+   },
+   {
+    "n": "Emiliano Santarnecchi",
+    "role": "cofundador científico",
+    "src": "https://sinapticatx.com/meet-the-team/",
+    "li": "https://www.linkedin.com/in/emiliano-santarnecchi-76280132/",
+    "li_src": "https://sinapticatx.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://sinapticatx.com/",
+  "mk_note": "tras fase 2; busca avanzar a estudios pivotales",
+  "notes": "El CEO (Ken Mariash) no figura como fundador. Año de fundación y rondas no encontrados.",
+  "fuentes": [
+   "https://sinapticatx.com/",
+   "https://sinapticatx.com/meet-the-team/"
+  ]
+ },
+ {
+  "n": "Replica Health",
+  "match": "sure",
+  "w": "https://www.replica.health/",
+  "w_src": "https://www.replica.health/",
+  "fos": [],
+  "fin": [],
+  "notes": "App de IA para diabetes tipo 1 (en App Store). StartUp Health (ago. 2023) presenta a Sam Royston y su colaborador Brad Jacobson, pero no los llama fundadores explícitamente; la web no tiene página de equipo. No consta como producto sanitario. Año de fundación no encontrado (el pie '© 2022' no es fecha de fundación).",
+  "fuentes": [
+   "https://www.replica.health/",
+   "https://www.startuphealth.com/startup-health-blog/2023/08/30/replica-health-is-simplifying-type-1-diabetes-management-with-conversational-ai"
+  ]
+ },
+ {
+  "n": "Virta Health",
+  "match": "sure",
+  "w": "https://www.virtahealth.com/",
+  "w_src": "https://www.virtahealth.com/",
+  "y": "2014",
+  "y_src": "https://www.gsb.stanford.edu/faculty-research/case-studies/keep-rowing-sami-inkinen-virta-health",
+  "fos": [
+   {
+    "n": "Sami Inkinen",
+    "role": "cofundador y CEO",
+    "src": "https://www.virtahealth.com/leadership"
+   },
+   {
+    "n": "Stephen Phinney",
+    "role": "cofundador, ex-CMO",
+    "src": "https://www.virtahealth.com/leadership"
+   },
+   {
+    "n": "Jeff Volek",
+    "role": "cofundador, ex-CSO",
+    "src": "https://www.virtahealth.com/leadership"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (no especificada)",
+    "a": "$65 million",
+    "d": "2020-12",
+    "src": "https://www.virtahealth.com/press/diabetes-reversal-leader-virta-health-raises-133m-series-e-to-take-type-2-diabetes-reversal-mainstream"
+   },
+   {
+    "r": "Serie E",
+    "a": "$133M",
+    "d": "2021-04",
+    "src": "https://www.businesswire.com/news/home/20210419005560/en/Diabetes-Reversal-Leader-Virta-Health-Raises-133M-Series-E-to-Take-Type-2-Diabetes-Reversal-Mainstream"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.virtahealth.com/",
+  "mk_note": "servicio de telemedicina comercial para diabetes tipo 2/obesidad (servicio, no dispositivo)",
+  "notes": "San Francisco (EE. UU.); empresa consolidada (valoración $2B en 2021). Año 2014 tomado del fragmento del caso de Stanford GSB, no de la web oficial. Datos de rondas tomados de fragmentos de la nota de prensa (no abierta). La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://www.virtahealth.com/",
+   "https://www.virtahealth.com/leadership",
+   "https://www.virtahealth.com/about",
+   "https://www.virtahealth.com/press/diabetes-reversal-leader-virta-health-raises-133m-series-e-to-take-type-2-diabetes-reversal-mainstream",
+   "https://www.businesswire.com/news/home/20210419005560/en/Diabetes-Reversal-Leader-Virta-Health-Raises-133M-Series-E-to-Take-Type-2-Diabetes-Reversal-Mainstream",
+   "https://www.gsb.stanford.edu/faculty-research/case-studies/keep-rowing-sami-inkinen-virta-health"
+  ]
+ },
+ {
+  "n": "Bulsai",
+  "match": "sure",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/bulsai-health-pioneering-precision-in-self-administered-injections",
+  "mk_note": "prototipo; prueba de concepto y FDA pendientes (jul. 2025)",
+  "notes": "Bulsai Health / Bulsai, Inc. (EE. UU.). Bill Ervin originó la idea (StartUp Health) pero no se le llama fundador explícitamente. Web no confirmada: bulsai.com falla (SSL), bulsai.godaddysites.com (citada por patient-innovation.com) da conexión reiniciada.",
+  "fuentes": [
+   "https://www.startuphealth.com/startup-health-blog/bulsai-health-pioneering-precision-in-self-administered-injections",
+   "https://www.startuphealth.com/startup-health-blog/2023/10/19/bulsai-will-use-portable-ultrasound-to-improve-insulin-delivery",
+   "https://patient-innovation.com/post/9901"
+  ]
+ },
+ {
+  "n": "Diabetes Center Berne",
+  "match": "sure",
+  "w": "https://www.dcberne.com/",
+  "w_src": "https://www.dcberne.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "No es una startup: centro/fundación suiza (DCB Foundation) que apoya innovación en diabetes. Año de fundación no encontrado en la web.",
+  "fuentes": [
+   "https://www.dcberne.com/",
+   "https://www.dcberne.com/en/dcb-foundation/"
+  ]
+ },
+ {
+  "n": "Ilios",
+  "match": "sure",
+  "w": "https://www.iliostx.com/",
+  "w_src": "https://www.startuphealth.com/startup-health-blog/startup-health-announces-first-companies-to-join-alzheimers-moonshot-community",
+  "fos": [
+   {
+    "n": "Luca Giani",
+    "role": "cofundador y CEO",
+    "src": "https://www.iliostx.com/about"
+   },
+   {
+    "n": "Fares Nigim",
+    "role": "cofundador (neurociencia traslacional)",
+    "src": "https://www.iliostx.com/about"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.startuphealth.com/startup-health-blog/startup-health-announces-first-companies-to-join-alzheimers-moonshot-community",
+  "mk_note": "generando moléculas candidatas a tratamiento; sin producto",
+  "notes": "Ilios Therapeutics (incubada en el Pagliuca Harvard Life Lab; la web lista una asesora de la Blavatnik Fellowship), coherente con el pitch. StartUp Health dice que Giani 'se asoció' con Lisa Paborsky; la web la lista como asesora estratégica sénior, no como fundadora. Año y rondas no encontrados. La web no enlaza LinkedIn.",
+  "fuentes": [
+   "https://www.iliostx.com/",
+   "https://www.iliostx.com/about",
+   "https://www.startuphealth.com/startup-health-blog/startup-health-announces-first-companies-to-join-alzheimers-moonshot-community"
+  ]
+ }
+]

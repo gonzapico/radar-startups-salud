@@ -1,0 +1,761 @@
+[
+ {
+  "n": "Journey",
+  "match": "sure",
+  "w": "https://journey.live/",
+  "w_src": "https://journey.live/about-journey",
+  "y": "2015",
+  "y_src": "https://tracxn.com/d/companies/journey/__Zy0nmTA4ciBzwOFc-hgfoXsLCNwBMWJhLZXmb5WdsEY",
+  "fos": [
+   {
+    "n": "Stephen Sokoler",
+    "role": "fundador y CEO",
+    "src": "https://media.startuphealth.com/p/after-11-years-and-11-million-lives-journey-s-founder-says-mental-healthcare-must-get-proactive"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$8M",
+    "d": "2025-07",
+    "src": "https://www.einpresswire.com/article/834865435/journey-raises-8m-to-replace-outdated-eaps-with-the-first-proactive-mental-health-platform-for-workplaces"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.einpresswire.com/article/834865435/journey-raises-8m-to-replace-outdated-eaps-with-the-first-proactive-mental-health-platform-for-workplaces",
+  "mk_note": "plataforma de salud mental laboral comercializada (clientes: Universal Music Group, FactSet, Micron, BD...); no es producto sanitario regulado",
+  "notes": "La web oficial (journey.live) devuelve 403 al abrirla; fundador confirmado por StartUp Health y snippet de journey.live/about-journey. Año 2015 solo en Tracxn (y Startup Intros), no confirmado en web oficial. Agregadores citan además rondas Seed 2018 y 2019 (Startup Intros) sin fuente de prensa verificada. Tracxn indica $15.2M total; Startup Intros $10.2M.",
+  "fuentes": [
+   "https://journey.live/about-journey",
+   "https://media.startuphealth.com/p/after-11-years-and-11-million-lives-journey-s-founder-says-mental-healthcare-must-get-proactive",
+   "https://www.einpresswire.com/article/834865435/journey-raises-8m-to-replace-outdated-eaps-with-the-first-proactive-mental-health-platform-for-workplaces",
+   "https://tracxn.com/d/companies/journey/__Zy0nmTA4ciBzwOFc-hgfoXsLCNwBMWJhLZXmb5WdsEY",
+   "https://startupintros.com/orgs/journey-live"
+  ]
+ },
+ {
+  "n": "HealthTalk A.I",
+  "match": "sure",
+  "w": "https://www.healthtalkai.com/",
+  "w_src": "https://www.healthtalkai.com/about-us/",
+  "y": "2017",
+  "y_src": "https://www.healthtalkai.com/about-us/",
+  "fos": [
+   {
+    "n": "Jerrod Ullah",
+    "role": "fundador y CEO",
+    "src": "https://www.healthtalkai.com/about-us/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.healthtalkai.com/about-us/",
+  "mk_note": "software de engagement de pacientes con clientes (hospitales y sistemas de salud); no producto sanitario regulado",
+  "notes": "Existe un homónimo neerlandés (HealthTalk.ai de Jan-Marc Verlinden); se descarta por pitch (seguimiento virtual tras la visita) y web. Financiación solo en agregadores con cifras dispares (vcbacked $245K Seed 2022-11, fundediq $250k, Tracxn $420K); no incluida por falta de fuente de prensa. La web solo enlaza LinkedIn de empresa.",
+  "fuentes": [
+   "https://www.healthtalkai.com/",
+   "https://www.healthtalkai.com/about-us/",
+   "https://www.crunchbase.com/person/jerrod-ullah",
+   "https://tracxn.com/d/companies/health-talk-ai/__DwzruTpDS3DHUD0rB0SQTMLyJYOSla6vz9zhS97oBJw"
+  ]
+ },
+ {
+  "n": "PayGround",
+  "match": "sure",
+  "w": "https://home.payground.com/",
+  "w_src": "https://home.payground.com/",
+  "y": "2018",
+  "y_src": "https://home.payground.com/blog/payground-raises-4m-to-simplify-healthcare-payments/",
+  "fos": [
+   {
+    "n": "Drew Mercer",
+    "role": "cofundador y CEO",
+    "src": "https://home.payground.com/blog/payground-raises-4m-to-simplify-healthcare-payments/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$4M",
+    "d": "2021-03",
+    "src": "https://home.payground.com/blog/payground-raises-4m-to-simplify-healthcare-payments/"
+   },
+   {
+    "r": "Ronda (sin tipo especificado)",
+    "a": "$5.5M",
+    "d": "2022-07",
+    "src": "https://home.payground.com/blog/payground-raises-5-5m-in-latest-funding-round/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://home.payground.com/",
+  "mk_note": "app de pago de facturas médicas disponible para pacientes y proveedores; fintech, no producto sanitario",
+  "notes": "Tracxn da 2010 como año de fundación y $29.3M total; la nota oficial dice fundada en 2018. Tracxn/Startup Intros citan a Jared Totolo como cofundador, no confirmado en la web oficial. FundedIQ indica Seed $3.5M (2021-03) frente a $4M de la nota oficial; PitchBook $25.8M total.",
+  "fuentes": [
+   "https://home.payground.com/",
+   "https://home.payground.com/about/",
+   "https://home.payground.com/blog/payground-raises-4m-to-simplify-healthcare-payments/",
+   "https://home.payground.com/blog/payground-raises-5-5m-in-latest-funding-round/",
+   "https://tracxn.com/d/companies/payground/__7k4iJbgPanxVcvBxbJ04uSVX_b0y3FDDsftFnLLDEjo"
+  ]
+ },
+ {
+  "n": "MOCINGBIRD",
+  "match": "sure",
+  "w": "https://mocingbird.com/",
+  "w_src": "https://mocingbird.com/company-overview/",
+  "y": "2017",
+  "y_src": "https://mocingbird.com/company-overview/",
+  "fos": [
+   {
+    "n": "Ian Madom",
+    "role": "cofundador y CEO",
+    "src": "https://media.startuphealth.com/p/mocingbird-how-dr-ian-madom-is-reducing-licensing-friction-to-expand-clinical-care",
+    "li": "https://www.linkedin.com/in/ian-madom/",
+    "li_src": "https://mocingbird.com/company/leadership/"
+   },
+   {
+    "n": "George Fernaine",
+    "role": "cofundador",
+    "src": "https://www.crunchbase.com/person/george-fernaine-f9e3",
+    "li": "https://www.linkedin.com/in/george-fernaine-md-mba/",
+    "li_src": "https://mocingbird.com/company/leadership/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$1.5M",
+    "d": "2021-04",
+    "src": "https://mocingbird.com/blog/mocingbird-closes-successful-seed-round-raising-1-5m/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://mocingbird.com/company-overview/",
+  "mk_note": "plataforma implantada en varias organizaciones (2021-presente); software de credenciales, no producto sanitario",
+  "notes": "La web sitúa la idea en 2015 (Yale) y la constitución oficial en 2017. Crunchbase menciona una ronda Pre-Seed sin detalle.",
+  "fuentes": [
+   "https://mocingbird.com/",
+   "https://mocingbird.com/company-overview/",
+   "https://mocingbird.com/company/leadership/",
+   "https://mocingbird.com/blog/mocingbird-closes-successful-seed-round-raising-1-5m/",
+   "https://media.startuphealth.com/p/mocingbird-how-dr-ian-madom-is-reducing-licensing-friction-to-expand-clinical-care",
+   "https://www.crunchbase.com/person/george-fernaine-f9e3"
+  ]
+ },
+ {
+  "n": "Particle Health",
+  "match": "sure",
+  "w": "https://www.particlehealth.com/",
+  "w_src": "https://www.particlehealth.com/about-us",
+  "y": "2018",
+  "y_src": "https://www.particlehealth.com/about-us",
+  "fos": [
+   {
+    "n": "Troy Bannister",
+    "role": "cofundador (ex-CEO, luego Chief Strategy Officer)",
+    "src": "https://www.particlehealth.com/about-us"
+   },
+   {
+    "n": "Dan Horbatt",
+    "role": "cofundador",
+    "src": "https://www.particlehealth.com/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$12M",
+    "d": "2020",
+    "src": "https://www.particlehealth.com/about-us"
+   },
+   {
+    "r": "Serie B",
+    "a": "$25 million",
+    "d": "2022-07",
+    "src": "https://www.businesswire.com/news/home/20220712005475/en/Particle-Health-Raises-%2425-Million-to-Accelerate-Platform-Growth"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.particlehealth.com/",
+  "mk_note": "plataforma API de datos clínicos en uso comercial; no producto sanitario",
+  "notes": "Jason Prestinario es CEO desde mayo de 2023 (no fundador).",
+  "fuentes": [
+   "https://www.particlehealth.com/",
+   "https://www.particlehealth.com/about-us",
+   "https://www.particlehealth.com/blog/particle-health-appoints-jason-prestinario-as-ceo-to-scale-reach-and-clinical-impact",
+   "https://www.particlehealth.com/blog/series-b-25-million-interoperability",
+   "https://www.businesswire.com/news/home/20220712005475/en/Particle-Health-Raises-%2425-Million-to-Accelerate-Platform-Growth"
+  ]
+ },
+ {
+  "n": "Hoy Health",
+  "match": "sure",
+  "w": "https://www.hoyhealth.com/",
+  "w_src": "https://www.verizon.com/solutions-and-services/hoyhealth/",
+  "y": "2017",
+  "y_src": "https://www.medstartr.com/company/show/1086",
+  "fos": [
+   {
+    "n": "Mario Anglada",
+    "role": "fundador y CEO",
+    "src": "https://www.latinoleadersmagazine.com/marapr-2019/2019/7/9/mario-anglada-hoy-health"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.latinoleadersmagazine.com/marapr-2019/2019/7/9/mario-anglada-hoy-health",
+  "mk_note": "servicio de atención primaria/telemedicina y medicamentos con pacientes; no producto sanitario",
+  "notes": "La web oficial dio 502 en dos intentos; no se pudo verificar año ni equipo en ella. StartUp Health TV lo presenta como CEO y cofundador. Año 2017 según MedStartr. Sin rondas cerradas con fuente.",
+  "fuentes": [
+   "https://www.latinoleadersmagazine.com/marapr-2019/2019/7/9/mario-anglada-hoy-health",
+   "https://www.medstartr.com/company/show/1086",
+   "https://www.youtube.com/watch?v=jH79Poxggrw",
+   "https://www.verizon.com/solutions-and-services/hoyhealth/"
+  ]
+ },
+ {
+  "n": "Inbox Health",
+  "match": "sure",
+  "w": "https://www.inboxhealth.com/",
+  "w_src": "https://www.inboxhealth.com/our-story/",
+  "y": "2014",
+  "y_src": "https://www.healthcare-brew.com/stories/inbox-health-ceo-blake-walker-simplifying-patient-billing",
+  "fos": [
+   {
+    "n": "Blake Walker",
+    "role": "cofundador y CEO",
+    "src": "https://www.inboxhealth.com/our-story/"
+   },
+   {
+    "n": "Simon Kaluza",
+    "role": "cofundador y CTO",
+    "src": "https://www.inboxhealth.com/our-story/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$15 Million",
+    "d": "",
+    "src": "https://www.einnews.com/pr_news/538058431/inbox-health-raises-15-million-in-series-a-financing-round-led-by-commerce-ventures"
+   },
+   {
+    "r": "Serie B",
+    "a": "$22.5 million",
+    "d": "2023-05",
+    "src": "https://www.inboxhealth.com/inbox-health-raises-22-5-million-series-b/"
+   },
+   {
+    "r": "Growth equity + deuda",
+    "a": "$20 million",
+    "d": "2025-09",
+    "src": "https://www.inboxhealth.com/inbox-health-closes-20m-in-new-funding-to-accelerate-ai-for-patient-billing/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.inboxhealth.com/inbox-health-raises-22-5-million-series-b/",
+  "mk_note": "más de 2.600 consultas lo usan (2023); software de facturación, no producto sanitario",
+  "notes": "Año 2014 de prensa (Healthcare Brew), no visto en la web oficial. Serie A $15M (líder Commerce Ventures) solo vista en snippet de einnews (403), sin fecha. Una noticia de LinkedIn cita el reparto $10M equity + $10M deuda SVB para la ronda de 2025 (no usada como fuente).",
+  "fuentes": [
+   "https://www.inboxhealth.com/our-story/",
+   "https://www.inboxhealth.com/about/",
+   "https://www.inboxhealth.com/person/blake-walker/",
+   "https://www.inboxhealth.com/inbox-health-raises-22-5-million-series-b/",
+   "https://www.inboxhealth.com/inbox-health-closes-20m-in-new-funding-to-accelerate-ai-for-patient-billing/",
+   "https://www.einnews.com/pr_news/538058431/inbox-health-raises-15-million-in-series-a-financing-round-led-by-commerce-ventures",
+   "https://www.healthcare-brew.com/stories/inbox-health-ceo-blake-walker-simplifying-patient-billing"
+  ]
+ },
+ {
+  "n": "Neolth",
+  "match": "sure",
+  "y": "2018",
+  "y_src": "https://lyfebulb.com/people/katherine-grill-phd/",
+  "fos": [
+   {
+    "n": "Katherine Grill",
+    "role": "cofundadora y CEO",
+    "src": "https://www.engine.is/news/startupseverywhere-walnutcreek-ca-neolth"
+   },
+   {
+    "n": "Lukas Grill",
+    "role": "cofundador",
+    "src": "https://lyfebulb.com/people/katherine-grill-phd/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.engine.is/news/startupseverywhere-walnutcreek-ca-neolth",
+  "mk_note": "app comprada por colegios para sus alumnos; no producto sanitario regulado",
+  "notes": "neolth.com devuelve 404 (www y raíz): sin web oficial accesible; la app sigue en App Store. La web personal de Katherine Grill habla de Neolth en pasado ('As CEO of Neolth, she built...'), posible cese de actividad no confirmado.",
+  "fuentes": [
+   "https://www.engine.is/news/startupseverywhere-walnutcreek-ca-neolth",
+   "https://lyfebulb.com/people/katherine-grill-phd/",
+   "https://www.drkatherinegrill.com/about",
+   "https://apps.apple.com/us/app/neolth/id1546700315",
+   "https://www.forbes.com/profile/katherine-grill/"
+  ]
+ },
+ {
+  "n": "Rose Health",
+  "match": "sure",
+  "y": "2018",
+  "y_src": "https://halcyonaccelerator.org/news/mental-health-startup-guiding-patients-through-covid-19/",
+  "fos": [
+   {
+    "n": "Kavi Misri",
+    "role": "fundador y CEO",
+    "src": "https://halcyonaccelerator.org/news/mental-health-startup-guiding-patients-through-covid-19/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$1.5 million",
+    "d": "2020",
+    "src": "https://technical.ly/startups/rose-health-acquired-by-precise-behavioral/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://halcyonaccelerator.org/news/mental-health-startup-guiding-patients-through-covid-19/",
+  "mk_note": "producto lanzado en dic. 2019; ~160 médicos y 300 pacientes en 2020",
+  "notes": "Adquirida por Precise Behavioral en octubre de 2022 (importe no revelado). Technical.ly menciona una Serie A de $7.5M 'abierta' en abril de 2022, sin confirmar cierre. Antes había captado $250.000 de friends & family (Halcyon, 2020). Web oficial no localizada.",
+  "fuentes": [
+   "https://halcyonaccelerator.org/news/mental-health-startup-guiding-patients-through-covid-19/",
+   "https://technical.ly/startups/rose-health-acquired-by-precise-behavioral/",
+   "https://ventures.jhu.edu/news/rose-mental-health-monitoring-kavi-misri/"
+  ]
+ },
+ {
+  "n": "Prospr Health",
+  "match": "unsure",
+  "notes": "Solo rastro en redes y F6S (EE. UU., incentivos para reducir costes médicos de población con obesidad, coincide con el pitch). La web prosprhealth.com dio 502; F6S 405. Sin datos verificables de año, fundadores, rondas ni mercado. No confundir con Prospr (Irlanda, coaching nutricional) ni Prosper Health.",
+  "fuentes": [
+   "https://www.f6s.com/company/prosprhealth",
+   "https://x.com/ProsprH"
+  ]
+ },
+ {
+  "n": "Virtuleap",
+  "match": "sure",
+  "w": "https://virtuleap.com/",
+  "w_src": "https://virtuleap.com/",
+  "fos": [
+   {
+    "n": "Amir Bozorgzadeh",
+    "role": "cofundador y CEO",
+    "src": "https://media.startuphealth.com/podcast/s/startup_health_now_podcast/virtual_reality_for_brain_health_virtuleap_s_new_platform_uses_vr_to_detect_cognitive_decline_early"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$2.5 million",
+    "d": "2023-12",
+    "src": "https://startupwired.com/2023/12/17/virtuleap-secures-2-5-million-to-advance-vr-and-ai-solutions-for-brain-health/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://mixed-news.com/en/virtuleap-2-5m-funding/",
+  "mk_note": "app Enhance VR disponible gratis en Meta Quest; no consta como producto sanitario",
+  "notes": "Sede en Lisboa (Portugal). La web es una SPA sin texto legible por fetch. Importe de la ronda de 2023: $2.5M (startupwired, Mixed) vs $2.69M/€2.5M (EdTech Review). Tracxn da 2016 como fundación (no confirmado en web). Crunchbase lista además como fundadores a Hossein Jalali, Roland Dubois y Thomas Balouet (no confirmado).",
+  "fuentes": [
+   "https://virtuleap.com/",
+   "https://media.startuphealth.com/podcast/s/startup_health_now_podcast/virtual_reality_for_brain_health_virtuleap_s_new_platform_uses_vr_to_detect_cognitive_decline_early",
+   "https://www.5-ht.com/en/media/blog/improving-brain-health-with-vr",
+   "https://startupwired.com/2023/12/17/virtuleap-secures-2-5-million-to-advance-vr-and-ai-solutions-for-brain-health/",
+   "https://www.edtechreview.in/news/vr-based-health-edtech-startup-virtuleap-raises-2-7m-from-ged-ventures/",
+   "https://mixed-news.com/en/virtuleap-2-5m-funding/",
+   "https://tracxn.com/d/companies/virtuleap/__O6sNGqS-H_aKBdXKOJrhaf-ojpfm7GqNp9ydI6-18SY"
+  ]
+ },
+ {
+  "n": "Cala Health",
+  "match": "sure",
+  "w": "https://calahealth.com/",
+  "w_src": "https://calahealth.com/about-us/",
+  "y": "2014",
+  "y_src": "https://calahealth.com/about-us/",
+  "fos": [
+   {
+    "n": "Kate Rosenbluth",
+    "role": "fundadora, CSO y consejera (ex-CEO)",
+    "src": "https://med.stanford.edu/master-clinical-informatics-management/mcim-community/faculty/kate-rosenbluth.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Growth round",
+    "a": "$50 Million",
+    "d": "2024-12",
+    "src": "https://www.prnewswire.com/news-releases/cala-health-closes-oversubscribed-50-million-financing-to-propel-growth-302325704.html"
+   },
+   {
+    "r": "Acciones preferentes convertibles",
+    "a": "$50 million",
+    "d": "2026-04",
+    "src": "https://www.marketscreener.com/news/cala-health-inc-announced-that-it-has-received-50-million-in-funding-from-trinity-capital-inc-ce7f59d8d188f023"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://calahealth.com/",
+  "mk_note": "Cala TAPS/kIQ: FDA de novo 2018, FDA cleared, cubierto por Medicare",
+  "notes": "Una biografía (OMICS) cita como cofundadores a Scott Delp y Serena Wong; no confirmado en web oficial. Rosenbluth cerró rondas previas por más de $80M (Stanford). La web solo enlaza LinkedIn de empresa.",
+  "fuentes": [
+   "https://calahealth.com/",
+   "https://calahealth.com/about-us/",
+   "https://med.stanford.edu/master-clinical-informatics-management/mcim-community/faculty/kate-rosenbluth.html",
+   "https://www.prnewswire.com/news-releases/cala-health-closes-oversubscribed-50-million-financing-to-propel-growth-302325704.html",
+   "https://www.marketscreener.com/news/cala-health-inc-announced-that-it-has-received-50-million-in-funding-from-trinity-capital-inc-ce7f59d8d188f023",
+   "https://biography.omicsonline.org/united-states-of-america/cala-health-inc/kate-rosenbluth-415358"
+  ]
+ },
+ {
+  "n": "Republic.co",
+  "match": "sure",
+  "w": "https://republic.com/",
+  "w_src": "https://republic.com/",
+  "y": "2016",
+  "y_src": "https://en.wikipedia.org/wiki/Republic_(fintech)",
+  "fos": [
+   {
+    "n": "Kendrick Nguyen",
+    "role": "cofundador y CEO",
+    "src": "https://en.wikipedia.org/wiki/Republic_(fintech)"
+   },
+   {
+    "n": "Paul Menchov",
+    "role": "cofundador",
+    "src": "https://en.wikipedia.org/wiki/Republic_(fintech)"
+   },
+   {
+    "n": "Peter Green",
+    "role": "cofundador",
+    "src": "https://en.wikipedia.org/wiki/Republic_(fintech)"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$36M",
+    "d": "2021-03",
+    "src": "https://alexablockchain.com/republic-raises-36m-in-series-a-funding-led-by-galaxy-interactive/"
+   }
+  ],
+  "notes": "No es una startup de salud: plataforma de inversión/crowdfunding (aparece en el correo por una charla de su venture partner). republic.com/about devuelve 403. Fundadores y año desde Wikipedia (fuente secundaria).",
+  "fuentes": [
+   "https://republic.com/",
+   "https://en.wikipedia.org/wiki/Republic_(fintech)",
+   "https://alexablockchain.com/republic-raises-36m-in-series-a-funding-led-by-galaxy-interactive/",
+   "https://www.crunchbase.com/person/kendrick-nguyen"
+  ]
+ },
+ {
+  "n": "Tickit Health",
+  "match": "sure",
+  "w": "https://tickithealth.com/",
+  "w_src": "https://tickithealth.com/about-us/",
+  "y": "2012",
+  "y_src": "https://tickithealth.com/about-us/",
+  "fos": [
+   {
+    "n": "Sandy Whitehouse",
+    "role": "fundadora y Chief Medical Officer",
+    "src": "https://tickithealth.com/about-us/",
+    "li": "https://www.linkedin.com/in/sandypw/",
+    "li_src": "https://tickithealth.com/about-us/"
+   },
+   {
+    "n": "Daniel Penn",
+    "role": "cofundador y COO",
+    "src": "https://tickithealth.com/about-us/"
+   }
+  ],
+  "fin": [],
+  "notes": "Vancouver (Canadá). La página de equipo enlaza LinkedIn con iconos sin nombre; el perfil 'sandypw' se asigna a Sandy Whitehouse por el slug (verificar). No se encontró enlace LinkedIn para Daniel Penn en la web. Sin rondas con fuente.",
+  "fuentes": [
+   "https://tickithealth.com/",
+   "https://tickithealth.com/about-us/"
+  ]
+ },
+ {
+  "n": "Mediktor",
+  "match": "sure",
+  "w": "https://www.mediktor.com/",
+  "w_src": "https://www.mediktor.com/en-us/company",
+  "y": "2011",
+  "y_src": "https://www.mediktor.com/en-us/company",
+  "fos": [
+   {
+    "n": "Cristian Pascual",
+    "role": "cofundador y CEO",
+    "src": "https://www.mediktor.com/en-us/company"
+   },
+   {
+    "n": "Oscar García-Esquirol",
+    "role": "cofundador (médico intensivista)",
+    "src": "https://www.mediktor.com/en-us/company"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "3 millones de euros",
+    "d": "2018-10",
+    "src": "https://www.lavanguardia.com/local/barcelona/20181001/452115102964/mediktor-cierra-una-ronda-de-financiacion-de-tres-millones-y-mira-a-norteamerica.html"
+   },
+   {
+    "r": "Ronda (liderada por MTIP)",
+    "a": "€11 millones",
+    "d": "2021-10",
+    "src": "https://capital-riesgo.es/es/articles/mediktor-cierra-ronda-de-inversi-n-de-11m-liderada-por-mtip-en-la-que-participa-el-inversor-actual-alta-life-sciences/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://capital-riesgo.es/es/articles/mediktor-cierra-ronda-de-inversi-n-de-11m-liderada-por-mtip-en-la-que-participa-el-inversor-actual-alta-life-sciences/",
+  "mk_note": "SaaS en 26 países, más de 10 millones de usuarios (2021); no se verificó marcado CE",
+  "notes": "Barcelona (España); sociedad Teckel Medical. Antes de la Serie A captó 1,6M de business angels (capital-riesgo.es). Fecha de la ronda de €11M tomada de la fecha de la página (04/10/2021).",
+  "fuentes": [
+   "https://www.mediktor.com/en-us/company",
+   "https://capital-riesgo.es/es/articles/mediktor-cierra-ronda-de-inversi-n-de-11m-liderada-por-mtip-en-la-que-participa-el-inversor-actual-alta-life-sciences/",
+   "https://capital-riesgo.es/es/articles/alta-life-sciences-lidera-una-inversi-n-de-3-millones-en-mediktor/",
+   "https://www.lavanguardia.com/local/barcelona/20181001/452115102964/mediktor-cierra-una-ronda-de-financiacion-de-tres-millones-y-mira-a-norteamerica.html"
+  ]
+ },
+ {
+  "n": "Patientory",
+  "match": "sure",
+  "w": "https://patientory.com/",
+  "w_src": "https://patientory.com/",
+  "fos": [
+   {
+    "n": "Chrissa McFarlane",
+    "role": "fundadora y CEO",
+    "src": "https://halcyonaccelerator.org/founder/chrissa-mcfarlane/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Venta de tokens (ICO)",
+    "a": "$7.2 million",
+    "d": "2017-06",
+    "src": "https://www.hypepotamus.com/patientory-crowd-sale/"
+   }
+  ],
+  "notes": "Atlanta (EE. UU.). La web oficial no muestra texto legible (solo enlace a LinkedIn de empresa); año de fundación no encontrado en fuente admitida.",
+  "fuentes": [
+   "https://patientory.com/",
+   "https://halcyonaccelerator.org/founder/chrissa-mcfarlane/",
+   "https://voyageatl.com/interview/meet-chrissa-mcfarlane-of-patientory-inc",
+   "https://www.hypepotamus.com/patientory-crowd-sale/",
+   "https://medtechinnovator.org/cohortnews/atlanta-based-patientory-raises-7-2-million-three-days/"
+  ]
+ },
+ {
+  "n": "Cloudbreak",
+  "match": "sure",
+  "w": "https://www.equitihealth.com/",
+  "w_src": "https://www.martti.io/",
+  "fos": [
+   {
+    "n": "Jamey Edwards",
+    "role": "cofundador y CEO",
+    "src": "https://media.startuphealth.com/podcast/s/startup_health_now_podcast/cloudbreak_s_jamey_edwards_breaks_down_the_uphealth_mega_deal_and_why_spacs_work"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.martti.io/",
+  "mk_note": "servicio de interpretación médica/telemedicina (Martti) en uso en hospitales; no producto sanitario",
+  "notes": "Cloudbreak Health se integró en UpHealth vía SPAC (2021) y ahora es Equiti (martti.io: 'Cloudbreak Health is now Equiti'). La antigua web cloudbreak.us falla (SSL). Formada por la unión de Language Access Network y Carenection (signix.com). Año no encontrado.",
+  "fuentes": [
+   "https://www.martti.io/",
+   "https://www.equitihealth.com/",
+   "https://media.startuphealth.com/podcast/s/startup_health_now_podcast/cloudbreak_s_jamey_edwards_breaks_down_the_uphealth_mega_deal_and_why_spacs_work",
+   "https://www.signix.com/blog/author/jamey-edwards"
+  ]
+ },
+ {
+  "n": "SomaLogic",
+  "match": "sure",
+  "w": "https://somalogic.com/",
+  "w_src": "https://somalogic.com/company-overview/",
+  "y": "2000",
+  "y_src": "https://www.colorado.edu/venturepartners/2024/10/30/internal-news/somalogic-spun-out-gold-lab-cu-boulder-revolutionized-protein-discovery-methods-provide",
+  "fos": [
+   {
+    "n": "Larry Gold",
+    "role": "fundador, presidente y primer CEO",
+    "src": "https://www.colorado.edu/biofrontiers/larry-gold"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$121 Million",
+    "d": "2020-11",
+    "src": "https://finance.yahoo.com/news/somalogic-closes-121m-series-financing-175700617.html"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://somalogic.com/company-overview/",
+  "mk_note": "plataforma SomaScan comercializada 'For Research Use Only', no para diagnóstico",
+  "notes": "Boulder (EE. UU.), spin-off de CU Boulder. La Serie A de $121M fue un 'initial closing' con cierres adicionales previstos; financiación total >$485M desde el inicio (Yahoo/GlobeNewswire). Empresa ya no es startup.",
+  "fuentes": [
+   "https://somalogic.com/company-overview/",
+   "https://www.colorado.edu/venturepartners/2024/10/30/internal-news/somalogic-spun-out-gold-lab-cu-boulder-revolutionized-protein-discovery-methods-provide",
+   "https://www.colorado.edu/biofrontiers/larry-gold",
+   "https://finance.yahoo.com/news/somalogic-closes-121m-series-financing-175700617.html",
+   "https://en.wikipedia.org/wiki/SomaLogic"
+  ]
+ },
+ {
+  "n": "Privy",
+  "match": "sure",
+  "w": "https://www.privywoman.com/",
+  "w_src": "https://www.privywoman.com/",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.privywoman.com/",
+  "mk_note": "Finess softpatch: primer producto OTC con FDA clearance para pérdidas de orina leves-moderadas",
+  "notes": "Año discrepante en agregadores: Preqin 2014 (Los Ángeles) vs Tracxn 2019; no confirmado en web oficial. La página 'Meet The Team' (privywoman.com/meet-the-team) devuelve 404: sin fundadores verificables. Razón social en Crunchbase: Soft Health Technologies.",
+  "fuentes": [
+   "https://www.privywoman.com/",
+   "https://www.crunchbase.com/organization/soft-health-technologies",
+   "https://www.preqin.com/data/profile/asset/privy/437815",
+   "https://tracxn.com/d/companies/privy/__r6u1h5aGj9VM4QKah2ssT49RMfxpSV03FG90p2TXWQg"
+  ]
+ },
+ {
+  "n": "Caremerge",
+  "match": "sure",
+  "w": "https://caremerge.com/",
+  "w_src": "https://caremerge.com/",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://caremerge.com/",
+  "mk_note": "software de comunicación y EHR para residencias de mayores en comercialización",
+  "notes": "Año discrepante: Tracxn y The Company Check 2010; gritt.io y Signalbase 2012. Tracxn cita como fundadores a Fahad Aziz, Asif Khan, Michael Devolt y Shakeel Abdul (no confirmado en web oficial, que no tiene página 'about'). Rondas sin fuente admitida: Serie A $2.1M (2013-07, blog de Vizteck/Seedtable), $14M (Signalbase); Tracxn $25.3M total.",
+  "fuentes": [
+   "https://caremerge.com/",
+   "https://tracxn.com/d/companies/caremerge/__hZX4fqK3v5o8XwWPAWTJUSoBzOPL1VMBGmWs0lRpFuE",
+   "https://www.vizteck.com/post/caremerge-gets-2-1m-in-series-a-funding",
+   "https://dealroom.co/companies/caremerge/"
+  ]
+ },
+ {
+  "n": "Babyscripts",
+  "match": "sure",
+  "w": "https://babyscripts.com/",
+  "w_src": "https://babyscripts.com/about-us",
+  "fos": [
+   {
+    "n": "Anish Sebastian",
+    "role": "cofundador y CEO",
+    "src": "https://babyscripts.com/about-us",
+    "li": "https://www.linkedin.com/in/anishsebastian?trk=pub%C2%ADpbmap",
+    "li_src": "https://babyscripts.com/about-us"
+   },
+   {
+    "n": "Juan Pablo Segura",
+    "role": "cofundador y presidente",
+    "src": "https://babyscripts.com/babyscripts-raises-12-million-first-round-series-b"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B (primer cierre)",
+    "a": "$12 million",
+    "d": "2021-09",
+    "src": "https://babyscripts.com/babyscripts-raises-12-million-first-round-series-b"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://babyscripts.com/babyscripts-raises-12-million-first-round-series-b",
+  "mk_note": "plataforma de monitorización remota del embarazo implantada en proveedores",
+  "notes": "Año discrepante: Tracxn 2013 vs Startup Intros 2014; no figura en la web oficial. Tracxn indica $37M total y PitchBook $43.7M.",
+  "fuentes": [
+   "https://babyscripts.com/about-us",
+   "https://babyscripts.com/babyscripts-raises-12-million-first-round-series-b",
+   "https://www.forbes.com/sites/tarahaelle/2016/08/15/babyscripts-aims-to-revolutionize-prenatal-care-in-the-u-s/",
+   "https://tracxn.com/d/companies/babyscripts/__kWZWDhoM9WH_e-3YqrP_Az16bGgqu9zEXuqNu7s-ISs",
+   "https://startupintros.com/orgs/babyscripts"
+  ]
+ },
+ {
+  "n": "Trusty.care",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Joseph Schneier",
+    "role": "cofundador y CEO",
+    "src": "https://www.alleywatch.com/2020/08/trusty-care-medicare-benefits-management-retiree-jo-schneier/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed extension",
+    "a": "$1.5M",
+    "d": "2020-08",
+    "src": "https://www.alleywatch.com/2020/08/trusty-care-medicare-benefits-management-retiree-jo-schneier/"
+   },
+   {
+    "r": "Seed+",
+    "a": "$4m",
+    "d": "2021-07",
+    "src": "https://www.einpresswire.com/article_print/546865463/trusty-care-closes-4m-seed-round"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.alleywatch.com/2020/08/trusty-care-medicare-benefits-management-retiree-jo-schneier/",
+  "mk_note": "plataforma vendida a corredores de seguros con clientes de pago (2020); no producto sanitario",
+  "notes": "trusty.care falla (error SSL): web oficial no verificada. Hasta ago-2020 llevaba $4.3M en cuatro rondas (AlleyWatch). Indicios de que Schneier dirige ahora ReadyCareConnect/CircleEngage (solo en LinkedIn, no usado); posible cambio de nombre no confirmado.",
+  "fuentes": [
+   "https://www.alleywatch.com/2020/08/trusty-care-medicare-benefits-management-retiree-jo-schneier/",
+   "https://www.manchesterstory.com/insights/%20trusty-care-raises-1-5m",
+   "https://www.einpresswire.com/article_print/546865463/trusty-care-closes-4m-seed-round",
+   "https://www.frontlines.io/podcasts/joseph-schneier-ceo-of-trusty-care-13-million-raised-to-shape-the-future-of-medicare/"
+  ]
+ },
+ {
+  "n": "Curatio Networks",
+  "match": "sure",
+  "w": "https://rxpx.health/",
+  "w_src": "https://curatio.me/",
+  "y": "2013",
+  "y_src": "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide",
+  "fos": [
+   {
+    "n": "Lynda Brown-Ganzert",
+    "role": "cofundadora",
+    "src": "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide"
+   },
+   {
+    "n": "Alireza Davoodi",
+    "role": "cofundador",
+    "src": "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "no revelado",
+    "d": "2020-05",
+    "src": "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide",
+  "mk_note": "plataforma licenciada a hospitales, aseguradoras y farmacéuticas, usada en 85 países",
+  "notes": "Vancouver (Canadá). curatio.me redirige a rxpx.health (RxPx; ©RxMx Corp): aparente cambio de nombre/marca. Serie A liderada por Rhino Ventures con Conexus.",
+  "fuentes": [
+   "https://legal.curatio.me/latest-news/2020/5/28/curatio-raises-series-a-to-tackle-loneliness-and-isolation-worldwide",
+   "https://rxpx.health/",
+   "https://privatecapitaljournal.com/curatio-networks-secures-series-a-led-by-rhino-ventures/",
+   "https://techcouver.com/2020/05/29/digital-health-startup-curatio/"
+  ]
+ }
+]

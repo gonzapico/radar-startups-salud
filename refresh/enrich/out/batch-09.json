@@ -1,0 +1,623 @@
+[
+ {
+  "n": "Tenasors Medical",
+  "match": "sure",
+  "w": "https://www.tenasors.com/",
+  "w_src": "https://www.tenasors.com/",
+  "fos": [
+   {
+    "n": "Sigal Avraham",
+    "role": "cofundadora, CEO y COO",
+    "src": "https://www.tenasors.com/our-team",
+    "li": "https://il.linkedin.com/in/sigal-avraham?original_referer=https%3A%2F%2Fwww.google.com%2F",
+    "li_src": "https://www.tenasors.com/our-team"
+   },
+   {
+    "n": "Sandra Perel Haytov",
+    "role": "cofundadora, CFO y CMO",
+    "src": "https://www.tenasors.com/our-team",
+    "li": "https://www.linkedin.com/in/sandra-perel-haytov-90128b14",
+    "li_src": "https://www.tenasors.com/our-team"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.tenasors.com/",
+  "mk_note": "en desarrollo (\"committed to developing\")",
+  "notes": "La web (Tenasors Medical Ltd.) no indica año de fundación ni sede en Chipre; equipo con perfiles en Israel y Brasil. Sin rondas cerradas localizadas.",
+  "fuentes": [
+   "https://www.tenasors.com/",
+   "https://www.tenasors.com/our-story",
+   "https://www.tenasors.com/our-team"
+  ]
+ },
+ {
+  "n": "BioPhenyx",
+  "match": "sure",
+  "w": "https://biophenyx.com/",
+  "w_src": "https://biophenyx.com/",
+  "y": "2022",
+  "y_src": "https://danskbiotek.dk/members/biophenyx-aps/",
+  "fos": [],
+  "fin": [],
+  "notes": "La web (team) lista a Morten Frödin (CSO, coinventor de CRISPR-Select) y Ole Bitsch-Jensen (CEO) sin indicar 'fundador'; un resumen de búsqueda cita a Frödin y Claus Storgaard Sørensen como cofundadores pero no se pudo confirmar en una fuente abierta. Año 2022 según Danish Bio (la web no lo indica). Ofrece CRISPR-Select como servicio de pago (Research Use Only), no producto sanitario: mk omitido.",
+  "fuentes": [
+   "https://biophenyx.com/",
+   "https://biophenyx.com/about/",
+   "https://biophenyx.com/team/",
+   "https://biophenyx.com/news-and-updates/",
+   "https://danskbiotek.dk/members/biophenyx-aps/"
+  ]
+ },
+ {
+  "n": "Abcely",
+  "match": "sure",
+  "w": "https://www.abcely.com/",
+  "w_src": "https://www.abcely.com/",
+  "y": "2022",
+  "y_src": "https://www.atlanpole.fr/cpt_adherent/abcely",
+  "fos": [
+   {
+    "n": "Jean-Marc Herbert",
+    "role": "fundador y CEO",
+    "src": "https://www.abcely.com/team-advisors/",
+    "li": "https://www.linkedin.com/in/jean-marc-herbert-b1467147/",
+    "li_src": "https://www.abcely.com/team-advisors/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (amorçage)",
+    "a": "€2.4M",
+    "d": "",
+    "src": "https://www.lejournaldesentreprises.com/breve/la-biotech-nantaise-abcely-leve-24-millions-deuros-2069366"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.abcely.com/",
+  "mk_note": "preclínico (validación preclínica temprana)",
+  "notes": "Año de Atlanpole (fecha de creación 28/04/2022); la web no lo indica. Seed de 2,4 M€ según Le Journal des Entreprises (fecha no visible); VC Backed indica $2.6M en septiembre 2023 y Dealroom €2.4m. Prensa menciona una nueva ronda de 15-20 M€ en curso (no cerrada).",
+  "fuentes": [
+   "https://www.abcely.com/",
+   "https://www.abcely.com/team-advisors/",
+   "https://www.atlanpole.fr/cpt_adherent/abcely",
+   "https://www.lejournaldesentreprises.com/breve/la-biotech-nantaise-abcely-leve-24-millions-deuros-2069366",
+   "https://www.vcbacked.co/company/abcely",
+   "https://app.dealroom.co/companies/abcely"
+  ]
+ },
+ {
+  "n": "Beams",
+  "match": "sure",
+  "w": "https://www.beams.bio/",
+  "w_src": "https://www.beams.bio/",
+  "y": "2021",
+  "y_src": "https://www.universite-paris-saclay.fr/en/news/beams-medtech-serving-surgical-oncology",
+  "fos": [
+   {
+    "n": "Virginie Simon",
+    "role": "cofundadora y CEO",
+    "src": "https://www.beams.bio/about",
+    "li": "https://www.linkedin.com/in/virginiesimon/?originalSubdomain=fr",
+    "li_src": "https://www.beams.bio/about"
+   },
+   {
+    "n": "Stéphane Palfi",
+    "role": "cofundador, asesor médico",
+    "src": "https://www.beams.bio/about"
+   },
+   {
+    "n": "Estelle Villedieu de Torcy",
+    "role": "cofundadora y COO",
+    "src": "https://www.beams.bio/about",
+    "li": "https://www.linkedin.com/in/estelle-de-torcy/",
+    "li_src": "https://www.beams.bio/about"
+   },
+   {
+    "n": "Laurent Ménard",
+    "role": "cofundador, asesor de física",
+    "src": "https://www.beams.bio/about"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.universite-paris-saclay.fr/en/news/beams-medtech-serving-surgical-oncology",
+  "mk_note": "sonda TRIOP en desarrollo (prototipo industrial)",
+  "notes": "Año: creada en marzo 2021 según Université Paris-Saclay (la web no da año). En el consejo científico de la web figura Yves Charon como 'Co-founder - IJCLab' (ambiguo, no incluido). Ganadora i-Lab 2023 (importe no localizado). Un resultado sobre 'Beams' Serie A de $9M no es atribuible a esta empresa.",
+  "fuentes": [
+   "https://www.beams.bio/",
+   "https://www.beams.bio/about",
+   "https://www.universite-paris-saclay.fr/en/news/beams-medtech-serving-surgical-oncology",
+   "https://www.universite-paris-saclay.fr/actualites/prix-i-nov-i-lab-et-i-phd-2023-douze-laureates-et-laureats-issus-de-luniversite-paris-saclay"
+  ]
+ },
+ {
+  "n": "Spartha Medical",
+  "match": "sure",
+  "w": "https://sparthamedical.eu/",
+  "w_src": "https://sparthamedical.eu/",
+  "y": "2019",
+  "y_src": "https://sparthamedical.eu/about-us-2/",
+  "fos": [
+   {
+    "n": "Nihal Engin Vrana",
+    "role": "cofundador y CEO",
+    "src": "https://www.agipi.com/actualites/rencontre-avec-nihal-engin-vrana-co-fondateur-et-ceo-de-spartha-medical/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención EIC Accelerator (más equity no divulgado del EIC Fund)",
+    "a": "€2.4M",
+    "d": "2022-01",
+    "src": "https://ala.associates/funding/spartha-medical-receives-e2-4m-in-financing-from-european-innovation-council"
+   }
+  ],
+  "notes": "La sección 'our founders' de la web no se renderiza como texto; fundador tomado de entrevista AGIPI. Philippe Lavalle figura como codirector científico (no consta como fundador). La web dice que 'diseñan, producen y comercializan' soluciones, pero no hay evidencia clara de producto sanitario con marcado CE: mk omitido.",
+  "fuentes": [
+   "https://sparthamedical.eu/",
+   "https://sparthamedical.eu/about-us-2/",
+   "https://www.agipi.com/actualites/rencontre-avec-nihal-engin-vrana-co-fondateur-et-ceo-de-spartha-medical/",
+   "https://ala.associates/funding/spartha-medical-receives-e2-4m-in-financing-from-european-innovation-council",
+   "https://www.conectus.fr/en/spartha-medical"
+  ]
+ },
+ {
+  "n": "Therasonic",
+  "match": "sure",
+  "w": "https://therasonic.fr/",
+  "w_src": "https://therasonic.fr/",
+  "y": "2024",
+  "y_src": "https://therasonic.fr/",
+  "fos": [
+   {
+    "n": "Benoit Larrat",
+    "role": "fundador y presidente",
+    "src": "https://therasonic.fr/",
+    "li": "https://www.linkedin.com/in/benoit-larrat-phd-0b4913167",
+    "li_src": "https://therasonic.fr/"
+   },
+   {
+    "n": "Anthony Novell",
+    "role": "fundador y director científico",
+    "src": "https://therasonic.fr/",
+    "li": "https://www.linkedin.com/in/anthony-novell-01617094/",
+    "li_src": "https://therasonic.fr/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "1M€",
+    "d": "2024",
+    "src": "https://therasonic.fr/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://therasonic.fr/",
+  "mk_note": "dispositivo en desarrollo; prensa indica preparación de primeros ensayos clínicos",
+  "notes": "La web indica fundación en 2024; Servier y mesinfos.fr dicen creada/fundada en 2023 (spin-off CEA/CNRS). Pre-seed de 1M€ liderado por M2Care y Gustave Roussy (web; Gustave Roussy lo anunció en mayo 2024).",
+  "fuentes": [
+   "https://therasonic.fr/",
+   "https://servier.com/newsroom/les-ultrasons-pour-permettre-aux-medicaments-dacceder-au-cerveau/",
+   "https://mesinfos.fr/75000-paris/therasonic-veut-mieux-delivrer-les-medicaments-dans-le-cerveau-340915.html",
+   "https://www.gustaveroussy.fr/en/node/7243"
+  ]
+ },
+ {
+  "n": "Selmod",
+  "match": "sure",
+  "w": "https://selmod.com/",
+  "w_src": "https://selmod.com/company.html",
+  "y": "2016",
+  "y_src": "https://selmod.com/company.html",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://selmod.com/company.html",
+  "mk_note": "investigación y desarrollo clínico temprano de antiinfecciosos",
+  "notes": "La web (fundada mayo 2016, Basilea) no nombra fundadores; Frank Otto Gombert es CEO desde 2019 (entró como inversor). Apoyo de Venturelab, Venture Kick, Innosuisse e inversores privados, sin importes.",
+  "fuentes": [
+   "https://selmod.com/",
+   "https://selmod.com/company.html",
+   "https://selmod.com/team.html"
+  ]
+ },
+ {
+  "n": "Quodria",
+  "match": "sure",
+  "w": "https://quodria.com/",
+  "w_src": "https://biobase.whitefordresearch.com/companies/quodria",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Seed (primer tramo, Deepbridge UK Innovation Seed Fund)",
+    "a": "no divulgado",
+    "d": "2025-04",
+    "src": "https://biobase.whitefordresearch.com/companies/quodria"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://biobase.whitefordresearch.com/companies/quodria",
+  "mk_note": "candidato tópico Q001 (dermatitis atópica) en desarrollo",
+  "notes": "La web oficial (quodria.com) dio 'connection reset' en todos los intentos: año, fundadores y LinkedIn sin confirmar. Whiteford Biobase: >GBP 300,000 recaudados (in-kind, bootstrapping, Deepbridge) y busca GBP 500,000 más; PitchBook $325K. CEO David Cook y presidente ejecutivo John Ridden (no consta 'fundador').",
+  "fuentes": [
+   "https://biobase.whitefordresearch.com/companies/quodria",
+   "https://pitchbook.com/profiles/company/898205-59",
+   "https://www.ddw-online.com/partners-focus-on-galectin-3-targeted-therapeutics-for-eczema-33812-202503/"
+  ]
+ },
+ {
+  "n": "Slimbeez",
+  "match": "sure",
+  "w": "https://www.slimbeez.com/",
+  "w_src": "https://annuaire.lafrenchtechbfc.fr/organisations/slimbeez",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://annuaire.lafrenchtechbfc.fr/organisations/slimbeez",
+  "mk_note": "balón intragástrico en desarrollo; comercialización prevista 2028-2029",
+  "notes": "Medtech de Besançon (La French Tech BFC). La web oficial no se pudo abrir (certificado SSL caducado): año y fundadores sin confirmar.",
+  "fuentes": [
+   "https://annuaire.lafrenchtechbfc.fr/organisations/slimbeez"
+  ]
+ },
+ {
+  "n": "BeLiver",
+  "match": "sure",
+  "w": "https://beliver.fr/",
+  "w_src": "https://beliver.fr/",
+  "y": "2025",
+  "y_src": "https://biobase.whitefordresearch.com/companies/beliver",
+  "fos": [
+   {
+    "n": "Madeleine Moscatelli",
+    "role": "cofundadora y CEO",
+    "src": "https://beliver.fr/about/"
+   },
+   {
+    "n": "Frédéric Saltel",
+    "role": "cofundador y CSO",
+    "src": "https://beliver.fr/about/"
+   },
+   {
+    "n": "Anne-Aurélie Raymond",
+    "role": "cofundadora y CTO",
+    "src": "https://beliver.fr/about/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://beliver.fr/about/",
+  "mk_note": "herramientas predictivas en desarrollo",
+  "notes": "La web escribe 'Co-Funder' (se entiende cofundador). Año 2025 según registro citado por Whiteford Biobase (SAS constituida 19/02/2025); GP Intel indica entrada de 50 Partners en 2023. Busca seed de 2,5 M€ (no cerrada). La web no enlaza LinkedIn personales.",
+  "fuentes": [
+   "https://beliver.fr/",
+   "https://beliver.fr/about/",
+   "https://biobase.whitefordresearch.com/companies/beliver"
+  ]
+ },
+ {
+  "n": "MyMind",
+  "match": "notfound",
+  "notes": "Solo homónimos (mymind.com, app de notas; clínica MyMind fundada en 2006; app MyMind en BackerKit); ninguno identificable como startup española de salud mental con IA.",
+  "fuentes": []
+ },
+ {
+  "n": "Cordys Analytics",
+  "match": "sure",
+  "w": "https://www.cordys.health/",
+  "w_src": "https://www.cordys.health/",
+  "y": "2023",
+  "y_src": "https://www.cordys.health/",
+  "fos": [
+   {
+    "n": "John van den Berg",
+    "role": "cofundador y CEO",
+    "src": "https://www.cordys.health/",
+    "li": "https://www.linkedin.com/in/jhavandenberg/",
+    "li_src": "https://www.cordys.health/"
+   },
+   {
+    "n": "René van Es",
+    "role": "cofundador y CSO",
+    "src": "https://www.cordys.health/",
+    "li": "https://www.linkedin.com/in/revaes/",
+    "li_src": "https://www.cordys.health/"
+   },
+   {
+    "n": "Rutger van de Leur",
+    "role": "cofundador y CMO/CTO",
+    "src": "https://www.cordys.health/",
+    "li": "https://www.linkedin.com/in/rutger-van-de-leur-9846b8173/",
+    "li_src": "https://www.cordys.health/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (LUMO Labs, ROM Utrecht Region, Utrecht Health Seed Fund)",
+    "a": "€900K",
+    "d": "2023-10",
+    "src": "https://siliconcanals.com/?p=2164"
+   },
+   {
+    "r": "Subvención Eurostars (con socios UMC Utrecht y MedicalCSE)",
+    "a": "€800,000",
+    "d": "2024-06",
+    "src": "https://www.cordys.health/blog/cordys-analytics-awarded-prestigious-health-holland-tki-and-eu-ihi-7-grants"
+   },
+   {
+    "r": "Subvenciones Health Holland TKI y EU IHI",
+    "a": "€650,000",
+    "d": "2024-09",
+    "src": "https://www.cordys.health/blog/cordys-analytics-awarded-prestigious-health-holland-tki-and-eu-ihi-7-grants"
+   },
+   {
+    "r": "Seed (liderada por Healthy.Capital)",
+    "a": "no divulgado",
+    "d": "2026-09",
+    "src": "https://www.cordys.health/blog/cordys-analytics-secures-new-funding-to-expand-galvo-across-europe"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.cordys.health/blog/cordys-analytics-secures-new-funding-to-expand-galvo-across-europe",
+  "mk_note": "GALVO con marcado CE clase IIb (MDR), ISO 13485 (2025)",
+  "notes": "Seed 2023 anunciada en el blog oficial el 3/10/2023; importe €900K según Silicon Canals/Innovation Origins. El Eurostars de €800,000 es para el consorcio, no solo Cordys. Fuentes agregadoras dan totales distintos ($942K vs $2.54M).",
+  "fuentes": [
+   "https://www.cordys.health/",
+   "https://www.cordys.health/blog/cordys-analytics-secures-new-funding-to-expand-galvo-across-europe",
+   "https://www.cordys.health/blog/cordys-analytics-awarded-prestigious-health-holland-tki-and-eu-ihi-7-grants",
+   "https://siliconcanals.com/?p=2164",
+   "https://innovationorigins.com/en/cordys-analytics-secures-investment-for-improved-early-detection-of-heart-disease",
+   "https://www.umcutrecht.nl/en/over-ons/nieuws/details/umc-utrecht-to-collaborate-with-cordys-analytics-in-development-of-software-for-improved-early-detection-of-heart-disease"
+  ]
+ },
+ {
+  "n": "Gynetek",
+  "match": "notfound",
+  "notes": "Sin resultados; el dominio gynetek.com redirige a una página aparcada (/lander). Solo homónimos parecidos (GyneCheck, GynTools).",
+  "fuentes": [
+   "https://gynetek.com/"
+  ]
+ },
+ {
+  "n": "Detera Therapeutics",
+  "match": "sure",
+  "w": "https://www.detera-therapeutics.com/",
+  "w_src": "https://www.detera-therapeutics.com/",
+  "y": "2024",
+  "y_src": "https://biobase.whitefordresearch.com/companies/detera-therapeutics",
+  "fos": [
+   {
+    "n": "Lyse Santoro",
+    "role": "cofundadora y CEO",
+    "src": "https://www.detera-therapeutics.com/about"
+   },
+   {
+    "n": "Daniel Gillet",
+    "role": "cofundador, CSO/COO",
+    "src": "https://www.detera-therapeutics.com/about"
+   },
+   {
+    "n": "Pierre-Louis Tharaux",
+    "role": "cofundador y CMO",
+    "src": "https://www.detera-therapeutics.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención Bpifrance Bourse French Tech Emergence",
+    "a": "no divulgado (importe máximo del programa)",
+    "d": "2025-01",
+    "src": "https://biobase.whitefordresearch.com/companies/detera-therapeutics"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.detera-therapeutics.com/about",
+  "mk_note": "preclínico",
+  "notes": "Año 2024 según CEA (citado en Whiteford Biobase); la web no lo indica. Seleccionada para inversión por la red de business angels Investessor (jun 2026, importe no divulgado). Ganadora Ipsen Golden Ticket 2025 (premio en especie).",
+  "fuentes": [
+   "https://www.detera-therapeutics.com/",
+   "https://www.detera-therapeutics.com/about",
+   "https://biobase.whitefordresearch.com/companies/detera-therapeutics"
+  ]
+ },
+ {
+  "n": "Tailor Surgery",
+  "match": "sure",
+  "w": "https://tailorsurgery.com/",
+  "w_src": "https://tailorsurgery.com/",
+  "y": "2021",
+  "y_src": "https://tailorsurgery.com/quienes-somos/",
+  "fos": [
+   {
+    "n": "Ferran Fillat Gomà",
+    "role": "fundador y CMO",
+    "src": "https://tailorsurgery.com/quienes-somos/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://tailorsurgery.com/quienes-somos/",
+  "mk_note": "guías/implantes a medida; más de 1000 casos en hospitales de España y Europa; ISO 13485 (2025)",
+  "notes": "El pitch del lote ('Targeting Rare Kidney Diseases') parece copiado de Detera; la empresa cuadra por nombre, país y sector. Spin-off del Parc Taulí (I3PT); en 2022 se citaba a Javier Peso como CEO.",
+  "fuentes": [
+   "https://tailorsurgery.com/",
+   "https://tailorsurgery.com/quienes-somos/",
+   "https://www.tauli.cat/en/es/institut/actualitat/noticies/2022/09/li3pt-crea-tailorsurgery-una-spin-off-dedicada-a-laplicacio-de-la-impressio-3d-en-traumatologia/"
+  ]
+ },
+ {
+  "n": "React4Life",
+  "match": "sure",
+  "w": "https://www.react4life.com/",
+  "w_src": "https://www.react4life.com/",
+  "y": "2016",
+  "y_src": "https://www.react4life.com/about-us/",
+  "fos": [
+   {
+    "n": "Maurizio Aiello",
+    "role": "fundador y CEO",
+    "src": "https://www.react4life.com/about-us/"
+   },
+   {
+    "n": "Silvia Scaglione",
+    "role": "fundadora y CSO",
+    "src": "https://www.react4life.com/about-us/"
+   }
+  ],
+  "fin": [],
+  "notes": "MIVO (organ-on-chip) se vende y se ofrece como servicio, pero es herramienta de laboratorio, no producto sanitario: mk omitido. Perfiles agregadores dan financiación inconsistente (deuda mar 2022 vs sin financiación); no se registra ronda.",
+  "fuentes": [
+   "https://www.react4life.com/",
+   "https://www.react4life.com/about-us/"
+  ]
+ },
+ {
+  "n": "Advance Medicinal Consulting",
+  "match": "notfound",
+  "notes": "Sin resultados para el nombre ni con palabras del pitch.",
+  "fuentes": []
+ },
+ {
+  "n": "Eodyne Systems",
+  "match": "sure",
+  "w": "https://eodynesystems.com/",
+  "w_src": "https://eodynesystems.com/",
+  "y": "2014",
+  "y_src": "https://www.upf.edu/web/present/news/-/asset_publisher/sw4Yn5s67BWb/content/eodyne-systems-una-empresa-derivada-de-la-recerca-d-specs/10193",
+  "fos": [
+   {
+    "n": "Paul Verschure",
+    "role": "fundador y CSO",
+    "src": "https://eodynesystems.com/en/about-us/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://eodynesystems.com/en/about-us/",
+  "mk_note": "RGS a la venta ('Purchase RGS today'), usado en centros",
+  "notes": "Año: constituida el 3/11/2014 según UPF (ICREA: noviembre 2014); la web no lo indica. La web solo enlaza LinkedIn de empresa.",
+  "fuentes": [
+   "https://eodynesystems.com/",
+   "https://eodynesystems.com/en/about-us/",
+   "https://www.upf.edu/web/present/news/-/asset_publisher/sw4Yn5s67BWb/content/eodyne-systems-una-empresa-derivada-de-la-recerca-d-specs/10193",
+   "https://www.icrea.cat/impact/innovation/spin-offs-companies/9/eodyne-systems-sl"
+  ]
+ },
+ {
+  "n": "Genevation",
+  "match": "sure",
+  "w": "https://www.genevation.co.uk/",
+  "w_src": "https://www.genevation.co.uk/",
+  "y": "2022",
+  "y_src": "https://www.genevation.co.uk/",
+  "fos": [
+   {
+    "n": "Prasun Chakraborty",
+    "role": "fundador y CEO",
+    "src": "https://www.genevation.co.uk/",
+    "li": "https://www.linkedin.com/in/prasun-chakraborty-5090851b6",
+    "li_src": "https://www.genevation.co.uk/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.genevation.co.uk/",
+  "mk_note": "preclínico; prevé pasar a fase 1",
+  "notes": "La web dice fundada en 2022 en Londres; otras fuentes la sitúan en Stevenage. Agregadores discrepan en financiación ($505K vs $120K), sin rondas verificables.",
+  "fuentes": [
+   "https://www.genevation.co.uk/",
+   "https://www.stevenagecatalyst.com/business/genevation-ltd/"
+  ]
+ },
+ {
+  "n": "Liftya",
+  "match": "sure",
+  "w": "https://liftyahealth.com/",
+  "w_src": "https://liftyahealth.com/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.maartenskliniek.nl/research-innovation-en/research-innovation-projects/liftya-personalized-shoulder-assisting-device",
+  "mk_note": "prototipos en evaluación clínica (Sint Maartenskliniek)",
+  "notes": "La web oficial carga el contenido por JavaScript y no se pudo leer (año, fundadores, LinkedIn sin confirmar). Exoskeleton Report la sitúa en Amsterdam (403 al abrir); Dealroom/Premier Alts dicen Roma. Spin-out de la Universidad de Aalborg (tecnología CXD).",
+  "fuentes": [
+   "https://liftyahealth.com/",
+   "https://www.maartenskliniek.nl/research-innovation-en/research-innovation-projects/liftya-personalized-shoulder-assisting-device",
+   "https://exoskeletonreport.com/exoskeleton-companies-and-organizations-directory/liftya/",
+   "https://www.en.innovate.aau.dk/researchers/research-based-cases/unique-device-improves-quality-of-life-for-patients-with-shoulder-problems",
+   "https://app.dealroom.co/companies/liftya"
+  ]
+ },
+ {
+  "n": "Medsol AI",
+  "match": "sure",
+  "w": "https://medsol.ai/",
+  "w_src": "https://www.sareco.org/profile/medsol-ai-solutions/",
+  "y": "2019",
+  "y_src": "https://www.lionessesofafrica.com/blog/2024/5/5/kathryn-malherbe-a-south-african-breast-cancer-diagnostics-innovator",
+  "fos": [
+   {
+    "n": "Kathryn Malherbe",
+    "role": "fundadora y CEO",
+    "src": "https://medsol.ai/medsol-about-us/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://medsol.ai/",
+  "mk_note": "Breast AI (POCUS) en uso; Wound AI v1.0 (sep 2024) conforme SAHPRA clase A",
+  "notes": "Año 2019 según Lionesses of Africa (la web no lo indica). Razón social MED AI SOL PTY LTD. Alianza con AstraZeneca (2023); sin rondas cerradas localizadas.",
+  "fuentes": [
+   "https://medsol.ai/",
+   "https://medsol.ai/medsol-about-us/",
+   "https://www.lionessesofafrica.com/blog/2024/5/5/kathryn-malherbe-a-south-african-breast-cancer-diagnostics-innovator",
+   "https://www.sareco.org/profile/medsol-ai-solutions/",
+   "https://techcabal.com/2023/04/14/astrazeneca-south-africa-breast-cancer/"
+  ]
+ },
+ {
+  "n": "PK Med",
+  "match": "sure",
+  "w": "https://www.pk-med.com/",
+  "w_src": "https://www.pk-med.com/",
+  "y": "2019",
+  "y_src": "https://www.pk-med.com/about-us",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Financiación no dilutiva DeepTech Bpifrance",
+    "a": "€1.5M",
+    "d": "2024-07",
+    "src": "https://www.pk-med.com/news"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.truffle.com/news/pk-med-announces-fda-clearance-to-initiate-its-clinical-programme-for-pkm-01-for-local-treatment-of-gout-flares-directly-by-phase-ii-trial",
+  "mk_note": "clínico; FDA autorizó iniciar fase II de PKM-01 (2024)",
+  "notes": "Fundada en 2019 por Truffle Capital (fondo), sin fundadores personales nombrados; CEO actual Farah Marzouki.",
+  "fuentes": [
+   "https://www.pk-med.com/",
+   "https://www.pk-med.com/about-us",
+   "https://www.pk-med.com/news",
+   "https://www.truffle.com/news/pk-med-announces-fda-clearance-to-initiate-its-clinical-programme-for-pkm-01-for-local-treatment-of-gout-flares-directly-by-phase-ii-trial",
+   "https://www.truffle.com/portfolio-truffle-capital/pk-med"
+  ]
+ },
+ {
+  "n": "Phagenix",
+  "match": "sure",
+  "w": "https://phagenix.com/",
+  "w_src": "https://phagenix.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "Specialty pharma de terapia fágica en Lyon. La página Mission & history muestra '2025' sin decir explícitamente año de fundación (no se registra). El equipo (Maryvonne Hiance presidenta, Thibaut du Fayet CEO/CBO) no consta como fundador; varios directivos proceden de Phaxiam (en redressement judiciaire en 2025), relación no confirmada.",
+  "fuentes": [
+   "https://phagenix.com/",
+   "https://phagenix.com/en/mission-history/",
+   "https://phagenix.com/en/governance/",
+   "https://www.leprogres.fr/sante/2025/04/09/antibioresistance-quel-avenir-pour-phaxiam-le-seul-fournisseur-de-phages-en-france-place-en-redressement-judiciaire"
+  ]
+ }
+]

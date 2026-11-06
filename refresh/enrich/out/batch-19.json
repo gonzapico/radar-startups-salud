@@ -1,0 +1,670 @@
+[
+ {
+  "n": "Handl Health",
+  "match": "sure",
+  "w": "https://handlhealth.com/",
+  "w_src": "https://handlhealth.com/",
+  "y": "2022",
+  "y_src": "https://handlhealth.com/about-us",
+  "fos": [
+   {
+    "n": "Ahmed Marmoush",
+    "role": "cofundador y CEO",
+    "src": "https://handlhealth.com/about-us",
+    "li": "https://www.linkedin.com/in/ahmed-marmoush-25169961/",
+    "li_src": "https://handlhealth.com/about-us"
+   },
+   {
+    "n": "Ria Shah",
+    "role": "cofundadora y CPO",
+    "src": "https://handlhealth.com/about-us",
+    "li": "https://www.linkedin.com/in/ria-shah-b77308aa/",
+    "li_src": "https://handlhealth.com/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$2.5M",
+    "d": "2024-04",
+    "src": "https://handlhealth.com/post/handl-health-secures-2-5m-in-seed-funding"
+   },
+   {
+    "r": "Subvención pública (SBIR Fase II, NIH)",
+    "a": "$1.3M",
+    "d": "2024-04",
+    "src": "https://handlhealth.com/post/handl-health-secures-2-5m-in-seed-funding"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://handlhealth.com/post/handl-health-secures-2-5m-in-seed-funding",
+  "mk_note": "plataforma SaaS usada por consultores de beneficios en EE. UU.; no es producto sanitario",
+  "notes": "Fundada en 2022 tras una subvención SBIR Fase I del NIH (importe no indicado). El artículo de Tau Ventures (DataDrivenInvestor) llama COO a Ria Shah y cita como equipo fundador también a Karthik Palaniappan (CTO) y Shapari Samimi; la web oficial solo nombra cofundadores a Marmoush y Shah.",
+  "fuentes": [
+   "https://handlhealth.com/",
+   "https://handlhealth.com/about-us",
+   "https://handlhealth.com/post/handl-health-secures-2-5m-in-seed-funding",
+   "https://datadriveninvestor.com/articles/why-we-invested-in-handl-healthcare-price-transparency",
+   "https://dealroom.co/companies/handl-health/"
+  ]
+ },
+ {
+  "n": "Renalis",
+  "match": "sure",
+  "w": "https://www.renalis.health/",
+  "w_src": "https://www.renalis.health/",
+  "y": "2017",
+  "y_src": "https://www.renalis.health/blog/new-additions-to-the-farm-pxady",
+  "fos": [
+   {
+    "n": "Missy Lavender",
+    "role": "fundadora y CEO",
+    "src": "https://www.renalis.health/blog/new-additions-to-the-farm-pxady"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "$824K",
+    "d": "2021-09",
+    "src": "https://www.renalis.health/blog/new-additions-to-the-farm-pxady"
+   }
+  ],
+  "notes": "Cleveland (OH, EE. UU.). La portada dice que desarrolla terapias digitales 'FDA-cleared' (CeCe, vejiga hiperactiva), pero la nota de 2021 dice que se compromete a desarrollarlas y no se encontró referencia concreta de autorización FDA: no se marca 'mk'. JumpStart también da 2017 como año de fundación. La página de equipo solo muestra asesores; no enlaza LinkedIn personales.",
+  "fuentes": [
+   "https://www.renalis.health/",
+   "https://www.renalis.health/team",
+   "https://www.renalis.health/blog/new-additions-to-the-farm-pxady",
+   "https://jumpstart.vc/portfolio-company/renalis/",
+   "https://ventures.uhhospitals.org/portfolio-item/renalis/"
+  ]
+ },
+ {
+  "n": "Sami",
+  "match": "sure",
+  "w": "https://samisaude.com.br/",
+  "w_src": "https://ocuidadoquevcmerece.samisaude.com.br/sami-saude-b2b_1/",
+  "y": "2018",
+  "y_src": "https://insurtechlist.com/companies/sami.md",
+  "fos": [
+   {
+    "n": "Guilherme Berardo",
+    "role": "cofundador y CEO",
+    "src": "https://beinsure.com/news/insurtech-sami-sequred-18mn-series-b/"
+   },
+   {
+    "n": "Vitor Asseituno",
+    "role": "cofundador (médico)",
+    "src": "https://beinsure.com/news/insurtech-sami-sequred-18mn-series-b/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$15.5M",
+    "d": "2020",
+    "src": "https://www.healthcarefinancenews.com/news/meet-sami-record-breaking-brazilian-insurance-startup-aiming-make-value-based-care-work"
+   },
+   {
+    "r": "Serie B",
+    "a": "$18M",
+    "d": "2023-06",
+    "src": "https://www.axios.com/pro/fintech-deals/2023/06/02/sami-brazilian-insurtech-gets-18-million"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://beinsure.com/news/insurtech-sami-sequred-18mn-series-b/",
+  "mk_note": "operadora de planes de salud con más de 18.000 afiliados (2023); no es producto sanitario",
+  "notes": "Brasil (São Paulo). La web oficial devolvió 403 al abrirla; dominio confirmado por resultados de búsqueda (página de la empresa con razón social Sami Assistência Médica Ltda). Año 2018 solo de InsurTech List; Beinsure dice que empezó a operar en 2020 y HFN (2020) la describe como empresa de dos años. Beinsure indica $53M de financiación total. InsurTech List menciona una extensión de Serie B en 2025 sin importe.",
+  "fuentes": [
+   "https://samisaude.com.br/",
+   "https://ocuidadoquevcmerece.samisaude.com.br/sami-saude-b2b_1/",
+   "https://insurtechlist.com/companies/sami.md",
+   "https://beinsure.com/news/insurtech-sami-sequred-18mn-series-b/",
+   "https://www.healthcarefinancenews.com/news/meet-sami-record-breaking-brazilian-insurance-startup-aiming-make-value-based-care-work",
+   "https://www.axios.com/pro/fintech-deals/2023/06/02/sami-brazilian-insurtech-gets-18-million",
+   "https://latamlist.com/sami-raises-18m-in-series-b-round/",
+   "https://www.mobihealthnews.com/news/health-tech-startup-sami-raises-18m-and-more-digital-health-fundings"
+  ]
+ },
+ {
+  "n": "Salvo Health",
+  "match": "sure",
+  "w": "https://www.salvohealth.com/",
+  "w_src": "https://www.salvohealth.com/about",
+  "y": "2021",
+  "y_src": "https://tracxn.com/d/companies/salvo/__u2HsldfXa53G0RzSOTS0JozsJPLLspm_MJPhhDMDq6A",
+  "fos": [
+   {
+    "n": "Jeff Glueck",
+    "role": "cofundador y CEO",
+    "src": "https://www.salvohealth.com/about"
+   },
+   {
+    "n": "Avi Dorfman",
+    "role": "cofundador",
+    "src": "https://www.salvohealth.com/salvo-stories/top-media-outlets-report-salvo-health-to-transform-digital-health-with-10-5-million-in-seed-funding"
+   },
+   {
+    "n": "Jason Finger",
+    "role": "cofundador",
+    "src": "https://www.salvohealth.com/salvo-stories/top-media-outlets-report-salvo-health-to-transform-digital-health-with-10-5-million-in-seed-funding"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$10.5M",
+    "d": "2022-08",
+    "src": "https://www.salvohealth.com/salvo-stories/top-media-outlets-report-salvo-health-to-transform-digital-health-with-10-5-million-in-seed-funding"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://gastrohealth.com/specialtyservices/nutrition-and-wellness",
+  "mk_note": "clínica virtual en uso con consultas de gastroenterología (Gastro Health, United Digestive); no es producto sanitario",
+  "notes": "Nueva York (EE. UU.). Año solo de Tracxn (no en la web oficial). Tracxn indica que es Serie A con $39M en total (City Light Capital, Threshold, ManchesterStory), sin nota de prensa abierta. Fecha del seed deducida de la URL de Business Insider (2022-8) y del post ('early August'). La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.salvohealth.com/",
+   "https://www.salvohealth.com/about",
+   "https://www.salvohealth.com/salvo-stories/top-media-outlets-report-salvo-health-to-transform-digital-health-with-10-5-million-in-seed-funding",
+   "https://www.businessinsider.com/chronic-gut-health-startup-salvo-healths-seed-round-pitch-deck-2022-8?op=1",
+   "https://tracxn.com/d/companies/salvo/__u2HsldfXa53G0RzSOTS0JozsJPLLspm_MJPhhDMDq6A",
+   "https://gastrohealth.com/specialtyservices/nutrition-and-wellness",
+   "https://www.uniteddigestive.com/services/care360/"
+  ]
+ },
+ {
+  "n": "Enlace Health",
+  "match": "sure",
+  "w": "https://www.enlacehealth.com/",
+  "w_src": "https://www.enlacehealth.com/",
+  "fin": [
+   {
+    "r": "Inversión liderada por Cox Enterprises",
+    "a": "$58M",
+    "d": "2021-11",
+    "src": "https://www.enlacehealth.com/aver-raises-58-million-investment-led-by-cox-enterprises-and-introduces-new-name-enlace-health/"
+   }
+  ],
+  "notes": "Atlanta (GA, EE. UU.). Antes llamada Aver, Inc.; cambió de nombre a Enlace Health con la ronda de $58M+ (nov 2021, anterior a la fecha del correo). La web de equipo no identifica fundadores (Bill Nordmark figura como President & CEO). Startup Intros menciona un tramo previo de Serie C de $27M sin fuente primaria. No se encontró año de fundación.",
+  "fuentes": [
+   "https://www.enlacehealth.com/",
+   "https://www.enlacehealth.com/about-us/",
+   "https://www.enlacehealth.com/aver-raises-58-million-investment-led-by-cox-enterprises-and-introduces-new-name-enlace-health/",
+   "https://www.businesswire.com/news/home/20211103005795/en/Aver-Raises-58-Million-Investment-Led-by-Cox-Enterprises-and-Introduces-New-Name-Enlace-Health%E2%84%A2/"
+  ]
+ },
+ {
+  "n": "ACP",
+  "match": "notfound",
+  "notes": "'ACP' parece el acrónimo de 'advance care planning' (planificación anticipada de cuidados) del texto de StartUp Health, no el nombre de una startup; con el pitch truncado no se pudo identificar la empresa.",
+  "fuentes": []
+ },
+ {
+  "n": "Medebound",
+  "match": "sure",
+  "w": "https://www.medeboundhealth.com/",
+  "w_src": "https://www.medeboundhealth.com/about",
+  "fos": [
+   {
+    "n": "Sheena Liu",
+    "role": "cofundadora y CEO",
+    "src": "https://www.medeboundhealth.com/about"
+   },
+   {
+    "n": "Dr. Connolly",
+    "role": "cofundador, director de enlace médico",
+    "src": "https://www.medeboundhealth.com/about"
+   },
+   {
+    "n": "Mr. Castle",
+    "role": "cofundador y consejero",
+    "src": "https://www.medeboundhealth.com/about"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.medeboundhealth.com/about",
+  "mk_note": "servicio de teleconsulta/segunda opinión con contratos con aseguradoras; no es producto sanitario",
+  "notes": "Nueva York (EE. UU.), operaciones en Asia-Pacífico. La web solo da apellidos de Connolly y Castle (cofundadores de Castle Connolly Medical Ltd). Existe también medebound.com (versión en chino; no se pudo abrir). Sin año ni rondas encontradas.",
+  "fuentes": [
+   "https://www.medeboundhealth.com/",
+   "https://www.medeboundhealth.com/about",
+   "https://www.medebound.com/"
+  ]
+ },
+ {
+  "n": "Mammha",
+  "match": "sure",
+  "w": "https://www.mammha.com/",
+  "w_src": "https://www.mammha.com/",
+  "fos": [
+   {
+    "n": "Maureen Fura",
+    "role": "fundadora y CEO",
+    "src": "https://www.mammha.com/our-team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión de impacto (American Heart Association Social Impact Funds)",
+    "a": "no divulgado",
+    "d": "2024-06",
+    "src": "https://www.mammha.com/aha-announcement"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.marchofdimes.org/our-work/nicu-initatives/mammha",
+  "mk_note": "plataforma de cribado y apoyo en salud mental perinatal usada con proveedores (March of Dimes, UCI neonatales); no consta como producto sanitario",
+  "notes": "Miami (FL, EE. UU.). Startuply.vc dice 2021 como año de fundación (fuente de baja fiabilidad, no se usa). Importe de la financiación de la AHA no indicado. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.mammha.com/",
+   "https://www.mammha.com/our-team",
+   "https://www.mammha.com/our-story",
+   "https://www.mammha.com/aha-announcement",
+   "https://www.marchofdimes.org/our-work/nicu-initatives/mammha",
+   "https://www.prnewswire.com/news-releases/mammha-receives-funding-from-the-american-heart-association-social-impact-funds-to-propel-perinatal-mental-health-innovations-302185835.html"
+  ]
+ },
+ {
+  "n": "SmartTab",
+  "match": "sure",
+  "mk": false,
+  "mk_src": "https://www.pharmstars.com/startups/smarttab",
+  "mk_note": "preclínico completado; preparando 510(k) FDA",
+  "notes": "Denver (CO, EE. UU.). PharmStars indica la web http://www.smarttab.co, que no resuelve (DNS/certificado); smarttab.com es un homónimo (TPV para bares). Hizo campaña de crowdfunding en StartEngine (ronda 2021) sin importe confirmado; StartEngine decía objetivo de lanzamiento en 2024. Sin fundadores ni año confirmados.",
+  "fuentes": [
+   "https://www.pharmstars.com/startups/smarttab",
+   "https://www.startengine.com/offering/smarttab",
+   "https://www.youtube.com/watch?v=1wbnU8Rw8_8"
+  ]
+ },
+ {
+  "n": "KEEP Labs",
+  "match": "sure",
+  "w": "https://www.keeplabs.com/",
+  "w_src": "https://www.keeplabs.com/",
+  "fos": [
+   {
+    "n": "Philip Wilkins",
+    "role": "fundador y co-CEO",
+    "src": "https://www.keeplabs.com/about",
+    "li": "https://www.linkedin.com/in/philipwilkins",
+    "li_src": "https://www.keeplabs.com/about"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2023/10/04/keep-labs-smart-storage-redefines-medication-management/",
+  "mk_note": "armario de medicamentos inteligente enviado a consumidores desde oct 2023; no consta como producto sanitario",
+  "notes": "Toronto (Canadá). TechCrunch dice que la empresa se lanzó en 2019 (no necesariamente año de fundación). Ahora se presenta como plataforma de datos de pacientes para farma. Socio McKesson Canada (2022). No se encontraron rondas con fuente abierta.",
+  "fuentes": [
+   "https://www.keeplabs.com/",
+   "https://www.keeplabs.com/about",
+   "https://techcrunch.com/2023/10/04/keep-labs-smart-storage-redefines-medication-management/",
+   "https://www.keeplabs.com/keep-the-modern-medicine-cabinet-announces-partnership-with-mckesson-canada"
+  ]
+ },
+ {
+  "n": "Wise Therapeutics",
+  "match": "sure",
+  "w": "https://arcadetherapeutics.com/",
+  "w_src": "https://biobase.whitefordresearch.com/companies/wise-therapeutics",
+  "fos": [
+   {
+    "n": "Raj Amin",
+    "role": "cofundador y CEO",
+    "src": "https://www.24-7pressrelease.com/press-release/496862/rxhealth-and-wise-therapeutics-collaborate-to-provide-game-based-digital-therapeutic-to-anxiety-patients"
+   },
+   {
+    "n": "Tracy Dennis-Tiwary",
+    "role": "cofundadora",
+    "src": "https://medium.com/startuphealth/wise-therapeutics-science-backed-game-helps-people-fight-anxiety-5615e8e9ca6c"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "no indicado",
+    "d": "2020-10",
+    "src": "https://arcadetherapeutics.com/wise-therapeutics-raises-pre-seed-funding/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.24-7pressrelease.com/press-release/496862/rxhealth-and-wise-therapeutics-collaborate-to-provide-game-based-digital-therapeutic-to-anxiety-patients",
+  "mk_note": "app Personal Zen disponible (gratis en iOS/Android desde 2020) y desplegada vía Rx.Health (2022); no consta autorización FDA",
+  "notes": "Nueva York (EE. UU.). Ahora se llama Arcade Therapeutics (antes wisedtx.com). Las webs arcadetherapeutics.com y medium.com devolvieron 403; la página del pre-seed solo se vio como resultado de búsqueda, sin importe. Sin año de fundación.",
+  "fuentes": [
+   "https://www.24-7pressrelease.com/press-release/496862/rxhealth-and-wise-therapeutics-collaborate-to-provide-game-based-digital-therapeutic-to-anxiety-patients",
+   "https://medium.com/startuphealth/wise-therapeutics-science-backed-game-helps-people-fight-anxiety-5615e8e9ca6c",
+   "https://arcadetherapeutics.com/wise-therapeutics-raises-pre-seed-funding/",
+   "https://biobase.whitefordresearch.com/companies/wise-therapeutics",
+   "https://arcadetherapeutics.com/press-releases/",
+   "https://pharmaphorum.com/news/rx-health-partners-wise-on-game-based-dtx-for-anxiety"
+  ]
+ },
+ {
+  "n": "Vheda Health",
+  "match": "sure",
+  "w": "https://vheda.com/",
+  "w_src": "https://vheda.com/",
+  "fos": [
+   {
+    "n": "Shameet Luhar",
+    "role": "cofundador y CEO",
+    "src": "https://vheda.com/about/"
+   },
+   {
+    "n": "Philip Rub",
+    "role": "cofundador y presidente",
+    "src": "https://vheda.com/about/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://vheda.com/faqs/",
+  "mk_note": "programa en uso con planes Medicaid/Medicare (iPhone + dispositivos de monitorización remota)",
+  "notes": "La web solo enlaza el LinkedIn de la empresa. Sin año ni rondas encontradas.",
+  "fuentes": [
+   "https://vheda.com/",
+   "https://vheda.com/about/",
+   "https://vheda.com/faqs/",
+   "https://vheda.com/how-it-works/"
+  ]
+ },
+ {
+  "n": "Upside Health",
+  "match": "sure",
+  "y": "2018",
+  "y_src": "https://www.betaboom.com/companies/upside-health-f27f3",
+  "fos": [
+   {
+    "n": "Rachel Trobman",
+    "role": "cofundadora y CEO",
+    "src": "https://www.betaboom.com/companies/upside-health-f27f3"
+   },
+   {
+    "n": "Jason Trobman",
+    "role": "cofundador y CTO",
+    "src": "https://www.betaboom.com/companies/upside-health-f27f3"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.betaboom.com/magazine/article/upside-health-chronic-pain-management",
+  "mk_note": "app Branch Health (SaMD) usada por clínicas del dolor (2023); no consta autorización FDA",
+  "notes": "La web oficial (upsidehealth.com) devolvió 502 dos veces; no se confirmó. Beta Boom (inversor pre-seed/seed) da 2018 y muestra también '2022' (posible año de inversión, sin importe). Desde 2018 tenían una app previa, Ouchie. Beta Boom describe la empresa en pasado ('transformed'): posible cierre, no confirmado. LinkedIn de fundadores enlazado desde Beta Boom, no desde su web, así que no se incluye.",
+  "fuentes": [
+   "https://www.betaboom.com/companies/upside-health-f27f3",
+   "https://www.betaboom.com/magazine/article/upside-health-chronic-pain-management",
+   "https://www.youtube.com/@upsidehealth"
+  ]
+ },
+ {
+  "n": "Gennev",
+  "match": "sure",
+  "w": "https://gennev.com/",
+  "w_src": "https://gennev.com/",
+  "y": "2016",
+  "y_src": "https://www.geekwire.com/2022/unified-womens-healthcare-acquires-seattle-menopause-health-startup-gennev/",
+  "fos": [
+   {
+    "n": "Jill Angelo",
+    "role": "fundadora y CEO",
+    "src": "https://www.geekwire.com/2022/unified-womens-healthcare-acquires-seattle-menopause-health-startup-gennev/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$4M",
+    "d": "2019-08",
+    "src": "https://www.vcbeathealth.com/article/47394"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.geekwire.com/2022/unified-womens-healthcare-acquires-seattle-menopause-health-startup-gennev/",
+  "mk_note": "servicio de telemedicina para menopausia desde 2019; no es producto sanitario",
+  "notes": "Seattle (EE. UU.). Comprada por Unified Women's Healthcare en oct 2022 (importe no divulgado). GeekWire: lanzada como Genneve en 2016 y $8M recaudados en total; Tracxn dice fundada en 2015 y VCBeat dice 2010. La web oficial no da año.",
+  "fuentes": [
+   "https://gennev.com/",
+   "https://gennev.com/about/about-gennev/",
+   "https://www.geekwire.com/2022/unified-womens-healthcare-acquires-seattle-menopause-health-startup-gennev/",
+   "https://www.vcbeathealth.com/article/47394",
+   "https://unifiedwomenshealthcare.com/unified-womens-healthcare-acquires-gennev-to-become-the-leader-in-menopause-care-in-the-u-s/"
+  ]
+ },
+ {
+  "n": "Epicured",
+  "match": "sure",
+  "w": "https://epicured.com/",
+  "w_src": "https://epicured.com/",
+  "y": "2016",
+  "y_src": "https://epicured.com/pages/our-team",
+  "fos": [
+   {
+    "n": "Richard Bennett",
+    "role": "cofundador y CEO",
+    "src": "https://epicured.com/pages/our-team"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://epicured.com/",
+  "mk_note": "comidas bajas en FODMAP a la venta por suscripción; no es producto sanitario",
+  "notes": "Nueva York (EE. UU.). La web solo identifica a Bennett como cofundador. Compró Chiyo (feb 2026) y entró en la lista Inc. 5000 2026. No se encontraron rondas con fuente abierta.",
+  "fuentes": [
+   "https://epicured.com/",
+   "https://epicured.com/pages/our-story",
+   "https://epicured.com/pages/our-team",
+   "https://www.prnewswire.com/news-releases/epicured-and-chiyo-join-forces-to-put-food-at-the-center-of-womens-healthcare-302692108.html"
+  ]
+ },
+ {
+  "n": "Tellescope",
+  "match": "sure",
+  "w": "https://www.tellescope.com/",
+  "w_src": "https://www.tellescope.com/",
+  "fos": [
+   {
+    "n": "Sebastian Coates",
+    "role": "cofundador y CEO",
+    "src": "https://yespress.io/sebastian-coates"
+   },
+   {
+    "n": "Derek Strauss",
+    "role": "cofundador y COO",
+    "src": "https://yespress.io/tellescope"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://yespress.io/sebastian-coates",
+  "mk_note": "CRM/plataforma de comunicación con pacientes usada por más de 150 empresas de salud digital; no es producto sanitario",
+  "notes": "Fundadores tomados de resultados de búsqueda de yespress.io (403 al abrir); la web oficial no tiene página de equipo. The Org sitúa la fundación en 2020 (Techstars/UHC 2020); no se usa como año. No se encontraron rondas.",
+  "fuentes": [
+   "https://www.tellescope.com/",
+   "https://yespress.io/tellescope",
+   "https://yespress.io/sebastian-coates",
+   "https://theorg.com/org/tellescope/org-chart/derek-strauss"
+  ]
+ },
+ {
+  "n": "Spect",
+  "match": "sure",
+  "y": "2017",
+  "y_src": "https://www.fiercehealthcare.com/health-tech/medarrive-teams-tele-ophthalmology-startup-spect-provide-eye-screening-patients-homes",
+  "mk": true,
+  "mk_src": "https://www.fiercehealthcare.com/health-tech/medarrive-teams-tele-ophthalmology-startup-spect-provide-eye-screening-patients-homes",
+  "mk_note": "cámara retiniana portátil + teleoftalmología usada por MedArrive (2022) y DocGo (2024)",
+  "notes": "No se localizó la web oficial (spect.com es homónimo de Data Spectrum). Fierce dice 'launched in 2017'. Sin fundadores ni rondas confirmados. Identidad confirmada por pitch (dispositivo usado por auxiliares de atención domiciliaria) y la cobertura de prensa.",
+  "fuentes": [
+   "https://www.fiercehealthcare.com/health-tech/medarrive-teams-tele-ophthalmology-startup-spect-provide-eye-screening-patients-homes",
+   "https://medtechinnovator.org/cohortnews/spect-is-fighting-blindness-with-a-new-portable-eye-camera-and-tele-ophthalmology-platform/",
+   "https://www.businesswire.com/news/home/20240709347327/en",
+   "https://medcitynews.com/2022/01/two-firms-team-up-to-facilitate-at-home-screenings-to-prevent-eye-disease/"
+  ]
+ },
+ {
+  "n": "AliveCor",
+  "match": "sure",
+  "w": "https://alivecor.com/",
+  "w_src": "https://alivecor.com/leadership-team/david-e-albert-md",
+  "fos": [
+   {
+    "n": "David E. Albert",
+    "role": "fundador y director médico",
+    "src": "https://alivecor.com/leadership-team/david-e-albert-md"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://alivecor.com/products",
+  "mk_note": "dispositivos Kardia con autorización FDA para detectar hasta 6 arritmias",
+  "notes": "Mountain View (CA, EE. UU.). Año de fundación sin fuente oficial: Wikipedia dice 2011 e Indexed.vc 2010. Tracxn indica $114M en 8 rondas (Qualcomm Ventures, entre otros); no se abrieron notas de prensa de rondas concretas.",
+  "fuentes": [
+   "https://alivecor.com/",
+   "https://alivecor.com/leadership-team/david-e-albert-md",
+   "https://alivecor.com/products",
+   "https://en.wikipedia.org/wiki/Alivecor",
+   "https://tracxn.com/d/companies/alivecor/__9gmxavk7lF7hASNiGImdU0Cwn_XUQtdt-Q8UorsOfyM/funding-and-investors"
+  ]
+ },
+ {
+  "n": "Medi-Ops",
+  "match": "sure",
+  "w": "https://www.mediops.com/",
+  "w_src": "https://www.mediops.com/",
+  "fos": [
+   {
+    "n": "Rylan Stone",
+    "role": "fundador y CEO",
+    "src": "https://www.youtube.com/watch?v=59a75Xugayk"
+   }
+  ],
+  "notes": "Ahora se escribe MediOps (la plataforma sigue en app.medi-ops.com); logística médica urgente (órganos, radiofármacos, chárter). Fundador según el vídeo de StartUp Health; hoy figura como President. La web pone 'Copyright © 2019 - 2026' (no se usa como año). No se encontraron rondas.",
+  "fuentes": [
+   "https://www.mediops.com/",
+   "https://www.youtube.com/watch?v=59a75Xugayk",
+   "https://www.prnewswire.com/news-releases/mediops-launches-mediops-aviation-for-time-critical-medical-missions-302785046.html"
+  ]
+ },
+ {
+  "n": "MindTrace",
+  "match": "sure",
+  "w": "https://mindtrace.com/",
+  "w_src": "https://mindtrace.com/company/about",
+  "fos": [
+   {
+    "n": "Max Sims",
+    "role": "cofundador y CEO",
+    "src": "https://mindtrace.com/company/our-team",
+    "li": "https://www.linkedin.com/in/max-h-sims/",
+    "li_src": "https://mindtrace.com/company/our-team"
+   },
+   {
+    "n": "Brad Mahon",
+    "role": "cofundador y director científico",
+    "src": "https://mindtrace.com/company/our-team",
+    "li": "https://www.linkedin.com/in/brad-mahon-6a92a616/",
+    "li_src": "https://mindtrace.com/company/our-team"
+   },
+   {
+    "n": "Hugo Angulo",
+    "role": "cofundador y CTO",
+    "src": "https://mindtrace.com/company/our-team",
+    "li": "https://www.linkedin.com/in/hugo-angulo/",
+    "li_src": "https://mindtrace.com/company/our-team"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://mindtrace.com/company/about",
+  "mk_note": "en uso como herramienta de investigación bajo IRB; en transición a adopción clínica",
+  "notes": "Spin-off de Carnegie Mellon (Pittsburgh). Financiada con varias subvenciones SBIR del NIH y la NSF (importes no indicados). Prognosis Innovation la describe como SaMD. Sin año de fundación.",
+  "fuentes": [
+   "https://mindtrace.com/",
+   "https://mindtrace.com/company/about",
+   "https://mindtrace.com/company/our-team",
+   "https://www.cmu.edu/dietrich/news/news-stories/2023/mind-trace",
+   "https://prognosis-innovation.com/mindtrace/"
+  ]
+ },
+ {
+  "n": "Televëda",
+  "match": "sure",
+  "w": "https://www.televeda.com/",
+  "w_src": "https://www.televeda.com/",
+  "fos": [
+   {
+    "n": "Shruti Gurudanti",
+    "role": "cofundadora",
+    "src": "https://www.televeda.com/about-us"
+   },
+   {
+    "n": "Mayank Mishra",
+    "role": "cofundador",
+    "src": "https://www.televeda.com/about-us"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.televeda.com/",
+  "mk_note": "programas virtuales contra el aislamiento para planes de salud y administraciones; no es producto sanitario",
+  "notes": "Phoenix (AZ, EE. UU.). Agregadores (FundedIQ, VCBacked) citan una subvención de $3.3M (feb 2023) sin fuente primaria; no se incluye. La web enlaza solo el LinkedIn de la empresa. Sin año.",
+  "fuentes": [
+   "https://www.televeda.com/",
+   "https://www.televeda.com/about-us",
+   "https://fundediq.co/televeda-televeda-com-funding/"
+  ]
+ },
+ {
+  "n": "AgeRate",
+  "match": "sure",
+  "w": "https://agerate.com/",
+  "w_src": "https://theforge.mcmaster.ca/startups/agerate/",
+  "y": "2018",
+  "y_src": "https://theforge.mcmaster.ca/startups/agerate/",
+  "fos": [
+   {
+    "n": "Cole Kirschner",
+    "role": "fundador",
+    "src": "https://theforge.mcmaster.ca/startups/agerate/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://theforge.mcmaster.ca/startups/agerate/",
+  "mk_note": "test epigenético de edad biológica en casa a la venta; no consta como producto sanitario",
+  "notes": "Hamilton (Canadá), salida de McMaster. agerate.com devolvió HTTP 402; datos de The Forge (McMaster). La Canadian Longevity Association escribe 'Cole Kirshner'. VCBacked cita una subvención de $30K sin fuente primaria.",
+  "fuentes": [
+   "https://agerate.com/",
+   "https://theforge.mcmaster.ca/startups/agerate/",
+   "https://www.canadianlongevity.ca/agerate/"
+  ]
+ },
+ {
+  "n": "Joint Academy",
+  "match": "sure",
+  "w": "https://jointacademy.ai/",
+  "w_src": "https://jointacademy.ai/about/",
+  "y": "2015",
+  "y_src": "https://jointacademy.ai/about/",
+  "fos": [
+   {
+    "n": "Jakob Dahlberg",
+    "role": "fundador",
+    "src": "https://jointacademy.ai/about/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda liderada por Kinnevik",
+    "a": "SEK 200M",
+    "d": "2020-09",
+    "src": "https://nordic9.com/news/joint-academy-secures-sek-200-million-in-a-round-led-by-kinnevik-news6904630566/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://jointacademy.ai/about/",
+  "mk_note": "más de 200.000 pacientes tratados y 10.000 clínicos usuarios",
+  "notes": "Suecia (Malmö/Estocolmo). Antes jointacademy.com. La web dice fundada en 2015 por Jakob Dahlberg 'junto a su padre' Leif Dahlberg (profesor de ortopedia); Tracxn da 2007 o 2014 según la ficha y nombra a Leif como cofundador. Nordic9 da SEK 200M ($22.7M); MarketScreener/Reuters, $23M. Tracxn: Serie B, $32.2M en total.",
+  "fuentes": [
+   "https://jointacademy.ai/",
+   "https://jointacademy.ai/about/",
+   "https://nordic9.com/news/joint-academy-secures-sek-200-million-in-a-round-led-by-kinnevik-news6904630566/",
+   "https://uk.marketscreener.com/quote/stock/HENNES-MAURITZ-AB-6491104/news/Hennes-Mauritz-Digital-health-firm-Joint-Academy-raises-23-million-in-Kinnevik-led-funding-roun-31312353/",
+   "https://tracxn.com/d/companies/jointacademy/__xh3kaExbqHkcIvg9zy7GF3uoencCEgVTQZfsiBujQfU"
+  ]
+ }
+]
