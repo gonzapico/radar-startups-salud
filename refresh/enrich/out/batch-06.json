@@ -1,0 +1,264 @@
+[
+ {
+  "n": "Praetorian Bio",
+  "match": "sure",
+  "w": "https://praetorianbio.com/", "w_src": "https://praetorianbio.com/",
+  "fos": [
+   {"n": "Francisco Leon", "role": "cofundador y presidente del consejo", "src": "https://praetorianbio.com/about/"}
+  ],
+  "fin": [{"r": "Pre-seed", "a": "$1M", "d": "2025-08", "src": "https://praetorianbio.com/praetorian-bio-announces-1m-pre-seed-financing-to-advance-oral-health-vaccines/"}],
+  "mk": false, "mk_src": "https://praetorianbio.com/praetorian-bio-announces-1m-pre-seed-financing-to-advance-oral-health-vaccines/", "mk_note": "compañía preclínica (vacunas orales contra caries y periodontitis)",
+  "notes": "Año de fundación no encontrado en la web. Un resultado de búsqueda atribuía a la ficha de expositor del World Vaccine Congress (Terrapinn) que Ivo Ploemen es cofundador y co-CEO, pero no se pudo verificar en la página (se carga con JS); la web lo lista solo como Business Development y la nota de prensa de 2025 lo llama Co-CEO. No incluido como fundador. La ronda cerrada ($1M pre-seed) coincide con el importe que el lote indica como buscado (€1M).",
+  "fuentes": ["https://praetorianbio.com/", "https://praetorianbio.com/about/", "https://praetorianbio.com/news/", "https://praetorianbio.com/praetorian-bio-announces-1m-pre-seed-financing-to-advance-oral-health-vaccines/", "https://www.terrapinn.com/conference/world-vaccine-congress-washington/exhibitor-praetorian-bio.stm"]
+ },
+ {
+  "n": "in.bio.motion",
+  "match": "sure",
+  "w": "https://www.inbiomotion.com/", "w_src": "https://www.inbiomotion.com/",
+  "y": "2010", "y_src": "https://www.irbbarcelona.org/en/news/ysios-capital-leads-a-two-million-euros-investment-in-inbiomotion",
+  "fos": [
+   {"n": "Roger Gomis", "role": "fundador y CSO", "src": "https://www.inbiomotion.com/about-us.html",
+    "li": "https://www.linkedin.com/in/roger-gomis-6a8ab420/", "li_src": "https://www.inbiomotion.com/about-us.html"}
+  ],
+  "fin": [
+   {"r": "Serie A", "a": "€2m", "d": "2012-07", "src": "https://www.unquote.com/southern-europe/official-record/3022580/alta-life-sciences-invests-in-inbiomotion"},
+   {"r": "Serie B", "a": "€2.2m", "d": "2016-03", "src": "https://www.unquote.com/southern-europe/official-record/3022580/alta-life-sciences-invests-in-inbiomotion"},
+   {"r": "Ronda liderada por Alta Life Sciences", "a": "", "d": "2021-01", "src": "https://www.unquote.com/southern-europe/official-record/3022580/alta-life-sciences-invests-in-inbiomotion"}
+  ],
+  "mk": true, "mk_src": "https://www.irbbarcelona.org/en/news/institutional/irb-barcelona-icrea-spin-inbiomotion-and-palex-introduce-pioneering-test-aid", "mk_note": "MAF-TEST comercializado en España y Portugal con Palex desde 2023; la web anuncia disponibilidad en Corea del Sur",
+  "notes": "Discrepancia en el año de fundación: la web oficial no lo indica; IRB Barcelona (nota de 2012), Unquote y CB Insights dicen 2010, pero la nota de IRB Barcelona de 2023 dice 'founded in 2011 by Dr. Roger Gomis'. La ronda de 2021 (Alta Life Sciences, con ICF) no tiene importe publicado en la fuente.",
+  "fuentes": ["https://www.inbiomotion.com/", "https://www.inbiomotion.com/about-us.html", "https://www.irbbarcelona.org/en/news/institutional/irb-barcelona-icrea-spin-inbiomotion-and-palex-introduce-pioneering-test-aid", "https://www.irbbarcelona.org/en/news/ysios-capital-leads-a-two-million-euros-investment-in-inbiomotion", "https://www.unquote.com/southern-europe/official-record/3022580/alta-life-sciences-invests-in-inbiomotion", "https://www.cbinsights.com/company/inbiomotion"]
+ },
+ {
+  "n": "Altum Sequencing",
+  "match": "sure",
+  "w": "https://www.altumsequencing.com/", "w_src": "https://www.altumsequencing.com/",
+  "y": "2019", "y_src": "https://www.altumsequencing.com/about",
+  "fos": [
+   {"n": "Joaquín Martínez", "role": "cofundador y presidente del consejo", "src": "https://www.altumsequencing.com/about",
+    "li": "http://linkedin.com/in/joaquin-martinez-49317517/es?originalSubdomain=es", "li_src": "https://www.altumsequencing.com/about"},
+   {"n": "Marina Planas", "role": "cofundadora y CEO", "src": "https://www.altumsequencing.com/about",
+    "li": "https://www.linkedin.com/in/planasmarina/", "li_src": "https://www.altumsequencing.com/about"},
+   {"n": "Luis Paz-Ares", "role": "cofundador y director médico de oncología", "src": "https://www.altumsequencing.com/about",
+    "li": "http://linkedin.com/in/luis-gonzaga-paz-ares-rodriguez-687429297?originalSubdomain=es", "li_src": "https://www.altumsequencing.com/about"},
+   {"n": "Rosa Ayala", "role": "cofundadora y directora médica de hematología", "src": "https://www.altumsequencing.com/about",
+    "li": "https://www.linkedin.com/in/rosa-ayala-58166b117/", "li_src": "https://www.altumsequencing.com/about"}
+  ],
+  "fin": [
+   {"r": "Subvención pública (NEOTEC, CDTI)", "a": "234.166,10€", "d": "2022-01", "src": "https://www.altumsequencing.com/post/neotec-program-25-01-2022"},
+   {"r": "Subvención pública (AEI 2024, IA4MRD)", "a": "105.863€", "d": "2024-08", "src": "https://www.altumsequencing.com/post/ayudas-para-el-programa-apoyo-a-agrupaciones-empresariales-innovadoras-august-2024"},
+   {"r": "Subvención pública (Programa Deeptech Comunidad de Madrid, línea 2)", "a": "20.000€", "d": "2025-07", "src": "https://www.altumsequencing.com/post/programa-deeptech-de-la-comunidad-de-madrid-l%C3%ADnea-2-11-07-2025"},
+   {"r": "Préstamo participativo ENISA", "a": "300.000€", "d": "2025-10", "src": "https://www.altumsequencing.com/post/pr%C3%A9stamo-participativo-de-la-empresa-nacional-de-innovaci%C3%B3n-sa-enisa-14-10-2026"}
+  ],
+  "mk": true, "mk_src": "https://www.altumsequencing.com/about", "mk_note": "servicio de laboratorio clínico (ISO 15189) con más de 6.000 muestras analizadas; no consta marcado CE/FDA",
+  "notes": "La web dice que fundaron la empresa tres médicos (Martínez, Ayala, Paz-Ares) en 2019, pero la página de equipo también presenta a Marina Planas como CEO y cofundadora. El préstamo ENISA tiene fecha 14/10/2025 en el título y 14-10-2026 en la URL. La ayuda AEI fue de 379.981€ al consorcio, de los que 105.863€ fueron para Altum. Hay prensa sobre la búsqueda de una ronda de €5M (ecosistemastartup.com, elEconomista), pero no consta que esté cerrada.",
+  "fuentes": ["https://www.altumsequencing.com/", "https://www.altumsequencing.com/about", "https://www.altumsequencing.com/post/neotec-program-25-01-2022", "https://www.altumsequencing.com/post/ayudas-para-el-programa-apoyo-a-agrupaciones-empresariales-innovadoras-august-2024", "https://www.altumsequencing.com/post/programa-deeptech-de-la-comunidad-de-madrid-l%C3%ADnea-2-11-07-2025", "https://www.altumsequencing.com/post/pr%C3%A9stamo-participativo-de-la-empresa-nacional-de-innovaci%C3%B3n-sa-enisa-14-10-2026", "https://ecosistemastartup.com/altum-sequencing-busca-e5m-para-escalar-su-biopsia-liquida/"]
+ },
+ {
+  "n": "Neuhera",
+  "match": "sure",
+  "w": "https://www.neuhera.com/", "w_src": "https://www.neuhera.com/",
+  "y": "2025", "y_src": "https://capital-riesgo.es/es/articles/la-startup-catalana-neuhera-con-el-apoyo-de-acci-desarrolla-un-videojuego-inmersivo-para-el-tratamiento-no-farmacol-gico-del-tdah-en-ni-os/",
+  "fos": [
+   {"n": "Beatriz Fagundo", "role": "cofundadora y CEO", "src": "https://www.neuhera.com/",
+    "li": "https://www.linkedin.com/in/beatrizfagundo/", "li_src": "https://www.neuhera.com/"},
+   {"n": "Dayris Rapado", "role": "cofundadora y CTO", "src": "https://www.neuhera.com/",
+    "li": "https://www.linkedin.com/in/dayrisrapado17/", "li_src": "https://www.neuhera.com/"}
+  ],
+  "fin": [{"r": "Subvención pública (ACCIÓ, Fondo de Transición Nuclear)", "a": "120.000 euros", "d": "", "src": "https://capital-riesgo.es/es/articles/la-startup-catalana-neuhera-con-el-apoyo-de-acci-desarrolla-un-videojuego-inmersivo-para-el-tratamiento-no-farmacol-gico-del-tdah-en-ni-os/"}],
+  "notes": "La fuente no da la fecha de la ayuda de ACCIÓ; el artículo es de 11/05/2026. La web oficial no indica el año de fundación (sale de la prensa). No hay evidencia clara sobre si el producto está en el mercado.",
+  "fuentes": ["https://www.neuhera.com/", "https://capital-riesgo.es/es/articles/la-startup-catalana-neuhera-con-el-apoyo-de-acci-desarrolla-un-videojuego-inmersivo-para-el-tratamiento-no-farmacol-gico-del-tdah-en-ni-os/", "https://www.thenewbarcelonapost.com/en/neuhera-turns-concentration-into-a-video-game/"]
+ },
+ {
+  "n": "Anocis",
+  "match": "sure",
+  "w": "https://www.anocis.com/", "w_src": "https://www.anocis.com/",
+  "y": "2023", "y_src": "https://find-and-update.company-information.service.gov.uk/company/14918029",
+  "fos": [
+   {"n": "Andy McElroy", "role": "cofundador y CEO (en la web: CEO en funciones)", "src": "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/"}
+  ],
+  "mk": false, "mk_src": "https://www.anocis.com/", "mk_note": "compuestos líderes en validación, todavía no son candidatos a desarrollo (preclínico)",
+  "notes": "Companies House: ANOCIS THERAPEUTICS LTD (14918029) se constituyó el 6 de junio de 2023; antes se llamaba ANOCIS THERAPUTICS LTD. Existió también ANOCIS LTD (14165303), disuelta el 11 de junio de 2024. Village.ai da 2017 (no verificado). Que McElroy sea cofundador sale del blog de Zinc (inversor) tal como lo resumió el buscador; la página devolvió 403 y no se pudo verificar directamente. La web lo lista como Acting CEO. Zinc anunció una inversión, pero no hay importe publicado.",
+  "fuentes": ["https://www.anocis.com/", "https://www.anocis.com/team/", "https://find-and-update.company-information.service.gov.uk/search/companies?q=anocis+therapeutics", "https://find-and-update.company-information.service.gov.uk/company/14918029", "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/", "https://village.ai/company/anocis"]
+ },
+ {
+  "n": "MedIAgent",
+  "match": "sure",
+  "w": "https://www.mediagent.es/", "w_src": "https://www.mediagent.es/",
+  "mk": true, "mk_src": "https://www.mediagent.es/", "mk_note": "asistente IA para médicos disponible en App Store y Google Play (enlazado desde la web); no consta marcado CE",
+  "notes": "Se identificó por el nombre exacto (MedIAgent), España e IA clínica; el pitch del lote ('Clinical Data Management') es genérico. Según el buscador, el desarrollador en App Store es MedIAgent Solutions S.L. (no verificado en la página). La web no da fundadores ni año de fundación.",
+  "fuentes": ["https://www.mediagent.es/", "https://www.mediagent.es/en", "https://apps.apple.com/es/app/mediagent/id6753694825?l=en-GB"]
+ },
+ {
+  "n": "FCEA Innovation",
+  "match": "sure",
+  "w": "https://apnolab.com/", "w_src": "https://www.atlanpolebiotherapies.eu/members/fcea-innovation/",
+  "y": "2019", "y_src": "https://www.societe.com/societe/fcea-innovation-882851611.html",
+  "fos": [
+   {"n": "Éric Ameline", "role": "cofundador (presidente en la constitución de la SAS)", "src": "https://apnolab.com/a-propos/"},
+   {"n": "Philippe Ameline", "role": "cofundador, ingeniero de informática médica", "src": "https://apnolab.com/a-propos/"}
+  ],
+  "notes": "FCEA Innovation (SAS, RCS 882 851 611) es la propietaria de Apnolab, una plataforma de seguimiento de PPC/VNI para la apnea del sueño (según el aviso legal de apnolab.com). El BODACC, vía societe.com, recoge la constitución por acta de 24/08/2019 en Blois, con Eric Ameline como presidente. La web dice que Apnolab nació de la colaboración de los hermanos Éric y Philippe Ameline. Hay logos de Bpifrance, Initiative Loiret y Région Centre-Val de Loire como socios, sin importes. No hay evidencia clara de comercialización (la web ofrece demo y acceso a la plataforma).",
+  "fuentes": ["https://www.atlanpolebiotherapies.eu/members/fcea-innovation/", "https://apnolab.com/", "https://apnolab.com/a-propos/", "https://apnolab.com/mentions-legales/", "https://www.societe.com/societe/fcea-innovation-882851611.html"]
+ },
+ {
+  "n": "Mygene Therapeutics",
+  "match": "sure",
+  "fos": [
+   {"n": "Jeroen Bakkers", "role": "cofundador (jefe de grupo en el Hubrecht Institute)", "src": "https://www.brightsurf.com/news/1GR7OXJ8/zebrafish-protein-unlocks-dormant-genes-for-heart-repair.html"}
+  ],
+  "notes": "En la ficha BioExpert la empresa es 'Myogene Therapeutics B.V.' (el lote dice 'Mygene'). La identificación se basa en que el pitch (regeneración cardíaca), el país (Países Bajos) y la terapia génica encajan con la investigación de Bakkers sobre Hmga1 (Hubrecht/UMC Utrecht, 2025); la nota del Hubrecht, reproducida en brightsurf, dice 'JB is cofounder of Myogene Therapeutics'. myogene.com no se pudo abrir (fallo SSL), así que no hay web confirmada. No confundir con MyoGene Bio (EE. UU., distrofia muscular de Duchenne). Investigación preclínica según UMC Utrecht.",
+  "fuentes": ["https://www.brightsurf.com/news/1GR7OXJ8/zebrafish-protein-unlocks-dormant-genes-for-heart-repair.html", "https://research.umcutrecht.nl/news/zebrafish-protein-unlocks-dormant-genes-for-heart-repair/"]
+ },
+ {
+  "n": "HAON Life Sciences",
+  "match": "sure",
+  "y": "2022", "y_src": "https://techfundingnews.com/haon-life-sciences-receives-e10-7m-grant-to-heal-infant-brain-injuries/",
+  "fos": [
+   {"n": "Mark O'Neill", "role": "cofundador", "src": "https://www.ucd.ie/alumni/q-alumni/mark-oneill-and-moayed-hamza-haon/"},
+   {"n": "Moayed Hamza", "role": "cofundador", "src": "https://www.ucd.ie/alumni/q-alumni/mark-oneill-and-moayed-hamza-haon/"}
+  ],
+  "fin": [{"r": "Subvención pública no dilutiva (DTIF, consorcio CanVas)", "a": "€10.7 million", "d": "2025-04", "src": "https://techfundingnews.com/haon-life-sciences-receives-e10-7m-grant-to-heal-infant-brain-injuries/"}],
+  "notes": "La subvención DTIF de €10.7M es para el consorcio CanVas, que lidera HAON junto a NIBRT, Hi-Tech Health y el INFANT Centre de UCC, no solo para HAON. Seedtable cita una ronda de $12.0M en abril de 2025 (no verificada; probablemente sea la misma subvención en dólares). No se encontró web oficial (los dominios probados no responden; UCD enlaza solo a LinkedIn). CanVas-001 está en fase preclínica y camino de la clínica.",
+  "fuentes": ["https://www.ucd.ie/alumni/q-alumni/mark-oneill-and-moayed-hamza-haon/", "https://techfundingnews.com/haon-life-sciences-receives-e10-7m-grant-to-heal-infant-brain-injuries/", "https://seedtable.com/companies/haon-life-science/funding-rounds/other-2025-04"]
+ },
+ {
+  "n": "Nanogrow",
+  "match": "sure",
+  "w": "https://nanogrowbiotech.com/", "w_src": "https://nanogrowbiotech.com/",
+  "y": "2021", "y_src": "https://www.uruguayxxi.gub.uy/en/buyer-catalog/nanogrow-biotech/",
+  "fos": [
+   {"n": "Nicolás Galmarini", "role": "cofundador y CEO", "src": "https://www.cein.es/en/blog/2025/nanogrow-tratamientos-biologicos-localizados-con-nanoanticuerpos",
+    "li": "https://www.linkedin.com/in/nicolas-galmarini-5896a93a/", "li_src": "https://nanogrowbiotech.com/"},
+   {"n": "Lucía Vanrell", "role": "cofundadora y CSO", "src": "https://www.cein.es/en/blog/2025/nanogrow-tratamientos-biologicos-localizados-con-nanoanticuerpos",
+    "li": "https://www.linkedin.com/in/luc%C3%ADa-vanrell-0286bb130", "li_src": "https://nanogrowbiotech.com/"}
+  ],
+  "mk": false, "mk_src": "https://www.uruguayxxi.gub.uy/en/buyer-catalog/nanogrow-biotech/", "mk_note": "preclínico; Fase I prevista para 2029 (el programa veterinario prevé lanzarse en 2028)",
+  "notes": "Empresa fundada en Uruguay (2021) con sede y laboratorio en Pamplona (CEIN, Navarra), lo que encaja con el país España del lote. La web oficial no indica el año de fundación. No se encontraron rondas cerradas con importe.",
+  "fuentes": ["https://nanogrowbiotech.com/", "https://www.cein.es/en/blog/2025/nanogrow-tratamientos-biologicos-localizados-con-nanoanticuerpos", "https://www.uruguayxxi.gub.uy/en/news/article/nanogrow-biotech-uruguayan-science-that-crosses-borders-and-strengthens-its-presence-in-europe/", "https://www.uruguayxxi.gub.uy/en/buyer-catalog/nanogrow-biotech/"]
+ },
+ {
+  "n": "Magic Genomix",
+  "match": "sure",
+  "fos": [
+   {"n": "Attaillah Benhaddou", "role": "cofundador, biólogo molecular", "src": "https://podcast.ausha.co/le-podcast-de-l-universite-de-la-e-sante/magic-genomix-predire-l-evolution-des-cancers-grace-a-l-instabilite-genomique"}
+  ],
+  "notes": "Empresa de Toulouse; ganó un Trophée de la e-santé 2024. El dominio magic-genomix.com redirige a una página de 'cuenta suspendida', así que no hay web oficial confirmada. Bouncewatch y Village.ai dan 2023 como año de fundación (agregadores, no verificado en fuente válida). Recibió apoyo de financiación a la innovación de BioMan4R2 (clustercollaboration.eu, 02/12/2024), sin importe publicado. La búsqueda se cortó porque se agotó el límite de búsquedas web.",
+  "fuentes": ["https://podcast.ausha.co/le-podcast-de-l-universite-de-la-e-sante/magic-genomix-predire-l-evolution-des-cancers-grace-a-l-instabilite-genomique", "https://www.clustercollaboration.eu/content/success-story-advancing-precision-medicine-oncology-magic-genomix", "https://bouncewatch.com/compare/codex-genetics/magic-genomix", "https://village.ai/company/magic-genomix"]
+ },
+ {
+  "n": "Neuroplast",
+  "match": "sure",
+  "w": "https://www.neuroplast.com/", "w_src": "https://www.neuroplast.com/",
+  "y": "2017", "y_src": "https://www.neuroplast.com/",
+  "fos": [
+   {"n": "Johannes de Munter", "role": "fundador y director médico (CMO)", "src": "https://www.neuroplast.com/"}
+  ],
+  "mk": false, "mk_src": "https://www.neuroplast.com/", "mk_note": "Neuro-Cells en desarrollo clínico (Fases I y II completadas en lesión medular)",
+  "notes": "Fundada en Maastricht en 2017, según la web. La web no enlaza perfiles personales de LinkedIn. No se encontraron rondas cerradas con importe en la web.",
+  "fuentes": ["https://www.neuroplast.com/"]
+ },
+ {
+  "n": "TeraDx Diagnostics",
+  "match": "sure",
+  "w": "https://teradx.com/", "w_src": "https://teradx.com/",
+  "fos": [
+   {"n": "Vicente Navarro", "role": "fundador y CSO", "src": "https://teradx.com/"},
+   {"n": "Iryna Biliaieva", "role": "cofundadora", "src": "https://teradx.com/"}
+  ],
+  "mk": false, "mk_src": "https://teradx.com/funded-projects/", "mk_note": "en desarrollo regulatorio; solo para investigación, aún no aprobado para uso clínico",
+  "notes": "Razón social Teradx Diagnostics, S.L. (NIF B21826383, según el aviso legal). Tiene un préstamo de IVACE+i Innovación (AVI) cofinanciado por FEDER 2021-2027, sin importe ni fecha publicados. Cuenta con el apoyo de Zubi Labs (venture builder). La web no da el año de fundación ni enlaza LinkedIn personales.",
+  "fuentes": ["https://teradx.com/", "https://teradx.com/funded-projects/", "https://teradx.com/aviso-legal-imprint/"]
+ },
+ {
+  "n": "Percevia",
+  "match": "notfound",
+  "notes": "percevia.com responde con error HTTP 520 y otros dominios probados (.com.br, .es, perceviadx.com) no responden. No se pudieron hacer búsquedas porque se agotó el límite de búsquedas web de la sesión. Sin datos verificables.",
+  "fuentes": []
+ },
+ {
+  "n": "CureDiab Metabolic Research",
+  "match": "sure",
+  "w": "https://curediab.de/", "w_src": "https://curediab.de/",
+  "fos": [
+   {"n": "Juergen Eckel", "role": "fundador y CEO", "src": "https://curediab.de/team/"}
+  ],
+  "fin": [
+   {"r": "Subvención Eurostars (proyecto STOP-MASH)", "a": "", "d": "2025-04", "src": "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/"},
+   {"r": "Subvención pública EFRE.NRW", "a": "", "d": "2026-01", "src": "https://curediab.de/curediab-receives-efre-nrw-funding/"}
+  ],
+  "mk": false, "mk_src": "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/", "mk_note": "desarrollo preclínico de HK3 (MASH)",
+  "notes": "Spin-off del German Diabetes Center (Düsseldorf), registro mercantil HRB 95302. No confundir con curediab.com (clínica india homónima). La web no da el año de fundación (el pie dice '© 2022'). Las subvenciones no tienen importe publicado. La web no enlaza LinkedIn personales.",
+  "fuentes": ["https://curediab.de/", "https://curediab.de/team/", "https://curediab.de/news/", "https://curediab.de/imprint/", "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/", "https://curediab.de/curediab-receives-efre-nrw-funding/"]
+ },
+ {
+  "n": "Cebiotex",
+  "match": "unsure",
+  "notes": "La web (cebiotex.com / cebiotex.es) corta la conexión en todos los intentos y no se pudo buscar porque se agotó el límite de búsquedas web. No se confirmó con dos señales; sin datos.",
+  "fuentes": []
+ },
+ {
+  "n": "BioLibrary",
+  "match": "sure",
+  "w": "https://www.biolibrary.it/", "w_src": "https://www.biolibrary.it/",
+  "notes": "Plataforma online de modelos de órtesis/prótesis imprimibles en 3D (Biolibrary srls, Ascoli Piceno). La web lista a Antonio Puce como CEO y a Guglielmo Torre como director científico, pero no indica fundadores ni año de fundación; enlaza el LinkedIn de Antonio Puce (https://www.linkedin.com/in/antonio-puce-a473009/), que no se incluye porque no consta como fundador. Aceleraciones: S3E Charge 2024, Boost Your Ideas Lazio Innova 2024, EIT Health Patient Innovation Bootcamp 2024. Sin evidencia de producto en mercado.",
+  "fuentes": ["https://www.biolibrary.it/"]
+ },
+ {
+  "n": "Ninsun Biotech",
+  "match": "sure",
+  "w": "https://ninsun-biotech.com/", "w_src": "https://ninsun-biotech.com/",
+  "notes": "La web (aplicación JS; el texto se leyó del bundle) sitúa la empresa en el BioArk de Monthey (Valais, Suiza) y presenta el NinStem Lung Test Kit para cuantificar células madre tumorales. El equipo lo forman Sylvain Gnaho (President), Pierre Chaumat (CEO), Boutaïna Chandouri-Faize (CTO) y Vincent Carré (CSO), con LinkedIn enlazados, pero ninguno figura como fundador, así que no se incluyen. La web no da el año de fundación ni el estado de comercialización.",
+  "fuentes": ["https://ninsun-biotech.com/", "https://ninsun-biotech.com/static/js/main.fe4ee008.js"]
+ },
+ {
+  "n": "Rethink Medical",
+  "match": "sure",
+  "w": "https://rethinkmedical.es/", "w_src": "https://rethinkmedical.es/",
+  "fos": [
+   {"n": "Manuel Luque", "role": "fundador y CEO", "src": "https://rethinkmedical.es/"}
+  ],
+  "mk": true, "mk_src": "https://rethinkmedical.es/about", "mk_note": "T-Control con marcado CE clase IIb (MDR) en 2025; lanzamiento comercial en 2026",
+  "notes": "En abril de 2026 la empresa alcanzó el objetivo mínimo de su ronda de inversión de 2026, sin importe publicado; no consta como cerrada, así que no se incluye en fin. Tiene 4 Sellos de Excelencia de la Comisión Europea (no son financiación). La web no da el año de fundación ni enlaza LinkedIn personales.",
+  "fuentes": ["https://rethinkmedical.es/", "https://rethinkmedical.es/about", "https://rethinkmedical.es/team", "https://rethinkmedical.es/news/investment-round-2026"]
+ },
+ {
+  "n": "Brain Innovations",
+  "match": "unsure",
+  "notes": "El slug de BioExpert es 'alexeia', lo que sugiere otro nombre. braininnovations.eu es de Brain Innovations s.r.l. (Roma, Parkinson), que no encaja con el pitch del lote (inmunoterapia para alergias, Bélgica): es un homónimo. Los dominios de Alexeia no respondieron y no se pudo buscar porque se agotó el límite de búsquedas web.",
+  "fuentes": ["https://braininnovations.eu/"]
+ },
+ {
+  "n": "Evexta Bio",
+  "match": "sure",
+  "w": "https://www.evextabio.com/", "w_src": "https://www.evextabio.com/",
+  "mk": false, "mk_src": "https://www.evextabio.com/company/innovative-clinical-stage-biotech-company", "mk_note": "fase clínica; Fase 1b de rupitasertib prevista para 2026",
+  "notes": "Antes se llamaba Diaccurate. La web dice que la fundó Truffle Capital (un fondo, no una persona), así que no se listan fundadores personales. Los directivos actuales son Alain Chevallier (CEO), Hatem Azim (CMO), Cécile Bougeret (COO), Dominique Bridon (CSO) y Vincent Dagommer (CFO). La web no da el año de fundación ni rondas con importe.",
+  "fuentes": ["https://www.evextabio.com/", "https://www.evextabio.com/company/innovative-clinical-stage-biotech-company", "https://www.evextabio.com/company/leadership-team"]
+ },
+ {
+  "n": "BFlow",
+  "match": "sure",
+  "w": "https://b-flow.es/", "w_src": "https://b-flow.es/",
+  "fos": [
+   {"n": "Alberto P. Muñuzuri", "role": "cofundador", "src": "https://b-flow.es/team/"},
+   {"n": "Maite Flores", "role": "cofundadora", "src": "https://b-flow.es/team/"},
+   {"n": "Ezequiel Álvarez", "role": "cofundador", "src": "https://b-flow.es/team/"},
+   {"n": "María Aymerich", "role": "cofundadora", "src": "https://b-flow.es/team/"}
+  ],
+  "fin": [{"r": "Subvención pública (Torres Quevedo)", "a": "", "d": "2021", "src": "https://b-flow.es/team/"}],
+  "mk": true, "mk_src": "https://b-flow.es/", "mk_note": "vende chips organ-on-chip, accesorios y kits en su web (producto de investigación, no producto sanitario)",
+  "notes": "No confundir con bflow.es (gimnasio de Madrid). La empresa está vinculada a la Universidad de Santiago de Compostela y estuvo incubada en Bioincubatech. La web no da el año de fundación; el premio Best Business Idea es de 2019. La subvención Torres Quevedo no tiene importe publicado.",
+  "fuentes": ["https://b-flow.es/", "https://b-flow.es/team/"]
+ },
+ {
+  "n": "Protein Alternatives",
+  "match": "sure",
+  "w": "https://proteinalternatives.com/", "w_src": "https://proteinalternatives.com/",
+  "fos": [
+   {"n": "Ignacio Casal", "role": "fundador (investigador del CSIC)", "src": "https://proteinalternatives.com/about-us/"}
+  ],
+  "notes": "Protein Alternatives SL (ProAlt), de Tres Cantos (Madrid). En diciembre de 2025 convocó su consejo científico para el programa del biespecífico CDH17–LGR5 en cáncer colorrectal metastásico. Vende proteínas recombinantes de uso en investigación, pero no hay evidencia de comercialización del producto del pitch, así que se omite mk. La web no da el año de fundación ni enlaza el LinkedIn de Ignacio Casal.",
+  "fuentes": ["https://proteinalternatives.com/", "https://proteinalternatives.com/about-us/"]
+ }
+]

@@ -1,0 +1,754 @@
+[
+ {
+  "n": "IMD Pharma",
+  "match": "sure",
+  "w": "https://www.imd-pharma.com/",
+  "w_src": "https://www.imd-pharma.com/",
+  "y": "2016",
+  "y_src": "https://www.imd-pharma.com/about-us/",
+  "fos": [
+   {
+    "n": "Cédric-Olivier Turrin",
+    "role": "CEO y cofundador",
+    "src": "https://www.imd-pharma.com/about-us/",
+    "li": "https://www.linkedin.com/in/coturrin/",
+    "li_src": "https://www.imd-pharma.com/about-us/"
+   },
+   {
+    "n": "Rémy Poupot",
+    "role": "cofundador y asesor",
+    "src": "https://www.imd-pharma.com/about-us/",
+    "li": "https://www.linkedin.com/in/r%C3%A9my-poupot-2a279b85/",
+    "li_src": "https://www.imd-pharma.com/about-us/"
+   },
+   {
+    "n": "Serge Calet",
+    "role": "cofundador y asesor",
+    "src": "https://www.imd-pharma.com/about-us/",
+    "li": "https://www.linkedin.com/in/serge-calet-9b85121/",
+    "li_src": "https://www.imd-pharma.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda privada (business angels y WiSEED)",
+    "a": "840 k€",
+    "d": "2021-12",
+    "src": "https://www.imd-pharma.com/news/"
+   },
+   {
+    "r": "Financiación no dilutiva Bpifrance",
+    "a": "",
+    "d": "2022-02",
+    "src": "https://www.imd-pharma.com/news/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.imd-pharma.com/",
+  "mk_note": "biotech en fase preclínica (pipeline preclínico/discovery)",
+  "notes": "El comunicado SATT de 2017 situaba la cofundación en julio de 2016 con Serge Calet como CEO; la web actual indica que Turrin es CEO desde octubre de 2021. Importe de la financiación Bpifrance no publicado. Mayo 2026: prepara nueva ronda.",
+  "fuentes": [
+   "https://www.imd-pharma.com/",
+   "https://www.imd-pharma.com/about-us/",
+   "https://www.imd-pharma.com/news/",
+   "https://www.satt.fr/wp-content/uploads/2017/11/CP-TTT-CNRS-IMD-PHARMA.pdf"
+  ]
+ },
+ {
+  "n": "Artiness",
+  "match": "sure",
+  "w": "https://www.artinessreality.com/",
+  "w_src": "https://www.polimi.it/en/research/technology-transfer/spin-off/artiness",
+  "y": "2018",
+  "y_src": "https://www.polimi.it/en/research/technology-transfer/spin-off/artiness",
+  "fos": [
+   {
+    "n": "Filippo Piatti",
+    "role": "CEO y cofundador",
+    "src": "https://www.artinessreality.com/wp/",
+    "li": "https://www.linkedin.com/in/filpia/",
+    "li_src": "https://www.artinessreality.com/wp/"
+   },
+   {
+    "n": "Giovanni Rossini",
+    "role": "COO y cofundador",
+    "src": "https://www.artinessreality.com/wp/",
+    "li": "https://www.linkedin.com/in/giovrossini/",
+    "li_src": "https://www.artinessreality.com/wp/"
+   },
+   {
+    "n": "Omar Pappalardo",
+    "role": "CTO y cofundador",
+    "src": "https://www.artinessreality.com/wp/",
+    "li": "https://www.linkedin.com/in/omar-antonio-pappalardo-886a48a5/",
+    "li_src": "https://www.artinessreality.com/wp/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de equity (lidera Sorean, con nVue Surgical y business angels)",
+    "a": "",
+    "d": "2024-07",
+    "src": "https://kalkinemedia.com/news/world-news/artiness-announces-closing-of-an-equity-round-of-investment-to-boost-further-development-of-its-technology-articor"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://med-tech.world/news/artiness-secures-fda-510k-clearance-articor-planner/",
+  "mk_note": "FDA 510(k) para ARTICOR Planner (noticia 29 abr 2026)",
+  "notes": "Discrepancia: la web oficial dice que ARTICOR 'está en desarrollo y no está certificado como producto sanitario para uso intra-procedimiento', mientras la prensa anuncia FDA 510(k) para el módulo Planner. Ronda 2024: importe no publicado; dato de la ronda tomado de resultados de búsqueda (la página de Kalkine da 404 al abrirla). Otras fuentes (Polimi Alumni, CV de E. Votta) mencionan a A. Redaelli y E. Votta como cofundadores; no figuran en el equipo fundador de la web y no se han verificado. CB Insights da $1.01M total; EU Innovation Radar 294k H2020 (no verificado).",
+  "fuentes": [
+   "https://www.artinessreality.com/wp/",
+   "https://www.polimi.it/en/research/technology-transfer/spin-off/artiness",
+   "https://alumni.polimi.it/en/2021/11/25/artiness-la-spin-off-per-operare-al-cuore-da-remoto-con-il-5g/",
+   "https://med-tech.world/news/artiness-secures-fda-510k-clearance-articor-planner/",
+   "https://kalkinemedia.com/news/world-news/artiness-announces-closing-of-an-equity-round-of-investment-to-boost-further-development-of-its-technology-articor",
+   "https://innovation-radar.ec.europa.eu/innovator/902790156",
+   "https://www.cbinsights.com/company/artiness/"
+  ]
+ },
+ {
+  "n": "Ovocia",
+  "match": "sure",
+  "w": "https://ovocia.com/",
+  "w_src": "https://ovocia.com/",
+  "mk": true,
+  "mk_src": "https://ovocia.com/",
+  "mk_note": "la web dice que sus diagnósticos (Win-Test) ya se usan en diez países",
+  "notes": "Identidad confirmada por el lema 'Le bon embryon, au bon moment' y sede en Montpellier (Francia). La web no indica año de fundación, fundadores ni financiación; sin otras fuentes encontradas (presupuesto de búsquedas agotado).",
+  "fuentes": [
+   "https://ovocia.com/"
+  ]
+ },
+ {
+  "n": "Golden Gait Biotech",
+  "match": "sure",
+  "w": "https://goldengaitbiotech.com/",
+  "w_src": "https://elreferente.es/startup/golden-gait-biotech/",
+  "y": "2024",
+  "y_src": "https://goldengaitbiotech.com/",
+  "fos": [
+   {
+    "n": "Jascha Blobel",
+    "role": "fundador y CEO",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "n": "Antonio Oliviero",
+    "role": "fundador y director médico",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "n": "José Javier Muruzábal Gorri",
+    "role": "fundador y director de desarrollo farmacéutico",
+    "src": "https://goldengaitbiotech.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Ekintzaile, SPRI y DFG)",
+    "a": "",
+    "d": "2024-05",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "r": "Subvención pública (Hazitek, Gobierno Vasco/FEDER)",
+    "a": "",
+    "d": "2025-09",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "r": "Subvención pública (Torres Quevedo 2024, MICIU)",
+    "a": "",
+    "d": "2025-10",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "r": "Subvención pública (Programa Estrategia, Fomento San Sebastián)",
+    "a": "",
+    "d": "2026-02",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "r": "Subvención pública (Hazitek 2º año, Gobierno Vasco/FEDER)",
+    "a": "",
+    "d": "2026-06",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "r": "Subvención pública (Fast Track, Gobierno Vasco/FEDER) para ensayo clínico",
+    "a": "",
+    "d": "2026-07",
+    "src": "https://goldengaitbiotech.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://goldengaitbiotech.com/",
+  "mk_note": "fármaco GGB-1 en desarrollo clínico (confirmando fase 2); IMPD presentado 2026-08",
+  "notes": "La web fecha la constitución en 2024/03 (Donostia); El Referente también indica 2024. Ninguna subvención publica importe. Web sin enlaces a LinkedIn de fundadores.",
+  "fuentes": [
+   "https://goldengaitbiotech.com/",
+   "https://elreferente.es/startup/golden-gait-biotech/"
+  ]
+ },
+ {
+  "n": "MediVie",
+  "match": "sure",
+  "y": "2023",
+  "y_src": "https://tour.pitchbook.com/answers/medivie-tech-company-profile",
+  "mk": false,
+  "mk_src": "https://www.b2match.com/e/business-meetings-vivatech-2026/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjIzNzc0Ng==",
+  "mk_note": "PULSAR en desarrollo; ISO 13485 y hoja de ruta de marcado CE iniciada",
+  "notes": "Empresa: MediVIE Tech (PULSAR, monitorización continua de constantes vitales, Francia). Año solo de PitchBook (resultado de búsqueda, no abierto). medivietech.com existe pero solo muestra un título genérico (web JS sin contenido legible), por lo que no se confirma como web oficial. Prospeo cita a Neil Benhamou como cofundador y CEO: fuente de directorio de contactos, no verificada, no incluido. PitchBook indica $228K captados (sin ronda concreta) e inversores Agoranov, IMT Starter, Fondation Le Roch Les Mousquetaires, Réseau Entreprendre 92.",
+  "fuentes": [
+   "https://www.b2match.com/e/business-meetings-vivatech-2026/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjIzNzc0Ng==",
+   "https://tour.pitchbook.com/answers/medivie-tech-company-profile",
+   "https://prospeo.io/c/medivie-tech-email-format",
+   "https://medivietech.com"
+  ]
+ },
+ {
+  "n": "OSMO Medtech",
+  "match": "unsure",
+  "notes": "Sin resultados en búsqueda. El dominio osmo-medtech.com existe pero solo muestra 'Coming Soon', sin datos para confirmar identidad.",
+  "fuentes": [
+   "https://osmo-medtech.com"
+  ]
+ },
+ {
+  "n": "Aceso Therapeutics",
+  "match": "sure",
+  "w": "https://www.aceso-therapeutics.com/",
+  "w_src": "https://www.aceso-therapeutics.com/",
+  "y": "2015",
+  "y_src": "https://pitchbook.com/profiles/company/1152600-67",
+  "fos": [
+   {
+    "n": "Thomas Tran",
+    "role": "fundador y CEO",
+    "src": "https://www.aceso-therapeutics.com/"
+   },
+   {
+    "n": "Magali Taulan-Cadars",
+    "role": "cofundadora y CSO",
+    "src": "https://www.aceso-therapeutics.com/"
+   },
+   {
+    "n": "Prisca Boisguerin",
+    "role": "cofundadora y CTO",
+    "src": "https://www.aceso-therapeutics.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.aceso-therapeutics.com/",
+  "mk_note": "programas en fase preclínica; CTA prevista 2027",
+  "notes": "Terapia ARN (ASO inhalado ACT-101) para fibrosis quística, Montpellier. Año solo de PitchBook (resultado de búsqueda); la web no lo indica. Web sin LinkedIn personales (solo página de empresa). Colaboración con Aptar anunciada 2026-09 (Business Wire, no se pudo abrir: 403). Una ficha ANR menciona financiación de ~€447K al proyecto, no verificada.",
+  "fuentes": [
+   "https://www.aceso-therapeutics.com/",
+   "https://pitchbook.com/profiles/company/1152600-67",
+   "https://secure.businesswire.com/news/home/20260907721569/en/Aptar-and-Aceso-Therapeutics-Announce-Collaboration-to-Advance-Inhaled-Antisense-Oligonucleotide-Therapy-for-Cystic-Fibrosis"
+  ]
+ },
+ {
+  "n": "VitroScan",
+  "match": "sure",
+  "w": "https://vitroscan.com/",
+  "w_src": "https://vitroscan.com/",
+  "y": "2016",
+  "y_src": "https://www.liza.nl/en/66882907/vitro-scan",
+  "fin": [
+   {
+    "r": "Biotech Booster (National Growth Fund)",
+    "a": "€1.9M",
+    "d": "2024-12",
+    "src": "https://siliconcanals.com/leidens-vitroscan-secures-1-9m/"
+   },
+   {
+    "r": "Subvención Eurostars (proyecto 3D SELECT, VitroScan líder del consorcio)",
+    "a": "~€1.82 million",
+    "d": "2019-06",
+    "src": "https://www.hollandbio.nl/nieuws/eurostars-project-is-awarded-to-vitroscan/"
+   }
+  ],
+  "notes": "La web (equipo) muestra a Willemijn Vader como CEO pero no identifica fundadores; no se incluyen. Liza.nl: fundada 20-09-2016. La subvención Eurostars (~€1.82M) es del consorcio de seis socios, no solo de VitroScan. Por búsqueda: seed de €800.000 liderada por Libertatis Ergo Holding y ~€200K de Medical:Forge, no verificados. Totales en agregadores discrepan ($2.0M, $2.70M, $5.31M).",
+  "fuentes": [
+   "https://vitroscan.com/",
+   "https://vitroscan.com/company",
+   "https://www.liza.nl/en/66882907/vitro-scan",
+   "https://siliconcanals.com/leidens-vitroscan-secures-1-9m/",
+   "https://www.hollandbio.nl/nieuws/eurostars-project-is-awarded-to-vitroscan/",
+   "https://leidenbiosciencepark.nl/vitroscan-secures-funding-to-advance-chemopredict-testing/"
+  ]
+ },
+ {
+  "n": "BotaniX",
+  "match": "sure",
+  "w": "https://www.botanix.tech/",
+  "w_src": "https://www.verticalfarmdaily.com/article/9733915/france-tower-farm-launches-plant-based-actives-brand-botanix/",
+  "notes": "BotaniX es una marca de Tower Farm (Francia) de ingredientes botánicos para cosmética, nutracéutica y farmacia (coincide con la ficha BioExpert 'botanix-tower-farm'). Ninguna fuente consultada menciona nanovesículas; el pitch no se ha podido confirmar. Gerard Farache figura como CEO de Tower Farm (no consta como fundador). Por búsqueda, Yishai Nissan sería cofundador y CTO de Tower Farm (no verificado). La web botanix.tech es JS y no muestra contenido legible.",
+  "fuentes": [
+   "https://www.verticalfarmdaily.com/article/9733915/france-tower-farm-launches-plant-based-actives-brand-botanix/",
+   "https://www.botanix.tech/"
+  ]
+ },
+ {
+  "n": "Telendo",
+  "match": "sure",
+  "w": "https://telendo.com/",
+  "w_src": "https://telendo.com/",
+  "y": "2025",
+  "y_src": "https://telendo.com/historique-de-lentreprise/",
+  "fos": [
+   {
+    "n": "Carsten Müller",
+    "role": "cofundador y CEO",
+    "src": "https://telendo.com/historique-de-lentreprise/",
+    "li": "https://www.linkedin.com/in/carsten-m%C3%BCller-4a57ab5/",
+    "li_src": "https://telendo.com/direction-conseil/"
+   },
+   {
+    "n": "Clément Fauvel",
+    "role": "cofundador y CTO",
+    "src": "https://telendo.com/historique-de-lentreprise/",
+    "li": "https://www.linkedin.com/in/clement-fauvel-242a101b",
+    "li_src": "https://telendo.com/direction-conseil/"
+   },
+   {
+    "n": "Christian Daul",
+    "role": "cofundador; comité científico",
+    "src": "https://telendo.com/historique-de-lentreprise/",
+    "li": "https://www.linkedin.com/in/christian-daul-51b842389/",
+    "li_src": "https://telendo.com/direction-conseil/"
+   },
+   {
+    "n": "Dominique Lamarque",
+    "role": "cofundador; comité científico",
+    "src": "https://telendo.com/historique-de-lentreprise/",
+    "li": "https://www.linkedin.com/in/dominique-lamarque-a729ba14b/",
+    "li_src": "https://telendo.com/direction-conseil/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Entrada en el capital de SATT Sayens",
+    "a": "",
+    "d": "",
+    "src": "https://www.lejournaldesentreprises.com/article/la-satt-sayens-entre-au-capital-de-telendo-pour-accelerer-le-developpement-de-sa-technologie-2133606"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://telendo.com/historique-de-lentreprise/",
+  "mk_note": "prototipo funcional validado en entorno clínico; en industrialización y estructuración regulatoria",
+  "notes": "La página de historia escribe 'Larmarque'; la de dirección 'Lamarque'. Según comunicado SATT, fundada el 10-09-2025 en Vandoeuvre-lès-Nancy. Participación de SATT Sayens: importe y fecha no publicados (artículo no se pudo abrir; dato de búsqueda).",
+  "fuentes": [
+   "https://telendo.com/",
+   "https://telendo.com/historique-de-lentreprise/",
+   "https://telendo.com/direction-conseil/",
+   "https://www.satt.fr/wp-content/uploads/2025/12/CP_Transfert-DGC2D_Telendo_Vf2_-FR.pdf",
+   "https://www.lejournaldesentreprises.com/article/la-satt-sayens-entre-au-capital-de-telendo-pour-accelerer-le-developpement-de-sa-technologie-2133606"
+  ]
+ },
+ {
+  "n": "Kahimmune",
+  "match": "sure",
+  "w": "https://kahimmune.com/",
+  "w_src": "https://kahimmune.com/",
+  "y": "2025",
+  "y_src": "https://www.eurobiomed.org/en/actualites/five-marseille-based-start-ups-have-presented-their-immunotherapy-innovations-at-a-eurobiomed-biorezo/",
+  "fos": [
+   {
+    "n": "Philippe Villain-Guillot",
+    "role": "fundador y CEO",
+    "src": "https://www.indianpharmapost.com/news/kahimmune-therapeutics-signs-agreement-for-scientific-collaboration-with-gustave-roussy-19970"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (France 2030 / Bpifrance)",
+    "a": "€90,000",
+    "d": "2026-04",
+    "src": "https://www.indianpharmapost.com/news/kahimmune-therapeutics-signs-agreement-for-scientific-collaboration-with-gustave-roussy-19970"
+   },
+   {
+    "r": "Préstamo semilla",
+    "a": "€100,000",
+    "d": "2026-04",
+    "src": "https://www.indianpharmapost.com/news/kahimmune-therapeutics-signs-agreement-for-scientific-collaboration-with-gustave-roussy-19970"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.indianpharmapost.com/news/kahimmune-therapeutics-signs-agreement-for-scientific-collaboration-with-gustave-roussy-19970",
+  "mk_note": "selección del primer candidato antes de iniciar el desarrollo preclínico",
+  "notes": "Creada en noviembre de 2025 (Eurobiomed); European Biotechnology dice 'finales de 2025'. La web es una SPA sin contenido legible de equipo; no hay LinkedIn citable. Ronda seed en curso con objetivo de €8M (primer tramo €3M a finales de 2026), no cerrada.",
+  "fuentes": [
+   "https://kahimmune.com/",
+   "https://www.eurobiomed.org/en/actualites/five-marseille-based-start-ups-have-presented-their-immunotherapy-innovations-at-a-eurobiomed-biorezo/",
+   "https://www.indianpharmapost.com/news/kahimmune-therapeutics-signs-agreement-for-scientific-collaboration-with-gustave-roussy-19970",
+   "https://european-biotechnology.com/latest-news/kahimmune-launch-dark-genome-cancer-vaccine-biotech/"
+  ]
+ },
+ {
+  "n": "OWL Lifesciences",
+  "match": "unsure",
+  "notes": "Solo un directorio (village.ai) con web owl-lifesciences.com, que no resuelve. No se pudo confirmar pitch ni país.",
+  "fuentes": [
+   "https://village.ai/company/owl-lifesciences"
+  ]
+ },
+ {
+  "n": "Neocor Therapeutics",
+  "match": "sure",
+  "y": "2023",
+  "y_src": "https://madeinmarseille.net/actualite/189431-la-biotech-neocor-therapeutics-innove-pour-reparer-le-coeur/",
+  "fos": [
+   {
+    "n": "Francesca Rochais",
+    "role": "cofundadora (investigadora Inserm)",
+    "src": "https://madeinmarseille.net/actualite/189431-la-biotech-neocor-therapeutics-innove-pour-reparer-le-coeur/"
+   },
+   {
+    "n": "Matthieu Metz",
+    "role": "cofundador y CEO",
+    "src": "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención i-Lab 2025 (France 2030 / Bpifrance)",
+    "a": "370K€",
+    "d": "2025",
+    "src": "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/",
+  "mk_note": "terapia génica preclínica; primer ensayo fase I/II previsto en 2027",
+  "notes": "Fundada a finales de 2023 en Marseille (sede registrada en La Ciotat según directorios). Web oficial no encontrada (los dominios probados no resuelven). Importe buscado: Made in Marseille dice 7,5 M€; otra fuente 20 M€.",
+  "fuentes": [
+   "https://madeinmarseille.net/actualite/189431-la-biotech-neocor-therapeutics-innove-pour-reparer-le-coeur/",
+   "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/",
+   "https://www.lejournaldesentreprises.com/article/la-biotech-marseillaise-neocor-therapeutics-se-rapproche-des-essais-cliniques-2131849"
+  ]
+ },
+ {
+  "n": "Vacuum Cancer",
+  "match": "unsure",
+  "notes": "Ningún resultado con este nombre. Posible correspondencia con Fosca Biotech (Francia, dispositivo que filtra el microentorno tumoral, según Crunchbase), no confirmada.",
+  "fuentes": [
+   "https://www.crunchbase.com/organization/fosca-biotech"
+  ]
+ },
+ {
+  "n": "Endostart",
+  "match": "sure",
+  "w": "https://www.endostart.com/",
+  "w_src": "https://endostart.com/",
+  "y": "2018",
+  "y_src": "https://endostart.com/",
+  "fos": [
+   {
+    "n": "Alessandro Tozzi",
+    "role": "cofundador y CEO",
+    "src": "https://endostart.com/endostart/",
+    "li": "https://www.linkedin.com/in/alessandro-tozzi-7704a934/",
+    "li_src": "https://endostart.com/endostart/"
+   },
+   {
+    "n": "Alberto Bruni",
+    "role": "cofundador y apoderado especial",
+    "src": "https://endostart.com/endostart/",
+    "li": "https://www.linkedin.com/in/alberto-bruni-90a29a33/",
+    "li_src": "https://endostart.com/endostart/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€1m",
+    "d": "2018-12",
+    "src": "https://finsmes.com/?p=147220"
+   },
+   {
+    "r": "Serie B (aumento de capital)",
+    "a": "€8.2 milioni",
+    "d": "2021-06",
+    "src": "https://startupitalia.eu/157081-20210604-endostart-startup-toscana-raccoglie-82-milioni-di-euro-per-il-lancio-di-un-innovativo-dispositivo-per-lendoscopia-digestiva"
+   },
+   {
+    "r": "Inversión de Kairos Ventures ESG One",
+    "a": "",
+    "d": "2022-05",
+    "src": "https://www.wallstreetitalia.com/news/kairos-ventures-esg-one-raccoglie-10-milioni-di-euro-e-investe-nella-startup-medtech-endostart/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://ala.associates/regulatory/endostart-receives-fda-510k-clearance-for-endorail-ushering-in-new-era-of-gastrointestinal-endoscopy-innovation/",
+  "mk_note": "Endorail con FDA 510(k) (mar 2024) y marcado CE ampliado a enteroscopia (oct 2024)",
+  "notes": "El campo 'u' del lote apunta a la ficha de Kinergy (probable error). Serie B: StartupItalia/BeBeez dan €8,2M (jun 2021), Italia Economy €8M; páginas no abiertas (403), datos de búsqueda. Seed €1m de FinSMEs también solo por búsqueda. Los €10M de mayo 2022 son el primer closing del fondo Kairos, no la inversión en Endostart (importe no publicado); CB Insights lo clasifica como Series B-II. CB Insights: $11.14M total.",
+  "fuentes": [
+   "https://endostart.com/",
+   "https://endostart.com/endostart/",
+   "https://finsmes.com/?p=147220",
+   "https://startupitalia.eu/157081-20210604-endostart-startup-toscana-raccoglie-82-milioni-di-euro-per-il-lancio-di-un-innovativo-dispositivo-per-lendoscopia-digestiva",
+   "https://www.wallstreetitalia.com/news/kairos-ventures-esg-one-raccoglie-10-milioni-di-euro-e-investe-nella-startup-medtech-endostart/",
+   "https://bebeez.eu/2022/05/11/italya-anglesincubators-and-venture-capital-weekly-roundup-news-from-mip-scalapay-artemest-kairos-sgr-habacus-and-more/",
+   "https://ala.associates/regulatory/endostart-receives-fda-510k-clearance-for-endorail-ushering-in-new-era-of-gastrointestinal-endoscopy-innovation/",
+   "https://ala.associates/regulatory/endostart-secures-ce-marking-for-endorail-extending-application-from-colonoscopy-to-enteroscopy-making-complex-procedures-more-accessible/"
+  ]
+ },
+ {
+  "n": "Kinergy",
+  "match": "sure",
+  "w": "https://kinergytechnologies.com/",
+  "w_src": "https://startupshub.catalonia.com/startup/tarragona/kinergy/7604",
+  "y": "2026",
+  "y_src": "https://startupshub.catalonia.com/startup/tarragona/kinergy/7604",
+  "fos": [
+   {
+    "n": "Bernabé Cettour",
+    "role": "fundador y CEO",
+    "src": "https://kinergytechnologies.com/"
+   }
+  ],
+  "notes": "Kinergy Technologies SL (Reus, Tarragona). Sistema K-OS de carga adaptativa para máquinas de fuerza; piloto con atletas (modelo MVP). Sello Empresa Emergente de ENISA. Año solo del directorio Catalonia Startup Hub. Web sin LinkedIn enlazado.",
+  "fuentes": [
+   "https://startupshub.catalonia.com/startup/tarragona/kinergy/7604",
+   "https://kinergytechnologies.com/"
+  ]
+ },
+ {
+  "n": "Ai.Qimia",
+  "match": "sure",
+  "w": "https://www.aiqimia.com/",
+  "w_src": "https://www.aiqimia.com/",
+  "y": "2025",
+  "y_src": "https://www.swissbiotech.org/listing/ai-qimia/",
+  "fin": [
+   {
+    "r": "Deuda",
+    "a": "$126K",
+    "d": "2025-10",
+    "src": "https://pitchbook.com/profiles/company/1279237-15"
+   }
+  ],
+  "notes": "La web lista a Peter Jarowski solo como CEO (sin 'founder'); un resultado de búsqueda lo citaba como cofundador pero la página actual no lo dice, así que no se incluye. Victor Canivell aparece con la etiqueta 'Co-founder' en el equipo asesor de la web, ambigua (es cofundador de Qilimanjaro): no incluido. Año 2025 del listado Swiss Biotech (403 al abrirlo; dato de búsqueda); por búsqueda también fundación en abril 2025 como spin-off de ChemAlive (no confirmado). Deuda $126K solo de PitchBook; Dealroom no muestra financiación externa. LinkedIn de Jarowski enlazado en la web: https://www.linkedin.com/in/peter-jarowski-5b507644/ (no es fundador confirmado).",
+  "fuentes": [
+   "https://www.aiqimia.com/",
+   "https://www.aiqimia.com/about/",
+   "https://www.swissbiotech.org/listing/ai-qimia/",
+   "https://pitchbook.com/profiles/company/1279237-15",
+   "https://www.biopole.ch/company/ai-qimia/"
+  ]
+ },
+ {
+  "n": "BioVie",
+  "match": "sure",
+  "w": "https://biovie.co.uk/",
+  "w_src": "https://biovie.co.uk/",
+  "y": "2024",
+  "y_src": "https://biovie.co.uk/",
+  "mk": false,
+  "mk_src": "https://biovie.co.uk/",
+  "mk_note": "BioVie Beam (tDCS domiciliario) con prototipo; marcado CE en preparación, lanzamiento previsto 2027",
+  "notes": "La web dice 'BioVie Ltd formed' en 2024; el registro (vía tinytax, Companies House nº 14671006) indica constitución el 17-02-2023 (dato de búsqueda). La web no identifica fundadores (Toby Gunner figura como CEO). No confundir con BioVie Inc. (Nasdaq: BIVI).",
+  "fuentes": [
+   "https://biovie.co.uk/",
+   "https://tinytax.co.uk/company/biovie-14671006"
+  ]
+ },
+ {
+  "n": "Paindrainer AB",
+  "match": "sure",
+  "w": "https://www.paindrainer.com/",
+  "w_src": "https://www.paindrainer.com/",
+  "y": "2018",
+  "y_src": "https://www.paindrainer.com/us/about-us",
+  "fos": [
+   {
+    "n": "Carl Borrebaeck",
+    "role": "fundador y presidente del consejo",
+    "src": "https://www.paindrainer.com/us/about-us",
+    "li": "https://www.linkedin.com/in/carl-borrebaeck-6ba3891/",
+    "li_src": "https://www.paindrainer.com/us/about-us"
+   },
+   {
+    "n": "Maria Rosén Klement",
+    "role": "cofundadora",
+    "src": "https://www.paindrainer.com/us/about-us",
+    "li": "https://www.linkedin.com/in/mariarosenklement/",
+    "li_src": "https://www.paindrainer.com/us/about-us"
+   },
+   {
+    "n": "Göran Barkfors",
+    "role": "cofundador",
+    "src": "https://www.paindrainer.com/us/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ampliación de capital",
+    "a": "10 MSEK",
+    "d": "2023-02",
+    "src": "https://news.cision.com/paindrainer/r/successful-outcome-of-share-issue-in-paindrainer-ab,c3724046"
+   },
+   {
+    "r": "Ampliación de capital",
+    "a": "9.5 MSEK",
+    "d": "2025-03",
+    "src": "https://news.cision.com/paindrainer/r/paindrainer-ab-raises-9-5-million-in-an-oversubscribed-share-issue,c4113991"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.paindrainer.com/us/about-us",
+  "mk_note": "registrado como producto sanitario clase I en FDA (2023), con marcado CE; acuerdos comerciales en EE. UU.",
+  "notes": "El perfil LinkedIn de la cofundadora se asume por el slug 'mariarosenklement' enlazado en la página about. Agregadores dan totales distintos (seed $640K; ~$3M en total).",
+  "fuentes": [
+   "https://www.paindrainer.com/",
+   "https://www.paindrainer.com/us/about-us",
+   "https://news.cision.com/paindrainer/r/successful-outcome-of-share-issue-in-paindrainer-ab,c3724046",
+   "https://news.cision.com/paindrainer/r/paindrainer-ab-raises-9-5-million-in-an-oversubscribed-share-issue,c4113991",
+   "https://news.cision.com/paindrainer/r/paindrainer-ab-s-digital-tool-is-the-first-device-targeting-chronic-pain-to-receive-fda-registration,c3815749"
+  ]
+ },
+ {
+  "n": "Healshape",
+  "match": "sure",
+  "w": "https://healshape.com/",
+  "w_src": "https://healshape.com/",
+  "y": "2020",
+  "y_src": "https://healshape.com/team-2/",
+  "fos": [
+   {
+    "n": "Sophie Brac de la Perrière",
+    "role": "cofundadora y CEO",
+    "src": "https://healshape.com/team-2/",
+    "li": "http://linkedin.com/in/sophiebrac/",
+    "li_src": "https://healshape.com/team-2/"
+   },
+   {
+    "n": "Caroline Durand",
+    "role": "cofundadora y COO",
+    "src": "https://healshape.com/team-2/",
+    "li": "https://www.linkedin.com/in/caroline-durand-67a645b7",
+    "li_src": "https://healshape.com/team-2/"
+   },
+   {
+    "n": "Amélie Thepot",
+    "role": "cofundadora, responsable de alianzas científicas",
+    "src": "https://healshape.com/team-2/",
+    "li": "https://www.linkedin.com/in/amelie-thepot-8b42b437/",
+    "li_src": "https://healshape.com/team-2/"
+   },
+   {
+    "n": "Christophe Marquette",
+    "role": "cofundador",
+    "src": "https://www.frenchtechjournal.com/seed-of-the-week-healshape/"
+   },
+   {
+    "n": "Morgan Dos Santos",
+    "role": "cofundador",
+    "src": "https://www.frenchtechjournal.com/seed-of-the-week-healshape/"
+   },
+   {
+    "n": "Luciano Vidal",
+    "role": "cofundador (cirujano plástico)",
+    "src": "https://www.frenchtechjournal.com/seed-of-the-week-healshape/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€6 Million",
+    "d": "2022-06",
+    "src": "https://www.goodwinlaw.com/en/news-and-events/news/2022/06/06_28-healshape-raises-6-million-euro"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://3dprintingindustry.com/news/healshape-raises-6-8m-to-advance-its-breast-implant-3d-bioprinting-technology-202682/",
+  "mk_note": "bioprótesis mamaria en fase preclínica (fuente de 2022)",
+  "notes": "Web: fundada en enero de 2020 en Lyon por seis cofundadores. 3D Printing Industry habla de $6.8M (probablemente el mismo ronda de €6M en dólares; lo califica de Serie A/seed en curso): discrepancia de tipo de ronda. Estado preclínico tomado de fuente de 2022 (no verificado en la web actual). Ganadora i-Lab 2020 (importe no verificado).",
+  "fuentes": [
+   "https://healshape.com/",
+   "https://healshape.com/team-2/",
+   "https://www.frenchtechjournal.com/seed-of-the-week-healshape/",
+   "https://www.goodwinlaw.com/en/news-and-events/news/2022/06/06_28-healshape-raises-6-million-euro",
+   "https://3dprintingindustry.com/news/healshape-raises-6-8m-to-advance-its-breast-implant-3d-bioprinting-technology-202682/"
+  ]
+ },
+ {
+  "n": "BioQ",
+  "match": "sure",
+  "w": "https://www.bioq.com/",
+  "w_src": "https://www.bioq.com/",
+  "fos": [
+   {
+    "n": "Andy Goren",
+    "role": "fundador y director médico",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Raj Airey",
+    "role": "fundador, desarrollo corporativo y estrategia",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Yotam Levin",
+    "role": "fundador y presidente",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Heinz Haenel",
+    "role": "cofundador, operaciones",
+    "src": "https://www.bioq.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.bioq.com/",
+  "mk_note": "biofarmacéutica en fase clínica (terapias para alopecia femenina y canas), sin producto comercializado",
+  "notes": "BioQ Inc. (Lewes, Delaware). La web se describe como 'clinical-stage'; el lote dice 'Prototyping, Preclinical'. CB Insights indica fundación en 1997 en Carlsbad (perfil no reclamado, dudoso; no incluido). Los enlaces LinkedIn de la web son genéricos de la plantilla Wix, no de fundadores.",
+  "fuentes": [
+   "https://www.bioq.com/",
+   "https://www.cbinsights.com/compare/bioq-vs-stemson-therapeutics",
+   "https://www.datanyze.com/companies/bioq/357002002"
+  ]
+ },
+ {
+  "n": "Haermonics",
+  "match": "sure",
+  "w": "https://haermonics.com/",
+  "w_src": "https://haermonics.com/",
+  "mk": false,
+  "mk_src": "https://haermonics.com/",
+  "mk_note": "medtech en fase clínica (Haermonics Pure System); comercialización no indicada",
+  "notes": "Países Bajos. La web muestra equipo (Arash Dodge CEO, Maarten Haast CFO, Andrea Fiorenzi COO…) pero no identifica fundadores; no se incluyen. Sin año ni rondas: presupuesto de búsquedas agotado antes de poder buscarlos.",
+  "fuentes": [
+   "https://haermonics.com/"
+  ]
+ },
+ {
+  "n": "nawu Diagnostics",
+  "match": "sure",
+  "w": "https://nawudx.com/",
+  "w_src": "https://nawudx.com/",
+  "fos": [
+   {
+    "n": "Fanny Turlure",
+    "role": "cofundadora y CEO",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/fannyturlure/",
+    "li_src": "https://nawudx.com/"
+   },
+   {
+    "n": "Joao Trabuco",
+    "role": "cofundador y CTO",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/jrctrabuco/",
+    "li_src": "https://nawudx.com/"
+   }
+  ],
+  "notes": "Lema 'No swab. Just breath.' coincide con el pitch. nawu-diagnostics.fr redirige a nawudx.com. La web no indica país explícito ni año; sin datos de financiación (presupuesto de búsquedas agotado).",
+  "fuentes": [
+   "https://nawudx.com/",
+   "https://nawudx.com/mentions-legales"
+  ]
+ }
+]

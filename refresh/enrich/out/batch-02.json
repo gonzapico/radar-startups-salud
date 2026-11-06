@@ -1,0 +1,264 @@
+[
+ {
+  "n": "Noctua Care",
+  "match": "sure",
+  "w": "https://www.noctua.care/", "w_src": "https://www.noctua.care/fr",
+  "y": "2022", "y_src": "https://annuaire-entreprises.data.gouv.fr/entreprise/921657110",
+  "fos": [],
+  "fin": [],
+  "mk": true, "mk_src": "https://www.noctua.care/fr/preuves", "mk_note": "Dispositivo médico con marcado CE clase I (Reglamento UE 2017/745); app disponible en iOS y Android, 1.500+ pacientes",
+  "notes": "SIREN 921 657 110, creada el 2022-11-17 (registro público). Presidente: Hugo Weidmann; director general: Alexander Dmoch (mentions légales y registro), pero ninguna fuente consultada los llama fundadores, así que no se incluyen. Su página de empleo en Notion habla de dos cofundadores X-HEC sin dar nombres. No se encontraron rondas cerradas.",
+  "fuentes": ["https://www.noctua.care/fr", "https://www.noctua.care/fr/a-propos", "https://www.noctua.care/fr/preuves", "https://www.noctua.care/fr/mentions-legales", "https://www.noctua.care/fr/equipe-soignante", "https://annuaire-entreprises.data.gouv.fr/entreprise/921657110", "https://pitchbook.com/profiles/company/568165-06"]
+ },
+ {
+  "n": "LeoMab",
+  "match": "sure",
+  "fos": [],
+  "fin": [{"r": "Subvención Venture Kick (Stage 2)", "a": "CHF 40,000", "d": "2026-07", "src": "https://www.venturekick.ch/LeoMab-receives-CHF-40000-from-Venture-Kick-to-advance-safer-stem-cell-transplantation"}],
+  "mk": false, "mk_src": "https://www.venturekick.ch/LeoMab-receives-CHF-40000-from-Venture-Kick-to-advance-safer-stem-cell-transplantation", "mk_note": "Candidato líder en optimización y validación in vitro (biológico de acondicionamiento sin quimioterapia)",
+  "notes": "Identificada por pitch y país: biológico para sustituir la quimio/radioterapia de acondicionamiento en trasplante de células madre, Schlieren (Suiza). El artículo de Venture Kick (09.07.2026) nombra a Lorenz Vogt (CDO) y Renier Myburgh (CSO) pero no dice que sean fundadores. leomab.com está 'en construcción' (no se confirma como web oficial). Sin resultados en Zefix con el nombre 'LeoMab'. Dealroom la describe como spin-off del PSI (no verificado).",
+  "fuentes": ["https://www.venturekick.ch/LeoMab-receives-CHF-40000-from-Venture-Kick-to-advance-safer-stem-cell-transplantation", "https://app.dealroom.co/companies/leomab", "https://leomab.com/"]
+ },
+ {
+  "n": "MicroBrain",
+  "match": "sure",
+  "w": "http://www.microbrainbiotech.com", "w_src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt",
+  "y": "2014", "y_src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt",
+  "fos": [
+   {"n": "Brugg", "role": "cofundador", "src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt"},
+   {"n": "J.-M. Peyrin", "role": "cofundador", "src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt"},
+   {"n": "Mariani", "role": "cofundador", "src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt"},
+   {"n": "Viovy", "role": "cofundador", "src": "https://psl.eu/en/startup-des-laboratoires/microbrain-bt"}
+  ],
+  "fin": [],
+  "notes": "MicroBrain Biotech SAS (MBBT), spin-off de IBPS-CNRS / Institut Curie; desarrolla y comercializa dispositivos microfluídicos (brain-on-chip) y tests no clínicos que reducen la experimentación animal. PSL da fecha de creación 11/2014; el registro mercantil francés da 2014-09-23 (SIREN 804880086, presidente François-Xavier Desforges). PSL da solo apellidos de los cofundadores y cita como directora a Bernadette Bung. La web microbrainbiotech.com (enlazada desde PSL) no resolvía en el momento de la consulta. Comercializa herramientas de investigación, no productos sanitarios: no se rellena mk. Caplight cita inversores públicos (EIC Fund, Bpifrance...) sin importes.",
+  "fuentes": ["https://psl.eu/en/startup-des-laboratoires/microbrain-bt", "https://annuaire-entreprises.data.gouv.fr/entreprise/804880086", "https://www.caplight.com/company/microbrainbiotech"]
+ },
+ {
+  "n": "Noctuamed",
+  "match": "sure",
+  "w": "https://rhimtec.com/", "w_src": "https://www.b2match.com/e/medica-b2b-2025/participations/594457",
+  "fos": [],
+  "fin": [],
+  "notes": "Proveedor de salud digital de Las Palmas de Gran Canaria: servicio de vigilancia de transmisiones de marcapasos y otros dispositivos con la plataforma de software RHIMTeC (b2match / Enterprise Europe Network, MEDICA 2025). noctuamed.com redirige a rhimtec.com (SPA sin contenido legible). Edgar I. Cabrera Pérez figura como CEO, pero no como fundador. Sin datos de año, rondas ni marcado CE.",
+  "fuentes": ["https://www.b2match.com/e/medica-b2b-2025/participations/594457", "https://rhimtec.com/"]
+ },
+ {
+  "n": "VRAIn",
+  "match": "sure",
+  "w": "https://www.vrain-medical.com/", "w_src": "https://www.techbarcelona.com/en/members-calling-139-daniel-esteban-ferrer-el-proposito-ultimo-es-salvar-y-mejorar-vidas-a-nivel-mundial/",
+  "fos": [
+   {"n": "Daniel Esteban-Ferrer", "role": "fundador y CEO", "src": "https://www.techbarcelona.com/en/members-calling-139-daniel-esteban-ferrer-el-proposito-ultimo-es-salvar-y-mejorar-vidas-a-nivel-mundial/",
+    "li": "https://www.linkedin.com/in/daniel-ef/", "li_src": "https://www.vrain-medical.com/company"}
+  ],
+  "fin": [{"r": "no especificada (Signalbase la lista junto a rondas tipo Grant)", "a": "$702,000", "d": "2026-01", "src": "https://www.trysignalbase.com/news/funding/vrain-secures-70"}],
+  "mk": true, "mk_src": "https://www.vrain-medical.com/", "mk_note": "Plataforma SaaS (VRAInOne, AthleteVR) en uso por médicos según testimonios de la web; no consta marcado CE",
+  "notes": "Razón social: ViRe Instruments S.L., Barcelona (aviso legal). La fecha de la ronda es la de publicación de Signalbase (16-01-2026), no necesariamente la de cierre, y el tipo de ronda no está claro. En la entrevista de TechBarcelona (oct. 2025) dice que estaban en plena ronda. No se encontró fuente consultable del año de fundación (la ficha de MWC que citaba 2020 ya da 404).",
+  "fuentes": ["https://www.vrain-medical.com/", "https://www.vrain-medical.com/company", "https://www.vrain-medical.com/legal-notice", "https://www.vrain-medical.com/athletevr", "https://www.techbarcelona.com/en/members-calling-139-daniel-esteban-ferrer-el-proposito-ultimo-es-salvar-y-mejorar-vidas-a-nivel-mundial/", "https://www.trysignalbase.com/news/funding/vrain-secures-70"]
+ },
+ {
+  "n": "Cambridge CardioMatrix",
+  "match": "sure",
+  "y": "2026", "y_src": "https://find-and-update.company-information.service.gov.uk/company/16948293",
+  "fos": [],
+  "fin": [],
+  "notes": "Cambridge CardioMatrix Ltd (n.º 16948293) se constituyó el 7 de enero de 2026 en Cambridge (Allia Future Business Centre), con SIC 72190 (I+D). Coincide con el nombre legal de la ficha y con el país, pero no se encontró web oficial ni fuente que confirme el pitch (soporte cardiaco sin contacto con sangre). El registro lista 3 directores, que no se incluyen como fundadores.",
+  "fuentes": ["https://find-and-update.company-information.service.gov.uk/company/16948293", "https://find-and-update.company-information.service.gov.uk/company/16948293/officers"]
+ },
+ {
+  "n": "MSInsight",
+  "match": "sure",
+  "w": "https://www.msinsight.tech/", "w_src": "https://www.santelog.com/actualites-sante-nasdaq/msinsight-announces-eu16-million-seed-fundraising-revolutionize-msi-cancer",
+  "y": "2022", "y_src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/",
+  "fos": [
+   {"n": "Arnaud Cutivet", "role": "cofundador, presidente y CEO", "src": "https://www.santelog.com/actualites-sante-nasdaq/msinsight-announces-eu16-million-seed-fundraising-revolutionize-msi-cancer",
+    "li": "http://linkedin.com/in/arnaud-cutivet-90462611", "li_src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/"},
+   {"n": "Alex Duval", "role": "cofundador y CSO", "src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/"},
+   {"n": "Florence Renaud", "role": "cofundadora, asesora médica", "src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/"},
+   {"n": "Ada Collura", "role": "cofundadora, asesora científica", "src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/",
+    "li": "http://linkedin.com/in/ada-collura-1b12a98", "li_src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/"},
+   {"n": "Olivier Exertier", "role": "cofundador y CFO", "src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/",
+    "li": "http://linkedin.com/in/olivier-exertier-3662205", "li_src": "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/"}
+  ],
+  "fin": [{"r": "Seed", "a": "€1.6 million", "d": "2025-03", "src": "https://www.santelog.com/actualites-sante-nasdaq/msinsight-announces-eu16-million-seed-fundraising-revolutionize-msi-cancer"}],
+  "mk": false, "mk_src": "https://www.santelog.com/actualites-sante-nasdaq/msinsight-announces-eu16-million-seed-fundraising-revolutionize-msi-cancer", "mk_note": "MSIcare en preparación para marcado CE-IVD (marzo 2025)",
+  "notes": "Seed liderada por Calyseed, con Plateau de Saclay Business Angels, Yes Invest, Capital Cell (más de 170 inversores) y Bpifrance. Registro: SIREN 910844729, creada el 2022-02-24 en París (coincide con el año). Duval, Renaud, Collura y Exertier aparecen en la sección 'Meet Our Co-Founders' de la web; el enlace de Exertier está a continuación de esa sección. El CTO Toky Ratovomanana no figura como cofundador.",
+  "fuentes": ["https://www.msinsight.tech/", "https://www.msinsight.tech/about-us-pioneering-advanced-msi-analysis-for-cancer-diagnostics/", "https://www.santelog.com/actualites-sante-nasdaq/msinsight-announces-eu16-million-seed-fundraising-revolutionize-msi-cancer", "https://annuaire-entreprises.data.gouv.fr/entreprise/910844729"]
+ },
+ {
+  "n": "RNAlead",
+  "match": "sure",
+  "w": "https://rnalead.com/", "w_src": "https://rnalead.com/",
+  "y": "2025", "y_src": "https://rnalead.com/who-we-are/",
+  "fos": [],
+  "fin": [],
+  "notes": "La web sitúa su creación en 02/2025; el registro francés da 2025-02-20 (SIREN 941360711, presidenta Christine Freu (Duthoit), DG Valentin Alsat). Christine Duthoit (CEO/CSO) y Valentin Alsat (COO/CFO) dirigen la empresa (LinkedIn de ambos enlazados en https://rnalead.com/our-staff/), pero la web no los llama fundadores, así que no se incluyen. TechLife Capital es accionista (página de gobernanza), sin importe ni fecha. Plataforma FlashRNA; ensayo fase I LymphARN. No es un producto sanitario: vende vectores research-grade y licencias (distribuidos por Tebubio), así que no se rellena mk.",
+  "fuentes": ["https://rnalead.com/", "https://rnalead.com/who-we-are/", "https://rnalead.com/our-staff/", "https://rnalead.com/governance/", "https://annuaire-entreprises.data.gouv.fr/entreprise/941360711"]
+ },
+ {
+  "n": "fetaLife",
+  "match": "sure",
+  "w": "https://www.fetalifetech.com/", "w_src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/",
+  "y": "2025", "y_src": "https://www.fetalifetech.com/about-us",
+  "fos": [
+   {"n": "Elisenda Bonet-Carne", "role": "equipo fundador, CEO", "src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/"},
+   {"n": "Elisenda Eixarch", "role": "equipo fundador, CMO", "src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/"},
+   {"n": "Eduard Gratacós", "role": "equipo fundador, CSO", "src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/"}
+  ],
+  "fin": [
+   {"r": "Financiación pública competitiva (acumulada)", "a": "2 M€", "d": "2026-08", "src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/"},
+   {"r": "Inversión privada (acumulada)", "a": "1,6 M€", "d": "2026-08", "src": "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/"}
+  ],
+  "mk": false, "mk_src": "https://www.catalonia.health/news/fetalife-avanca-en-el-desenvolupament-de-la-primera-placenta-artificial-deuropa-amb-21-dies-de-supervivencia-en-un-model-experimental/?lang=en", "mk_note": "Preclínico (21 días de supervivencia en modelo ovino); primeros ensayos en humanos previstos para 2028-2029",
+  "notes": "Spin-off de SJD, Hospital Clínic y la UB. Los importes son acumulados 'hasta la fecha' según El Referente (17-08-2026); la fecha usada es la del artículo, no la de cierre. El artículo prevé 1 M€ adicional en octubre y una ronda abierta de 4-6 M€. El proyecto BCNatal recibió 7,65 M€ de la Fundación 'la Caixa' (financiación del proyecto, no de la sociedad; no se incluye en fin). En la web oficial los tres figuran como equipo, sin la palabra 'fundador'; la condición de fundadores procede de El Referente. Sin enlaces a LinkedIn en la web.",
+  "fuentes": ["https://www.fetalifetech.com/", "https://www.fetalifetech.com/about-us", "https://elreferente.es/startups/fetalife-technologies-la-primera-incubadora-liquida-de-europa-para-bebes-prematuros-ultraextremos/", "https://www.catalonia.health/news/fetalife-avanca-en-el-desenvolupament-de-la-primera-placenta-artificial-deuropa-amb-21-dies-de-supervivencia-en-un-model-experimental/?lang=en"]
+ },
+ {
+  "n": "Quidditas",
+  "match": "sure",
+  "y": "2022", "y_src": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?ondernemingsnummer=794472362&lang=en",
+  "fos": [],
+  "fin": [],
+  "notes": "Registro belga (BCE/KBO 0794.472.362): QUIDDITAS, sociedad anónima activa desde el 6 de diciembre de 2022, en Avenue Hippocrate 5, Liège; NACE 72.101 (I+D en biotecnología). Coincide con 'Quidditas SA' y con Bélgica, pero no se encontró web oficial (quidditas.com está aparcado y quidditas.be no respondía) ni fuente que confirme el pitch de edición génica. François Cherbonneau figura como administrador y director general en el registro, pero no consta como fundador.",
+  "fuentes": ["https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?ondernemingsnummer=794472362&lang=en"]
+ },
+ {
+  "n": "Alia Santé",
+  "match": "sure",
+  "w": "https://alia-sante.com/", "w_src": "https://alia-sante.com/",
+  "y": "2020", "y_src": "https://annuaire-entreprises.data.gouv.fr/entreprise/890353584",
+  "fos": [
+   {"n": "Sylvain Dal-Mas", "role": "cofundador y CEO", "src": "https://alia-sante.com/equipe-et-comite-scientifique/",
+    "li": "https://www.linkedin.com/in/sylvain-dalmas/", "li_src": "https://alia-sante.com/equipe-et-comite-scientifique/"},
+   {"n": "Ségolène Combettes", "role": "cofundadora y directora de I+D", "src": "https://alia-sante.com/equipe-et-comite-scientifique/",
+    "li": "https://www.linkedin.com/in/segolene-combettes/", "li_src": "https://alia-sante.com/equipe-et-comite-scientifique/"}
+  ],
+  "fin": [],
+  "notes": "Plataforma de generación de datos sintéticos de salud (Toulouse). Registro: SIREN 890353584, creada el 2020-09-29; la web no da año de fundación. Comercializa software SaaS (no es producto sanitario), así que no se rellena mk. No se encontraron rondas.",
+  "fuentes": ["https://alia-sante.com/", "https://alia-sante.com/alia-sante-histoire/", "https://alia-sante.com/equipe-et-comite-scientifique/", "https://annuaire-entreprises.data.gouv.fr/entreprise/890353584"]
+ },
+ {
+  "n": "IBH",
+  "match": "notfound",
+  "notes": "Nombre genérico. La ficha BioExpert exige login y no se encontró web oficial probando dominios plausibles. Se agotó el cupo de búsquedas web antes de investigarla, así que no se buscó en prensa.",
+  "fuentes": []
+ },
+ {
+  "n": "GreenBone",
+  "match": "sure",
+  "w": "https://greenbone.it/", "w_src": "https://greenbone.it/",
+  "fos": [],
+  "fin": [],
+  "mk": true, "mk_src": "https://greenbone.it/press_release", "mk_note": "Sustituto óseo b.Bone distribuido en Italia (acuerdos con Abiogen Farma, 2022, y Mikai, 2024)",
+  "notes": "GreenBone Ortho S.p.A. (Faenza; P.IVA 02493440396). La tecnología nace del grupo de Anna Tampieri en ISTEC-CNR. La web no da año de fundación ni fundadores: el equipo es directivo y consejo (CEO Saverio Gellini, presidenta Francesca Natali), con LinkedIn enlazados en https://greenbone.it/our-team, pero ninguno figura como fundador. Proyecto Astrobone con la ESA (2026). Sin rondas con importe.",
+  "fuentes": ["https://greenbone.it/", "https://greenbone.it/company-overview", "https://greenbone.it/our-team", "https://greenbone.it/press_release", "https://greenbone.it/b-bone"]
+ },
+ {
+  "n": "Tinniless",
+  "match": "sure",
+  "w": "https://tinniless.com/", "w_src": "https://tinniless.com/",
+  "fos": [
+   {"n": "Tom Farkas", "role": "cofundador y CEO", "src": "https://tinniless.com/"},
+   {"n": "Javier Martínez Monche", "role": "cofundador y COO", "src": "https://tinniless.com/"},
+   {"n": "Gonzalo Martínez-Monche", "role": "cofundador y CMO", "src": "https://tinniless.com/"}
+  ],
+  "fin": [],
+  "mk": false, "mk_src": "https://tinniless.com/", "mk_note": "En revisión regulatoria FDA, aún no a la venta; disponibilidad prevista en 2027",
+  "notes": "La ficha BioExpert (slug jtg-solutions-s-l) indica Reino Unido, pero la web vincula el proyecto a Ototech (clínica de Barcelona) y el slug sugiere una S.L. española: discrepancia de país. La web tiene un segundo bloque de equipo con cargos distintos (Javier Martínez como CEO, Gonzalo Martínez-Monche como CSO y Tom Farkas como CMO). Sin enlaces a LinkedIn de personas ni año de fundación.",
+  "fuentes": ["https://tinniless.com/", "https://tinniless.com/for-investors/"]
+ },
+ {
+  "n": "Kyrexa",
+  "match": "sure",
+  "w": "https://kyrexa.com/", "w_src": "https://kyrexa.com/",
+  "y": "2023", "y_src": "https://kyrexa.com/",
+  "fos": [
+   {"n": "Clare Knottenbelt", "role": "cofundadora y CVO", "src": "https://kyrexa.com/"}
+  ],
+  "fin": [],
+  "mk": false, "mk_src": "https://kyrexa.com/", "mk_note": "Estudio piloto en perros hecho; buscan inversión para llevar el fármaco al mercado",
+  "notes": "Kyrexa Ltd, registrada en Escocia (SC776157), constituida el 18 de julio de 2023 según Companies House (coincide con la web). Barbara Spruce (CSO) 'se unió' a Clare Knottenbelt; la web no dice que sea cofundadora. La ronda de £1.5m anunciada en julio de 2026 es la que buscan, no una ronda cerrada. Es un fármaco veterinario (rimcazole), no un producto sanitario.",
+  "fuentes": ["https://kyrexa.com/", "https://kyrexa.com/news/", "https://find-and-update.company-information.service.gov.uk/company/SC776157"]
+ },
+ {
+  "n": "Longevity Hub",
+  "match": "notfound",
+  "notes": "Nombre genérico. longevityhub.com y longevityhub.health están aparcados, y la ficha BioExpert exige login. Se agotó el cupo de búsquedas web antes de investigarla.",
+  "fuentes": []
+ },
+ {
+  "n": "ICHORtec",
+  "match": "sure",
+  "w": "https://ichortec.com/", "w_src": "https://ichortec.com/",
+  "fos": [
+   {"n": "Uwe Korth", "role": "cofundador y CEO", "src": "https://ichortec.com/about-us/"},
+   {"n": "Oleh Fedorych", "role": "cofundador y CTO", "src": "https://ichortec.com/about-us/"}
+  ],
+  "fin": [],
+  "notes": "ICHORtec GmbH (Düren y Berlín; HRB 88735, Amtsgericht Düsseldorf). Spin-off de IEM. Plataforma Quantum-FMB, con aplicaciones en diagnóstico, edición génica y perfilado antígeno-anticuerpo; la web menciona diagnóstico oncológico, aunque el pitch de la ficha ('el anticuerpo adecuado para el paciente adecuado') no aparece literal. Recibe financiación pública IBB ProFIT cofinanciada por FEDER, sin importe. Ofrece kits IVD point-of-care (MRSA, tuberculosis) sin evidencia de marcado CE ni ventas, así que no se rellena mk. Sin año de fundación ni LinkedIn personales en la web.",
+  "fuentes": ["https://ichortec.com/", "https://ichortec.com/about-us/", "https://ichortec.com/impressum"]
+ },
+ {
+  "n": "VRET",
+  "match": "sure",
+  "w": "https://vret.es/", "w_src": "https://vret.es/",
+  "fos": [
+   {"n": "Rayan Chelouati", "role": "cofundador técnico", "src": "https://vret.es/sobre-nosotros"}
+  ],
+  "fin": [],
+  "mk": true, "mk_src": "https://vret.es/", "mk_note": "Software VR para psicólogos comercializado por suscripción (990 €/año Standard); no consta como producto sanitario",
+  "notes": "Según el aviso legal, el titular opera como persona física (autónomo) y está prevista la constitución de una S.L., por lo que no hay año de fundación societaria. Eulalio García es asesor clínico, no fundador. La web no enlaza perfiles de LinkedIn.",
+  "fuentes": ["https://vret.es/", "https://vret.es/sobre-nosotros", "https://vret.es/aviso-legal"]
+ },
+ {
+  "n": "IPCure",
+  "match": "sure",
+  "w": "https://www.ipcure.life/", "w_src": "https://www.ipcure.life/",
+  "y": "2023", "y_src": "https://annuaire-entreprises.data.gouv.fr/entreprise/949279020",
+  "fos": [
+   {"n": "Etienne D. Jacotot", "role": "cofundador y CEO", "src": "https://www.ipcure.life/team"},
+   {"n": "Frédéric Jacotot", "role": "cofundador, consejo estratégico", "src": "https://www.ipcure.life/team"},
+   {"n": "Bernadette Bung", "role": "cofundadora, consejo estratégico", "src": "https://www.ipcure.life/team"}
+  ],
+  "fin": [],
+  "notes": "Inhibidores selectivos de caspasa-2 para demencia frontotemporal y alzhéimer (París). Registro: SIREN 949279020, creada el 2023-03-06, presidente Etienne Jacotot; la web no da año. ipcure.fr redirige a ipcure.life. Vende herramientas de investigación (inhibidor y sonda de caspasa-2), no productos sanitarios, así que no se rellena mk. Bernadette Bung también figura como directora de MicroBrain Biotech (PSL). Sin LinkedIn personales en la web.",
+  "fuentes": ["https://www.ipcure.life/", "https://www.ipcure.life/team", "https://annuaire-entreprises.data.gouv.fr/entreprise/949279020"]
+ },
+ {
+  "n": "Precise Health",
+  "match": "sure",
+  "w": "https://precisehealth.io/", "w_src": "https://precisehealth.io/",
+  "y": "2023", "y_src": "https://www.zefix.ch/en/search/entity/list/firm/1619293",
+  "fos": [
+   {"n": "José Bila", "role": "cofundador y CEO", "src": "https://precisehealth.io/",
+    "li": "https://www.linkedin.com/in/jos%C3%A9-luis-bila-phd-3b08a5a7/", "li_src": "https://precisehealth.io/"},
+   {"n": "Hale Bila", "role": "cofundadora y COO", "src": "https://precisehealth.io/",
+    "li": "https://www.linkedin.com/in/hale-bila-phd-62717162/", "li_src": "https://precisehealth.io/"}
+  ],
+  "fin": [
+   {"r": "Subvención pública Innosuisse (proyecto de innovación con UNIGE/HUG)", "a": "CHF 600k", "src": "https://precisehealth.io/"},
+   {"r": "Subvención pública Interreg (IT-CHAMP)", "a": "€350k", "src": "https://precisehealth.io/"}
+  ],
+  "mk": false, "mk_src": "https://precisehealth.io/", "mk_note": "Solo uso en investigación; no es un dispositivo diagnóstico",
+  "notes": "Precise Health SA, Sion (CHE-220.616.429). Se inscribió en diciembre de 2023 (estatutos del 24.11.2023) como Precise Skin Health SA, con objeto en cuidado de la piel; en 2024 cambió de nombre y de objeto a tecnologías antibacterianas. Las subvenciones son aportaciones a proyectos de valor ~CHF 900k y €700k; la web no da fechas. Premio Best Innovation, Phage Therapy 2025.",
+  "fuentes": ["https://precisehealth.io/", "https://www.zefix.ch/en/search/entity/list/firm/1619293", "https://www.zefix.admin.ch/ZefixREST/api/v1/firm/1619293.json"]
+ },
+ {
+  "n": "HemaVision",
+  "match": "unsure",
+  "notes": "El registro francés tiene una HEMAVISION (SIREN 934072224, creada el 2024-10-02 en Dijon, código 71.12B, presidente Andrei Constantinescu), pero no se encontró web oficial ni fuente que la vincule al pitch (evitar fallos de lotes en terapia celular). Se agotó el cupo de búsquedas web.",
+  "fuentes": ["https://annuaire-entreprises.data.gouv.fr/entreprise/934072224"]
+ },
+ {
+  "n": "Nataly",
+  "match": "notfound",
+  "notes": "Nombre genérico: nataly.es y nataly.health son de homónimos sin relación. La ficha BioExpert exige login. Se agotó el cupo de búsquedas web antes de investigarla.",
+  "fuentes": []
+ },
+ {
+  "n": "Bypa Medical Solutions",
+  "match": "notfound",
+  "notes": "No se encontró web oficial (los dominios plausibles no resuelven). La consulta al registro francés falló por cortes de conexión y se agotó el cupo de búsquedas web antes de investigarla.",
+  "fuentes": []
+ }
+]

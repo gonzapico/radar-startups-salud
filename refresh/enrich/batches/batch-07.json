@@ -1,0 +1,323 @@
+[
+ {
+  "n": "Systol Dynamics",
+  "c": "Spain",
+  "s": [
+   "Ophthalmology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Restoring Sight in Retinitis Pigmentosa",
+  "d": "6 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/eyelumina/"
+ },
+ {
+  "n": "Mautilus",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€350,000",
+  "t": "Making MS Progression Visible",
+  "d": "5 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mautilus/"
+ },
+ {
+  "n": "MLA Diagnostics",
+  "c": "Netherlands",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,200,000",
+  "t": "The Future of Personalized Melanoma Care",
+  "d": "3 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mla-diagnostics-bv/"
+ },
+ {
+  "n": "Medical Devicine",
+  "c": "Spain",
+  "s": [
+   "Emergency Medicine",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Effective CPR for Out-of-Hospital Cardiac Arrest",
+  "d": "3 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medical-devicine/"
+ },
+ {
+  "n": "Akira Science",
+  "c": "Sweden",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Soft Tissue Engineering for Breast Reconstruction",
+  "d": "2 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/akira-science-2/"
+ },
+ {
+  "n": "Epigeneer",
+  "c": "Germany",
+  "s": [
+   "Neurology",
+   "Regenerative Medicine"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "Reactivating Epigenetic Programming for Myelin Repair",
+  "d": "2 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/epigeneer-gmbh/"
+ },
+ {
+  "n": "Polygon",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€15,000,000",
+  "t": "Immunotherapies for Cardiovascular Disease ()",
+  "d": "23 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/polygon-therapeutics/"
+ },
+ {
+  "n": "StereoDive",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Imaging"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "Stereotactical Neurological Surgery Planning ()",
+  "d": "23 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/stereodive-medical-sl/"
+ },
+ {
+  "n": "Pikralida",
+  "c": "Poland",
+  "s": [
+   "Emergency Medicine",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,100,000",
+  "t": "Rapid Response to Strokes and Snakebites ()",
+  "d": "23 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/pikralida-sp-z-o-o/"
+ },
+ {
+  "n": "Sweanty",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Digital Health"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Smart Sweat-Analysis Patch ()",
+  "d": "15 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/sweanty-s-l/"
+ },
+ {
+  "n": "ahtida Health Clinic",
+  "c": "Switzerland",
+  "s": [
+   "Longevity",
+   "Digital Health"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€1,500,000",
+  "t": "Discreet Accessible Digital Health ()",
+  "d": "15 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ahtida-health-clinic-gmbh/"
+ },
+ {
+  "n": "AlphaOnco",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€10,000,000",
+  "t": "Non-invasive Prostate Cancer Treatment ()",
+  "d": "15 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/alphaonco/"
+ },
+ {
+  "n": "Chatdok",
+  "c": "Germany",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "AI Heart Failure Risk Analysis ()",
+  "d": "7 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/chatdok/"
+ },
+ {
+  "n": "Vitroscope",
+  "c": "Norway",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Perfused Vascularized Organoids ()",
+  "d": "7 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vitroscope/"
+ },
+ {
+  "n": "37 degrés",
+  "c": "France",
+  "s": [
+   "Urology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "Fully Reversible Male Contraception ()",
+  "d": "7 Feb 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/37-degres/"
+ },
+ {
+  "n": "Baseline Bio",
+  "c": "USA",
+  "s": [
+   "Metabolic Diseases",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "$1,500,000",
+  "t": "An Oral Drug for Diabetes Management ()",
+  "d": "29 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/baseline-bio-therapeutics-inc/"
+ },
+ {
+  "n": "QuantiLight",
+  "c": "Germany",
+  "s": [
+   "Transversal",
+   "Diagnostics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,200,000",
+  "t": "At-Home Post-Transplant Monitoring ()",
+  "d": "29 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/quantilight/"
+ },
+ {
+  "n": "Qaelon",
+  "c": "France",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€9,000,000",
+  "t": "Digital Intra-Operative Leak Detection ()",
+  "d": "29 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/qaelon-medical-2/"
+ },
+ {
+  "n": "VitalSigns",
+  "c": "Finland",
+  "s": [
+   "Internal Medicine",
+   "Diagnostics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Hand-Held Multimodal Biosignal Detection ()",
+  "d": "29 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vitalsigns/"
+ },
+ {
+  "n": "Electroducer",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€4,000,000",
+  "t": "Safer Easier, Cheaper Pacing Devices ()",
+  "d": "26 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/electroducer/"
+ },
+ {
+  "n": "Inn’Pulse",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "A Portable Pocket-Sized Defibrillator ()",
+  "d": "26 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/innpulse/"
+ },
+ {
+  "n": "Mist Studio",
+  "c": "France",
+  "s": [
+   "Pain Management",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€700,000",
+  "t": "Improving Paediatric Care with VR ()",
+  "d": "26 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mist-studio/"
+ },
+ {
+  "n": "Acorai",
+  "c": "Sweden",
+  "s": [
+   "Cardiology"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€4,500,000",
+  "t": "Non-invasive Heart Health Assessment ()",
+  "d": "20 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/acorai/"
+ }
+]

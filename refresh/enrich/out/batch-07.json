@@ -1,0 +1,658 @@
+[
+ {
+  "n": "Systol Dynamics",
+  "match": "unsure",
+  "notes": "El único 'Systol Dynamics' encontrado es una medtech francesa de asistencia ventricular (VAD, cardiología), que no cuadra con el pitch (retinosis pigmentaria), el país (España) ni el sector. El slug de la ficha BioExpert es 'eyelumina', posible nombre real del proyecto; la búsqueda de 'Eyelumina' no dio resultados y eyelumina.com tiene un certificado TLS que no corresponde al dominio. BioExpert exige login. No se rellenan datos.",
+  "fuentes": [
+   "https://sudplace.maregionsud.fr/en/startups-and-solutions/detail/systol-dynamics"
+  ]
+ },
+ {
+  "n": "Mautilus",
+  "match": "sure",
+  "w": "https://mautilus.org/",
+  "w_src": "https://www.b2match.com/e/farmaforum-partnering-day-2026/participations/807482",
+  "fos": [
+   {
+    "n": "Juan Luis Chico",
+    "role": "cofundador, neurólogo y CSO",
+    "src": "https://mautilus.org/sobre-nosotros/"
+   },
+   {
+    "n": "Ramón Rubio",
+    "role": "cofundador y COO",
+    "src": "https://mautilus.org/sobre-nosotros/"
+   },
+   {
+    "n": "David Chico",
+    "role": "cofundador y CTO",
+    "src": "https://mautilus.org/sobre-nosotros/"
+   },
+   {
+    "n": "Hugo Cordero",
+    "role": "cofundador y CFO/director legal",
+    "src": "https://mautilus.org/sobre-nosotros/"
+   },
+   {
+    "n": "Victor Fernández",
+    "role": "cofundador y CMO",
+    "src": "https://mautilus.org/sobre-nosotros/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.b2match.com/e/farmaforum-partnering-day-2026/participations/807482",
+  "mk_note": "EMCare (SaMD) en validación; uso RUO en España; marcado CE clase IIa previsto, ventas clínicas desde 2028",
+  "notes": "Razón social Mautilus eHealth S.L. (Madrid). El CEO José Manuel Valle no figura como fundador en la web. mautilus.com es un dominio ajeno (juegos de azar). Año de fundación no encontrado. La web solo enlaza el LinkedIn de la empresa, no perfiles personales.",
+  "fuentes": [
+   "https://mautilus.org/",
+   "https://mautilus.org/sobre-nosotros/",
+   "https://mautilus.org/aviso-legal/",
+   "https://www.b2match.com/e/farmaforum-partnering-day-2026/participations/807482"
+  ]
+ },
+ {
+  "n": "MLA Diagnostics",
+  "match": "sure",
+  "w": "https://www.mladx.com/",
+  "w_src": "https://siliconcanals.com/mla-diagnostics-raises-funds/",
+  "y": "2019",
+  "y_src": "https://siliconcanals.com/mla-diagnostics-raises-funds/",
+  "fos": [
+   {
+    "n": "Manon van Engeland",
+    "role": "inventora y cofundadora",
+    "src": "https://www.mladx.com/our-team/"
+   },
+   {
+    "n": "Egbert Smit",
+    "role": "cofundador y CEO",
+    "src": "https://www.mladx.com/2023/11/29/mla-diagnostics-secures-new-funding-round/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de inversión (NLC Health Ventures, LIOF, Brightlands Life Science Ventures)",
+    "a": "strategic 7-figure investment (importe no divulgado)",
+    "d": "2023-11",
+    "src": "https://www.mladx.com/2023/11/29/mla-diagnostics-secures-new-funding-round/"
+   },
+   {
+    "r": "Subvención pública MIT-Haalbaarheid",
+    "a": "20k",
+    "d": "2021-07",
+    "src": "https://www.mladx.com/2021/07/07/mit-haalbaarheid-application-success/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://liof.nl/en/news-and-events/dutch-start-mla-diagnostics-secures-funding-continued-development-towards-clinical-trials",
+  "mk_note": "test pronóstico en desarrollo; siguiente paso validación externa antes de ensayos clínicos",
+  "notes": "Año 2019 solo en prensa (Silicon Canals); la web oficial no da año. La nota de prensa dice que la empresa fue fundada por NLC Health Ventures, Brightlands Life Science Ventures y Manon van Engeland 'junto con' Egbert Smit. Ha recibido además financiación no dilutiva (EIT Headstart, LIOF, MIT, RVO, Rabobank, beca KWF) sin importes publicados. Un agregador citaba $1.35M total; no verificado.",
+  "fuentes": [
+   "https://www.mladx.com/",
+   "https://www.mladx.com/our-team/",
+   "https://www.mladx.com/2023/11/29/mla-diagnostics-secures-new-funding-round/",
+   "https://www.mladx.com/2021/07/07/mit-haalbaarheid-application-success/",
+   "https://siliconcanals.com/mla-diagnostics-raises-funds/",
+   "https://liof.nl/en/news-and-events/dutch-start-mla-diagnostics-secures-funding-continued-development-towards-clinical-trials"
+  ]
+ },
+ {
+  "n": "Medical Devicine",
+  "match": "sure",
+  "w": "https://www.medicaldevicine.com/",
+  "w_src": "https://www.medicaldevicine.com/",
+  "y": "2018",
+  "y_src": "https://elreferente.es/startup/medical-devicine/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Ronda de inversión (socios Bonastre Biomed, Clínicum Seguros, Tarves Consultores)",
+    "a": "250.000 euros",
+    "d": "2025-05",
+    "src": "https://elreferente.es/inversiones/medical-devicine-obtiene-250-000-euros-en-una-ronda-de-inversion/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.elperiodic.com/elx/medical-devicine-inicia-ronda-ampliacion-capital-para-lanzar-mercado-dispositivo-portatil-atencion-trauma_1014108",
+  "mk_note": "prototipos funcionales; esperan llegar al mercado en ~18 meses (mayo 2025); web 'Próximamente'",
+  "notes": "El Periódic (02/05/2025) dice que 'hasta la fecha ha traccionado capital por valor de 250.000 euros' (acumulado), mientras El Referente lo titula como una ronda de 250.000 euros. Adolfo Ferrero es director ejecutivo, pero ninguna fuente lo llama fundador. Sede en el PCUMH de Elche.",
+  "fuentes": [
+   "https://www.medicaldevicine.com/",
+   "https://elreferente.es/startup/medical-devicine/",
+   "https://www.elperiodic.com/elx/medical-devicine-inicia-ronda-ampliacion-capital-para-lanzar-mercado-dispositivo-portatil-atencion-trauma_1014108",
+   "https://elreferente.es/inversiones/medical-devicine-obtiene-250-000-euros-en-una-ronda-de-inversion/"
+  ]
+ },
+ {
+  "n": "Akira Science",
+  "match": "sure",
+  "w": "https://akirascience.com/",
+  "w_src": "https://www.3dnatives.com/en/akira-science-3d-printing-biomaterials-310320255/",
+  "y": "2019",
+  "y_src": "https://www.cbinsights.com/company/akira-science",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Subvención pública Vinnova (Medtech4Health)",
+    "a": "SEK 200 000",
+    "d": "2024",
+    "src": "https://vinnova.se/en/p/akimed-c12-the-next-gen-bioresorbable-breast-implant"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.3dnatives.com/en/akira-science-3d-printing-biomaterials-310320255/",
+  "mk_note": "implante AkiMed en fase preclínica (2025)",
+  "notes": "Spin-off de KTH (Estocolmo). Álvaro Morales es CEO y accionista mayoritario, pero no se le llama fundador explícitamente. La web oficial devolvió 429/403 y no se pudo revisar (sin LinkedIn ni año desde la web). Año 2019 tomado de CB Insights, que también indica $50K totales recaudados (no verificado). Un agregador citaba un premio EIC Pathfinder de €0.5M, no verificado. El proyecto Vinnova (2023-02766) va de enero de 2024 a febrero de 2025.",
+  "fuentes": [
+   "https://www.3dnatives.com/en/akira-science-3d-printing-biomaterials-310320255/",
+   "https://www.cbinsights.com/company/akira-science",
+   "https://vinnova.se/en/p/akimed-c12-the-next-gen-bioresorbable-breast-implant"
+  ]
+ },
+ {
+  "n": "Epigeneer",
+  "match": "sure",
+  "w": "https://www.epigeneer.com/",
+  "w_src": "https://www.epigeneer.com/",
+  "y": "2025",
+  "y_src": "https://www.epigeneer.com/news",
+  "fos": [
+   {
+    "n": "Claire Jacob",
+    "role": "cofundadora (profesora de Neurobiología, JGU Mainz)",
+    "src": "https://www.epigeneer.com/news"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.epigeneer.com/",
+  "mk_note": "preclínico completado; asesoría científica BfArM positiva; GMP y ensayos clínicos pendientes",
+  "notes": "Epigeneer GmbH se constituyó en Mainz el 11.09.2025 como filial de AdRegeneer AG; la tecnología viene de AdRegeneer, así que la fundación de la entidad puede no reflejar la antigüedad del proyecto. Equipo en la web: Mert Duman, Claire Jacob, Thomas Meier, Ingo Schroeter (sin roles; solo Jacob consta como cofundadora). La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.epigeneer.com/",
+   "https://www.epigeneer.com/news"
+  ]
+ },
+ {
+  "n": "Polygon",
+  "match": "sure",
+  "w": "https://www.polygon.care/",
+  "w_src": "https://u-paris.fr/felicitations-a-mohamed-abou-ali-laureat-du-concours-ilab-2022/",
+  "y": "2021",
+  "y_src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf",
+  "fos": [
+   {
+    "n": "Mohamed Abou Ali",
+    "role": "cofundador y CEO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/mohamed-abou-ali/",
+    "li_src": "https://www.polygon.care/about"
+   },
+   {
+    "n": "Hafid Ait-Oufella",
+    "role": "cofundador y CSO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/hafid-aitoufella/",
+    "li_src": "https://www.polygon.care/about"
+   },
+   {
+    "n": "Tatiana Monseur",
+    "role": "cofundadora, COO y CFO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/tatiana-monseur/",
+    "li_src": "https://www.polygon.care/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$7.5M",
+    "d": "2024-11",
+    "src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf",
+  "mk_note": "PLG-101 (anticuerpo anti-CD8) completó preclínica; fase I prevista para finales de 2025",
+  "notes": "Polygon Therapeutics SAS, spin-off del PARCC (Inserm). El año 2021 viene de su nota de prensa (PDF en france-biotech.fr). La nota del 8/11/2024 dice que 'recently completed its seed financing round at $7.5M', sin fecha exacta de cierre. Serie A en preparación.",
+  "fuentes": [
+   "https://www.polygon.care/",
+   "https://www.polygon.care/about",
+   "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf",
+   "https://u-paris.fr/felicitations-a-mohamed-abou-ali-laureat-du-concours-ilab-2022/"
+  ]
+ },
+ {
+  "n": "StereoDive",
+  "match": "sure",
+  "w": "https://www.stereodive.com/",
+  "w_src": "https://www.stereodive.com/",
+  "y": "2023",
+  "y_src": "https://www.stereodive.com/",
+  "fos": [
+   {
+    "n": "Antoni Riu",
+    "role": "cofundador y CEO",
+    "src": "https://www.stereodive.com/why-medical-software-can-be-a-strong-investment-opportunity-what-inveready-saw-in-stereodive/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/campaign/stereodive/",
+  "mk_note": "solo uso en investigación; marcado CE solicitado en oct 2025, comercialización prevista a lo largo de 2027",
+  "notes": "StereoDive Medical SL se fundó 'a finales de 2023' como spin-off de Galgo Medical (software StereoDiver nacido en 2016). Campaña en Capital Cell abierta en junio de 2026 (objetivo €600.000 según la web; la ficha de Capital Cell muestra 793.704€ sobre 750.000€); la ronda está liderada por Inveready y Galgo Medical, pero no consta que esté cerrada, así que no se incluye en fin. Un resultado de búsqueda citaba un seed de $261K (dic 2023) frente a €200k en otra fuente; Dealroom no se pudo abrir y no se verificó. La web no enlaza perfiles de LinkedIn.",
+  "fuentes": [
+   "https://www.stereodive.com/",
+   "https://www.stereodive.com/news/",
+   "https://www.stereodive.com/why-medical-software-can-be-a-strong-investment-opportunity-what-inveready-saw-in-stereodive/",
+   "https://www.stereodive.com/stereodive-launches-capital-cell-campaign-to-accelerate-neurosurgical-planning-software/",
+   "https://capitalcell.com/campaign/stereodive/"
+  ]
+ },
+ {
+  "n": "Pikralida",
+  "match": "sure",
+  "w": "https://pikralida.eu/",
+  "w_src": "https://pikralida.eu/",
+  "y": "2019",
+  "y_src": "https://pikralida.eu/",
+  "fos": [
+   {
+    "n": "Stanisław Pikul",
+    "role": "cofundador y presidente del consejo",
+    "src": "https://pikralida.eu/zespol/",
+    "li": "https://www.linkedin.com/in/stanislaw-pikul-352195a/",
+    "li_src": "https://pikralida.eu/zespol/"
+   },
+   {
+    "n": "Anna Krause",
+    "role": "cofundadora, consejera y directora de I+D",
+    "src": "https://pikralida.eu/zespol/",
+    "li": "https://www.linkedin.com/in/anna-krause-66604b31/",
+    "li_src": "https://pikralida.eu/zespol/"
+   },
+   {
+    "n": "Joanna Lipner",
+    "role": "cofundadora, consejera y directora general",
+    "src": "https://pikralida.eu/zespol/",
+    "li": "https://www.linkedin.com/in/joanna-lipner-16736993/",
+    "li_src": "https://pikralida.eu/zespol/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://pikralida.eu/przelomowe-terapie/",
+  "mk_note": "PKL-021 (inhibidor de MMP-9) en desarrollo; fase I estaba prevista para mediados de 2023",
+  "notes": "Pikralida sp. z o.o. (Poznań), biotech + CRO. El año 2019 sale del contador 'Rok założenia' de la web. La web cita la epilepsia postraumática y postictus (EpiFix) y ELA; no menciona mordeduras de serpiente, así que esa parte del pitch no se confirmó. La web indica '20 mln PLN' en subvenciones acumuladas, sin desglose por ronda. Existe otra entidad, 'Pikralida Pharma Services Sp. z o.o.', en la misma dirección. pikralida.com es un estudio de joyería ajeno.",
+  "fuentes": [
+   "https://pikralida.eu/",
+   "https://pikralida.eu/en/",
+   "https://pikralida.eu/zespol/",
+   "https://pikralida.eu/przelomowe-terapie/"
+  ]
+ },
+ {
+  "n": "Sweanty",
+  "match": "sure",
+  "w": "https://sweanty.tech/",
+  "w_src": "https://sweanty.tech/pages/nosotros",
+  "y": "2021",
+  "y_src": "https://sweanty.tech/pages/nosotros",
+  "fos": [
+   {
+    "n": "Anna Llorella",
+    "role": "cofundadora y co-CEO",
+    "src": "https://www.csic.es/sites/default/files/31octubre2023_Sweanty_0.pdf"
+   },
+   {
+    "n": "Laura Ortega",
+    "role": "cofundadora y co-CEO",
+    "src": "https://www.csic.es/sites/default/files/31octubre2023_Sweanty_0.pdf"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública ACCIÓ Startup Capital (fondo perdido)",
+    "a": "100.000€",
+    "d": "2022",
+    "src": "https://www.csic.es/sites/default/files/31octubre2023_Sweanty_0.pdf"
+   },
+   {
+    "r": "Subvención pública CDTI NEOTEC (exp. SNEO-20231182, Next Generation EU)",
+    "a": "no indicado",
+    "d": "2023",
+    "src": "https://sweanty.tech/pages/nosotros"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://sweanty.tech/pages/nosotros",
+  "mk_note": "la web lista 'Marcado CE' y ventas desde 2023 (MVP) y 2024 (deporte); tienda online activa",
+  "notes": "Spin-off del CSIC (IMB-CNM). Según la nota del CSIC (31/10/2023), se fundó en julio de 2021 por Llorella y Ortega; Neus Sabaté y Juan Pablo Esquivel figuran como asesores científicos. Dealroom (vía búsqueda, no abierto) cita a cuatro fundadores incluidos Sabaté y Esquivel: discrepancia. La fecha de la subvención CDTI se deduce del número de expediente (2023) y no consta de forma explícita. La web no enlaza perfiles de LinkedIn.",
+  "fuentes": [
+   "https://sweanty.tech/",
+   "https://sweanty.tech/pages/nosotros",
+   "https://www.csic.es/sites/default/files/31octubre2023_Sweanty_0.pdf"
+  ]
+ },
+ {
+  "n": "ahtida Health Clinic",
+  "match": "sure",
+  "w": "https://ahtidahealth.com/",
+  "w_src": "https://lithosdigital.com/clients/ahtida-health-switzerland/",
+  "fos": [
+   {
+    "n": "Evangelia (Eva) Vaoutsi",
+    "role": "cofundadora",
+    "src": "https://ahtidahealth.com/en/about-us/",
+    "li": "https://www.linkedin.com/in/eva-vaoutsi/",
+    "li_src": "https://ahtidahealth.com/en/about-us/"
+   },
+   {
+    "n": "Michalis Lappas",
+    "role": "cofundador y CTO",
+    "src": "https://ahtidahealth.com/en/about-us/",
+    "li": "https://www.linkedin.com/in/michalis-lappas-547595270/",
+    "li_src": "https://ahtidahealth.com/en/about-us/"
+   }
+  ],
+  "fin": [],
+  "notes": "Clínica suiza de telemedicina (salud mental, peso/GLP-1, salud sexual, cabello). Es un servicio en funcionamiento ('Over 1,345 Consultations Completed'), no un producto sanitario, así que se omite mk. La agencia Lithos Digital es accionista. Año de fundación no encontrado. La entidad 'ahtida health clinic GmbH' no se verificó en el registro mercantil.",
+  "fuentes": [
+   "https://ahtidahealth.com/en/",
+   "https://ahtidahealth.com/en/about-us/",
+   "https://lithosdigital.com/clients/ahtida-health-switzerland/"
+  ]
+ },
+ {
+  "n": "AlphaOnco",
+  "match": "sure",
+  "w": "https://alphaonco.fr/",
+  "w_src": "https://alphaonco.fr/",
+  "fos": [
+   {
+    "n": "Edouard Alphandéry",
+    "role": "fundador, CEO y CTO",
+    "src": "https://alphaonco.fr/about-us/",
+    "li": "https://www.linkedin.com/in/edouard-alphand%C3%A9ry-27a940265/",
+    "li_src": "https://alphaonco.fr/about-us/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://alphaonco.fr/roadmap/",
+  "mk_note": "preparando el primer ensayo en humanos (próstata); CE clase III/IIb previsto, comercialización desde 2030",
+  "notes": "Antes se llamaba Nanobacterie. Sede en París, con equipo en París, Zúrich y Luxemburgo; existe una filial suiza (Alpha Onco Swiss). La web cita 3 proyectos Eurostars y a EP Equity Investment como inversor, sin importes ni fechas. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://alphaonco.fr/",
+   "https://alphaonco.fr/about-us/",
+   "https://alphaonco.fr/roadmap/",
+   "https://alphaonco.fr/investors/"
+  ]
+ },
+ {
+  "n": "Chatdok",
+  "match": "sure",
+  "w": "https://www.chatdok.com/",
+  "w_src": "https://www.b2match.com/e/hrc-open-innovation-challenge-2026/participations/735928",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.chatdok.com/about",
+  "mk_note": "ChatDok-Heart en validación clínica (vía CE MDR IIb y DiGA); la app general ChatDok sí está en uso (1M+ interacciones)",
+  "notes": "ChatDok GmbH, Düsseldorf (HRB 101063). El aviso legal nombra como directores generales a Emmanuel Oluseyi Agbola y Matthias Mueser, pero no los llama fundadores, así que no se incluyen. Año de fundación no encontrado. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.chatdok.com/",
+   "https://www.chatdok.com/about",
+   "https://www.chatdok.com/imprint",
+   "https://www.b2match.com/e/hrc-open-innovation-challenge-2026/participations/735928"
+  ]
+ },
+ {
+  "n": "Vitroscope",
+  "match": "sure",
+  "w": "https://www.vitroscope.com/",
+  "w_src": "https://www.vitroscope.com/",
+  "y": "2019",
+  "y_src": "https://www.vitroscope.com/about",
+  "fos": [
+   {
+    "n": "Carlo Kriesi",
+    "role": "cofundador y CEO",
+    "src": "https://www.vitroscope.com/about",
+    "li": "https://www.linkedin.com/in/ckriesi",
+    "li_src": "https://www.vitroscope.com/about"
+   },
+   {
+    "n": "Heikki Sjöman",
+    "role": "cofundador y CTO",
+    "src": "https://www.vitroscope.com/about",
+    "li": "https://www.linkedin.com/in/heikki-sjoman/",
+    "li_src": "https://www.vitroscope.com/about"
+   },
+   {
+    "n": "Sandra Jernström",
+    "role": "cofundadora (fallecida) y CBDO",
+    "src": "https://www.vitroscope.com/about",
+    "li": "https://www.linkedin.com/in/sandrajernstrom",
+    "li_src": "https://www.vitroscope.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (Cerberus Ventures y YZR Capital)",
+    "a": "$5 million",
+    "d": "2026-11",
+    "src": "https://www.vitroscope.com/news/seed-raise-announcement"
+   },
+   {
+    "r": "Subvención pública Research Council of Norway (no dilutiva)",
+    "a": "$2 million",
+    "d": "2026-11",
+    "src": "https://www.vitroscope.com/news/seed-raise-announcement"
+   }
+  ],
+  "notes": "Vitroscope AS (Trondheim). Se constituyó en 2019, pero los fundadores no trabajaron a tiempo completo hasta 2021. Su producto vitro.alive es una plataforma de laboratorio (no un producto sanitario) en despliegue comercial, así que se omite mk; vitro.scale se lanzará en 2028. La empresa dice haber recaudado $8.8 million en total.",
+  "fuentes": [
+   "https://www.vitroscope.com/",
+   "https://www.vitroscope.com/about",
+   "https://www.vitroscope.com/news/seed-raise-announcement"
+  ]
+ },
+ {
+  "n": "37 degrés",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Gaëlle Burcklé",
+    "role": "cofundadora",
+    "src": "https://www.lejournaldesentreprises.com/article/la-start-up-37-degres-leve-des-fonds-pour-commercialiser-un-boxer-contraceptif-2129438"
+   },
+   {
+    "n": "Matthieu Gilquin",
+    "role": "cofundador",
+    "src": "https://www.lejournaldesentreprises.com/article/la-start-up-37-degres-leve-des-fonds-pour-commercialiser-un-boxer-contraceptif-2129438"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.lejournaldesentreprises.com/article/la-start-up-37-degres-leve-des-fonds-pour-commercialiser-un-boxer-contraceptif-2129438",
+  "mk_note": "bóxer contraceptivo térmico; marcado CE de producto sanitario previsto para 2028",
+  "notes": "Startup de Lille. Los datos vienen del extracto de Le Journal des Entreprises en el buscador; el artículo no se pudo abrir (conexión reiniciada). La ronda de 1,1 millones de euros (300.000 en fondos propios) estaba 'en cours', no cerrada, así que no va en fin. No se encontró web oficial (37degres.eu es un sitio en construcción sin relación confirmada).",
+  "fuentes": [
+   "https://www.lejournaldesentreprises.com/article/la-start-up-37-degres-leve-des-fonds-pour-commercialiser-un-boxer-contraceptif-2129438"
+  ]
+ },
+ {
+  "n": "Baseline Bio",
+  "match": "notfound",
+  "notes": "Las búsquedas de 'Baseline Bio' y 'Baseline Bio Therapeutics' con diabetes y fármaco oral no dieron resultados relevantes. baselinebio.com es un dominio en venta. BioExpert exige login.",
+  "fuentes": []
+ },
+ {
+  "n": "QuantiLight",
+  "match": "sure",
+  "w": "https://www.quantilight.com/",
+  "w_src": "https://www.quantilight.com/",
+  "y": "2025",
+  "y_src": "https://www.quantilight.com/",
+  "fos": [
+   {
+    "n": "Corentin Gondrand",
+    "role": "fundador y CEO",
+    "src": "https://www.quantilight.com/",
+    "li": "https://www.linkedin.com/in/corentingondrand/",
+    "li_src": "https://www.quantilight.com/"
+   },
+   {
+    "n": "Estelle Bonedeau",
+    "role": "fundadora y CTO",
+    "src": "https://www.quantilight.com/",
+    "li": "https://www.linkedin.com/in/estellebonedeau/",
+    "li_src": "https://www.quantilight.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública EXIST-Forschungstransfer",
+    "a": "no indicado",
+    "d": "2023",
+    "src": "https://www.quantilight.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.quantilight.com/",
+  "mk_note": "prototipo 2 validado en el T3 de 2025; levantando seed para terminar la plataforma comercial y los ensayos",
+  "notes": "Nació como proyecto de investigación en 2022 en el Max Planck Institute for Medical Research (Heidelberg) y se constituyó como QuantiLight GmbH en el T2 de 2025 (se usa 2025 como fundación). La subvención EXIST se obtuvo en el T1 de 2023.",
+  "fuentes": [
+   "https://www.quantilight.com/"
+  ]
+ },
+ {
+  "n": "Qaelon",
+  "match": "sure",
+  "w": "https://www.qaelonmedical.com/",
+  "w_src": "https://www.qaelonmedical.com/",
+  "fos": [
+   {
+    "n": "Eran Shlomovitz",
+    "role": "cofundador y director médico (CMO)",
+    "src": "https://www.qaelonmedical.com/leadership"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.qaelonmedical.com/leadership",
+  "mk_note": "en desarrollo; sin autorización FDA ni a la venta en EE. UU. o Europa",
+  "notes": "Qaelon Medical, sede en el IHU de Estrasburgo (Francia). Seleccionada para el programa STeP de la FDA, lo que no equivale a una autorización. Año de fundación y rondas no encontrados. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.qaelonmedical.com/",
+   "https://www.qaelonmedical.com/leadership"
+  ]
+ },
+ {
+  "n": "VitalSigns",
+  "match": "sure",
+  "w": "https://vitalsigns.fi/",
+  "w_src": "https://vitalsigns.fi/",
+  "fos": [
+   {
+    "n": "Alexis Kouros",
+    "role": "fundador y CEO",
+    "src": "https://vitalsigns.fi/"
+   },
+   {
+    "n": "Thomas Andreae",
+    "role": "fundador y director de negocio (CBO)",
+    "src": "https://vitalsigns.fi/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "€2.2 million",
+    "d": "",
+    "src": "https://vitalsigns.fi/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://vitalsigns.fi/",
+  "mk_note": "lanzamiento previsto a principios de 2027 en los países nórdicos",
+  "notes": "VitalSigns Oy (Espoo), spin-off de la Universidad Aalto. La web dice que cerró la pre-seed con €2.2 million 'committed', sin fecha; ahora levanta una seed de hasta €2.5m. En 2021 la noticia de Aalto preveía el lanzamiento para finales de 2023 (retraso). Un agregador citaba fundación en 2022, no verificado; año no confirmado. No confundir con VitalSignum (Beat2Phone).",
+  "fuentes": [
+   "https://vitalsigns.fi/",
+   "https://aalto.fi/en/innovation-portfolio/vitalsigns",
+   "https://www.aalto.fi/en/news/new-artificial-intelligence-assisted-device-could-soon-replace-traditional-stethoscope-and"
+  ]
+ },
+ {
+  "n": "Electroducer",
+  "match": "notfound",
+  "notes": "electroducer.com pertenece a una persona ajena ('I make computers work with speech and text'); electroducer.fr y .eu no responden. Se agotó el cupo de búsquedas web antes de poder buscar la empresa de dispositivos de estimulación cardiaca. Pendiente de revisar.",
+  "fuentes": [
+   "https://www.electroducer.com/home/"
+  ]
+ },
+ {
+  "n": "Inn’Pulse",
+  "match": "notfound",
+  "notes": "innpulse.com es un dominio aparcado; innpulse.fr da 404 e inn-pulse.fr no responde. Se agotó el cupo de búsquedas web antes de buscar en prensa. Pendiente de revisar.",
+  "fuentes": []
+ },
+ {
+  "n": "Mist Studio",
+  "match": "sure",
+  "w": "https://www.miststudio.fr/",
+  "w_src": "https://www.miststudio.fr/",
+  "y": "2019",
+  "y_src": "https://www.miststudio.fr/",
+  "fos": [
+   {
+    "n": "Matthieu Burtin",
+    "role": "fundador y CEO",
+    "src": "https://www.miststudio.fr/",
+    "li": "https://www.linkedin.com/in/matthieu-burtin/",
+    "li_src": "https://www.miststudio.fr/"
+   }
+  ],
+  "fin": [],
+  "notes": "Estudio de realidad virtual de Lorena (Francia). Su producto de salud AURORIA se describe como 'dispositif médical' para calmar la ansiedad y el dolor de los pacientes (sobre todo niños) durante procedimientos médicos. No se encontró evidencia de marcado CE ni de despliegue en hospitales, así que se omite mk; el lote indica fase 'Sales'. Se agotó el cupo de búsquedas antes de buscar en prensa.",
+  "fuentes": [
+   "https://www.miststudio.fr/",
+   "https://www.miststudio.fr/nos-experiences-immersives-en-sante/"
+  ]
+ },
+ {
+  "n": "Acorai",
+  "match": "sure",
+  "w": "https://acorai.com/",
+  "w_src": "https://acorai.com/",
+  "y": "2019",
+  "y_src": "https://acorai.com/our-team/",
+  "fos": [
+   {
+    "n": "Filip Peters",
+    "role": "cofundador y CEO",
+    "src": "https://acorai.com/our-team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión del EIC Fund, Taiwan Medical University e inversores privados",
+    "a": "$4.5M",
+    "d": "2024-11",
+    "src": "https://acorai.com/acorai-news/acorai-closes-4-5m-investment-from-the-european-innovation-council-fund/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://acorai.com/",
+  "mk_note": "sin autorización FDA ni evaluación MDR; tiene la designación Breakthrough Device de la FDA",
+  "notes": "Sede en Helsingborg (Suecia). El EIC Fund ha reservado otros $6M para rondas futuras (no cerrados). Estudio CAPTURE-HF con más de 1600 pacientes. La web no enlaza perfiles personales de LinkedIn.",
+  "fuentes": [
+   "https://acorai.com/",
+   "https://acorai.com/our-team/",
+   "https://acorai.com/news-blog/",
+   "https://acorai.com/acorai-news/acorai-closes-4-5m-investment-from-the-european-innovation-council-fund/"
+  ]
+ }
+]

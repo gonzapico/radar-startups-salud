@@ -1,0 +1,301 @@
+[
+ {
+  "n": "Smart Immune",
+  "c": "France",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€3,000,000",
+  "t": "Re-arming the Immune System",
+  "d": "18 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/smart-immune/"
+ },
+ {
+  "n": "Olgram",
+  "c": "France",
+  "s": [
+   "Immunology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Curing trauma induced immune deficiencies",
+  "d": "17 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/olgram/"
+ },
+ {
+  "n": "VB Tech",
+  "c": "France",
+  "s": [
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€800,000",
+  "t": "A Digital Brain Twin",
+  "d": "16 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vb-tech/"
+ },
+ {
+  "n": "Bioingenium",
+  "c": "Spain",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,250,000",
+  "t": "Bioprocess Development and Analysis",
+  "d": "12 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bioingenium/"
+ },
+ {
+  "n": "MDsim",
+  "c": "Luxembourg",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "A Biomechanical Digital Twin",
+  "d": "12 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mdsim/"
+ },
+ {
+  "n": "APeT Holding",
+  "c": "Netherlands",
+  "s": [
+   "Food tech"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "A targeted drug release platform",
+  "d": "10 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/apet-holding-b-v/"
+ },
+ {
+  "n": "Succipro",
+  "c": "Spain",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "First-in-class therapy for IBD",
+  "d": "10 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/succipro/"
+ },
+ {
+  "n": "Embryoxite",
+  "c": "USA",
+  "s": [
+   "Fertility"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,500,000",
+  "t": "Improving IVF embryo selection",
+  "d": "3 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/embryoxite/"
+ },
+ {
+  "n": "Mikrobiomik",
+  "c": "Spain",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€5,000,000",
+  "t": "Oral Microbiota Transplantations",
+  "d": "2 Dec 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mikrobiomik-healthcare-s-l/"
+ },
+ {
+  "n": "Tomo",
+  "c": "France",
+  "s": [
+   "Digital Health"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€1,500,000",
+  "t": "Peer Support for Patients",
+  "d": "28 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/tomo/"
+ },
+ {
+  "n": "SPyDiag",
+  "c": "France",
+  "s": [
+   "Biotech"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€800,000",
+  "t": "Saving transplanted kidneys from the BK virus",
+  "d": "27 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/spydiag/"
+ },
+ {
+  "n": "ReACT Therapeutics",
+  "c": "France",
+  "s": [
+   "Cancer Therapeutics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€950,000",
+  "t": "Combating multidrug resistance in cancer",
+  "d": "26 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/react-therapeutics/"
+ },
+ {
+  "n": "Steminov",
+  "c": "France",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,800,000",
+  "t": "Stem cell therapies for inflammatory pathologies",
+  "d": "26 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/steminov-2/"
+ },
+ {
+  "n": "Dooctoor Tech",
+  "c": "Spain",
+  "s": [
+   "Digital Health"
+  ],
+  "st": "Sales, Licensing",
+  "f": "€250,000",
+  "t": "Managing Family Health Data",
+  "d": "20 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/dooctoor-tech/"
+ },
+ {
+  "n": "24 Genetics",
+  "c": "Spain",
+  "s": [
+   "Genomics"
+  ],
+  "st": "Profit, Dividends",
+  "f": "€1,100,000",
+  "t": "Comprehensive DNA Testing",
+  "d": "19 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/24genetics/"
+ },
+ {
+  "n": "Robopedics",
+  "c": "Spain",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,000,000",
+  "t": "Advanced personal bionic walking system",
+  "d": "18 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/robopedics-2/"
+ },
+ {
+  "n": "Medical Plasmas",
+  "c": "Spain",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,200,000",
+  "t": "Wound healing with RONS",
+  "d": "18 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medical-plasmas-s-l/"
+ },
+ {
+  "n": "NeoTargets",
+  "c": "Sweden",
+  "s": [
+   "Cancer Therapeutics"
+  ],
+  "st": "In vitro,",
+  "f": "€3,000,000",
+  "t": "Accelerating drug development",
+  "d": "15 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/neotargets/"
+ },
+ {
+  "n": "INNITIUS",
+  "c": "Spain",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€6,000,000",
+  "t": "Assessing the risk of preterm labour",
+  "d": "6 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/innitius-3/"
+ },
+ {
+  "n": "Intelligent Implants",
+  "c": "Ireland",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "An Electrostimulating Spinal Fusion Cage",
+  "d": "5 Nov 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/intelligent-implants/"
+ },
+ {
+  "n": "Theralia",
+  "c": "Sweden",
+  "s": [
+   "Therapeutics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Targeted therapies for bacterial infections",
+  "d": "29 Oct 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/theralia/"
+ },
+ {
+  "n": "Metablue Solution",
+  "c": "Portugal",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€350,000",
+  "t": "Ear Care Anywhere",
+  "d": "25 Oct 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/metablue-solution/"
+ },
+ {
+  "n": "AdrenoMed",
+  "c": "Germany",
+  "s": [
+   "Personalised Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,150,000",
+  "t": "A First-in-Class Antibody for Sepsis",
+  "d": "21 Oct 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/adrenomed-ag/"
+ }
+]

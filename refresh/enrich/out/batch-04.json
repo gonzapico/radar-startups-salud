@@ -1,0 +1,815 @@
+[
+ {
+  "n": "Aligned Bio",
+  "match": "sure",
+  "w": "https://www.alignedbio.com/",
+  "w_src": "https://www.alignedbio.com/",
+  "y": "2019",
+  "y_src": "https://www.alignedbio.com/press-releases",
+  "fos": [
+   {
+    "n": "Heiner Linke",
+    "role": "cofundador y consejero (prof. nanofísica, Univ. de Lund)",
+    "src": "https://www.alignedbio.com/about-us-board-of-directors",
+    "li": "https://www.linkedin.com/in/heinerlinke/",
+    "li_src": "https://www.alignedbio.com/about-us-board-of-directors"
+   },
+   {
+    "n": "Erik Smith",
+    "role": "cofundador y consejero",
+    "src": "https://www.alignedbio.com/about-us-board-of-directors",
+    "li": "https://www.linkedin.com/in/erik-smith-b069817/",
+    "li_src": "https://www.alignedbio.com/about-us-board-of-directors"
+   },
+   {
+    "n": "Niklas Mårtensson",
+    "role": "cofundador, director de plataformas de nanohilos",
+    "src": "https://www.alignedbio.com/about-us-management-team",
+    "li": "https://www.linkedin.com/in/niklas-m%C3%A5rtensson-89152717b/",
+    "li_src": "https://www.alignedbio.com/about-us-management-team"
+   },
+   {
+    "n": "Yuyu Li",
+    "role": "cofundadora, investigadora",
+    "src": "https://www.alignedbio.com/about-us-team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ronda liderada por LMK (con Almi Invest, LU Ventures, STOAF)",
+    "a": "$3.6 million (35M SEK)",
+    "d": "2026-07",
+    "src": "https://www.alignedbio.com/press-releases"
+   },
+   {
+    "r": "ampliación de capital (nueva emisión)",
+    "a": "SEK 19.4M",
+    "d": "2024-11",
+    "src": "https://pharmiweb.com/pwtoday-story/aligned-bio-secures-sek-194-million-to-scale-up-its-groundbreaking-nanowire-technology"
+   },
+   {
+    "r": "subvención EIC Accelerator (NanoWi, no.190196128)",
+    "a": "",
+    "src": "https://www.alignedbio.com/"
+   }
+  ],
+  "notes": "Lund (Suecia); nanohilos para detección/secuenciación de molécula única en equipos SBS de sobremesa: cuadra con pitch. Verificado en web oficial: 'founded 2019 in Lund' (notas de prensa) y cofundadores en páginas de consejo, dirección y equipo. La ronda de $3.6M (35M SEK) se cerró en jul 2026 según la nota oficial (la entrada previa sin fecha de Dealroom es la misma ronda; prensa sueca la citaba como 35 MSEK con LMK). Importe EIC no consta en la web. Pete Corish CEO desde jun 2026; Kenneth Harlow fue CEO 2022-26 según la web (no fundadores). Sin producto en mercado declarado (tecnología en desarrollo/licencia); se omite mk. Totales en bases de datos discrepan (GenomeWeb ~$12M, PitchBook $7.72M, CB Insights $16.68M).",
+  "fuentes": [
+   "https://www.alignedbio.com/",
+   "https://www.alignedbio.com/about-us",
+   "https://www.alignedbio.com/about-us-board-of-directors",
+   "https://www.alignedbio.com/about-us-management-team",
+   "https://www.alignedbio.com/about-us-team",
+   "https://www.alignedbio.com/press-releases",
+   "https://www.genomeweb.com/sequencing/aligned-bio-use-nanowires-single-molecule-sequencing-existing-sbs-platforms",
+   "https://pharmiweb.com/pwtoday-story/aligned-bio-secures-sek-194-million-to-scale-up-its-groundbreaking-nanowire-technology",
+   "https://dealroom.co/news/145384-aligned-bio-raises-3-6m-to-bring-nanowire-molecule-sensing-to-market/"
+  ]
+ },
+ {
+  "n": "Captain T Cell",
+  "match": "sure",
+  "w": "https://www.captaintcell.com/",
+  "w_src": "https://www.captaintcell.com/contact",
+  "fin": [
+   {
+    "r": "Seed (i&i Biotech Fund I, Brandenburg Kapital, HIL-INVENT)",
+    "a": "€ 8.5 million",
+    "d": "2024-05",
+    "src": "https://www.captaintcell.com/news/captain-t-cell-secures-seed-financing"
+   },
+   {
+    "r": "ronda equity (lead Pluton Asset Holding AG)",
+    "a": "importe no desglosado; presupuesto total EUR 20 million incl. subvenciones",
+    "d": "2025-11",
+    "src": "https://www.captaintcell.com/news/captain-t-cell-closes-financing-round-to-advance-tcr-t-pipeline-into-clinic"
+   },
+   {
+    "r": "subvención pública BMBF GO-Bio",
+    "a": "",
+    "src": "https://www.captaintcell.com/news/captain-t-cell-secures-seed-financing"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.captaintcell.com/news/captain-t-cell-closes-financing-round-to-advance-tcr-t-pipeline-into-clinic",
+  "mk_note": "preclínico; CTC127 previsto en ensayo clínico a inicios de 2027",
+  "notes": "Captain T Cell GmbH (Schönefeld, Brandenburg; HRB 17686 CB Amtsgericht Cottbus), spin-off del Max Delbrück Center, terapias TCR-T para tumores sólidos: cuadra con pitch y país. La web oficial dice 'founded by a dedicated team of immuno-oncology experts' sin nombrarlos; Felix Lorenz es CEO. La MDC habla de 'iniciativa de los científicos Felix Lorenz, Elisa Kieback, Julian Clauß e Inan Edes' sin usar 'fundador'; why.berlin cita a Janna Hachmann y Lorenz como fundadores (no verificado), por eso fos vacío. Año de fundación no consta en la web (bases externas dan 2022 y 2019). La web no enlaza perfiles de LinkedIn.",
+  "fuentes": [
+   "https://www.captaintcell.com/",
+   "https://www.captaintcell.com/contact",
+   "https://www.captaintcell.com/news",
+   "https://www.captaintcell.com/news/captain-t-cell-secures-seed-financing",
+   "https://www.captaintcell.com/news/captain-t-cell-closes-financing-round-to-advance-tcr-t-pipeline-into-clinic",
+   "https://www.healthcapital.de/en/news/article/captain-t-cell-secures-seed-financing-round",
+   "https://www.mdc-berlin.de/news/news/captain-t-cell-secures-seed-financing-round",
+   "https://why.berlin/n/captain-t-cell-raises-eur20m-for-tumor-treatment"
+  ]
+ },
+ {
+  "n": "Dheart",
+  "match": "notfound",
+  "notes": "Sin rastro de 'Dheart / Escuchando al corazón' en España. Dominios probados sin éxito: dheart.es y www.dheart.es (502), dheart.app, d-heart.es (502); dheart.com y dheart.org son webs no relacionadas. Homónimo D-Heart (Italia, ECG para smartphone) no cuadra en país. En esta pasada no quedaba presupuesto de WebSearch para nuevas búsquedas. Ficha BioExpert no abierta (requiere login).",
+  "fuentes": []
+ },
+ {
+  "n": "Loutkar Robotics",
+  "match": "sure",
+  "w": "https://loutkar-robotics.com/",
+  "w_src": "https://elreferente.es/startup/loutkar-robotics-124396/",
+  "y": "2023",
+  "y_src": "https://elreferente.es/startup/loutkar-robotics-124396/",
+  "fos": [
+   {
+    "n": "Sonia Aladro",
+    "role": "CEO y socia fundadora",
+    "src": "https://loutkar-robotics.com/quienes-somos/"
+   },
+   {
+    "n": "David Hevia",
+    "role": "desarrollo de negocio y socio fundador",
+    "src": "https://loutkar-robotics.com/quienes-somos/"
+   },
+   {
+    "n": "Francisco Pérez",
+    "role": "CTO y socio fundador",
+    "src": "https://loutkar-robotics.com/quienes-somos/"
+   },
+   {
+    "n": "Noel Gutiérrez",
+    "role": "director técnico y socio fundador",
+    "src": "https://loutkar-robotics.com/quienes-somos/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "inversión URRIELLU Ventures",
+    "a": "125.000 €",
+    "d": "2024-03",
+    "src": "https://elreferente.es/startup/loutkar-robotics-124396/"
+   }
+  ],
+  "notes": "Asturias; sistema exomuscular modular (órtesis robóticas tobillo/cadera/fémur) para discapacidad de miembro inferior: cuadra con pitch y país. La web oficial no indica año: 2023 según El Referente y el registro (Datoscif, inicio de operaciones 03/01/23). Datoscif da como administrador único a Francisco Javier Pérez Alonso (coincide con 'Francisco Pérez', CTO y socio fundador en la web). La web ofrece 'prueba gratuita' pero no menciona marcado CE ni ventas: se omite mk. La web solo enlaza el LinkedIn de empresa. Copyright del pie de página: 'i4life innovación y desarrollos S.L'.",
+  "fuentes": [
+   "https://loutkar-robotics.com/",
+   "https://loutkar-robotics.com/quienes-somos/",
+   "https://loutkar-robotics.com/ortesis-roboticas/",
+   "https://elreferente.es/startup/loutkar-robotics-124396/",
+   "https://www.datoscif.es/empresa/loutkar-robotics-sl"
+  ]
+ },
+ {
+  "n": "IRM.Life",
+  "match": "sure",
+  "w": "https://irm.life/",
+  "w_src": "https://irm.life/legal-notice",
+  "mk": false,
+  "mk_src": "https://irm.life/legal-notice",
+  "mk_note": "infraestructura, no producto sanitario; el marcado CE/FDA corresponde a los OEM; buscan inversores para comercializar",
+  "notes": "Integrated Resonance Medical (IRM): energía inalámbrica y datos bidireccionales para hasta 20 dispositivos médicos: cuadra con pitch. El aviso legal (servido por https://irm.life/api/pages.php?slug=legal-notice) indica que lo opera Nicola BV (Países Bajos, KvK 89207017) y Nicola BV Belgium (KBO/BCE 1016284836, Bruselas), lo que cuadra con la ficha BioExpert 'nicola-bv-irm-life'. Socios citados en la web: KU Leuven, TU Eindhoven, Horizon (UE), Solar Impulse. Año y fundadores no constan en lo legible de la web (SPA). Solo enlaza el LinkedIn de empresa. mk=false con matiz: la propia web dice que IRM no es producto sanitario.",
+  "fuentes": [
+   "https://irm.life/",
+   "https://irm.life/api/pages.php?slug=legal-notice",
+   "https://irm.life/api/site-settings.php",
+   "https://irm.life/api/partners.php",
+   "https://irm.life/api/footer.php"
+  ]
+ },
+ {
+  "n": "Promethenz",
+  "match": "sure",
+  "w": "https://promethenz.com/",
+  "w_src": "https://promethenz.com/",
+  "fos": [
+   {
+    "n": "Lorena Betancor",
+    "role": "fundadora y CEO",
+    "src": "https://promethenz.com/"
+   },
+   {
+    "n": "Valeria Grazú",
+    "role": "fundadora",
+    "src": "https://promethenz.com/"
+   },
+   {
+    "n": "Jesús M. de la Fuente",
+    "role": "fundador",
+    "src": "https://promethenz.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://promethenz.com/",
+  "mk_note": "validación in vitro e in vivo (ratones); preclínico",
+  "notes": "Plataforma de terapia enzima-profármaco activada por campo magnético en nanopartículas híbridas (producción del quimioterápico en el tumor): cuadra con pitch. Spin-off CSIC-UNIZAR (INMA, Zaragoza) y Universidad ORT Uruguay. La web confirma tres fundadores (la primera pasada solo tenía dos). La web no enlaza perfiles de LinkedIn. Año no consta (pie '© 2024'). Sin rondas localizadas.",
+  "fuentes": [
+   "https://promethenz.com/",
+   "https://www.forbesargentina.com/innovacion/lorena-betancor-fundadora-ceo-promethenz-si-tenemos-exito-impacto-social-enorme-n80656",
+   "https://eic.ec.europa.eu/valeria-grazu_en"
+  ]
+ },
+ {
+  "n": "Loma Therapeutics",
+  "match": "sure",
+  "w": "https://lomatherapeutics.com/",
+  "w_src": "https://lomatherapeutics.com/",
+  "fos": [
+   {
+    "n": "Ditte Boilesen",
+    "role": "cofundadora, CEO/CSO",
+    "src": "https://lomatherapeutics.com/"
+   },
+   {
+    "n": "Stephanie Holstein-Rønsbo",
+    "role": "cofundadora y COO",
+    "src": "https://lomatherapeutics.com/"
+   },
+   {
+    "n": "Lasse Nørregaard",
+    "role": "cofundador y CBO",
+    "src": "https://lomatherapeutics.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "subvención Innobooster (Innovation Fund Denmark), la segunda",
+    "a": "5,000,000 DKK (~€670,000)",
+    "d": "2026-06",
+    "src": "https://lomatherapeutics.com/loma-receives-second-innobooster/"
+   },
+   {
+    "r": "subvención Grand Solutions (con DTU y Rigshospitalet)",
+    "a": "",
+    "d": "2025-06",
+    "src": "https://lomatherapeutics.com/"
+   },
+   {
+    "r": "subvención Women TechEU",
+    "a": "",
+    "d": "2024-09",
+    "src": "https://lomatherapeutics.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://informaconnect.com/bioeurope/sponsors/loma-therapeutics/",
+  "mk_note": "fase preclínica",
+  "notes": "Copenhague; inmunoterapia contra cánceres HPV+ (E1, E2, E6, E7): cuadra con pitch. La web añade un tercer cofundador (Lasse Nørregaard). Entró en el Venture House de BII en sep 2024 (web); bii.dk cita también Venture Lab en sep 2023. La web solo enlaza el LinkedIn de empresa. Año no consta en la web. Totales en bases (CB Insights $3.75M, Caplight $3.65M) no verificados.",
+  "fuentes": [
+   "https://lomatherapeutics.com/",
+   "https://lomatherapeutics.com/loma-receives-second-innobooster/",
+   "https://www.danskindustri.dk/brancher/di-lifescience/mod-et-medlem-fra-di-life-science/mod-loma-therapeutics-og-deres-immunterapi-mod-hpv-kraft/",
+   "https://bii.dk/?p=10928",
+   "https://informaconnect.com/bioeurope/sponsors/loma-therapeutics/"
+  ]
+ },
+ {
+  "n": "CGenetix",
+  "match": "sure",
+  "w": "https://www.cgenetix.com/",
+  "w_src": "https://www.cgenetix.com/",
+  "y": "2022",
+  "y_src": "https://www.cgenetix.com/history/",
+  "fos": [
+   {
+    "n": "Geoffroy Poulet",
+    "role": "cofundador y CEO",
+    "src": "https://www.cgenetix.com/teams-board/",
+    "li": "https://www.linkedin.com/in/geoffroy-poulet/?originalSubdomain=fr",
+    "li_src": "https://www.cgenetix.com/teams-board/"
+   },
+   {
+    "n": "Yoan Velut",
+    "role": "cofundador y CSO",
+    "src": "https://www.cgenetix.com/teams-board/",
+    "li": "https://www.linkedin.com/in/yoan-velut/",
+    "li_src": "https://www.cgenetix.com/teams-board/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "subvención French Tech Emergence (Bpifrance)",
+    "a": "",
+    "d": "2022-06",
+    "src": "https://www.cgenetix.com/history/"
+   },
+   {
+    "r": "subvención pública ANR (proyecto KRAFTmi-Diag)",
+    "a": "",
+    "d": "2024-07",
+    "src": "https://www.cgenetix.com/history/"
+   },
+   {
+    "r": "Pre-seed (primera ronda)",
+    "a": "",
+    "d": "2024-07",
+    "src": "https://www.cgenetix.com/history/"
+   },
+   {
+    "r": "premio i-Lab (Ministerio de Investigación)",
+    "a": "",
+    "d": "2024-09",
+    "src": "https://www.cgenetix.com/history/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://clinicaltrials.gov/study/NCT06351488",
+  "mk_note": "en validación clínica (estudio DART-RREGREF lanzado ago 2024)",
+  "notes": "Biopsia líquida epigenética (dPCR) para rechazo de injerto renal y pulmonar: cuadra con pitch. Historia oficial: creación en marzo 2022; licencia exclusiva con INSERM Transfert (oct 2024); notas de prensa de 2025 sobre licencias y $100K en créditos Google Cloud (no es ronda). Importes de ANR, French Tech y pre-seed no constan. LinkedIn de fundadores enlazados desde la página de equipo (asociados por orden y nombre en la URL).",
+  "fuentes": [
+   "https://www.cgenetix.com/",
+   "https://www.cgenetix.com/teams-board/",
+   "https://www.cgenetix.com/history/",
+   "https://www.cgenetix.com/press-release/",
+   "https://clinicaltrials.gov/study/NCT06351488",
+   "https://clinicaltrials.gov/study/NCT06910527",
+   "https://anr.fr/Projet-ANR-24-CE18-2300"
+  ]
+ },
+ {
+  "n": "Protevo",
+  "match": "sure",
+  "w": "https://www.protevo.bio/",
+  "w_src": "https://www.protevo.bio/",
+  "notes": "Protevo Bio UG (haftungsbeschränkt), Múnich (HRB 300498, Registergericht München según el Impressum): purificación de proteínas sin cromatografía, escalable y barata; entre sus áreas aparecen anticuerpos para diagnóstico. El pitch habla de anticuerpos; la web, de proteínas en general. Directores generales (Impressum): Dr. Konstantinos Antonopoulos y Dr. Marco Giuman; la web no los llama fundadores, no se incluyen. Activos adquiridos de mk2 Biotechnologies (IZB). Año no consta (pie '© 2025'). Sin enlaces de LinkedIn en la web.",
+  "fuentes": [
+   "https://www.protevo.bio/",
+   "https://www.protevo.bio/impressum/",
+   "https://www.protevo.bio/technology",
+   "https://www.izb-online.de/en/unternehmen/protevo-bio/",
+   "https://www.izb-online.de/en/izb-biotech-news/protevo-bio-acquires-platform-technologies-for-scalable-protein-production/"
+  ]
+ },
+ {
+  "n": "MIMA Technologies",
+  "match": "sure",
+  "w": "https://www.mima-technologies.com/",
+  "w_src": "https://www.mima-technologies.com/",
+  "y": "2025",
+  "y_src": "https://registry.elevategreece.gov.gr/company/mima-technologies-p-c/",
+  "fos": [
+   {
+    "n": "Angie (Agathi) Fasoula",
+    "role": "cofundadora y CTO",
+    "src": "https://www.mima-technologies.com/our-team",
+    "li": "https://www.linkedin.com/in/angie-fasoula-18b78a221/",
+    "li_src": "https://www.mima-technologies.com/our-team"
+   },
+   {
+    "n": "Luc Duchesne",
+    "role": "cofundador y COO",
+    "src": "https://www.mima-technologies.com/our-team",
+    "li": "https://www.linkedin.com/in/luc-duchesne/",
+    "li_src": "https://www.mima-technologies.com/our-team"
+   },
+   {
+    "n": "Michael Kerin",
+    "role": "cofundador, responsable clínico",
+    "src": "https://www.mima-technologies.com/our-team"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://registry.elevategreece.gov.gr/company/mima-technologies-p-c/",
+  "mk_note": "en desarrollo; MVP y comercialización previstos hacia 2031",
+  "notes": "Microwave Imaging for Medical Applications P.C. (Moschato, Grecia): imagen 3D de mama por microondas sin radiación ni compresión: cuadra con pitch. El Registro Nacional de Startups de Grecia dice 'established in May 2025' (la web no da año). Tercer cofundador (Luc Duchesne) ahora confirmado en la web oficial. Registro: bootstrapped, financiación por subvenciones/propia; vouchers EUIPO SME Fund y Seal of Excellence (sin importes). No confundir con Micrima (UK).",
+  "fuentes": [
+   "https://www.mima-technologies.com/",
+   "https://www.mima-technologies.com/our-team",
+   "https://registry.elevategreece.gov.gr/company/mima-technologies-p-c/",
+   "https://women-invest.ec.europa.eu/news/angie-fasoula-co-founder-cto-mima-technologies-2026-07-14_en",
+   "https://www.theegg.gr/en/success-stories/the-egg-companies/mima"
+  ]
+ },
+ {
+  "n": "Criam Knowledge",
+  "match": "sure",
+  "w": "https://www.criamknowledge.com/",
+  "w_src": "https://www.criamknowledge.com/",
+  "y": "2016",
+  "y_src": "https://www.criamknowledge.com/",
+  "fos": [
+   {
+    "n": "Vitor Crespo",
+    "role": "fundador y CEO",
+    "src": "https://www.criamknowledge.com/",
+    "li": "https://www.linkedin.com/in/vitorc/",
+    "li_src": "https://www.criamknowledge.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "financiación (incl. Seed de $1M liderada por SOSV, Artesian y Social Impact Fund)",
+    "a": "$2.1M",
+    "d": "2021-11",
+    "src": "https://tech.eu/2021/11/24/monitoring-controlling-and-containing-diseases-worldwide-via-blood-typing-criam-raises-2-1-million/"
+   }
+  ],
+  "notes": "CRIAM (Portugal), dispositivo portátil de tipaje sanguíneo en el punto de atención: cuadra con pitch. Web oficial www.criamknowledge.com (SPA): el texto 'Born in 2016' y el equipo (Vitor Crespo 'Founder & CEO', con LinkedIn) salen del contenido de la propia web (bundle /static/js/main.a249ed9f.js). La web enlaza la nota de tech.eu de nov 2021 sobre los $2.1M (la primera pasada ponía 2025, según MobiHealthNews; tech.eu también da €1.86M). criam.pt y criam.tech no responden (502). Sin marcado CE confirmado: se omite mk.",
+  "fuentes": [
+   "https://www.criamknowledge.com/",
+   "https://www.criamknowledge.com/static/js/main.a249ed9f.js",
+   "https://tech.eu/2021/11/24/monitoring-controlling-and-containing-diseases-worldwide-via-blood-typing-criam-raises-2-1-million/",
+   "https://www.mobihealthnews.com/news/emea/healthtech-startup-criam-scores-21m-funding",
+   "https://ani.pt/en/identifying-blood-type-in-three-minutes-is-worth-an-innovation-award-for-startup-criam/"
+  ]
+ },
+ {
+  "n": "Famba",
+  "match": "sure",
+  "w": "https://web.fambaproject.com/",
+  "w_src": "https://web.fambaproject.com/",
+  "fos": [
+   {
+    "n": "José Muñoz",
+    "role": "fundador y coordinador (médico especialista, Hospital Clínic)",
+    "src": "https://web.fambaproject.com/sobre-nosotros"
+   }
+  ],
+  "fin": [
+   {
+    "r": "convocatoria CaixaImpulse Innovación en Salud 2024 (proyecto financiado)",
+    "a": "",
+    "d": "2024",
+    "src": "https://caixaresearch.org/en/caixaimpulse-health-innovation-call-2024-surveillance-platform-emerging-diseases"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://web.fambaproject.com/",
+  "mk_note": "app disponible en App Store y Google Play con packs de asistencia de pago; no consta marcado CE",
+  "notes": "Famba: app del Servicio de Salud Internacional del Hospital Clínic de Barcelona (chat médico para viajeros) que funciona como plataforma de vigilancia epidemiológica: cuadra con pitch y país. La ficha BioExpert la asocia a 'Global Health Innovative Solutions (GHIS)'; la web no menciona esa sociedad. La web incluye bloques de plantilla (testimonios ficticios). Importe CaixaImpulse no consta. Año no consta. Solo enlaza el LinkedIn del servicio del Clínic.",
+  "fuentes": [
+   "https://web.fambaproject.com/",
+   "https://web.fambaproject.com/sobre-nosotros",
+   "https://caixaresearch.org/en/caixaimpulse-health-innovation-call-2024-surveillance-platform-emerging-diseases"
+  ]
+ },
+ {
+  "n": "Novepa",
+  "match": "sure",
+  "w": "https://novepa.com/",
+  "w_src": "https://novepa.com/",
+  "mk": false,
+  "mk_src": "https://novepa.com/",
+  "mk_note": "en desarrollo, no aprobado para uso clínico",
+  "notes": "NOVEPA Therapeutics, S.L. (Madrid), spin-off de la Universidad Autónoma de Madrid y 4Ammonium Biotech: plataforma de profármacos de EPA para el riesgo cardiovascular residual en pacientes con estatinas: cuadra con pitch y país. Patente europea solicitada. La web no nombra fundadores ni da año (pie '© 2026', CIF sin rellenar). Antes marcada notfound; resuelta con la web oficial.",
+  "fuentes": [
+   "https://novepa.com/"
+  ]
+ },
+ {
+  "n": "Humanithics",
+  "match": "notfound",
+  "notes": "Sin resultados para Humanithics ni DNAid. Dominios probados: humanithics.com y humanithics.org (conexión reiniciada), humanithics.es y humanithics.eu (certificado no válido para el dominio), dnaid.es (sin respuesta), dnaid.com (error de certificado); no se pudo leer ninguno y no se forzó TLS. En esta pasada no quedaba presupuesto de WebSearch. Ficha BioExpert no abierta (requiere login).",
+  "fuentes": []
+ },
+ {
+  "n": "Lucky Loop",
+  "match": "sure",
+  "w": "https://www.luckyloopmedical.com/",
+  "w_src": "https://www.luckyloopmedical.com/",
+  "y": "2022",
+  "y_src": "https://www.luckyloopmedical.com/",
+  "fos": [
+   {
+    "n": "Filipe Marques",
+    "role": "cofundador y CEO",
+    "src": "https://www.luckyloopmedical.com/about"
+   },
+   {
+    "n": "Francisco Baldaque-Silva",
+    "role": "cofundador y director clínico",
+    "src": "https://www.luckyloopmedical.com/about"
+   },
+   {
+    "n": "Urban Arnelo",
+    "role": "cofundador y director científico",
+    "src": "https://www.luckyloopmedical.com/about"
+   },
+   {
+    "n": "Niclas Roxhed",
+    "role": "cofundador y presidente del consejo",
+    "src": "https://www.luckyloopmedical.com/about"
+   },
+   {
+    "n": "Wouter van der Wijngaart",
+    "role": "cofundador y asesor",
+    "src": "https://www.luckyloopmedical.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ronda liderada por ReThink Capital (primer inversor)",
+    "a": "",
+    "src": "https://www.luckyloopmedical.com/news"
+   },
+   {
+    "r": "inversión de capital riesgo",
+    "a": "~2 MSEK",
+    "src": "https://www.vinnova.se/en/p/klinisk-provning-av-loopborst-assisterad-finnalsaspiration-av-pankreascystor"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.vinnova.se/en/p/klinisk-provning-av-loopborst-assisterad-finnalsaspiration-av-pankreascystor",
+  "mk_note": "ensayo piloto (PCLoop-Pilot) pendiente/inicio 2026",
+  "notes": "Lucky Loop Medical AB (Estocolmo): Loop brush para muestrear quistes pancreáticos por EUS-FNA: cuadra con pitch. La web dice 'founded in 2022 by a team of engineers and medical doctors from KTH/KI' y lista cinco cofundadores (la primera pasada solo tenía a Filipe Marques). Patente concedida en EE. UU. (notice of allowance, 2024). La ronda de ReThink Capital y la inversión de ~2 MSEK citada por Vinnova podrían ser la misma; ni importe ni fecha constan en la web. La web solo enlaza el LinkedIn de empresa.",
+  "fuentes": [
+   "https://www.luckyloopmedical.com/",
+   "https://www.luckyloopmedical.com/about",
+   "https://www.luckyloopmedical.com/news",
+   "https://www.kth.se/en/eecs/nyheter/earlier-diagnosis-of-cancer-with-lucky-loop-1.1223139",
+   "https://www.vinnova.se/en/p/klinisk-provning-av-loopborst-assisterad-finnalsaspiration-av-pankreascystor",
+   "https://clinicaltrials.gov/study/NCT07814326"
+  ]
+ },
+ {
+  "n": "3dthinks",
+  "match": "sure",
+  "w": "https://3dthinks.com/",
+  "w_src": "https://3dthinks.com/",
+  "fos": [
+   {
+    "n": "Jaume Sanchez",
+    "role": "cofundador y CEO",
+    "src": "https://3dthinks.com/about-us/",
+    "li": "https://www.linkedin.com/in/jaumesanchez3dthinks/",
+    "li_src": "https://3dthinks.com/about-us/"
+   },
+   {
+    "n": "Anita Seiverth",
+    "role": "cofundadora y CMO",
+    "src": "https://3dthinks.com/about-us/",
+    "li": "http://linkedin.com/in/anita-seiverth-309818262",
+    "li_src": "https://3dthinks.com/about-us/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://3dthinks.com/emotional-signs/",
+  "mk_note": "proyecto EmotionalSigns en desarrollo (sensores con UPC y UB)",
+  "notes": "Barcelona. Antes 'unsure': la web oficial tiene el proyecto EmotionalSigns, con sensores amperométricos para medir de forma continua lactato y cortisol en sudor/saliva (UPC y UB), y 3Dthinks hace la plataforma de datos. Cuadra con el pitch (monitorización continua de cortisol) y con el país. La web no habla de dispositivo 'de bolsillo'. Otros productos: TalX (mensajería inclusiva). Eda Vurgun es CTO, no fundadora. Año no consta en la web (ficha 4YFN: 2022, autodeclarado). Wayra (Telefónica) en 2024; sin importes.",
+  "fuentes": [
+   "https://3dthinks.com/",
+   "https://3dthinks.com/about-us/",
+   "https://3dthinks.com/emotional-signs/",
+   "https://www.4yfn.com/exhibitors/34940-3dthinks"
+  ]
+ },
+ {
+  "n": "Iguana Biotechnology",
+  "match": "sure",
+  "w": "https://www.iguana-biotec.com/",
+  "w_src": "https://www.bionity.com/en/companies/1043629/iguana-biotechnology-gmbh.html",
+  "y": "2021",
+  "y_src": "https://www.iguana-biotec.com/",
+  "fos": [
+   {
+    "n": "Volker Wedershoven",
+    "role": "cofundador y CEO",
+    "src": "https://www.iguana-biotec.com/"
+   },
+   {
+    "n": "Behnam Kalali",
+    "role": "cofundador y CSO",
+    "src": "https://www.iguana-biotec.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.iguana-biotec.com/",
+  "mk_note": "resultados preclínicos de ACT21 (vacuna terapéutica contra H. pylori)",
+  "notes": "Múnich; vacunas terapéuticas contra infecciones (lead ACT21 contra Helicobacter pylori): cuadra con país y sector. La web oficial es iguana-biotec.com (enlazada desde Bionity); iguana-biotech.com tiene el certificado caducado y no se abrió. La web confirma 'founded in 2021' y los dos fundadores. Colaboración con LMU desde oct 2023. Sin rondas localizadas. La web solo enlaza el LinkedIn de empresa. No confundir con ImevaX GmbH.",
+  "fuentes": [
+   "https://www.iguana-biotec.com/",
+   "https://www.bionity.com/en/companies/1043629/iguana-biotechnology-gmbh.html",
+   "https://www.bionity.com/en/news/1181799/collaboration-to-develop-vaccine-against-helicobacter-pylori.html",
+   "https://www.med.lmu.de/bmc/en/news/latest-news/news-overview/news/collaboration-to-develop-vaccine-against-helicobacter-pylori.html"
+  ]
+ },
+ {
+  "n": "Aspivix",
+  "match": "sure",
+  "w": "https://www.aspivix.com/",
+  "w_src": "https://www.aspivix.com/",
+  "y": "2015",
+  "y_src": "https://www.startupticker.ch/en/news/september-2019/aspivix-sur-la-voie-de-la-croissance",
+  "fos": [
+   {
+    "n": "Mathieu Horras",
+    "role": "cofundador y CEO",
+    "src": "https://www.startupticker.ch/en/news/september-2019/aspivix-sur-la-voie-de-la-croissance",
+    "li": "https://www.linkedin.com/in/mathieu-horras/",
+    "li_src": "https://www.aspivix.com/about-us/"
+   },
+   {
+    "n": "Julien Finci",
+    "role": "cofundador y CTO",
+    "src": "https://www.startupticker.ch/en/news/september-2019/aspivix-sur-la-voie-de-la-croissance",
+    "li": "https://www.linkedin.com/in/julien-finci-a795021/",
+    "li_src": "https://www.aspivix.com/about-us/"
+   },
+   {
+    "n": "David Finci",
+    "role": "cofundador (ginecólogo)",
+    "src": "https://www.startupticker.ch/en/news/september-2019/aspivix-sur-la-voie-de-la-croissance",
+    "li": "https://www.linkedin.com/in/david-finci-841665129/",
+    "li_src": "https://www.aspivix.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A+",
+    "a": "USD 5 million",
+    "d": "2022-11",
+    "src": "https://www.venturekick.ch/ASPIVIX-closes-Series-A-funding-round-with-USD-5-million-and-wins-EUREKAEUROSTARS-grant"
+   },
+   {
+    "r": "crowdfunding (Capital Cell)",
+    "a": "EUR 1.95 million",
+    "src": "https://ggba.swiss/en/medtech-aspivix-secures-eur-1-95-million-in-crowdfunding/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.aspivix.com/about-us/",
+  "mk_note": "carevix: FDA-cleared, marcado CE, autorizado en UK y Brasil; 'available for commercialization'",
+  "notes": "Aspivix SA (Epalinges, Suiza): carevix, estabilizador cervical por succión: cuadra con pitch. La web oficial no da año ni nombra fundadores en texto (el equipo está en imágenes); las URL de LinkedIn de la página About us contienen los nombres de los tres cofundadores y por eso se les asignan. Discrepancia de año: startupticker (2019) dice 2015; un perfil de Biopôle dice 2018. Fecha del crowdfunding de €1.95M no consta; hay otra campaña posterior en Capital Cell.",
+  "fuentes": [
+   "https://www.aspivix.com/",
+   "https://www.aspivix.com/about-us/",
+   "https://www.startupticker.ch/en/news/september-2019/aspivix-sur-la-voie-de-la-croissance",
+   "https://www.venturekick.ch/ASPIVIX-closes-Series-A-funding-round-with-USD-5-million-and-wins-EUREKAEUROSTARS-grant",
+   "https://ggba.swiss/en/medtech-aspivix-secures-eur-1-95-million-in-crowdfunding/",
+   "https://bioalps.org/aspivix-raises-1-9-million-euros-crowdfunding/",
+   "https://www.biopole.ch/ce-mark-approval-paves-the-way-for-aspivix-global-commercialisation/",
+   "https://capitalcell.com/en/campaign/aspivix/"
+  ]
+ },
+ {
+  "n": "Meliodays",
+  "match": "sure",
+  "w": "https://meliodays.com/",
+  "w_src": "https://meliodays.com/",
+  "fos": [
+   {
+    "n": "Simone Sabbione",
+    "role": "cofundadora y CEO",
+    "src": "https://meliodays.com/company",
+    "li": "https://www.linkedin.com/in/simone-sabbione",
+    "li_src": "https://meliodays.com/company"
+   },
+   {
+    "n": "Martin O. Sabbione",
+    "role": "cofundador y CFO",
+    "src": "https://meliodays.com/company",
+    "li": "https://de.linkedin.com/in/martinsabbione",
+    "li_src": "https://meliodays.com/company"
+   },
+   {
+    "n": "Benjamin Wolf",
+    "role": "cofundador y CMO (ginecólogo)",
+    "src": "https://meliodays.com/company",
+    "li": "https://www.linkedin.com/in/benjamin-wolf-md/",
+    "li_src": "https://meliodays.com/company"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed (liderada por capacura GmbH, con FS Life Science Investment)",
+    "a": "€800,000",
+    "src": "https://www.bionity.com/pt/noticias/1185871/a-meliodays-medical-anuncia-a-concluso-de-um-financiamento-pre-semente-de-800-000-euros.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://meliodays.com/",
+  "mk_note": "MelioOne® es un producto en investigación, en desarrollo preclínico",
+  "notes": "Meliodays Medical GmbH (Múnich): MelioOne®, terapia intrauterina no hormonal con celecoxib (combinación fármaco-dispositivo) para la dismenorrea primaria: cuadra con pitch. Web oficial verificada, fundadores y LinkedIn en la página Company. Algunas fuentes dicen 'más de €800.000' en la pre-seed; fecha no consta. Año no consta en la web.",
+  "fuentes": [
+   "https://meliodays.com/",
+   "https://meliodays.com/company",
+   "https://www.munich-startup.de/en/109007/meliodays-medical-7-questions/",
+   "https://www.bionity.com/pt/noticias/1185871/a-meliodays-medical-anuncia-a-concluso-de-um-financiamento-pre-semente-de-800-000-euros.html",
+   "https://www.spinlab.co/news/meliodays-medical-announces-the-closing-of-a-pre-seed-financing-round",
+   "https://femtechinsider.com/meliodays-partners-with-celanese-to-develop-hormone-free-iud-for-menstrual-pain-treatment/"
+  ]
+ },
+ {
+  "n": "Luminara",
+  "match": "sure",
+  "w": "https://luminaratherapeutics.com/",
+  "w_src": "https://luminaratherapeutics.com/",
+  "fos": [
+   {
+    "n": "Enrique J. de la Rosa",
+    "role": "fundador científico",
+    "src": "https://luminaratherapeutics.com/"
+   },
+   {
+    "n": "Catalina Hernández Sánchez",
+    "role": "cofundadora (ciencia de péptidos)",
+    "src": "https://luminaratherapeutics.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://luminaratherapeutics.com/",
+  "mk_note": "P1614 en desarrollo preclínico/traslacional",
+  "notes": "Luminara Therapeutics SL: péptido sintético P1614 en colirio, independiente de la mutación, para la retinosis pigmentaria: cuadra con pitch ('para todos los pacientes') y sector. País: la forma 'SL' es española; la web no da dirección. Antes notfound; resuelta con la web oficial. Pilar Najarro figura como 'Partner & COO', no como fundadora. Año no consta. La web no enlaza LinkedIn.",
+  "fuentes": [
+   "https://luminaratherapeutics.com/"
+  ]
+ },
+ {
+  "n": "Cohesives",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Bertrand Perrin",
+    "role": "fundador y presidente",
+    "src": "https://www.presse-citron.net/cohesives-revolutionne-les-pansements-a-dijon-adieu-les-points-de-suture/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ayuda pública France 2030",
+    "a": "500 000 euros",
+    "src": "https://www.presse-citron.net/cohesives-revolutionne-les-pansements-a-dijon-adieu-les-points-de-suture/"
+   }
+  ],
+  "notes": "Dijon (Francia); adhesivo en gel fotoactivado (UV) para sustituir suturas/grapas (AnCore): cuadra con pitch. Sin web oficial verificable: cohesives.fr no responde (conexión reiniciada) y cohesives.com es otra web; el artículo de presse-citron (sep 2023) no enlaza web. El mismo artículo preveía AnCore en el mercado humano en 2025 y menciona un spray ya desarrollado para caballos (veterinario); sin confirmación para humanos se omite mk. Fecha de la ayuda no consta (artículo de 2023-09).",
+  "fuentes": [
+   "https://www.presse-citron.net/cohesives-revolutionne-les-pansements-a-dijon-adieu-les-points-de-suture/",
+   "https://ipqwery.com/ipowner/en/owner/ip/7689085-cohesives.html"
+  ]
+ },
+ {
+  "n": "Regenosca",
+  "match": "sure",
+  "w": "https://www.regenosca.com/",
+  "w_src": "https://www.regenosca.com/",
+  "y": "2019",
+  "y_src": "https://www.venturelab.swiss/Regenosca-The-Venture-Leaders-Medtech-developing-a-technology-platform-to-make-implants-for-soft-tissue-repair",
+  "fos": [
+   {
+    "n": "Eva-Maria Balet",
+    "role": "cofundadora y CEO",
+    "src": "https://www.regenosca.com/",
+    "li": "https://www.linkedin.com/in/eva-maria-balet-72561737/",
+    "li_src": "https://www.regenosca.com/"
+   },
+   {
+    "n": "Mattias Larsson",
+    "role": "cofundador y CTO",
+    "src": "https://www.regenosca.com/",
+    "li": "https://www.linkedin.com/in/mattias-larsson-4070494/",
+    "li_src": "https://www.regenosca.com/"
+   },
+   {
+    "n": "Ganesh Vythilingam",
+    "role": "cofundador y CMO (urólogo pediátrico)",
+    "src": "https://www.regenosca.com/",
+    "li": "https://www.linkedin.com/in/ganesh-vythilingam-71097725b/",
+    "li_src": "https://www.regenosca.com/"
+   },
+   {
+    "n": "Kalitha Pinnagoda",
+    "role": "cofundador (asuntos clínicos) según Venturelab",
+    "src": "https://www.venturelab.swiss/Regenosca-The-Venture-Leaders-Medtech-developing-a-technology-platform-to-make-implants-for-soft-tissue-repair"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "CHF 1M",
+    "d": "2024-07",
+    "src": "https://www.regenosca.com/2024-july-closing-pre-seed-round/"
+   },
+   {
+    "r": "premio Venture Kick",
+    "a": "CHF 150,000",
+    "d": "2020-11",
+    "src": "https://www.startupticker.ch/en/news/november-2020/regenosca-wins-chf-150-000-to-support-bladder-reconstruction"
+   },
+   {
+    "r": "subvención Gebert Rüf Stiftung (GRS-073/20)",
+    "a": "CHF 146'000",
+    "d": "2022",
+    "src": "https://grstiftung.ch/en/funding/portfolio~grs-073-20~.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.regenosca.com/",
+  "mk_note": "first-in-human completado (dic 2025), datos publicados en sep 2026; no comercializado",
+  "notes": "Regenosca SA (Lausana, spin-off EPFL): implante TissueSpan para reparar tejido blando (primer objetivo: estenosis uretral): cuadra con pitch. Discrepancia de equipo: la web oficial nombra como cofundadores a Balet, Larsson y Vythilingam; Venturelab nombra a Kalitha Pinnagoda en lugar de Vythilingam (se incluyen ambos con su fuente). Aydin Kurt-Elli es Director, no fundador. Año no consta en la web (2019 según Venturelab). Totales en bases: VCBacked $1.1M, CB Insights $1.48M.",
+  "fuentes": [
+   "https://www.regenosca.com/",
+   "https://www.regenosca.com/2024-july-closing-pre-seed-round/",
+   "https://www.venturelab.swiss/Regenosca-The-Venture-Leaders-Medtech-developing-a-technology-platform-to-make-implants-for-soft-tissue-repair",
+   "https://www.venturekick.ch/Regenosca-secures-CHF-1M-PreSeed-funding-to-advance-endoscopic-delivery-of-innovative-TissueSpan-bioimplants",
+   "https://www.startupticker.ch/en/news/november-2020/regenosca-wins-chf-150-000-to-support-bladder-reconstruction",
+   "https://grstiftung.ch/en/funding/portfolio~grs-073-20~.html"
+  ]
+ },
+ {
+  "n": "CellFlow",
+  "match": "sure",
+  "notes": "Startup española pre-seed; lab-on-a-chip de mano con microfluídica pasiva para separar células sanguíneas sin centrífuga: cuadra con pitch y país (fichas de expositor de 4YFN/MWC). Esas fichas daban 2023 y cellflow.com como web, pero al abrir cellflow.com solo redirige a una página '/lander' de dominio aparcado, sin contenido de la empresa; cellflow.es y cellflow.tech no responden y cellflow.io es otra empresa (software de ventas). Sin web, año ni fundadores verificados. La ficha 4YFN 31136 da 404 ahora.",
+  "fuentes": [
+   "https://www.4yfn.com/exhibitors/35422-cellflow",
+   "https://4yfn.com/exhibitors/31136-cellflow-s-l",
+   "https://www.cellflow.com/"
+  ]
+ }
+]

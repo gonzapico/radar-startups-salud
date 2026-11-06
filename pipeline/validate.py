@@ -14,6 +14,9 @@ from common import normalize_name, slug_of
 
 FIELDS = {"n": str, "c": str, "s": list, "st": str, "f": str, "t": str, "d": str,
           "dg": bool, "y": str, "fo": str, "u": str, "src": str}
+# Campos opcionales del enriquecimiento (Tarea 2); todos con fuente
+ENRICH_FIELDS = {"w": str, "y_src": str, "fos": list, "fin": list, "mk": bool, "mk_src": str,
+                 "mk_note": str, "enr": str, "enr_src": list, "enr_notes": str}
 SOURCES = {"BioExpert", "StartUp Health"}
 CAMPAIGN_FIELDS = {"n": str, "d": str, "f": str, "t": str, "dg": bool}
 
@@ -38,10 +41,27 @@ def validate(data):
             elif not isinstance(s[k], typ):
                 errors.append(f"{where}: '{k}' debería ser {typ.__name__}")
         for k in s:
-            if k not in FIELDS and not k.startswith("_"):
+            if k in ENRICH_FIELDS:
+                if not isinstance(s[k], ENRICH_FIELDS[k]):
+                    errors.append(f"{where}: '{k}' debería ser {ENRICH_FIELDS[k].__name__}")
+            elif k not in FIELDS and not k.startswith("_"):
                 warnings.append(f"{where}: campo desconocido '{k}'")
             if k.startswith("_"):
                 errors.append(f"{where}: campo temporal '{k}' no debe guardarse")
+        if s.get("y") and not s.get("y_src"):
+            errors.append(f"{where}: 'y' sin fuente (y_src)")
+        if s.get("fo") and not s.get("fos"):
+            errors.append(f"{where}: 'fo' sin lista de fundadores con fuente (fos)")
+        for f in s.get("fos", []) or []:
+            if not isinstance(f, dict) or not f.get("n") or not str(f.get("src", "")).startswith("http"):
+                errors.append(f"{where}: fundador sin nombre o sin fuente")
+            elif f.get("li") and not str(f.get("li_src", "")).startswith("http"):
+                errors.append(f"{where}: LinkedIn de '{f.get('n')}' sin li_src")
+        for r in s.get("fin", []) or []:
+            if not isinstance(r, dict) or not str(r.get("src", "")).startswith("http"):
+                errors.append(f"{where}: ronda sin fuente")
+        if s.get("mk") in (True, False) and not s.get("mk_src"):
+            errors.append(f"{where}: 'mk' sin fuente (mk_src)")
         if not s.get("n", "").strip():
             errors.append(f"{where}: nombre vacío")
         if s.get("src") not in SOURCES:

@@ -1,0 +1,646 @@
+[
+ {
+  "n": "Womed",
+  "match": "sure",
+  "w": "https://www.womedtech.com/",
+  "w_src": "https://www.womedtech.com/",
+  "y": "2018",
+  "y_src": "https://www.womedtech.com/about-us1",
+  "fos": [
+   {
+    "n": "Gonzague Issenmann",
+    "role": "cofundador y CEO",
+    "src": "https://www.womedtech.com/about-us1"
+   },
+   {
+    "n": "Xavier Garric",
+    "role": "cofundador",
+    "src": "https://www.womedtech.com/about-us1"
+   },
+   {
+    "n": "Stéphanie Huberlant",
+    "role": "cofundadora",
+    "src": "https://www.womedtech.com/about-us1"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (sin tipo en la fuente)",
+    "a": "6 million euros",
+    "d": "2024",
+    "src": "https://www.umontpellier.fr/en/articles/infertilite-fibromes-et-endometriose-womed-une-start-up-au-chevet-des-femmes/"
+   },
+   {
+    "r": "Serie A",
+    "a": "",
+    "d": "2024-01",
+    "src": "https://www.lemondedudroit.fr/deals/90940-lpa-cgr-avocats-accompagne-un-investisseur-financier-dans-le-cadre-d-une-levee-de-fonds-pour-la-medtech-womed.html"
+   },
+   {
+    "r": "Seed",
+    "a": "€7,100,000",
+    "d": "2026-07",
+    "src": "https://lespepitestech.com/blog/2026/07/28/317-millions-deuros-leves-par-les-startups-francaises-semaine-30-2026?page=10"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.womedtech.com/infertility1",
+  "mk_note": "Womed Leaf 'now available'; lanzamiento europeo con distribuidores (abr 2025); en uso en CHU Nîmes y Montpellier",
+  "notes": "La ronda de 6 M€ (U. Montpellier, abr 2024) y la 'série A' citada por LPA-CGR (ene 2024) parecen la misma operación pero ninguna fuente lo dice explícitamente. Les Pépites Tech (semana 30-2026) clasifica la ronda de 7,1 M como 'Seed'; prensa (Le Journal des Entreprises) habla de 'más de 7 millones' y apertura de capital al gran público (Capital Cell), no se pudo abrir. La web oficial no enlaza LinkedIn de los fundadores.",
+  "fuentes": [
+   "https://www.womedtech.com/",
+   "https://www.womedtech.com/about-us1",
+   "https://www.womedtech.com/infertility1",
+   "https://www.umontpellier.fr/en/articles/infertilite-fibromes-et-endometriose-womed-une-start-up-au-chevet-des-femmes/",
+   "https://www.lemondedudroit.fr/deals/90940-lpa-cgr-avocats-accompagne-un-investisseur-financier-dans-le-cadre-d-une-levee-de-fonds-pour-la-medtech-womed.html",
+   "https://lespepitestech.com/blog/2026/07/28/317-millions-deuros-leves-par-les-startups-francaises-semaine-30-2026?page=10",
+   "https://www.dutchnews.nl/businesswire/womed-launches-female-fertility-preserving-device-in-europe"
+  ]
+ },
+ {
+  "n": "NxNeuro",
+  "match": "sure",
+  "w": "https://www.nxneuro.com/",
+  "w_src": "https://www.nxneuro.com/",
+  "y": "2022",
+  "y_src": "https://www.nxneuro.com/",
+  "fos": [
+   {
+    "n": "Yoann Valorge",
+    "role": "cofundador y CEO",
+    "src": "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php",
+    "li": "https://www.linkedin.com/in/yoann-valorge/",
+    "li_src": "https://www.nxneuro.com/"
+   },
+   {
+    "n": "Pierre-Antoine Cabaud",
+    "role": "cofundador y CTO",
+    "src": "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php",
+    "li": "https://www.linkedin.com/in/pierre-antoine-cabaud",
+    "li_src": "https://www.nxneuro.com/"
+   },
+   {
+    "n": "Christophe Moureaux",
+    "role": "cofundador",
+    "src": "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php",
+    "li": "https://www.linkedin.com/in/christophe-moureaux-30297a17/",
+    "li_src": "https://www.nxneuro.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (CALYSEED y SOFILARO Innovation, apoyo BPI France)",
+    "a": "750 000 euros",
+    "d": "2024-07",
+    "src": "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php",
+  "mk_note": "en desarrollo: primeros implantes en humanos y ISO 13485 previstos (jul 2024)",
+  "notes": "NxNeuro es el nombre comercial de Next Neurotech (NxNeuro SAS, Nîmes); el logo de nxneuro.com es 'logo_next_neurotech'. Dr. Abed Hammoud se unió en 2023 (CCO), no consta como fundador.",
+  "fuentes": [
+   "https://www.nxneuro.com/",
+   "https://www.objectifgard.com/actualites/nimes-next-neurotech-leve-750keur-pour-le-traitement-des-epilepsies-pharmaco-resistantes-131111.php"
+  ]
+ },
+ {
+  "n": "P3 Therapeutics",
+  "match": "sure",
+  "w": "https://p3therapeutics.eu/",
+  "w_src": "https://informaconnect.com/bioeurope/sponsors/p3-therapeutics/",
+  "y": "2024",
+  "y_src": "https://informaconnect.com/bioeurope/sponsors/p3-therapeutics/",
+  "fos": [
+   {
+    "n": "Miroslav Harjaček",
+    "role": "fundador y presidente ejecutivo",
+    "src": "https://p3therapeutics.eu/"
+   },
+   {
+    "n": "Dario Naletilić",
+    "role": "cofundador y CEO",
+    "src": "https://p3therapeutics.eu/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://informaconnect.com/bioeurope/sponsors/p3-therapeutics/",
+  "mk_note": "biotech preclínica",
+  "notes": "La web escribe el apellido del fundador como 'Harjaček' y 'Harječek' en distintos puntos. La web dice que busca ronda Seed y que la operación cuenta con apoyo de la UE (InvestEU), sin importe. Año solo de BIO-Europe (Informa), la web oficial no lo indica. Sin LinkedIn de fundadores en la web.",
+  "fuentes": [
+   "https://p3therapeutics.eu/",
+   "https://informaconnect.com/bioeurope/sponsors/p3-therapeutics/"
+  ]
+ },
+ {
+  "n": "Loomee Health",
+  "match": "sure",
+  "w": "https://www.loomee.health/",
+  "w_src": "https://www.loomee.health/",
+  "fos": [
+   {
+    "n": "Francisco José Tavira",
+    "role": "cofundador y CEO",
+    "src": "https://www.loomee.health/nosotros",
+    "li": "https://www.linkedin.com/in/franjtavira/",
+    "li_src": "https://www.loomee.health/nosotros"
+   },
+   {
+    "n": "Rocío Fausor",
+    "role": "cofundadora y CSO",
+    "src": "https://www.loomee.health/nosotros",
+    "li": "https://www.linkedin.com/in/rocio-fausor-9a397659/",
+    "li_src": "https://www.loomee.health/nosotros"
+   },
+   {
+    "n": "Guillermo Cubells",
+    "role": "cofundador y COO",
+    "src": "https://www.loomee.health/nosotros",
+    "li": "https://www.linkedin.com/in/guillermo-cubells/",
+    "li_src": "https://www.loomee.health/nosotros"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.loomee.health/nosotros",
+  "mk_note": "software comercializado: 7 clínicas con 16 centros y 120+ profesionales; certificación MDR clase IIa prevista para 2027 (HackerNoon)",
+  "notes": "Sociedad: Techalth Labs, S.L. (aviso legal). La web habla de software para psicólogos, no específicamente psiquiatras como el pitch. La web cita '700 K€ financiación movilizada' (pública y privada) sin desglose de rondas. Año de fundación no confirmado en fuente abierta (agregadores citan 2023, no verificado).",
+  "fuentes": [
+   "https://www.loomee.health/",
+   "https://www.loomee.health/nosotros",
+   "https://www.loomee.health/aviso-legal",
+   "https://hackernoon.com/startup-founder-interview-how-loomee-is-using-agentic-ai-to-transform-clinical-mental-health-care",
+   "https://madrimasd.org/healthstart/startup/loomee"
+  ]
+ },
+ {
+  "n": "Genicity",
+  "match": "sure",
+  "y": "2021",
+  "y_src": "https://stories.universityofgalway.ie/genicity/index.html",
+  "fos": [
+   {
+    "n": "Muhammad Yassin",
+    "role": "cofundador",
+    "src": "https://stories.universityofgalway.ie/genicity/index.html"
+   },
+   {
+    "n": "Muneer Sawaied",
+    "role": "cofundador",
+    "src": "https://stories.universityofgalway.ie/genicity/index.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "inversores (sin tipo de ronda)",
+    "a": "€900K",
+    "d": "",
+    "src": "https://stories.universityofgalway.ie/genicity/index.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://stories.universityofgalway.ie/genicity/index.html",
+  "mk_note": "preclínico; prepara primer ensayo clínico",
+  "notes": "No se encontró web oficial operativa (genicity.com es un dominio aparcado). BioCentury (ago 2024) cita a Rainer Henning como CEO. La historia de U. Galway no tiene fecha visible, por eso la ronda de €900K va sin fecha. Galway: plataforma alogénica de receptor de células T; BioCentury: células T alogénicas combinadas con engagers biespecíficos.",
+  "fuentes": [
+   "https://stories.universityofgalway.ie/genicity/index.html",
+   "https://www.biocentury.com/article/652726/genicity-solving-t-cell-exhaustion-through-modality-combination"
+  ]
+ },
+ {
+  "n": "Minduo",
+  "match": "sure",
+  "w": "https://www.minduo.app/",
+  "w_src": "https://startups.madrimasd.org/emprendedores/empresa/detalle/40215-minduo",
+  "y": "2025",
+  "y_src": "https://startups.madrimasd.org/emprendedores/empresa/detalle/40215-minduo",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.minduo.app/",
+  "mk_note": "app de bienestar disponible por suscripción (9 EUR/mes); no consta como producto sanitario certificado",
+  "notes": "Registro madri+d: fundada en 2025, B2C SaaS, sector mal clasificado como 'sports'. La web (renderizada con JS) no muestra equipo ni fundadores.",
+  "fuentes": [
+   "https://www.minduo.app/",
+   "https://startups.madrimasd.org/emprendedores/empresa/detalle/40215-minduo"
+  ]
+ },
+ {
+  "n": "Teleph0s",
+  "match": "unsure",
+  "notes": "Existe https://teleph0s.com/ ('Telephōs Intelligence – Clinical Assessment Platform'), coherente con el pitch, pero la página se renderiza por JS y no confirma país (Malta) ni equipo; búsquedas sin resultados. Solo una señal (nombre + pitch genérico).",
+  "fuentes": [
+   "https://teleph0s.com/"
+  ]
+ },
+ {
+  "n": "Annaida",
+  "match": "sure",
+  "w": "https://www.annaida.ch/",
+  "w_src": "https://www.annaida.ch/",
+  "y": "2019",
+  "y_src": "https://startupintros.com/orgs/annaida-technologies",
+  "fos": [
+   {
+    "n": "Marco Grisi",
+    "role": "cofundador y CEO",
+    "src": "https://www.annaida.ch/company/",
+    "li": "https://www.linkedin.com/in/marco-grisi-77882058/",
+    "li_src": "https://www.annaida.ch/company/"
+   },
+   {
+    "n": "Gaurasundar Marc Conley",
+    "role": "cofundador (entonces CEO)",
+    "src": "https://www.moneycab.com/?p=1648121"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "more than CHF1m ($1m)",
+    "d": "2020-04",
+    "src": "https://globalventuring.com/university/daily-deal-net-april-16-2020/?format=md"
+   },
+   {
+    "r": "Pre-Serie A",
+    "a": "no revelado",
+    "d": "2025",
+    "src": "https://parsers.vc/news/250502-annaida-technologies--pioneering-the-future/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.annaida.ch/company/",
+  "mk_note": "dispositivo clínico en desarrollo (fase de ensayos); ISO 13485 en jun 2026; vende productos para investigación (microMRS-LAB)",
+  "notes": "Año 2019 solo en agregador (startupintros); la web oficial no lo indica. Moneycab (Venture Kick) presenta a Conley como CEO cofundador y Grisi como CTO; hoy la web muestra a Grisi como 'CEO & Founder'. Startupintros cita una seed de CHF 1.5 millones y $1.6M en total, no coincidente con 'more than CHF1m' de Global Venturing. 'mk' falso para el dispositivo clínico, aunque hay ingresos por productos de investigación (parsers.vc).",
+  "fuentes": [
+   "https://www.annaida.ch/",
+   "https://www.annaida.ch/company/",
+   "https://www.moneycab.com/?p=1648121",
+   "https://globalventuring.com/university/daily-deal-net-april-16-2020/?format=md",
+   "https://startupintros.com/orgs/annaida-technologies",
+   "https://parsers.vc/news/250502-annaida-technologies--pioneering-the-future/",
+   "https://www.annaida.ch/iso-134852016-certification-achieved/"
+  ]
+ },
+ {
+  "n": "Odix",
+  "match": "sure",
+  "w": "https://www.odixmedical.com/",
+  "w_src": "https://cms.prod.eqt.cloud.bpifrance.fr/en/company/odix",
+  "y": "2020",
+  "y_src": "https://www.odixmedical.com/about-us/",
+  "fos": [
+   {
+    "n": "Valérie Gordenne",
+    "role": "fundadora y CEO",
+    "src": "https://www.odixmedical.com/about-us/"
+   },
+   {
+    "n": "Francis Frankenne",
+    "role": "fundador y CSO",
+    "src": "https://www.odixmedical.com/about-us/"
+   },
+   {
+    "n": "Xavier Delcorps",
+    "role": "fundador y CCO",
+    "src": "https://www.odixmedical.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (sin tipo)",
+    "a": "€2.4 million",
+    "d": "2026-03",
+    "src": "https://startup.wallonie-entreprendre.be/en/news/walloon-medtech-odix-medical-secures-its-first-hospital-partnership/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://startup.wallonie-entreprendre.be/en/news/walloon-medtech-odix-medical-secures-its-first-hospital-partnership/",
+  "mk_note": "LumbaCure: primer acuerdo comercial con el hospital Citadelle de Lieja (lanzamiento comercial, 2026)",
+  "notes": "Nombre comercial Odix Medical. La web indica 'Founded in October 2020'; EuroQuity da fecha de creación 2020-10-05. La web dice que la interfaz de usuario está aún 'under development'. EuroQuity menciona plan de levantar €1M a inicios de 2027. Sin LinkedIn de fundadores en la web.",
+  "fuentes": [
+   "https://www.odixmedical.com/",
+   "https://www.odixmedical.com/about-us/",
+   "https://startup.wallonie-entreprendre.be/en/news/walloon-medtech-odix-medical-secures-its-first-hospital-partnership/",
+   "https://cms.prod.eqt.cloud.bpifrance.fr/en/company/odix"
+  ]
+ },
+ {
+  "n": "PerFormS",
+  "match": "sure",
+  "w": "https://performslab.it/",
+  "w_src": "https://www.emiliaromagnastartup.it/en/node/165112",
+  "fos": [
+   {
+    "n": "Eleonora Maretti",
+    "role": "cofundadora y CEO",
+    "src": "https://performslab.it/startup-biotech-nanotecnologie/",
+    "li": "https://it.linkedin.com/in/eleonora-maretti-962b55a7",
+    "li_src": "https://performslab.it/startup-biotech-nanotecnologie/"
+   },
+   {
+    "n": "Eliana Grazia Leo",
+    "role": "cofundadora y COO",
+    "src": "https://performslab.it/startup-biotech-nanotecnologie/",
+    "li": "https://www.linkedin.com/in/eliana-leo-8516a525/",
+    "li_src": "https://performslab.it/startup-biotech-nanotecnologie/"
+   },
+   {
+    "n": "Virginia Brighenti",
+    "role": "cofundadora y CTO",
+    "src": "https://performslab.it/startup-biotech-nanotecnologie/",
+    "li": "https://it.linkedin.com/in/virginia-brighenti",
+    "li_src": "https://performslab.it/startup-biotech-nanotecnologie/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://performslab.it/performs/",
+  "mk_note": "preclínico: validación en modelo animal",
+  "notes": "Spin-off de UniMoRE (Módena). Prensa (financecommunity.it, marketscreener) informa de que Utopia SIS adquirió ~30% (2022), sin importe; no se pudo abrir (403). Ganadora UniCredit Start Lab 2021 Life Science. Año de fundación no encontrado en fuente abierta.",
+  "fuentes": [
+   "https://performslab.it/",
+   "https://performslab.it/startup-biotech-nanotecnologie/",
+   "https://performslab.it/performs/",
+   "https://www.emiliaromagnastartup.it/en/node/165112",
+   "https://www.unicreditgroup.eu/en/one-unicredit/clients/2021/jul/start-lab-2021-life-science-winners-announced.html"
+  ]
+ },
+ {
+  "n": "Symbiontics",
+  "match": "sure",
+  "w": "https://www.symbiontics.com/en",
+  "w_src": "https://www.asebio.com/en/members/directory/symbiontics-developments",
+  "fos": [
+   {
+    "n": "Francisco José Carmona Álvarez",
+    "role": "fundador, CEO y CTO",
+    "src": "https://www.symbiontics.com/en/team"
+   }
+  ],
+  "fin": [],
+  "notes": "SymBiontics Developments S.L., Lorca (Murcia). Agritech, no producto sanitario: se omite 'mk' (la web tiene tienda online y habla de clientes). La web no da año de fundación. El enlace de LinkedIn de la web es genérico (/website/social/linkedin), no de un perfil personal.",
+  "fuentes": [
+   "https://www.symbiontics.com/en",
+   "https://www.symbiontics.com/en/team",
+   "https://www.symbiontics.com/en/about-us",
+   "https://www.asebio.com/en/members/directory/symbiontics-developments"
+  ]
+ },
+ {
+  "n": "Pelican Health",
+  "match": "sure",
+  "w": "https://pelican-health.com/",
+  "w_src": "https://pelican-health.com/",
+  "y": "2020",
+  "y_src": "https://pelican-health.com/company/",
+  "fos": [
+   {
+    "n": "Thomas Soranzo",
+    "role": "cofundador y CEO",
+    "src": "https://pelican-health.com/company/",
+    "li": "https://www.linkedin.com/in/thomas-soranzo/",
+    "li_src": "https://pelican-health.com/company/"
+   }
+  ],
+  "fin": [],
+  "notes": "Grenoble, spin-off del laboratorio TIMC. La web publica instrucciones de uso (IFU) y laboratorios socios, pero la fase es de ensayos clínicos: no hay evidencia clara de comercialización, se omite 'mk'. Un artículo enlazado desde su blog (L'Essor/mesinfos) titula 'vise 3 millions d'euros de chiffre d'affaires en 2024' (no se pudo abrir, 403). Sin rondas verificadas.",
+  "fuentes": [
+   "https://pelican-health.com/",
+   "https://pelican-health.com/company/",
+   "https://pelican-health.com/clinical-trials/",
+   "https://pelican-health.com/instruction-for-use/",
+   "https://pelican-health.com/blog/"
+  ]
+ },
+ {
+  "n": "Flavii Therapeutics",
+  "match": "unsure",
+  "notes": "Probable web: https://flaviitherapeutics.com/ (Flavii Therapeutics S.L., terapias epigenéticas para el SNC, spin-off de la Universidad de Barcelona fundada en octubre de 2025; cofundadoras/es en la web: Aina Bellver Sanchis, Christian Griñán Ferré, Ariadna Boloix Amenós, con LinkedIn enlazado). Coincide el pitch y el sector, pero el lote dice Francia y la empresa está en Barcelona (España): no se rellenan datos hasta confirmarlo.",
+  "fuentes": [
+   "https://flaviitherapeutics.com/"
+  ]
+ },
+ {
+  "n": "Valux Medical",
+  "match": "sure",
+  "w": "https://valuxmedical.com/",
+  "w_src": "https://valuxmedical.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "VALUX MEDICAL S.L. (NIF B72981665), 'Spanish medtech company'; producto Intaflux (sistema de inflado inteligente para angioplastia). La web no da año, equipo ni rondas. Búsquedas adicionales no hechas (cupo de WebSearch agotado).",
+  "fuentes": [
+   "https://valuxmedical.com/",
+   "https://valuxmedical.com/privacy-policy/"
+  ]
+ },
+ {
+  "n": "CardiaWave",
+  "match": "sure",
+  "w": "https://cardiawave.com/",
+  "w_src": "https://cardiawave.com/",
+  "y": "2014",
+  "y_src": "https://cardiawave.com/cardiawave/",
+  "fos": [
+   {
+    "n": "Mickaël Tanter",
+    "role": "cofundador",
+    "src": "https://cardiawave.com/cardiawave/"
+   },
+   {
+    "n": "Mathieu Pernot",
+    "role": "cofundador",
+    "src": "https://cardiawave.com/cardiawave/"
+   },
+   {
+    "n": "Emmanuel Messas",
+    "role": "cofundador",
+    "src": "https://cardiawave.com/cardiawave/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://cardiawave.com/cardiawave-announces-first-routine-treatments-performed-with-valvosoft-following-ce-mark-approval-and-accelerates-its-deployment/",
+  "mk_note": "Valvosoft con marcado CE (nov/dic 2025); primeros tratamientos rutinarios en jun 2026",
+  "notes": "La web dice 'founded in late 2014'. La página 'about' fecha el marcado CE en noviembre de 2025 y el comunicado es del 4 dic 2025. Subvenciones citadas sin importe (ANR, Horizon 2020 SME Instrument, I-Nov). La web no enlaza LinkedIn de los fundadores. Sin rondas verificadas (cupo de WebSearch agotado).",
+  "fuentes": [
+   "https://cardiawave.com/",
+   "https://cardiawave.com/cardiawave/",
+   "https://cardiawave.com/the-team/",
+   "https://cardiawave.com/media-area/",
+   "https://cardiawave.com/cardiawave-announces-first-routine-treatments-performed-with-valvosoft-following-ce-mark-approval-and-accelerates-its-deployment/"
+  ]
+ },
+ {
+  "n": "MB Therapeutics",
+  "match": "sure",
+  "w": "https://www.mb-therapeutics.com/",
+  "w_src": "https://www.mb-therapeutics.com/",
+  "y": "2023",
+  "y_src": "https://www.mb-therapeutics.com/a-propos",
+  "fos": [
+   {
+    "n": "Stéphane Roulon",
+    "role": "cofundador y CEO",
+    "src": "https://www.mb-therapeutics.com/a-propos",
+    "li": "https://www.linkedin.com/in/stephane-roulon",
+    "li_src": "https://www.mb-therapeutics.com/a-propos"
+   },
+   {
+    "n": "Ian Soulairol",
+    "role": "cofundador y director científico",
+    "src": "https://www.mb-therapeutics.com/a-propos",
+    "li": "https://www.linkedin.com/in/ian-soulairol-059094a2",
+    "li_src": "https://www.mb-therapeutics.com/a-propos"
+   }
+  ],
+  "fin": [],
+  "notes": "Impresión 3D farmacéutica (MED-U Prod / MED-U Ink), originada entre la Universidad de Montpellier y el CHU de Nîmes. No hay evidencia clara de ventas: se omite 'mk'. Sin rondas verificadas (cupo de WebSearch agotado).",
+  "fuentes": [
+   "https://www.mb-therapeutics.com/",
+   "https://www.mb-therapeutics.com/a-propos",
+   "https://www.mb-therapeutics.com/med-u-prod"
+  ]
+ },
+ {
+  "n": "Time is Brain",
+  "match": "notfound",
+  "notes": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; timeisbrain.es/.com y otras variantes no responden.",
+  "fuentes": []
+ },
+ {
+  "n": "Akrivision",
+  "match": "notfound",
+  "notes": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; akrivision.com/.fr/-technologies.com no responden.",
+  "fuentes": []
+ },
+ {
+  "n": "Rosetta Omics",
+  "match": "sure",
+  "w": "https://rosetta-omics.com/",
+  "w_src": "https://rosetta-omics.com/",
+  "fos": [
+   {
+    "n": "Wahid Awad",
+    "role": "fundador y CEO",
+    "src": "https://rosetta-omics.com/team",
+    "li": "https://www.linkedin.com/in/wahidawad/",
+    "li_src": "https://rosetta-omics.com/team"
+   }
+  ],
+  "fin": [],
+  "notes": "París. La web dice que la empresa nació como proyecto del Executive MBA de ESCP, que el fundador la había 'empezado' un mes antes de mayo de 2022 y que se 'lanzó oficialmente en 2023': no se pone año por la ambigüedad. Sin rondas ni producto en mercado verificados.",
+  "fuentes": [
+   "https://rosetta-omics.com/",
+   "https://rosetta-omics.com/about",
+   "https://rosetta-omics.com/team"
+  ]
+ },
+ {
+  "n": "MPC Therapeutics",
+  "match": "sure",
+  "w": "https://www.mpc-therapeutics.com/",
+  "w_src": "https://www.mpc-therapeutics.com/",
+  "y": "2020",
+  "y_src": "https://www.mpc-therapeutics.com/copie-de-about-us",
+  "fos": [
+   {
+    "n": "Ben Perry",
+    "role": "cofundador (miembro del consejo)",
+    "src": "https://www.mpc-therapeutics.com/copie-de-about-us"
+   }
+  ],
+  "fin": [],
+  "notes": "Spin-out de la Universidad de Ginebra. La web no llama fundador al CEO Raphaël Martinou ni al CSO Jean-Claude Martinou; solo dice que Ben Perry cofundó MPC. Lanzamiento comercial de MitoStem (ene 2026) como producto para investigación/terapia celular, no producto sanitario: se omite 'mk'. Sin LinkedIn de fundadores en la web.",
+  "fuentes": [
+   "https://www.mpc-therapeutics.com/",
+   "https://www.mpc-therapeutics.com/copie-de-about-us",
+   "https://www.mpc-therapeutics.com/press-release-mitostem-car-t-enhancer-jan-2026"
+  ]
+ },
+ {
+  "n": "En Carta Diagnostics",
+  "match": "sure",
+  "w": "https://www.encarta.bio/",
+  "w_src": "https://www.encarta.bio/",
+  "y": "2022",
+  "y_src": "https://www.encarta.bio/fdabreakthrough",
+  "fos": [
+   {
+    "n": "Guillaume Horreard",
+    "role": "cofundador y CEO",
+    "src": "https://www.encarta.bio/fdabreakthrough"
+   },
+   {
+    "n": "Margot Karlikow",
+    "role": "cofundadora y CTO",
+    "src": "https://www.encarta.bio/fdabreakthrough"
+   },
+   {
+    "n": "Alex Green",
+    "role": "cofundador",
+    "src": "https://www.encarta.bio/a-propos"
+   },
+   {
+    "n": "Keith Pardee",
+    "role": "cofundador",
+    "src": "https://www.encarta.bio/a-propos"
+   },
+   {
+    "n": "Maxence Amory",
+    "role": "cofundador y asesor estratégico",
+    "src": "https://www.encarta.bio/l%C3%A9quipe"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (liderada por CentraleSupélec Venture)",
+    "a": "€1.5 million",
+    "d": "2024-05",
+    "src": "https://www.encarta.bio/a-propos"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.encarta.bio/fdabreakthrough",
+  "mk_note": "EC Pocket Lyme con FDA Breakthrough Device Designation (ene 2026); lista de espera, aún sin comercializar",
+  "notes": "La subvención DARPA de $17.7M (SPITFIRE, nov 2023) se concedió a los cofundadores Green y Pardee, no a la empresa: no se incluye en 'fin'. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.encarta.bio/",
+   "https://www.encarta.bio/a-propos",
+   "https://www.encarta.bio/l%C3%A9quipe",
+   "https://www.encarta.bio/fdabreakthrough",
+   "https://www.encarta.bio/nos-produits"
+  ]
+ },
+ {
+  "n": "Violet Pharmaceuticals",
+  "match": "sure",
+  "w": "https://violet-pharmaceuticals.com/",
+  "w_src": "https://violet-pharmaceuticals.com/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "subvenciones no dilutivas (acumulado)",
+    "a": "+1m€",
+    "d": "",
+    "src": "https://violet-pharmaceuticals.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://violet-pharmaceuticals.com/",
+  "mk_note": "preclínico (modelos de cáncer metastásico)",
+  "notes": "Spin-off del Hospital del Mar Research Institute (Barcelona). La web describe terapias de ARNm; el lote dice 'Nanotechnology'. Sin año, fundadores ni fecha de las subvenciones en la web.",
+  "fuentes": [
+   "https://violet-pharmaceuticals.com/",
+   "https://violet-pharmaceuticals.com/contact/",
+   "https://violet-pharmaceuticals.com/services/"
+  ]
+ },
+ {
+  "n": "CleanOS",
+  "match": "notfound",
+  "notes": "No verificado: el cupo de WebSearch del turno se agotó antes de llegar a esta startup y la ficha BioExpert exige login; cleanos.com es un dominio aparcado; cleanos.it/.eu no responden.",
+  "fuentes": []
+ }
+]

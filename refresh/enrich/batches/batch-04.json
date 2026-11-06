@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Aligned Bio",
+  "c": "Sweden",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Single molecule precision for any benchtop NGS instrument? ",
+  "d": "12 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/aligned-bio/"
+ },
+ {
+  "n": "Captain T Cell",
+  "c": "Germany",
+  "s": [
+   "Oncology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,300,000",
+  "t": "The CAR-T alternative for solid tumours ",
+  "d": "11 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/captain-t-cell-gmbh/"
+ },
+ {
+  "n": "Dheart",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€650,000",
+  "t": "Is an 80% reduction in response time to cardiac events possible? ",
+  "d": "10 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/"
+ },
+ {
+  "n": "Loutkar Robotics",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€500,000",
+  "t": "Modular Mobility Assistance for Neurological Injury",
+  "d": "9 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/loutkar-robotics-s-l/"
+ },
+ {
+  "n": "IRM.Life",
+  "c": "Belgium",
+  "s": [
+   "Health Administration",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Wireless powering of medical devices ",
+  "d": "2 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nicola-bv-irm-life/"
+ },
+ {
+  "n": "Promethenz",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Nanotechnology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Producing chemotherapeutics at the tumour site ",
+  "d": "1 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/promethenz/"
+ },
+ {
+  "n": "Loma Therapeutics",
+  "c": "Denmark",
+  "s": [
+   "Oncology",
+   "Gene Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Broader, stronger protection against HPV+ cancers ",
+  "d": "29 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/loma-therapeutics/"
+ },
+ {
+  "n": "CGenetix",
+  "c": "France",
+  "s": [
+   "Nephrology",
+   "Diagnostics"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€3,500,000",
+  "t": "Quick, non-invasive organ rejection screening? ",
+  "d": "27 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cgenetix-2/"
+ },
+ {
+  "n": "Protevo",
+  "c": "Germany",
+  "s": [
+   "Immunology",
+   "Synthetic Biology"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,000,000",
+  "t": "Making antibody production scalable and affordable ",
+  "d": "27 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/protevo-bio/"
+ },
+ {
+  "n": "MIMA Technologies",
+  "c": "Greece",
+  "s": [
+   "Oncology",
+   "Medical Imaging"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,200,000",
+  "t": "Breast cancer screening without the pain and radiation ",
+  "d": "25 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mima-technologies-p-c/"
+ },
+ {
+  "n": "Criam Knowledge",
+  "c": "Portugal",
+  "s": [
+   "Infectious Diseases",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Point-of-care blood typing in under 5 minutes",
+  "d": "22 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/criam-knowledge-lda/"
+ },
+ {
+  "n": "Famba",
+  "c": "Spain",
+  "s": [
+   "Infectious Diseases",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€500,000",
+  "t": "Moving from reaction to prediction of global disease outbreaks",
+  "d": "21 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/global-health-innovative-solutions-ghis/"
+ },
+ {
+  "n": "Novepa",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "The combined statin therapy of the future?",
+  "d": "21 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/novepa-therapeutics-sl/"
+ },
+ {
+  "n": "Humanithics",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Medical Devices"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,300,000",
+  "t": "Genetic identification in minutes",
+  "d": "20 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/humanithics-dnaid/"
+ },
+ {
+  "n": "Lucky Loop",
+  "c": "Sweden",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€200,000",
+  "t": "Diagnosing Pancreating Cancer in Time",
+  "d": "19 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/lucky-loop-medical/"
+ },
+ {
+  "n": "3dthinks",
+  "c": "Spain",
+  "s": [
+   "Endocrinology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€400,000",
+  "t": "Pocket-sized continuous cortisol monitoring",
+  "d": "18 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/3dthinks/"
+ },
+ {
+  "n": "Iguana Biotechnology",
+  "c": "Germany",
+  "s": [
+   "Gastroenterology",
+   "Vaccines"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€4,000,000",
+  "t": "Protection against multiple gastrointestinal conditions?",
+  "d": "18 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/iguana-biotechnology-gmbh/"
+ },
+ {
+  "n": "Aspivix",
+  "c": "Switzerland",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€9,000,000",
+  "t": "Painless transcervical procedures?",
+  "d": "15 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/aspivix-sa-2/"
+ },
+ {
+  "n": "Meliodays",
+  "c": "Germany",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,500,000",
+  "t": "A year without period pain?",
+  "d": "15 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/meliodays-medical-gmbh/"
+ },
+ {
+  "n": "Luminara",
+  "c": "Spain",
+  "s": [
+   "Opthalmology",
+   "Synthetic Biology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€700,000",
+  "t": "A disease-modifying treatment for all retinitis pigmentosa patients?",
+  "d": "14 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/luminara-therapeutics/"
+ },
+ {
+  "n": "Cohesives",
+  "c": "France",
+  "s": [
+   "Trauma & Surgery",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "The end of surgical suture leaks?",
+  "d": "14 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cohesives/"
+ },
+ {
+  "n": "Regenosca",
+  "c": "Switzerland",
+  "s": [
+   "Trauma & Surgery",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "A regenerative implant for soft tissue repair?",
+  "d": "12 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/regenosca/"
+ },
+ {
+  "n": "CellFlow",
+  "c": "Spain",
+  "s": [
+   "Orthopaedics",
+   "Regenerative Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "mL-scale blood separation without a centrifuge?",
+  "d": "11 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cellflow-s-l/"
+ }
+]

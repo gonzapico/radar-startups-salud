@@ -1,0 +1,324 @@
+[
+ {
+  "n": "T-heart",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€8,000,000",
+  "t": "Tricuspid valve repacement in one simple step",
+  "d": "20 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/t-heart-sas/"
+ },
+ {
+  "n": "a-gO",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Preventive Medicine"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,500,000",
+  "t": "Measuring brain health from a five-minute walk",
+  "d": "17 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/a-go/"
+ },
+ {
+  "n": "Samira",
+  "c": "Spain",
+  "s": [
+   "Respiratory Diseases",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€500,000",
+  "t": "Improving asthma outcomes with VR and video games?",
+  "d": "15 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/samira-dtx-s-l/"
+ },
+ {
+  "n": "Ispiron",
+  "c": "France",
+  "s": [
+   "Transversal",
+   "Synthetic Biology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Compressing 1000L of biomanufacturing into a 25L smart bioreactor?",
+  "d": "14 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ispiron/"
+ },
+ {
+  "n": "Augmenteeth",
+  "c": "France",
+  "s": [
+   "Dentistry",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,000,000",
+  "t": "Improving the accuracy and safety of dental surgery with mixed reality",
+  "d": "14 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/augmenteeth/"
+ },
+ {
+  "n": "Procope",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "An artificial heart for all shapes and sizes",
+  "d": "10 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/procope-medicals-2/"
+ },
+ {
+  "n": "Kiur",
+  "c": "Spain",
+  "s": [
+   "Elderly Care",
+   "Artifical Intelligence"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Faster healing and fewer infections with AI-driven chronic wound management",
+  "d": "10 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kiur-healthcare-s-l/"
+ },
+ {
+  "n": "VG2D Pharma",
+  "c": "France",
+  "s": [
+   "Respiratory Diseases",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€700,000",
+  "t": "A Cystic Fibrosis (CF) treatment that addresses the root cause and the symptoms",
+  "d": "9 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vg2d-pharma/"
+ },
+ {
+  "n": "Ansana",
+  "c": "Netherlands",
+  "s": [
+   "Trauma & Surgery",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€600,000",
+  "t": "Reducing OR utilization and throughput inefficiencies",
+  "d": "9 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ansana-b-v/"
+ },
+ {
+  "n": "BrainOmega",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Combining molecular and evironmental simulation in drug discovery",
+  "d": "7 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/brainomega/"
+ },
+ {
+  "n": "Lifesome",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Nanotechnology"
+  ],
+  "st": "Proptotyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "A nanocarrier with intrinsic antitumoural activity",
+  "d": "6 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/lifesome/"
+ },
+ {
+  "n": "New Leap",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€250,000",
+  "t": "Reproducible psilocybin for next generation mental health treatments",
+  "d": "6 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/newleap-biotech-s-l/"
+ },
+ {
+  "n": "FatrixGel",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Drug Discovery"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,600,000",
+  "t": "Human-Derived Extracellular Matrices for Drug Discovery",
+  "d": "29 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fatrixgel/"
+ },
+ {
+  "n": "kurae health",
+  "c": "Spain",
+  "s": [
+   "Dermatology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€800,000",
+  "t": "Remote visual monitoring of diabetic foot ulcers",
+  "d": "26 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kurae-health/"
+ },
+ {
+  "n": "Biometriks",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,500,000",
+  "t": "Healing the brain with neuromodulation",
+  "d": "23 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biometriks-health/"
+ },
+ {
+  "n": "Terapet",
+  "c": "Switzerland",
+  "s": [
+   "Oncology",
+   "Medial Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€5,000,000",
+  "t": "Whole body PET scans for a fraction of the time and cost",
+  "d": "19 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/terapet/"
+ },
+ {
+  "n": "HD Immune",
+  "c": "Austria",
+  "s": [
+   "Neurology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "Are antibodies the answer to curing Huntington's?",
+  "d": "18 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/hd-immune-gmbh/"
+ },
+ {
+  "n": "Allogenica",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Engineering T cells at the precursor stage for better safety, efficacy and durability",
+  "d": "18 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/allogenica-2/"
+ },
+ {
+  "n": "Start Tric 🖖",
+  "c": "Italy",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "A tailored transcatheter solution to tricuspid regurgitation?",
+  "d": "17 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/startric/"
+ },
+ {
+  "n": "Fecundis",
+  "c": "Spain",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,500,000",
+  "t": "Activating sperm cells to improve IVF success rates",
+  "d": "16 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fecundis-lab-2/"
+ },
+ {
+  "n": "Microomics",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Genomics"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Real-world interpretation of microbiome data",
+  "d": "16 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/microomics-systems-s-l/"
+ },
+ {
+  "n": "See2Cure",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Nanotechnology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Making solid tumours visible down to a millimetre scale",
+  "d": "15 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/see2cure/"
+ },
+ {
+  "n": "MoAskin Therapeutics",
+  "c": "Spain",
+  "s": [
+   "Dermatology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Treating psoriasis without broad immunosuppresion or side effects",
+  "d": "15 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/moaskin-therapeutics/"
+ }
+]

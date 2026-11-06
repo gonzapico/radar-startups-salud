@@ -2,9 +2,11 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/jsvectormap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.6.0/dist/maps/world.js"></script>
 <style>
-/* Layout: registro clínico. Cabecera tipo ficha de laboratorio, barra de filtros pegajosa,
-   rejilla de tarjetas con regla superior en vez de sombra. */
+/* Layout: cuaderno de laboratorio. Cabecera con el "pulso" mensual del radar, panel de instrumentos
+   (atlas por país + nube de especialidades), barra de filtros pegajosa y rejilla de fichas con regla superior. */
 :root {
   --paper: #f3f5f1;
   --paper-2: #e9ede7;
@@ -17,7 +19,17 @@
   --accent-ink: #ffffff;
   --digital: #b9521c;
   --digital-soft: #f5e3d7;
+  --tech: #2d5f8a;
+  --tech-soft: #dde8f1;
+  --ok: #2f7d4f;
+  --ok-soft: #dcefe2;
   --tag: #dfe7e2;
+  --map-0: #dfe5e0;
+  --map-1: #bcd3c9;
+  --map-2: #8fbaa9;
+  --map-3: #5f9d87;
+  --map-4: #2f7a63;
+  --map-sea: #f3f5f1;
   --display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", Roboto, sans-serif;
   --mono: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
@@ -26,13 +38,19 @@
   :root:not([data-theme="light"]) {
     --paper: #0f1513; --paper-2: #161e1b; --ink: #e5ece8; --ink-2: #a3b0aa; --ink-3: #6f7d77;
     --rule: #26302c; --rule-strong: #46544e; --accent: #5fc5a6; --accent-ink: #0b1411;
-    --digital: #f0924f; --digital-soft: #3a2316; --tag: #22302a; color-scheme: dark;
+    --digital: #f0924f; --digital-soft: #3a2316; --tech: #7fb3e0; --tech-soft: #1b2d3d;
+    --ok: #6fcf93; --ok-soft: #173023; --tag: #22302a;
+    --map-0: #1f2824; --map-1: #26443a; --map-2: #2f6350; --map-3: #3f8a6f; --map-4: #5fc5a6; --map-sea: #0f1513;
+    color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #0f1513; --paper-2: #161e1b; --ink: #e5ece8; --ink-2: #a3b0aa; --ink-3: #6f7d77;
   --rule: #26302c; --rule-strong: #46544e; --accent: #5fc5a6; --accent-ink: #0b1411;
-  --digital: #f0924f; --digital-soft: #3a2316; --tag: #22302a; color-scheme: dark;
+  --digital: #f0924f; --digital-soft: #3a2316; --tech: #7fb3e0; --tech-soft: #1b2d3d;
+  --ok: #6fcf93; --ok-soft: #173023; --tag: #22302a;
+  --map-0: #1f2824; --map-1: #26443a; --map-2: #2f6350; --map-3: #3f8a6f; --map-4: #5fc5a6; --map-sea: #0f1513;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body { background: var(--paper); color: var(--ink); font: 15px/1.5 var(--body); margin: 0; }
@@ -40,14 +58,76 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 a { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-/* Masthead */
-.mast { padding-block: 28px 18px; border-bottom: 2px solid var(--ink); display: grid; gap: 14px; }
-.mast-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+button { font-family: inherit; }
 .eyebrow { font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+
+/* Masthead + pulso */
+.mast { padding-block: 28px 0; border-bottom: 2px solid var(--ink); display: grid; gap: 14px; }
+.mast-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
 h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02em; margin: 6px 0 0; text-wrap: balance; }
 .mast-meta { display: flex; flex-wrap: wrap; gap: 6px 22px; font: 400 12.5px/1.4 var(--mono); color: var(--ink-2); }
 .mast-meta b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+.pulse { display: grid; grid-template-columns: auto 1fr; gap: 0 18px; align-items: end; padding-bottom: 12px; }
+.pulse-label { font: 500 11px/1.3 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); padding-bottom: 6px; }
+.pulse-label b { display: block; font: 600 22px/1 var(--display); letter-spacing: -.01em; color: var(--ink); text-transform: none; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.pulse-label small { display: block; font: 400 10.5px/1.4 var(--mono); letter-spacing: 0; text-transform: none; color: var(--ink-3); margin-top: 2px; }
+.pulse svg { width: 100%; height: 64px; display: block; overflow: visible; min-width: 0; }
+.pulse .line { fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.pulse .area { fill: var(--accent); opacity: .1; }
+.pulse .grid { stroke: var(--rule); stroke-width: 1; }
+.pulse .tick { font: 400 10px var(--mono); fill: var(--ink-3); }
+.pulse .dot { fill: var(--accent); }
+.pulse .dot-ring { fill: none; stroke: var(--accent); stroke-width: 1; opacity: .5; }
+@media (max-width: 640px) { .pulse { grid-template-columns: 1fr; gap: 6px; } .pulse svg { height: 52px; } }
+
+/* Panel de instrumentos */
+.panel { border-bottom: 1px solid var(--rule); }
+.panel-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-block: 12px 4px; }
+.panel-head .eyebrow { display: flex; align-items: center; gap: 10px; }
+.panel-toggle { border: 0; background: transparent; color: var(--ink-2); font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; cursor: pointer; padding: 6px 0; text-decoration: underline; text-underline-offset: 4px; }
+.panel-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px 28px; padding-block: 6px 20px; }
+.panel-grid[hidden] { display: none; }
+@media (max-width: 900px) { .panel-grid { grid-template-columns: 1fr; } }
+.module { min-width: 0; display: grid; gap: 10px; align-content: start; }
+.module-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 14px; }
+.module-head h2 { margin: 0; font: 600 18px/1.2 var(--display); letter-spacing: -.01em; }
+.module-head .hint { font: 400 11.5px/1.4 var(--mono); color: var(--ink-3); }
+.atlas { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 12px; }
+@media (max-width: 560px) { .atlas { grid-template-columns: 1fr; } }
+.map-box { position: relative; height: 340px; min-width: 0; background: var(--map-sea); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+@media (max-width: 900px) { .map-box { height: 300px; } }
+@media (max-width: 560px) { .map-box { height: 250px; } }
+.map-box .fallback { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; text-align: center; color: var(--ink-2); font-size: 13px; }
+.map-tools { position: absolute; left: 8px; bottom: 8px; display: flex; gap: 6px; z-index: 2; }
+.map-tools button { border: 1px solid var(--rule-strong); background: var(--paper); color: var(--ink-2); font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 6px 8px; border-radius: 3px; cursor: pointer; }
+.map-tools button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.legend { position: absolute; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 4px; font: 400 10px/1 var(--mono); color: var(--ink-2); z-index: 2; }
+.legend i { display: inline-block; width: 14px; height: 8px; border-radius: 1px; }
+.rank { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; align-content: start; max-height: 340px; overflow: auto; }
+@media (max-width: 900px) { .rank { max-height: 300px; } }
+.rank li { display: grid; grid-template-columns: 1fr auto; gap: 0 8px; align-items: center; }
+.rank button { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; width: 100%; border: 0; background: transparent; color: var(--ink); padding: 3px 4px; font: 400 12px/1.3 var(--body); cursor: pointer; text-align: left; border-radius: 2px; }
+.rank button:hover { background: var(--paper-2); }
+.rank button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.rank .bar { position: relative; display: block; height: 3px; background: var(--rule); margin: 0 4px 2px; border-radius: 1px; overflow: hidden; }
+.rank .bar i { position: absolute; inset: 0 auto 0 0; background: var(--accent); width: var(--w, 0%); transition: width .35s ease; }
+.rank button[aria-pressed="true"] + .bar i { background: var(--paper); }
+.rank .n { font: 500 11.5px/1 var(--mono); font-variant-numeric: tabular-nums; }
+.rank .muted { color: var(--ink-3); }
+
+/* Nube de especialidades */
+.cloud { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 4px; padding: 10px 6px; min-height: 240px; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper-2); }
+.cloud button { border: 0; background: transparent; color: var(--ink); font-family: var(--display); font-weight: 500; line-height: 1.05; letter-spacing: -.01em; padding: 2px 6px; border-radius: 3px; cursor: pointer; white-space: nowrap; transition: font-size .45s cubic-bezier(.2,.8,.2,1), opacity .45s ease, color .3s ease, background .3s ease, padding .45s ease; font-size: var(--fs, 13px); opacity: var(--op, 1); }
+.cloud button.tech { color: var(--tech); }
+.cloud button:hover { background: var(--paper); }
+.cloud button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.cloud button.tech[aria-pressed="true"] { background: var(--tech); color: var(--paper); }
+.cloud button .n { font: 400 .62em/1 var(--mono); color: var(--ink-3); margin-left: 3px; vertical-align: 2px; }
+.cloud button[aria-pressed="true"] .n { color: inherit; opacity: .7; }
+.cloud button.off { pointer-events: none; }
+.cloud-key { display: flex; flex-wrap: wrap; gap: 4px 14px; font: 400 11px/1.4 var(--mono); color: var(--ink-3); }
+.cloud-key i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; background: var(--ink); }
+.cloud-key i.tech { background: var(--tech); }
 
 /* Campañas */
 .camps { border-bottom: 1px solid var(--rule); }
@@ -62,7 +142,7 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 .camp .t { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
 .camp .d { font: 400 11px/1.4 var(--mono); color: var(--ink-3); }
 
-/* Toolbar */
+/* Barra de filtros */
 .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding-block: 10px; }
 .search { flex: 1 1 240px; min-width: 0; display: flex; align-items: center; gap: 8px; border: 1px solid var(--rule-strong); background: var(--paper-2); border-radius: 3px; padding: 0 10px; }
@@ -78,9 +158,17 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 .clear { border: 0; background: transparent; color: var(--ink-2); font: 500 12.5px/1 var(--body); padding: 9px 6px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .clear[hidden] { display: none; }
 
-/* Resultado */
+/* Estado y chips de filtros activos */
 .status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; padding-block: 14px 4px; font: 400 12.5px/1.4 var(--mono); color: var(--ink-2); }
 .status b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; padding-block: 4px 6px; }
+.chips:empty { display: none; }
+.chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--rule-strong); background: var(--paper-2); color: var(--ink); font: 500 11.5px/1 var(--body); padding: 6px 8px; border-radius: 999px; cursor: pointer; }
+.chip:hover { border-color: var(--ink); }
+.chip .x { font: 500 12px/1 var(--mono); color: var(--ink-3); }
+.chip.tech { border-color: var(--tech); color: var(--tech); }
+
+/* Fichas */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; padding-block: 10px 48px; }
 .card { border-top: 1.5px solid var(--ink); padding: 12px 0 14px; display: grid; gap: 8px; align-content: start; min-width: 0; }
 .card.is-digital { border-top-color: var(--digital); }
@@ -88,13 +176,27 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 .card h2 { margin: 0; font: 600 20px/1.15 var(--display); letter-spacing: -.01em; }
 .card h2 a { color: inherit; text-decoration: none; }
 .card h2 a:hover { color: var(--accent); }
-.src { flex: none; font: 500 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-top: 5px; }
+.card-links { display: flex; gap: 8px; align-items: center; flex: none; margin-top: 4px; }
+.src { font: 500 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.web { font: 500 10px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 3px 5px; border-radius: 2px; }
 .card .pitch { margin: 0; color: var(--ink); font-size: 14px; line-height: 1.45; }
 .card .where { font: 400 12px/1.4 var(--mono); color: var(--ink-2); }
 .card .where span + span::before { content: " · "; color: var(--ink-3); }
+.card .where a { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
 .tags { display: flex; flex-wrap: wrap; gap: 5px; }
-.tag { font: 500 11px/1 var(--body); padding: 5px 7px; border-radius: 2px; background: var(--tag); color: var(--ink-2); }
-.tag.dg { background: var(--digital-soft); color: var(--digital); }
+.tag { font: 500 11px/1 var(--body); padding: 5px 7px; border-radius: 2px; background: var(--tag); color: var(--ink-2); border: 0; cursor: pointer; }
+.tag.tech { background: var(--tech-soft); color: var(--tech); }
+.tag.dg { background: var(--digital-soft); color: var(--digital); cursor: default; }
+.tag:hover:not(.dg) { outline: 1px solid currentColor; }
+.enr { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); line-height: 1.45; }
+.enr a { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+.enr .k { font: 500 10px/1.6 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-right: 6px; }
+.enr .li { display: inline-block; width: 12px; height: 12px; vertical-align: -2px; margin-left: 2px; color: var(--tech); }
+.enr .li svg { width: 12px; height: 12px; display: block; }
+.enr .note { font-style: italic; color: var(--ink-3); }
+.mk { display: inline-block; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-radius: 2px; text-decoration: none; }
+.mk.yes { background: var(--ok-soft); color: var(--ok); }
+.mk.no { background: var(--tag); color: var(--ink-2); }
 .card-foot { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 2px; }
 .fund { font: 500 16px/1 var(--mono); font-variant-numeric: tabular-nums; color: var(--ink); }
 .fund.none { color: var(--ink-3); font-size: 12px; }
@@ -103,14 +205,23 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 .more { display: block; margin: 0 auto 56px; border: 1px solid var(--rule-strong); background: var(--paper-2); color: var(--ink); font: 500 13px/1 var(--body); padding: 12px 20px; border-radius: 3px; cursor: pointer; }
 .more[hidden] { display: none; }
 .foot { border-top: 1px solid var(--rule); padding-block: 14px 28px; font: 400 11.5px/1.5 var(--mono); color: var(--ink-3); }
-@media (max-width: 520px) {
-  .sel select { max-width: 150px; }
-  .card h2 { font-size: 18px; }
-}
+@media (max-width: 520px) { .sel select { max-width: 150px; } .card h2 { font-size: 18px; } }
 @media (prefers-reduced-motion: no-preference) {
   .card { animation: in .25s ease both; }
   @keyframes in { from { opacity: .35; transform: translateY(3px); } to { opacity: 1; transform: none; } }
 }
+@media (prefers-reduced-motion: reduce) { .cloud button, .rank .bar i { transition: none; } }
+
+/* jsvectormap (CSS propio, la librería no puede cargar hojas externas) */
+.jvm-container { touch-action: none; position: relative; overflow: hidden; height: 100%; width: 100%; }
+.jvm-container svg { touch-action: none; }
+.jvm-container image, .jvm-container text, .jvm-zoomin, .jvm-zoomout { user-select: none; }
+.jvm-tooltip { position: absolute; display: none; z-index: 20; background: var(--ink); color: var(--paper); font: 500 11.5px/1.4 var(--mono); padding: 5px 8px; border-radius: 3px; white-space: nowrap; box-shadow: 0 2px 10px rgba(0,0,0,.25); pointer-events: none; }
+.jvm-tooltip.active { display: block; }
+.jvm-zoom-btn { position: absolute; left: 8px; width: 24px; height: 24px; border-radius: 3px; background: var(--paper); border: 1px solid var(--rule-strong); color: var(--ink); font: 500 15px/22px var(--mono); text-align: center; cursor: pointer; box-sizing: border-box; z-index: 2; }
+.jvm-zoom-btn.jvm-zoomin { top: 8px; }
+.jvm-zoom-btn.jvm-zoomout { top: 36px; }
+.jvm-region { transition: fill .35s ease; }
 </style>
 
 <header class="wrap mast">
@@ -119,11 +230,41 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
       <div class="eyebrow">Registro privado · salud digital, biotech, medtech</div>
       <h1>Radar de startups de salud</h1>
     </div>
-    <div class="mast-meta" id="meta">
-      <span>cargando…</span>
-    </div>
+    <div class="mast-meta" id="meta"><span>cargando…</span></div>
+  </div>
+  <div class="pulse">
+    <div class="pulse-label">Pulso<b id="pulse-n">—</b><small id="pulse-sub">fichas por mes · 36 meses</small></div>
+    <svg id="pulse" viewBox="0 0 720 64" preserveAspectRatio="none" aria-label="Fichas nuevas por mes"></svg>
   </div>
 </header>
+
+<section class="wrap panel">
+  <div class="panel-head">
+    <div class="eyebrow">Instrumentos · haz clic en un país o una especialidad para filtrar</div>
+    <button type="button" class="panel-toggle" id="panel-toggle" aria-expanded="true">Ocultar</button>
+  </div>
+  <div class="panel-grid" id="panel">
+    <div class="module">
+      <div class="module-head"><h2>Atlas</h2><span class="hint" id="atlas-hint"></span></div>
+      <div class="atlas">
+        <div class="map-box" id="map-box">
+          <div id="map" style="height:100%"></div>
+          <div class="map-tools">
+            <button type="button" id="focus-eu" aria-pressed="true">Europa</button>
+            <button type="button" id="focus-world" aria-pressed="false">Mundo</button>
+          </div>
+          <div class="legend" id="legend"></div>
+        </div>
+        <ol class="rank" id="rank"></ol>
+      </div>
+    </div>
+    <div class="module">
+      <div class="module-head"><h2>Especialidades</h2><span class="hint" id="cloud-hint"></span></div>
+      <div class="cloud" id="cloud"></div>
+      <div class="cloud-key"><span><i></i>Área clínica</span><span><i class="tech"></i>Tecnología / plataforma</span><span>Tamaño = nº de startups; al seleccionar, el resto se reagrupa por coincidencia</span></div>
+    </div>
+  </div>
+</section>
 
 <section class="wrap">
   <details class="camps" id="camps" hidden>
@@ -136,7 +277,7 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
   <div class="wrap">
     <label class="search" for="q">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="m10.5 10.5 3.5 3.5"/></svg>
-      <input id="q" type="search" placeholder="Buscar nombre, pitch, sector, país…" autocomplete="off">
+      <input id="q" type="search" placeholder="Buscar nombre, pitch, sector, país, fundador…" autocomplete="off">
     </label>
     <div class="seg" role="group" aria-label="Tipo">
       <button type="button" id="seg-all" aria-pressed="true">Todas</button>
@@ -144,13 +285,14 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
     </div>
     <div class="sel"><select id="country" aria-label="País"><option value="">Todos los países</option></select></div>
     <div class="sel"><select id="src" aria-label="Fuente"><option value="">Ambas fuentes</option><option value="BioExpert">BioExpert</option><option value="StartUp Health">StartUp Health</option></select></div>
-    <div class="sel"><select id="sort" aria-label="Orden"><option value="recent">Más reciente</option><option value="round">Mayor ronda</option><option value="az">A – Z</option></select></div>
+    <div class="sel"><select id="sort" aria-label="Orden"><option value="recent">Más reciente</option><option value="round">Mayor ronda</option><option value="az">A – Z</option><option value="founded">Más antigua (fundación)</option></select></div>
     <button type="button" class="clear" id="clear" hidden>Limpiar filtros</button>
   </div>
 </div>
 
 <main class="wrap">
   <div class="status"><span id="count">—</span><span id="hint"></span></div>
+  <div class="chips" id="chips"></div>
   <div class="grid" id="grid"></div>
   <button type="button" class="more" id="more" hidden>Mostrar más</button>
 </main>
@@ -159,14 +301,22 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
 
 <script>
 (function () {
+  'use strict';
   const $ = (id) => document.getElementById(id);
-  const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
-                   ene: 0, abr: 3, ago: 7, dic: 11 };
-  const COUNTRY_FIX = { 'uk': 'United Kingdom', 'united kingdom': 'United Kingdom', 'usa': 'USA', 'us': 'USA', 'united states': 'USA' };
+  const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11, ene: 0, abr: 3, ago: 7, dic: 11 };
+  const MONTH_ES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const COUNTRY_FIX = { 'uk': 'United Kingdom', 'united kingdom': 'United Kingdom', 'united kingdom ': 'United Kingdom', 'usa': 'USA', 'us': 'USA', 'united states': 'USA', 'the netherlands': 'Netherlands' };
+  const ISO = { 'Spain': 'ES', 'France': 'FR', 'Switzerland': 'CH', 'Italy': 'IT', 'Netherlands': 'NL', 'United Kingdom': 'GB', 'Germany': 'DE', 'Sweden': 'SE', 'USA': 'US', 'Austria': 'AT', 'Ireland': 'IE', 'Belgium': 'BE', 'Denmark': 'DK', 'Poland': 'PL', 'Portugal': 'PT', 'Greece': 'GR', 'Finland': 'FI', 'Norway': 'NO', 'Croatia': 'HR', 'Malta': 'MT', 'Cyprus': 'CY', 'South Africa': 'ZA', 'Estonia': 'EE', 'Luxembourg': 'LU', 'Hungary': 'HU', 'Brazil': 'BR', 'Israel': 'IL', 'Canada': 'CA', 'Australia': 'AU', 'India': 'IN', 'Czech Republic': 'CZ', 'Czechia': 'CZ', 'Romania': 'RO', 'Slovenia': 'SI', 'Slovakia': 'SK', 'Lithuania': 'LT', 'Latvia': 'LV', 'Iceland': 'IS', 'Turkey': 'TR', 'Türkiye': 'TR', 'Mexico': 'MX', 'Argentina': 'AR', 'Chile': 'CL', 'Colombia': 'CO', 'Japan': 'JP', 'China': 'CN', 'Singapore': 'SG', 'Serbia': 'RS', 'Bulgaria': 'BG', 'Ukraine': 'UA', 'United Arab Emirates': 'AE', 'Egypt': 'EG', 'Morocco': 'MA', 'New Zealand': 'NZ', 'South Korea': 'KR' };
+  const EUROPE = ['PT', 'ES', 'FR', 'GB', 'IE', 'DE', 'IT', 'SE', 'FI', 'NO', 'PL', 'GR', 'CY', 'EE'];
+  const SECTOR_FIX = { 'artifical intelligence': 'Artificial Intelligence', 'ai': 'Artificial Intelligence', 'opthalmology': 'Ophthalmology', 'gynecology': 'Gynaecology', 'medial devices': 'Medical Devices', 'medical device': 'Medical Devices', 'infectious disease': 'Infectious Diseases', 'respiratory disease': 'Respiratory Diseases', 'preventative medicine': 'Preventive Medicine', 'healthcare adminsitration': 'Health Administration', 'personalised medicine': 'Precision Medicine', 'in vitro': '' };
+  const TECH = new Set(['Medical Devices', 'Drug Discovery', 'Digital Health', 'Artificial Intelligence', 'Diagnostics', 'Drug Delivery', 'Cell Therapy', 'Gene Therapy', 'Genomics & Gene Therapy', 'Regenerative Medicine', 'Nanotechnology', 'Synthetic Biology', 'Bioengineering', 'Medical Imaging', 'Vaccines', 'Genomics', 'Biochemistry', 'Robotics', 'Drug Development', 'Therapeutics', 'Precision Medicine', 'Predictive Medicine', 'Preventive Medicine', 'Biotech', 'Microbiology', 'Pharmacology', 'Cancer Therapeutics', 'Food tech', 'Agritech']);
   const PAGE = 90;
-  let all = [], view = [], shown = PAGE;
-  const state = { q: '', digital: false, country: '', src: '', sort: 'recent' };
+  const NONE = '__none';
+  const state = { q: '', digital: false, country: '', src: '', sort: 'recent', tags: [] };
+  let all = [], view = [], shown = PAGE, map = null, mapReady = false, mapFocus = 'eu', cloudOrder = [], tagKind = {};
 
+  /* ---------- utilidades ---------- */
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
   function parseDate(d) {
     const m = /^(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})$/.exec((d || '').trim());
     if (!m) return 0;
@@ -175,129 +325,365 @@ h1 { font: 600 clamp(30px, 5vw, 46px)/1.02 var(--display); letter-spacing: -.02e
   }
   function parseAmount(f) {
     if (!f) return 0;
-    const s = f.replace(/\s/g, '');
     const mm = /([\d.,]+)\s*M/i.exec(f);
     if (mm) return parseFloat(mm[1].replace('.', '').replace(',', '.')) * 1e6;
-    const digits = s.replace(/[^\d]/g, '');
+    const digits = f.replace(/[^\d]/g, '');
     return digits ? +digits : 0;
   }
   function countries(c) {
-    return (c || '').split(/\s*[,/]\s*/).filter(Boolean).map((x) => COUNTRY_FIX[x.toLowerCase()] || x.replace(/kingdom/i, 'Kingdom'));
+    return (c || '').split(/\s*[,/]\s*/).map((x) => x.trim()).filter(Boolean)
+      .map((x) => COUNTRY_FIX[x.toLowerCase()] || x.replace(/kingdom/i, 'Kingdom'));
   }
-  function esc(s) { return String(s || '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
+  function sectors(s) {
+    const out = [];
+    (s || []).forEach((x) => {
+      const key = String(x).trim().replace(/\s+/g, ' ');
+      const fixed = SECTOR_FIX.hasOwnProperty(key.toLowerCase()) ? SECTOR_FIX[key.toLowerCase()] : key;
+      if (fixed && !out.includes(fixed)) out.push(fixed);
+    });
+    return out;
+  }
+  function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function isUrl(u) { return typeof u === 'string' && /^https?:\/\//.test(u); }
 
   function prep(s, i) {
-    s._i = i; s._t = parseDate(s.d); s._amt = parseAmount(s.f); s._cs = countries(s.c);
-    s._hay = [s.n, s.t, s.c, (s.s || []).join(' '), s.st, s.src, s.fo].join(' ').toLowerCase();
+    s._i = i; s._t = parseDate(s.d); s._amt = parseAmount(s.f);
+    s._cs = countries(s.c); if (!s._cs.length) s._cs = [NONE];
+    s._tags = sectors(s.s);
+    s._y = /^\d{4}$/.test(s.y || '') ? +s.y : 0;
+    s._hay = [s.n, s.t, s.c, s._tags.join(' '), s.st, s.src, s.fo, s.w, (s.fin || []).map((r) => (r.r || '') + ' ' + (r.a || '')).join(' ')].join(' ').toLowerCase();
     return s;
   }
 
-  function apply() {
+  /* ---------- filtrado (facetas) ---------- */
+  function passes(s, except) {
     const q = state.q.trim().toLowerCase();
-    view = all.filter((s) =>
-      (!state.digital || s.dg) &&
-      (!state.src || s.src === state.src) &&
-      (!state.country || s._cs.includes(state.country)) &&
-      (!q || s._hay.includes(q)));
+    if (except !== 'digital' && state.digital && !s.dg) return false;
+    if (except !== 'src' && state.src && s.src !== state.src) return false;
+    if (except !== 'country' && state.country && !s._cs.includes(state.country)) return false;
+    if (except !== 'tags' && state.tags.length && !state.tags.every((t) => s._tags.includes(t))) return false;
+    if (except !== 'q' && q && !s._hay.includes(q)) return false;
+    return true;
+  }
+  function filterSet(except) { return all.filter((s) => passes(s, except)); }
+
+  function apply() {
+    view = filterSet(null);
     if (state.sort === 'round') view.sort((a, b) => (b._amt - a._amt) || (b._t - a._t) || (a._i - b._i));
     else if (state.sort === 'az') view.sort((a, b) => a.n.localeCompare(b.n, 'es', { sensitivity: 'base' }));
+    else if (state.sort === 'founded') view.sort((a, b) => ((a._y || 9999) - (b._y || 9999)) || (b._t - a._t) || (a._i - b._i));
     else view.sort((a, b) => (b._t - a._t) || (a._i - b._i));
     shown = PAGE;
+    syncControls();
     render();
-    const active = q || state.digital || state.country || state.src;
-    $('clear').hidden = !active;
+    renderChips();
+    renderMap();
+    renderRank();
+    renderCloud();
+    renderPulse();
     save();
   }
 
+  /* ---------- fichas ---------- */
+  const LI_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3.4 6.2H1.2V15h2.2zM2.3 1.5a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zM15 9.6c0-2.9-1.5-4-3.5-4-1.2 0-2.1.6-2.5 1.3V6.2H6.8V15H9v-4.6c0-1.2.5-2 1.6-2s1.3 1 1.3 2V15H15z"/></svg>';
+  function srcLink(text, url, title) {
+    return isUrl(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener" title="${esc(title || 'Fuente')}">${text}</a>` : text;
+  }
   function card(s) {
-    const name = s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n);
-    const where = [s.c, s.st].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join('');
-    const tags = (s.s || []).map((x) => `<span class="tag">${esc(x)}</span>`).join('') + (s.dg ? '<span class="tag dg">Digital / IA</span>' : '');
+    const name = s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener" title="Ficha en la fuente">${esc(s.n)}</a>` : esc(s.n);
+    const web = isUrl(s.w) ? `<a class="web" href="${esc(s.w)}" target="_blank" rel="noopener" title="Web oficial">web ↗</a>` : '';
+    const where = [s.c ? `<span>${esc(s.c)}</span>` : '', s.st ? `<span>${esc(s.st)}</span>` : '', s.y ? `<span>${srcLink('fund. ' + esc(s.y), s.y_src, 'Fuente del año de fundación')}</span>` : ''].filter(Boolean).join('');
+    const tags = s._tags.map((x) => `<button type="button" class="tag${TECH.has(x) ? ' tech' : ''}" data-tag="${esc(x)}" title="Filtrar por ${esc(x)}">${esc(x)}</button>`).join('') + (s.dg ? '<span class="tag dg">Digital / IA</span>' : '');
+    const enr = [];
+    if (s.fos && s.fos.length) {
+      enr.push(`<div><span class="k">Fundadores</span>${s.fos.map((f) => srcLink(esc(f.n) + (f.role ? ` <span class="note">(${esc(f.role)})</span>` : ''), f.src, 'Fuente') + (isUrl(f.li) ? ` <a class="li" href="${esc(f.li)}" target="_blank" rel="noopener" title="LinkedIn (enlazado desde su web)">${LI_ICON}</a>` : '')).join(', ')}</div>`);
+    } else if (s.fo) {
+      enr.push(`<div><span class="k">Fundadores</span>${esc(s.fo)}</div>`);
+    }
+    if (s.fin && s.fin.length) {
+      enr.push(`<div><span class="k">Cerradas</span>${s.fin.map((r) => srcLink(esc([r.r, r.a, r.d].filter(Boolean).join(' ')), r.src, 'Fuente')).join(' · ')}</div>`);
+    }
+    if (s.mk === true || s.mk === false) {
+      const label = s.mk ? 'En mercado' : 'Sin producto en mercado';
+      const inner = `<span class="mk ${s.mk ? 'yes' : 'no'}">${label}${s.mk_note ? ' · ' + esc(s.mk_note) : ''}</span>`;
+      enr.push(`<div>${isUrl(s.mk_src) ? `<a href="${esc(s.mk_src)}" target="_blank" rel="noopener" title="Fuente" style="text-decoration:none">${inner}</a>` : inner}</div>`);
+    }
+    if (s.enr_notes) enr.push(`<div class="note">${esc(s.enr_notes)}</div>`);
     const fund = s.f ? `<span class="fund">${esc(s.f)}</span>` : '<span class="fund none">ronda no indicada</span>';
-    const extra = [s.y ? `fund. ${esc(s.y)}` : '', s.fo ? esc(s.fo) : ''].filter(Boolean).join(' · ');
     return `<article class="card${s.dg ? ' is-digital' : ''}">
-      <div class="card-head"><h2>${name}</h2><span class="src">${esc(s.src)}</span></div>
+      <div class="card-head"><h2>${name}</h2><div class="card-links">${web}<span class="src">${esc(s.src)}</span></div></div>
       ${s.t ? `<p class="pitch">${esc(s.t)}</p>` : ''}
       ${where ? `<div class="where">${where}</div>` : ''}
-      ${extra ? `<div class="where"><span>${extra}</span></div>` : ''}
       ${tags ? `<div class="tags">${tags}</div>` : ''}
+      ${enr.length ? `<div class="enr">${enr.join('')}</div>` : ''}
       <div class="card-foot">${fund}<span class="date">${esc(s.d)}</span></div>
     </article>`;
   }
-
   function render() {
     const grid = $('grid');
-    if (!view.length) {
-      grid.innerHTML = '<div class="empty">Ninguna startup coincide con estos filtros.</div>';
-    } else {
-      grid.innerHTML = view.slice(0, shown).map(card).join('');
-    }
+    grid.innerHTML = view.length ? view.slice(0, shown).map(card).join('') : '<div class="empty">Ninguna startup coincide con estos filtros.</div>';
     $('more').hidden = shown >= view.length;
     const total = all.length;
     $('count').innerHTML = view.length === total ? `<b>${total}</b> startups` : `<b>${view.length}</b> de ${total} startups`;
-    const dg = view.filter((s) => s.dg).length;
-    const be = view.filter((s) => s.src === 'BioExpert').length;
-    $('hint').textContent = `${dg} digital / IA · ${be} BioExpert · ${view.length - be} StartUp Health`;
+    const dg = view.filter((s) => s.dg).length, be = view.filter((s) => s.src === 'BioExpert').length;
+    const enr = view.filter((s) => s.w || s.y || s.fos || s.fin || s.mk === true || s.mk === false).length;
+    $('hint').textContent = `${dg} digital / IA · ${be} BioExpert · ${view.length - be} StartUp Health · ${enr} con datos ampliados`;
+  }
+  function renderChips() {
+    const chips = [];
+    if (state.q.trim()) chips.push({ k: 'q', label: `“${state.q.trim()}”` });
+    if (state.digital) chips.push({ k: 'digital', label: 'Digital / IA' });
+    if (state.src) chips.push({ k: 'src', label: state.src });
+    if (state.country) chips.push({ k: 'country', label: state.country === NONE ? 'Sin país indicado' : state.country });
+    state.tags.forEach((t) => chips.push({ k: 'tag', v: t, label: t, tech: TECH.has(t) }));
+    $('chips').innerHTML = chips.map((c) => `<button type="button" class="chip${c.tech ? ' tech' : ''}" data-k="${c.k}" data-v="${esc(c.v || '')}">${esc(c.label)}<span class="x">×</span></button>`).join('');
+    $('clear').hidden = !chips.length;
   }
 
-  function fillCountries() {
+  /* ---------- pulso mensual ---------- */
+  function renderPulse() {
+    const svg = $('pulse');
+    const W = 720, H = 64, top = 8, bottom = 14;
+    const now = new Date();
+    const months = [];
+    for (let i = 35; i >= 0; i--) {
+      const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - i, 1));
+      months.push({ y: d.getUTCFullYear(), m: d.getUTCMonth(), n: 0 });
+    }
+    const first = Date.UTC(months[0].y, months[0].m, 1);
+    view.forEach((s) => {
+      if (!s._t || s._t < first) return;
+      const d = new Date(s._t);
+      const idx = (d.getUTCFullYear() - months[0].y) * 12 + (d.getUTCMonth() - months[0].m);
+      if (idx >= 0 && idx < 36) months[idx].n++;
+    });
+    const max = Math.max(1, ...months.map((x) => x.n));
+    const x = (i) => (i / 35) * (W - 8) + 4;
+    const y = (n) => H - bottom - (n / max) * (H - top - bottom);
+    const pts = months.map((mo, i) => `${x(i).toFixed(1)},${y(mo.n).toFixed(1)}`);
+    const area = `M${x(0).toFixed(1)},${(H - bottom).toFixed(1)} L${pts.join(' L')} L${x(35).toFixed(1)},${(H - bottom).toFixed(1)} Z`;
+    let ticks = '';
+    months.forEach((mo, i) => {
+      if (mo.m === 0) ticks += `<line class="grid" x1="${x(i).toFixed(1)}" y1="${top}" x2="${x(i).toFixed(1)}" y2="${H - bottom}"/><text class="tick" x="${(x(i) + 3).toFixed(1)}" y="${H - 2}">${mo.y}</text>`;
+    });
+    const last = months[35], peak = months.reduce((a, b) => (b.n > a.n ? b : a), months[0]);
+    const pi = months.indexOf(peak);
+    svg.innerHTML = `<line class="grid" x1="4" y1="${H - bottom}" x2="${W - 4}" y2="${H - bottom}"/>${ticks}
+      <path class="area" d="${area}"/><polyline class="line" points="${pts.join(' ')}"/>
+      <circle class="dot-ring" cx="${x(pi).toFixed(1)}" cy="${y(peak.n).toFixed(1)}" r="5"/>
+      <circle class="dot" cx="${x(35).toFixed(1)}" cy="${y(last.n).toFixed(1)}" r="3"/>`;
+    const total = months.reduce((a, b) => a + b.n, 0);
+    $('pulse-n').textContent = total;
+    $('pulse-sub').textContent = `fichas en 36 meses · pico ${peak.n} en ${MONTH_ES[peak.m]} ${peak.y} · ${last.n} este mes`;
+  }
+
+  /* ---------- atlas ---------- */
+  function countryCounts() {
     const counts = new Map();
-    all.forEach((s) => s._cs.forEach((c) => { if (c !== '__none') counts.set(c, (counts.get(c) || 0) + 1); }));
-    const sel = $('country');
-    [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-      .forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${n})`; sel.appendChild(o); });
-    const blank = all.filter((s) => !s.c).length;
-    if (blank) { const o = document.createElement('option'); o.value = '__none'; o.textContent = `Sin país indicado (${blank})`; sel.appendChild(o); }
+    filterSet('country').forEach((s) => s._cs.forEach((c) => counts.set(c, (counts.get(c) || 0) + 1)));
+    return counts;
+  }
+  function ramp(n, max) {
+    if (!n) return cssVar('--map-0');
+    const t = Math.sqrt(n / max);
+    const idx = t >= .75 ? 4 : t >= .5 ? 3 : t >= .25 ? 2 : 1;
+    return cssVar('--map-' + idx);
+  }
+  function renderMap() {
+    if (!mapReady) return;
+    const counts = countryCounts();
+    let max = 1;
+    counts.forEach((n, c) => { if (c !== NONE) max = Math.max(max, n); });
+    const base = cssVar('--map-0'), accent = cssVar('--accent');
+    const byCode = {};
+    counts.forEach((n, c) => { if (ISO[c]) byCode[ISO[c]] = (byCode[ISO[c]] || 0) + n; });
+    const selected = state.country && ISO[state.country];
+    Object.keys(map.regions).forEach((code) => {
+      const n = byCode[code] || 0;
+      const el = map.regions[code].element;
+      el.setStyle({ fill: code === selected ? accent : (n ? ramp(n, max) : base), stroke: code === selected ? accent : cssVar('--paper'), strokeWidth: code === selected ? 1.4 : 0.4 });
+    });
+    $('legend').innerHTML = `<span>1</span><i style="background:${cssVar('--map-1')}"></i><i style="background:${cssVar('--map-2')}"></i><i style="background:${cssVar('--map-3')}"></i><i style="background:${cssVar('--map-4')}"></i><span>${max}</span>`;
+    const withCountry = filterSet('country').filter((s) => s._cs[0] !== NONE).length;
+    $('atlas-hint').textContent = `${withCountry} con país · ${counts.get(NONE) || 0} sin país indicado`;
+  }
+  function renderRank() {
+    const counts = countryCounts();
+    const rows = [...counts.entries()].filter(([c]) => c !== NONE).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const max = rows.length ? rows[0][1] : 1;
+    const none = counts.get(NONE) || 0;
+    const li = (c, n, label, muted) => `<li><button type="button" data-country="${esc(c)}" aria-pressed="${state.country === c}" class="${muted ? 'muted' : ''}"><span>${esc(label)}</span><span class="n">${n}</span></button><span class="bar"><i style="--w:${Math.round((n / max) * 100)}%"></i></span></li>`;
+    $('rank').innerHTML = rows.map(([c, n]) => li(c, n, c + (mapReady && ISO[c] && !map.regions[ISO[c]] ? ' *' : ''), false)).join('') + (none ? li(NONE, none, 'Sin país indicado', true) : '');
+  }
+  function initMap() {
+    if (!window.jsVectorMap) {
+      $('map').innerHTML = '<div class="fallback">El mapa no se ha podido cargar (librería bloqueada). La lista de países de al lado sigue funcionando.</div>';
+      return;
+    }
+    try {
+      map = new jsVectorMap({
+        selector: '#map', map: 'world', backgroundColor: 'transparent',
+        zoomOnScroll: false, zoomButtons: true, zoomMax: 14, zoomMin: 0.8, zoomStep: 1.4,
+        regionStyle: { initial: { fill: cssVar('--map-0'), stroke: cssVar('--paper'), strokeWidth: 0.4 }, hover: { fillOpacity: .75, cursor: 'pointer' } },
+        onRegionTooltipShow(event, tooltip, code) {
+          const name = Object.keys(ISO).find((k) => ISO[k] === code);
+          const counts = countryCounts();
+          const n = name ? (counts.get(name) || 0) : 0;
+          const label = name || (map.regions[code] && map.regions[code].config && map.regions[code].config.name) || code;
+          tooltip.text(`${esc(label)} · ${n} ${n === 1 ? 'startup' : 'startups'}`, true);
+        },
+        onRegionClick(event, code) {
+          const name = Object.keys(ISO).find((k) => ISO[k] === code);
+          if (!name) return;
+          state.country = state.country === name ? '' : name;
+          apply();
+        },
+        onLoaded() { mapLoaded(); },
+      });
+      // Si el documento ya estaba cargado, la librería construye el mapa en el acto y onLoaded ya se disparó.
+      if (!mapReady && map && map.regions && Object.keys(map.regions).length) mapLoaded();
+    } catch (e) {
+      $('map').innerHTML = `<div class="fallback">El mapa no se ha podido dibujar: ${esc(e.message)}</div>`;
+    }
+  }
+  function mapLoaded() {
+    if (mapReady) return;
+    mapReady = true;
+    focusMap('eu', false);
+    renderMap();
+    renderRank();
+  }
+  function focusMap(where, animate) {
+    if (!mapReady) return;
+    mapFocus = where;
+    $('focus-eu').setAttribute('aria-pressed', String(where === 'eu'));
+    $('focus-world').setAttribute('aria-pressed', String(where === 'world'));
+    if (where === 'eu') map.setFocus({ regions: EUROPE.filter((c) => map.regions[c]), animate: !!animate });
+    else map.setFocus({ scale: 1, coords: [20, 0], animate: !!animate });
   }
 
+  /* ---------- nube de especialidades ---------- */
+  function buildCloudOrder() {
+    const totals = new Map();
+    all.forEach((s) => s._tags.forEach((t) => totals.set(t, (totals.get(t) || 0) + 1)));
+    const sorted = [...totals.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    // los más frecuentes al centro: se alternan delante/detrás
+    const order = [];
+    sorted.forEach(([t], i) => { if (i % 2) order.push(t); else order.unshift(t); });
+    cloudOrder = order;
+    sorted.forEach(([t]) => { tagKind[t] = TECH.has(t) ? 'tech' : 'clinic'; });
+  }
+  function renderCloud() {
+    const base = filterSet('tags');
+    const inSel = base.filter((s) => state.tags.every((t) => s._tags.includes(t)));
+    const counts = new Map();
+    inSel.forEach((s) => s._tags.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)));
+    let max = 1;
+    counts.forEach((n, t) => { if (!state.tags.includes(t)) max = Math.max(max, n); });
+    $('cloud').innerHTML = cloudOrder.map((t) => {
+      const n = counts.get(t) || 0, on = state.tags.includes(t);
+      const fs = n ? (11 + 15 * Math.sqrt(n / max)) : 10;
+      const op = n ? 1 : .22;
+      return `<button type="button" class="${tagKind[t]}${n ? '' : ' off'}" data-tag="${esc(t)}" aria-pressed="${on}" style="--fs:${fs.toFixed(1)}px;--op:${op}" title="${n} ${n === 1 ? 'startup' : 'startups'}${state.tags.length && !on ? ' que también son ' + esc(state.tags.join(' + ')) : ''}">${esc(t)}<span class="n">${n}</span></button>`;
+    }).join('');
+    const withTags = inSel.filter((s) => s._tags.length).length;
+    $('cloud-hint').textContent = state.tags.length ? `${inSel.length} startups con ${state.tags.join(' + ')} · el tamaño muestra qué más tienen en común` : `${withTags} startups con especialidad indicada (los boletines de StartUp Health no la traen)`;
+  }
+  function toggleTag(t) {
+    const i = state.tags.indexOf(t);
+    if (i >= 0) state.tags.splice(i, 1); else state.tags.push(t);
+    apply();
+  }
+
+  /* ---------- campañas ---------- */
   function renderCampaigns(camps) {
     if (!camps || !camps.length) return;
     $('camps').hidden = false;
     $('camps-n').textContent = `${camps.length} campañas`;
     $('camps-list').innerHTML = camps.map((c) => `<div class="camp">
-      <b>${c.u ? `<a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a>` : esc(c.n)}</b>
+      <b>${isUrl(c.u) ? `<a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a>` : esc(c.n)}</b>
       ${c.f ? `<div class="f">${esc(c.f)}</div>` : ''}
       ${c.t ? `<div class="t">${esc(c.t)}</div>` : ''}
       <div class="d">${esc(c.d)}${c.dg ? ' · digital' : ''}</div>
     </div>`).join('');
   }
 
-  function save() { try { localStorage.setItem('radar-filters', JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ } }
-  function restore() {
-    try {
-      const s = JSON.parse(localStorage.getItem('radar-filters') || 'null');
-      if (s) Object.assign(state, s);
-    } catch (e) { /* sin almacenamiento */ }
-    $('q').value = state.q; $('src').value = state.src; $('sort').value = state.sort;
+  /* ---------- controles ---------- */
+  function fillCountries() {
+    const counts = new Map();
+    all.forEach((s) => s._cs.forEach((c) => { if (c !== NONE) counts.set(c, (counts.get(c) || 0) + 1); }));
+    const sel = $('country');
+    [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${n})`; sel.appendChild(o); });
+    const blank = all.filter((s) => s._cs[0] === NONE).length;
+    if (blank) { const o = document.createElement('option'); o.value = NONE; o.textContent = `Sin país indicado (${blank})`; sel.appendChild(o); }
+  }
+  function syncControls() {
+    if ($('q').value !== state.q) $('q').value = state.q;
+    $('src').value = state.src; $('sort').value = state.sort;
+    $('country').value = state.country;
+    if ($('country').value !== state.country) { state.country = ''; $('country').value = ''; }
     $('seg-all').setAttribute('aria-pressed', String(!state.digital));
     $('seg-digital').setAttribute('aria-pressed', String(state.digital));
   }
-
+  function save() { try { localStorage.setItem('radar-filters-v2', JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ } }
+  function restore() {
+    try {
+      const s = JSON.parse(localStorage.getItem('radar-filters-v2') || 'null');
+      if (s && typeof s === 'object') {
+        Object.assign(state, s);
+        if (!Array.isArray(state.tags)) state.tags = [];
+        state.tags = state.tags.filter((t) => cloudOrder.includes(t));
+      }
+    } catch (e) { /* sin almacenamiento */ }
+  }
   function wire() {
     $('q').addEventListener('input', (e) => { state.q = e.target.value; apply(); });
-    $('seg-all').addEventListener('click', () => { state.digital = false; $('seg-all').setAttribute('aria-pressed', 'true'); $('seg-digital').setAttribute('aria-pressed', 'false'); apply(); });
-    $('seg-digital').addEventListener('click', () => { state.digital = true; $('seg-all').setAttribute('aria-pressed', 'false'); $('seg-digital').setAttribute('aria-pressed', 'true'); apply(); });
+    $('seg-all').addEventListener('click', () => { state.digital = false; apply(); });
+    $('seg-digital').addEventListener('click', () => { state.digital = true; apply(); });
     $('country').addEventListener('change', (e) => { state.country = e.target.value; apply(); });
     $('src').addEventListener('change', (e) => { state.src = e.target.value; apply(); });
     $('sort').addEventListener('change', (e) => { state.sort = e.target.value; apply(); });
-    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', digital: false, country: '', src: '' }); restore(); $('country').value = ''; apply(); });
+    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', digital: false, country: '', src: '', tags: [] }); apply(); });
     $('more').addEventListener('click', () => { shown += PAGE; render(); });
+    $('rank').addEventListener('click', (e) => { const b = e.target.closest('button[data-country]'); if (!b) return; const c = b.dataset.country; state.country = state.country === c ? '' : c; apply(); });
+    $('cloud').addEventListener('click', (e) => { const b = e.target.closest('button[data-tag]'); if (b) toggleTag(b.dataset.tag); });
+    $('grid').addEventListener('click', (e) => { const b = e.target.closest('button[data-tag]'); if (b) { if (!state.tags.includes(b.dataset.tag)) toggleTag(b.dataset.tag); window.scrollTo({ top: 0, behavior: 'smooth' }); } });
+    $('chips').addEventListener('click', (e) => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      const k = b.dataset.k;
+      if (k === 'q') state.q = ''; else if (k === 'digital') state.digital = false; else if (k === 'src') state.src = ''; else if (k === 'country') state.country = ''; else if (k === 'tag') state.tags = state.tags.filter((t) => t !== b.dataset.v);
+      apply();
+    });
+    $('panel-toggle').addEventListener('click', () => {
+      const open = $('panel').hidden; $('panel').hidden = !open;
+      $('panel-toggle').textContent = open ? 'Ocultar' : 'Mostrar';
+      $('panel-toggle').setAttribute('aria-expanded', String(open));
+      if (open && mapReady) { map.updateSize(); focusMap(mapFocus, false); }
+    });
+    $('focus-eu').addEventListener('click', () => focusMap('eu', true));
+    $('focus-world').addEventListener('click', () => focusMap('world', true));
+    let rt;
+    window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (mapReady && !$('panel').hidden) { map.updateSize(); focusMap(mapFocus, false); } }, 150); });
+    const recolor = () => { renderMap(); };
+    try { window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', recolor); } catch (e) { /* navegadores antiguos */ }
+    new MutationObserver(recolor).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   }
 
+  /* ---------- arranque ---------- */
   function boot(data) {
     all = (data.startups || []).map(prep);
-    all.forEach((s) => { if (!s._cs.length) s._cs = ['__none']; }); // "__none" = fichas sin país
+    buildCloudOrder();
     $('meta').innerHTML = `<span>Actualizado <b>${esc(data.generado || '')}</b></span><span><b>${all.length}</b> startups</span><span>BioExpert <b>${data.bioexpert || 0}</b></span><span>StartUp Health <b>${data.startup_health || 0}</b></span>`;
-    $('foot').textContent = (data.fuentes ? 'Fuentes: ' + data.fuentes + '. ' : '') + 'Campos en blanco = no constaba en el correo. Marca Digital/IA por heurística sobre sector y pitch.';
+    const enr = all.filter((s) => s.enr).length;
+    $('foot').textContent = (data.fuentes ? 'Fuentes: ' + data.fuentes + '. ' : '') + `Campos en blanco = no constaba en el correo ni en fuentes públicas. Marca Digital/IA por heurística sobre sector y pitch. Datos ampliados (web, fundación, fundadores, rondas cerradas, mercado) con fuente enlazada en cada dato; ${enr} fichas revisadas. Los nombres de especialidad se unifican en pantalla (p. ej. Gynecology → Gynaecology) sin tocar los datos.`;
     fillCountries();
     renderCampaigns(data.campanias_capital_cell);
     restore();
-    $('country').value = state.country;
-    if ($('country').value !== state.country) state.country = '';
     wire();
+    initMap();
     apply();
   }
-
   function fail(msg) {
     $('meta').innerHTML = '<span>sin datos</span>';
     $('grid').innerHTML = `<div class="empty">No se ha podido cargar <code>startups-data.json</code>. ${esc(msg)}</div>`;

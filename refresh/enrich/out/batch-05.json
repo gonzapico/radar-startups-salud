@@ -1,0 +1,621 @@
+[
+ {
+  "n": "Cell Guidance Systems",
+  "match": "sure",
+  "w": "https://www.cellgs.com/",
+  "w_src": "https://www.cellgs.com/our-story.htm",
+  "y": "2010",
+  "y_src": "https://www.cellgs.com/our-story.htm",
+  "fos": [
+   {
+    "n": "Michael Jones",
+    "role": "fundador",
+    "src": "https://bmmagazine.co.uk/get-funded/innovative-bioscience-company-cell-guidance-systems-raises-248k-crowdcube/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Crowdfunding de equity (Crowdcube, EIS)",
+    "a": "£242,800",
+    "d": "2013-10",
+    "src": "https://bmmagazine.co.uk/get-funded/innovative-bioscience-company-cell-guidance-systems-raises-248k-crowdcube/"
+   }
+  ],
+  "notes": "Empresa de Cambridge (UK) que vende reactivos/herramientas de investigación (exosomas, factores de crecimiento PODS); el programa de drug delivery a tumores (con CRUK) es terapéutico y no comercializado, por eso se omite mk. Campaña activa en Capital Cell (hasta oct 2026), ronda abierta, no cerrada. El titular de bmmagazine dice 'nearly £250k' y el cuerpo £242,800.",
+  "fuentes": [
+   "https://www.cellgs.com/our-story.htm",
+   "https://www.cellgs.com/about-us.htm",
+   "https://www.cellgs.com/investors.htm",
+   "https://bmmagazine.co.uk/get-funded/innovative-bioscience-company-cell-guidance-systems-raises-248k-crowdcube/",
+   "https://capitalcell.com/en/campaign/cell-guidance-systems/"
+  ]
+ },
+ {
+  "n": "Nexyra",
+  "match": "sure",
+  "w": "https://nexyraresearch.com/",
+  "w_src": "https://nexyraresearch.com/",
+  "y": "2022",
+  "y_src": "https://nexyraresearch.com/about",
+  "fos": [
+   {
+    "n": "Miguel Andrés Gasco",
+    "role": "CEO y cofundador",
+    "src": "https://nexyraresearch.com/about",
+    "li": "https://www.linkedin.com/in/miguelandresgasco/",
+    "li_src": "https://nexyraresearch.com/about"
+   },
+   {
+    "n": "Lucía González Llorente",
+    "role": "CSO/CTO y cofundadora",
+    "src": "https://nexyraresearch.com/about",
+    "li": "https://www.linkedin.com/in/luc%C3%ADa-gonz%C3%A1lez-llorente-33820497/",
+    "li_src": "https://nexyraresearch.com/about"
+   }
+  ],
+  "fin": [],
+  "notes": "Nombre legal Nexyra Advanced Research (Madrid). Web SPA: año (foundingDate 2022 en el JSON-LD) y equipo leídos del código de la página /about. Signalbase publica un 'Seed de $440K' como cerrado, pero su fuente (Conecta Industria) lista startups con rondas ABIERTAS: no se incluye como ronda cerrada. Teresa Alarcos y otros figuran como asesores, no fundadores.",
+  "fuentes": [
+   "https://nexyraresearch.com/",
+   "https://nexyraresearch.com/about",
+   "https://www.trysignalbase.com/news/funding/nexyra-advanced-research-raises-44",
+   "https://www.conectaindustria.es/innovacion/startups-espanolas-rondas-abiertas-30-millones-radar-empresas/20260622104418014638.html"
+  ]
+ },
+ {
+  "n": "Neurinnov",
+  "match": "sure",
+  "w": "https://neurinnov.com/",
+  "w_src": "https://neurinnov.com/",
+  "y": "2018",
+  "y_src": "https://neurinnov.com/",
+  "fos": [
+   {
+    "n": "David Andreu",
+    "role": "cofundador, CTO y director general",
+    "src": "https://neurinnov.com/meet-neurinnov-team/"
+   },
+   {
+    "n": "David Guiraud",
+    "role": "cofundador y CSO",
+    "src": "https://neurinnov.com/meet-neurinnov-team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€3M",
+    "d": "2021-12",
+    "src": "https://nordic9.com/news/neurinnov-raised-3m-from-irdi-capital-investissement-ui-investissement-and-sofilaro/"
+   },
+   {
+    "r": "Subvención pública (EIC Accelerator, proyecto ARCHE, Horizon Europe)",
+    "a": "€2 499 999,00",
+    "d": "2026-05",
+    "src": "https://cordis.europa.eu/project/id/101297240"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.euroquity.com/fr/societe/neurinnov",
+  "mk_note": "estudio de viabilidad clínica completado; preparando estudios pivotales para aprobación UE/EE. UU.",
+  "notes": "Spin-off de INRIA y Universidad de Montpellier. Presidente actual Nicolas Serandour (no fundador). Seed liderado por IRDI, UI Investissement y Sofilaro (nordic9 fecha 09-12-2021). EuroQuity indica ~€8M captados desde 2018 (más de la mitad no dilutivo) y la selección EIC Accelerator en ene-2026 (€2.5M de subvención); CORDIS da contribución UE €2 499 999,00, firma 29-05-2026.",
+  "fuentes": [
+   "https://neurinnov.com/",
+   "https://neurinnov.com/meet-neurinnov-team/",
+   "https://neurinnov.com/neurinnov-investors/",
+   "https://nordic9.com/news/neurinnov-raised-3m-from-irdi-capital-investissement-ui-investissement-and-sofilaro/",
+   "https://www.euroquity.com/fr/societe/neurinnov",
+   "https://cordis.europa.eu/project/id/101297240"
+  ]
+ },
+ {
+  "n": "Elixion Biotech",
+  "match": "sure",
+  "w": "https://elixionbiotech.com/",
+  "w_src": "https://elixionbiotech.com/",
+  "fos": [
+   {
+    "n": "Marco Piccinini",
+    "role": "cofundador y CEO",
+    "src": "https://elixionbiotech.com/who-we-are/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.indianpharmapost.com/rd/elixion-biotech-takes-quantum-informed-rd-route-for-next-gen-precision-medicines-18089",
+  "mk_note": "validación in silico de dianas; pasando a desarrollo preclínico",
+  "notes": "Basada en Zúrich. La prensa (oct 2025) indica que la validación se hizo 'entirely self-funded'; sin rondas cerradas publicadas. No se encontró año de fundación. No confundir con Elixion Medical (Múnich).",
+  "fuentes": [
+   "https://elixionbiotech.com/",
+   "https://elixionbiotech.com/who-we-are/",
+   "https://www.indianpharmapost.com/rd/elixion-biotech-takes-quantum-informed-rd-route-for-next-gen-precision-medicines-18089"
+  ]
+ },
+ {
+  "n": "Dialybrid",
+  "match": "sure",
+  "w": "https://dialybrid.com/",
+  "w_src": "https://dialybrid.com/",
+  "y": "2020",
+  "y_src": "https://dialybrid.com/company/",
+  "fos": [
+   {
+    "n": "Francesco Greco",
+    "role": "fundador, presidente y CEO",
+    "src": "https://dialybrid.com/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "€15 million",
+    "d": "2026",
+    "src": "https://dialybrid.com/dialybrid-secures-e15-million-series-a-round/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://dialybrid.com/company/",
+  "mk_note": "empresa en fase clínica; ensayo first-in-human del injerto AV Silkothane",
+  "notes": "Fundada en agosto de 2020 por LIFTT, Bioengineering Laboratories (BEL, grupo Delta Med) y Francesco Greco. La web dice que la Serie A (liderada por XGEN Venture, con CDP Venture Capital, Fondo Rilancio) se cerró en 'summer of 2026', y la nota es del 22-09-2026. Inforcapital da 'Deal Price $15.0M' en su ficha, frente a €15M en el texto. El lote dice 'Prototyping, Preclinical' y que busca €1M: está desactualizado frente a la Serie A y al ensayo clínico.",
+  "fuentes": [
+   "https://dialybrid.com/",
+   "https://dialybrid.com/company/",
+   "https://dialybrid.com/dialybrid-secures-e15-million-series-a-round/",
+   "https://inforcapital.com/news/dialybrid-secures-15-million-series-a-round-and-announces-successful-first-in-human-implant-of-novel-silkothane-arteriovenous-graft-for-vascular-acces/"
+  ]
+ },
+ {
+  "n": "Blue Route Technologies",
+  "match": "sure",
+  "w": "https://blue-route.ai/",
+  "w_src": "https://www.caplight.com/company/blue-route",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Subvención pública (Gijón Impulsa, programa Impulsa 2025)",
+    "a": "",
+    "d": "2025",
+    "src": "https://blue-route.ai/"
+   },
+   {
+    "r": "Aceleradora",
+    "a": "",
+    "d": "2024-10",
+    "src": "https://www.caplight.com/company/blue-route"
+   }
+  ],
+  "notes": "Razón social Blue Route Technologies for Neurodevelopment, S.L. (CIF B22661136, Gijón), según la política de privacidad de blue-route.ai. Caplight muestra una ronda 'Accelerator' del 31-10-2024 sin importe visible y un 'Total Funding Raised' de $510,000; el resumen del buscador decía $50K de Goo Ventures/GooApps, sin verificar. La subvención de Gijón Impulsa no da importe. La web no nombra fundadores. Sin evidencia de marcado CE.",
+  "fuentes": [
+   "https://blue-route.ai/",
+   "https://www.caplight.com/company/blue-route"
+  ]
+ },
+ {
+  "n": "VitalDoc",
+  "match": "unsure",
+  "notes": "No se encontró rastro de 'VitalDoc Europe SL'. vitaldoc.eu es un dominio aparcado. El único homónimo es Vitaldoc (Chile, vitaldoc.cl: salud híbrida en farmacias), sin vínculo confirmado con la entidad española ni con el pitch (plataforma de gestión sanitaria con IA).",
+  "fuentes": [
+   "https://www.descubre.vc/vitaldoc",
+   "https://vitaldoc.eu/"
+  ]
+ },
+ {
+  "n": "Elaris FlexCo",
+  "match": "sure",
+  "w": "https://www.elaris.com/",
+  "w_src": "https://www.lisavienna.at/news/detail/elaris-secures-exclusive-global-license-from-valneva-for-c-difficile-vaccine-program/",
+  "fos": [
+   {
+    "n": "Jason Golan",
+    "role": "CEO y cofundador",
+    "src": "https://www.elaris.com/"
+   },
+   {
+    "n": "Christian Taucher",
+    "role": "cofundador y CSO",
+    "src": "https://www.elaris.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.lisavienna.at/news/detail/elaris-secures-exclusive-global-license-from-valneva-for-c-difficile-vaccine-program/",
+  "mk_note": "vacuna C. difficile en desarrollo preclínico; ensayos clínicos previstos hacia 2027",
+  "notes": "Biotech austriaca (Viena). Licencia global exclusiva de Valneva para la tecnología del candidato VLA84 (19-03-2026) y compra de activos de Matrivax. No se encontraron rondas publicadas ni año de fundación.",
+  "fuentes": [
+   "https://www.elaris.com/",
+   "https://www.lisavienna.at/news/detail/elaris-secures-exclusive-global-license-from-valneva-for-c-difficile-vaccine-program/"
+  ]
+ },
+ {
+  "n": "Atenxia",
+  "match": "sure",
+  "w": "https://atenxia.com/",
+  "w_src": "https://elreferente.es/startup/atenxia/",
+  "y": "2017",
+  "y_src": "https://elreferente.es/startup/atenxia/",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://apps.apple.com/us/app/atenxia/id6449214197",
+  "mk_note": "app disponible en App Store; no consta marcado CE",
+  "notes": "Plataforma impulsada por MS2S Innovación (Granada) con la Universidad de Granada y apoyo del CDTI/FEDER. El CEO de MS2S es Emilio Giménez (el CDTI escribe Giménez y Jiménez en la misma nota); no consta como fundador. El año 2017 de El Referente podría ser el de la sociedad MS2S y no el del producto (sin confirmar). El apoyo del CDTI no tiene importe publicado.",
+  "fuentes": [
+   "https://atenxia.com/",
+   "https://elreferente.es/startup/atenxia/",
+   "https://www.cdti.es/en/noticias/emilio-jimenez-ceo-ms2s-innovacion-cdti-IA-TDAH-dislexia-infantil",
+   "https://apps.apple.com/us/app/atenxia/id6449214197"
+  ]
+ },
+ {
+  "n": "Oils4Cure",
+  "match": "sure",
+  "w": "https://oils4cure.com/",
+  "w_src": "https://oils4cure.com/",
+  "y": "2017",
+  "y_src": "https://oils4cure.com/oils4cure/",
+  "fos": [
+   {
+    "n": "Joaquín Morales",
+    "role": "fundador y director general",
+    "src": "https://oils4cure.com/equipo/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (EIC Accelerator, Horizon Europe)",
+    "a": "€ 1 557 877,13",
+    "d": "2023-11",
+    "src": "https://cordis.europa.eu/project/id/190119321"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://oils4cure.com/",
+  "mk_note": "YCJ-01 es fármaco en investigación (ensayo autorizado por la AEMPS); YCJ-02 en desarrollo",
+  "notes": "Es un fármaco, no un producto sanitario. CORDIS: firma CE 30-11-2023, inicio 01-12-2023, coordinador OILS4CURE SL.",
+  "fuentes": [
+   "https://oils4cure.com/",
+   "https://oils4cure.com/equipo/",
+   "https://oils4cure.com/oils4cure/",
+   "https://cordis.europa.eu/project/id/190119321"
+  ]
+ },
+ {
+  "n": "heecap",
+  "match": "sure",
+  "w": "https://www.heecap.com/",
+  "w_src": "https://www.heecap.com/",
+  "fos": [
+   {
+    "n": "Laura Lizama",
+    "role": "CEO y cofundadora",
+    "src": "https://www.heecap.com/en/team.html",
+    "li": "https://www.linkedin.com/in/laura-lizama-velazquez",
+    "li_src": "https://www.heecap.com/en/team.html"
+   },
+   {
+    "n": "Sofía Ferreira",
+    "role": "cofundadora",
+    "src": "https://www.heecap.com/en/team.html",
+    "li": "https://www.linkedin.com/in/sofiaferreiraquartino/",
+    "li_src": "https://www.heecap.com/en/team.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Mixta privada y pública (Nara Capital, CDTI-INNVIERTE, ICF, CPP, Women TechEU, ENISA)",
+    "a": "2,77 millones de euros",
+    "d": "2024",
+    "src": "https://elreferente.es/inversiones/tesai-care-capta-277-millones-de-euros/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://elreferente.es/inversiones/tesai-care-capta-277-millones-de-euros/",
+  "mk_note": "en estudio clínico; marcado CE previsto para 2026",
+  "notes": "heecap es el dispositivo; la empresa es Tesai Care S.L. (Barcelona), spin-off de Parc Taulí y Vall d'Hebron. La web marca 2021 como 'The idea', que no es una fecha de fundación. El enlace de LinkedIn de Laura Lizama lleva parámetros de seguimiento, recortados aquí. El resumen del buscador mencionaba €270k del CDTI y NARA por separado, sin verificar.",
+  "fuentes": [
+   "https://www.heecap.com/",
+   "https://www.heecap.com/en/team.html",
+   "https://elreferente.es/inversiones/tesai-care-capta-277-millones-de-euros/"
+  ]
+ },
+ {
+  "n": "Metyos",
+  "match": "sure",
+  "w": "https://www.metyos.com/",
+  "w_src": "https://www.metyos.com/",
+  "y": "2021",
+  "y_src": "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/",
+  "fos": [
+   {
+    "n": "Alexandre Boulanger",
+    "role": "CEO y cofundador",
+    "src": "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/"
+   },
+   {
+    "n": "Olga Chashchina",
+    "role": "CTO y cofundadora",
+    "src": "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed",
+    "a": "€2.3 million",
+    "d": "2024-03",
+    "src": "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/",
+  "mk_note": "en desarrollo; ensayos clínicos previos a FDA clearance",
+  "notes": "La web (Our Story) habla de 'our two founders, Alex & Olga', solo con nombre de pila. Ronda liderada por Cenitz con KIMA Ventures, Advans Lab y Bpifrance. Según el buscador, algunos medios la llaman seed y los agregadores dan totales de $2.5M a $5M (sin verificar). La web oficial no da el año.",
+  "fuentes": [
+   "https://www.metyos.com/",
+   "https://www.metyos.com/our-story",
+   "https://www.eu-startups.com/2024/03/paris-based-medtech-metyos-snaps-e2-3-million-to-improve-the-lives-of-millions-of-chronic-kidney-disease-patients/"
+  ]
+ },
+ {
+  "n": "i-Virtual",
+  "match": "sure",
+  "w": "https://i-virtual.ai/",
+  "w_src": "https://i-virtual.ai/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Ronda (Elaia Partners y Majycc eSanté)",
+    "a": "€2.5 million",
+    "d": "2021-03",
+    "src": "https://www.jonesday.com/en/practices/experience/2021/03/elaia-partners-and-majycc-esant-lead-25-million-financing-round-of-ivirtual"
+   },
+   {
+    "r": "Ronda (Malakoff Humanis/MH Innov, Elaia)",
+    "a": "€3 million",
+    "d": "2023-12",
+    "src": "https://www.eu-startups.com/2023/12/metz-based-i-virtual-snaps-e3-million-to-expand-in-europe-its-camera-based-blood-pressure-measurement-tech/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.eu-startups.com/2023/12/metz-based-i-virtual-snaps-e3-million-to-expand-in-europe-its-camera-based-blood-pressure-measurement-tech/",
+  "mk_note": "tecnología de constantes vitales por vídeo con certificación CE como producto sanitario; clientes en 5 países (2023)",
+  "notes": "Metz (Francia); i-virtual.fr redirige a i-virtual.ai. El producto con marcado CE (Saphere: FC, FR, etc.) es anterior; la medición de tensión arterial sin manguito del pitch sigue en I+D ('Prototyping, Preclinical'). La web dice que el proyecto empezó en 2010 en la Universidad de Lorena (no es fecha de constitución). Según el buscador, la ronda de 2023 llevó el total a €6.1M y tech.eu o VCBacked dan otros totales (sin verificar). El CEO es Gaël Constancin, pero ninguna fuente lo marca como fundador.",
+  "fuentes": [
+   "https://i-virtual.ai/",
+   "https://i-virtual.ai/about/",
+   "https://www.eu-startups.com/2023/12/metz-based-i-virtual-snaps-e3-million-to-expand-in-europe-its-camera-based-blood-pressure-measurement-tech/",
+   "https://www.jonesday.com/en/practices/experience/2021/03/elaia-partners-and-majycc-esant-lead-25-million-financing-round-of-ivirtual"
+  ]
+ },
+ {
+  "n": "TAG Therapeutics",
+  "match": "sure",
+  "w": "https://www.tag-therapeutics.com/",
+  "w_src": "https://www.tag-therapeutics.com/",
+  "fos": [
+   {
+    "n": "Fabrizio d'Adda di Fagagna",
+    "role": "fundador científico y presidente del SAB",
+    "src": "https://www.tag-therapeutics.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.tag-therapeutics.com/",
+  "mk_note": "Teloblock (ASO) en fase preclínica, modelos murinos",
+  "notes": "Viena. Lanzada en dic-2024 dentro del programa Danube Labs (CEBINA, Evotec, Danube BioVentures). La nota de lanzamiento menciona 'seed financing' sin importe. CEO Eszter Nagy, no indicada como fundadora.",
+  "fuentes": [
+   "https://www.tag-therapeutics.com/",
+   "https://www.lisavienna.at/news/detail/cebina-and-danube-bioventures-announce-the-launch-of-tag-therapeutics-developing-a-cutting-edge-precision-medicine-for-telomere-pathologies-and-age-related-disorders/"
+  ]
+ },
+ {
+  "n": "Tidalium",
+  "match": "sure",
+  "w": "https://www.tidalium.com/",
+  "w_src": "https://www.tidalium.com/",
+  "y": "2008",
+  "y_src": "https://www.tidalium.com/lentreprise/",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://tidalium.com/en/",
+  "mk_note": "Atrostim PNS (estimulador del nervio frénico) disponible y reembolsado en Francia, Alemania, Inglaterra, España y Brasil",
+  "notes": "La web dice 'Depuis 2008' y que nació de la unión de varios fabricantes. Filial Atrotech Oy (Tampere, Finlandia, fundada en 1984) 100 % de Tidalium desde 2015. RCS 801 791 963 (Béziers); director de publicación Serge Renaux (no consta como fundador). No es una startup al uso (fase 'Profit. Dividends'). No se encontraron fundadores ni rondas.",
+  "fuentes": [
+   "https://www.tidalium.com/",
+   "https://tidalium.com/en/",
+   "https://www.tidalium.com/lentreprise/",
+   "https://www.tidalium.com/mentions-legales/"
+  ]
+ },
+ {
+  "n": "KardioVis",
+  "match": "sure",
+  "w": "https://www.kardiovis.com/",
+  "w_src": "https://www.kardiovis.com/",
+  "y": "2025",
+  "y_src": "https://www.kardiovis.com/company",
+  "fos": [
+   {
+    "n": "Gabriele Pieraccini",
+    "role": "CEO y cofundador",
+    "src": "https://www.kardiovis.com/team",
+    "li": "https://www.linkedin.com/in/gabriele-pieraccini-26653a18/",
+    "li_src": "https://www.kardiovis.com/team"
+   },
+   {
+    "n": "Giorgio Corbucci",
+    "role": "CTO y cofundador",
+    "src": "https://www.kardiovis.com/team",
+    "li": "https://www.linkedin.com/in/giorgio-corbucci-252a392/",
+    "li_src": "https://www.kardiovis.com/team"
+   },
+   {
+    "n": "Marco Andolfo",
+    "role": "CFO y cofundador",
+    "src": "https://www.kardiovis.com/team",
+    "li": "https://www.linkedin.com/in/marco-andolfo-cfa®-abb7bb151/",
+    "li_src": "https://www.kardiovis.com/team"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.kardiovis.com/",
+  "mk_note": "KardioVis PREDICT es un dispositivo en investigación (MDR/FDA pendientes); estudio clínico desde sep-2026",
+  "notes": "KardioVis S.r.l. (Bolonia), fundada en agosto de 2025. La web dice que un fundador hizo el prototipo en 2023 y que en total hubo cuatro cofundadores. Mattia Migani figura como 'President' sin la etiqueta de cofundador, por eso no se incluye. Está levantando una ronda seed (abierta).",
+  "fuentes": [
+   "https://www.kardiovis.com/",
+   "https://www.kardiovis.com/company",
+   "https://www.kardiovis.com/team",
+   "https://www.kardiovis.com/investors-info"
+  ]
+ },
+ {
+  "n": "e-miRgency",
+  "match": "sure",
+  "w": "https://www.e-mirgency.com/",
+  "w_src": "https://www.e-mirgency.com/",
+  "fos": [
+   {
+    "n": "Olivier Lavergne",
+    "role": "CEO y cofundador",
+    "src": "https://capitalcell.com/en/campaign/e-mirgency/"
+   },
+   {
+    "n": "Jean Gamby",
+    "role": "CTO y cofundador",
+    "src": "https://capitalcell.com/en/campaign/e-mirgency/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/e-mirgency/",
+  "mk_note": "prototipo de laboratorio validado; lanzamiento RUO previsto a finales de 2027",
+  "notes": "Spin-off del C2N (CNRS, París-Saclay). Campaña activa en Capital Cell (hasta 10-11-2026, ronda abierta). La ficha cita €800k comprometidos por un business angel (primer tramo de €500k) dentro de un plan de €2M; es un compromiso, no una ronda cerrada anunciada. No se encontró año de fundación.",
+  "fuentes": [
+   "https://www.e-mirgency.com/",
+   "https://capitalcell.com/en/campaign/e-mirgency/"
+  ]
+ },
+ {
+  "n": "Exogene",
+  "match": "sure",
+  "w": "https://exogene.co.uk/",
+  "w_src": "https://exogene.co.uk/",
+  "fos": [
+   {
+    "n": "Federico Paoletti",
+    "role": "CEO y cofundador",
+    "src": "https://exogene.co.uk/",
+    "li": "https://www.linkedin.com/in/federico-paoletti-61031b86",
+    "li_src": "https://exogene.co.uk/"
+   },
+   {
+    "n": "Andrea Mambrini",
+    "role": "CTO y cofundador",
+    "src": "https://exogene.co.uk/",
+    "li": "https://www.linkedin.com/in/mambrini/",
+    "li_src": "https://exogene.co.uk/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (liderada por Selvedge Venture)",
+    "a": "$2 million",
+    "d": "2022-04",
+    "src": "https://www.biospace.com/global-roundup-exogene-secures-funding-to-support-tcr-discovery"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://exogene.co.uk/",
+  "mk_note": "plataforma de descubrimiento de TCR; candidatos en fase de descubrimiento/preclínica",
+  "notes": "Reino Unido (Oxford BioEscalator). Colaboración estratégica con Immunocore (mar-2024). No se encontró año de fundación.",
+  "fuentes": [
+   "https://exogene.co.uk/",
+   "https://www.biospace.com/global-roundup-exogene-secures-funding-to-support-tcr-discovery",
+   "https://www.bioescalator.ox.ac.uk/news-and-events/news/exogene-announces-strategic-collaboration-with-immunocore-to-engineer-t-cell-receptors-using-artificial-intelligence"
+  ]
+ },
+ {
+  "n": "SE Therapeutics",
+  "match": "sure",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/se-therapeutics/",
+  "mk_note": "vectores no virales para terapia génica en desarrollo",
+  "notes": "Identidad confirmada por la campaña de Capital Cell: vectores biológicos no virales hacia el cerebro y deducción fiscal para residentes en Francia. Campaña abierta (valoración pre-money 6.000.000 €), no cerrada. setherapeutics.com responde 403 y no se pudo confirmar como web oficial. Sin fundadores ni año verificados.",
+  "fuentes": [
+   "https://capitalcell.com/en/campaign/se-therapeutics/"
+  ]
+ },
+ {
+  "n": "Aurax",
+  "match": "sure",
+  "w": "https://auraxtechnology.com/",
+  "w_src": "https://auraxtechnology.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "Producto MouthX (controlador intraoral). Razón social XPND TECHNOLOGY, S.L. (Barcelona). La página About cuenta que Narcís Codina y Víctor Julià conocieron a Armando Folgado tras el confinamiento y 'imaginaron' el dispositivo, pero no los llama fundadores, así que no se incluyen. La web vende MouthX y avisa de que NO es un producto sanitario, por eso se omite mk. aurax.io es una página por defecto de hosting.",
+  "fuentes": [
+   "https://auraxtechnology.com/",
+   "https://auraxtechnology.com/pages/about-aurax"
+  ]
+ },
+ {
+  "n": "Sycobo",
+  "match": "sure",
+  "w": "https://sycobo.fr/",
+  "w_src": "https://sycobo.fr/",
+  "fos": [],
+  "fin": [],
+  "notes": "Web mínima ('Innovative tools for safer urological surgery'), que enlaza a la página de LinkedIn de empresa 'syrobo'. Sin equipo, año, rondas ni estado de producto en la web. No se pudo buscar más porque se agotó el cupo de búsquedas.",
+  "fuentes": [
+   "https://sycobo.fr/"
+  ]
+ },
+ {
+  "n": "BHealthCare",
+  "match": "sure",
+  "w": "https://bhealthcare.com/",
+  "w_src": "https://bhealthcare.com/",
+  "y": "2016",
+  "y_src": "https://bhealthcare.com/wp-content/uploads/2025/05/250514_bhealthcare_en.pdf",
+  "fos": [
+   {
+    "n": "Aliaume Breteau",
+    "role": "presidente y cofundador",
+    "src": "https://bhealthcare.com/"
+   },
+   {
+    "n": "Jean-Baptiste de Chaisemartin",
+    "role": "director general y cofundador",
+    "src": "https://bhealthcare.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://bhealthcare.com/wp-content/uploads/2025/05/250514_bhealthcare_en.pdf",
+  "mk_note": "robot HEIVA en trámite de marcado CE (mayo 2025); 30+ preórdenes de 3 laboratorios",
+  "notes": "Nantes, fundada a finales de 2016. La nota de prensa (14-05-2025) dice que ha captado €13.5M ($15M) en capital y subvenciones desde su fundación (acumulado, sin desglose por rondas).",
+  "fuentes": [
+   "https://bhealthcare.com/",
+   "https://bhealthcare.com/wp-content/uploads/2025/05/250514_bhealthcare_en.pdf"
+  ]
+ },
+ {
+  "n": "DICEtech",
+  "match": "sure",
+  "w": "https://dicetech.it/",
+  "w_src": "https://dicetech.it/en",
+  "y": "2024",
+  "y_src": "https://dicetech.it/en/about",
+  "fos": [],
+  "fin": [],
+  "notes": "Spin-off de la Universidad de Verona (fundada en mayo de 2024). La web no marca a nadie como fundador (CEO Matteo Battocchio, con LinkedIn enlazado en /en/about), así que fos queda vacío. Se omite mk porque la evidencia es mixta: marcado CE clase IIa 'in progress' (solicitud abierta en ene-2026), pero MRmicro ya está integrado en Humanitas (jun-2025) y en '7 lead clinics' de Italia y Reino Unido.",
+  "fuentes": [
+   "https://dicetech.it/en",
+   "https://dicetech.it/en/about"
+  ]
+ }
+]

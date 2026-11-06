@@ -1,0 +1,641 @@
+[
+ {
+  "n": "T-heart",
+  "match": "sure",
+  "w": "https://theartvalve.com/",
+  "w_src": "https://theartvalve.com/",
+  "y": "2018",
+  "y_src": "https://theartvalve.com/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://theartvalve.com/",
+  "mk_note": "en desarrollo (sistema TTVR, 'Stay tuned')",
+  "notes": "La web dice que T-Heart fue 'co-founded in late 2018 with iBionext' sin nombrar fundadores personales; Alain Dibie figura como inventor, CSO y director, Ella Faktorovich como CEO (no se indica que sean fundadores). Un resumen de búsqueda mencionaba a otra persona como CEO en 2022; no verificado. Sin importes de rondas en fuentes válidas. Ficha BioExpert inaccesible (requiere login).",
+  "fuentes": [
+   "https://theartvalve.com/",
+   "https://talent4boards.com/t-heart-adds-sarah-sorrel-to-its-board-as-independent-director/"
+  ]
+ },
+ {
+  "n": "a-gO",
+  "match": "sure",
+  "w": "https://a-go.ai/",
+  "w_src": "https://a-go.ai/",
+  "y": "2022",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=910885292",
+  "fos": [
+   {
+    "n": "Alexandre Dalibot",
+    "role": "cofundador y CEO",
+    "src": "https://a-go.ai/qui-sommes-nous/"
+   },
+   {
+    "n": "Hugues Vinzant",
+    "role": "cofundador y CTO",
+    "src": "https://a-go.ai/qui-sommes-nous/"
+   }
+  ],
+  "fin": [],
+  "notes": "Registro mercantil francés (SIREN 910885292, SAS en Caen) da fecha de creación 2022-02-26; la web no indica año. La web solo enlaza la página LinkedIn de la empresa, no perfiles personales. La web presenta el test como herramienta de longevidad 'pas pour la diagnostiquer'; no hay evidencia de producto sanitario en mercado.",
+  "fuentes": [
+   "https://a-go.ai/",
+   "https://a-go.ai/qui-sommes-nous/",
+   "https://a-go.ai/mentions-legales/",
+   "https://recherche-entreprises.api.gouv.fr/search?q=910885292"
+  ]
+ },
+ {
+  "n": "Samira",
+  "match": "sure",
+  "w": "https://samiradtx.com/",
+  "w_src": "https://elreferente.es/startup/samira-dtx/",
+  "y": "2025",
+  "y_src": "https://elreferente.es/startup/samira-dtx/",
+  "fos": [
+   {
+    "n": "Ismael Maceira",
+    "role": "cofundador y CEO",
+    "src": "https://samiradtx.com/equipo",
+    "li": "https://www.linkedin.com/in/ismaelmaceira",
+    "li_src": "https://samiradtx.com/equipo"
+   },
+   {
+    "n": "Carlos Escobar",
+    "role": "cofundador y CMO (cardiólogo)",
+    "src": "https://samiradtx.com/equipo",
+    "li": "https://www.linkedin.com/in/carlosescobar",
+    "li_src": "https://samiradtx.com/equipo"
+   }
+  ],
+  "fin": [],
+  "notes": "Razón social Samira DTx S.L. (coincide con la ficha BioExpert). El año 2025 sale de El Referente; la web no lo indica. El Referente muestra '3.000,00€' (aparentemente capital inicial), no es una ronda. La web lista áreas (long COVID, cardiovascular, salud mental, neurodegenerativas, dolor crónico) sin asma explícita, aunque cita un testimonio de la presidenta de Asma y Alergia y usa RV y videojuegos terapéuticos.",
+  "fuentes": [
+   "https://samiradtx.com/",
+   "https://samiradtx.com/equipo",
+   "https://samiradtx.com/nosotros",
+   "https://elreferente.es/startup/samira-dtx/"
+  ]
+ },
+ {
+  "n": "Ispiron",
+  "match": "sure",
+  "w": "https://ispiron.com/",
+  "w_src": "https://www.vcpost.com/articles/128609/20241029/harnessing-technology-healthcare-ispirons-mission-streamline-aav-production.htm",
+  "y": "2024",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=ispiron",
+  "fos": [
+   {
+    "n": "Irina Gbalou",
+    "role": "cofundadora y CEO",
+    "src": "https://ispiron.com/",
+    "li": "https://www.linkedin.com/in/irinagbalou/",
+    "li_src": "https://ispiron.com/"
+   },
+   {
+    "n": "Ahmed Said",
+    "role": "cofundador y CTO",
+    "src": "https://ispiron.com/",
+    "li": "https://www.linkedin.com/in/ahmed-said-synhelix/",
+    "li_src": "https://ispiron.com/"
+   }
+  ],
+  "fin": [],
+  "notes": "Ispiron SAS (ISPIRON BIOTECHNOLOGIES), SIREN 931824478, fecha de creación 2024-08-01 según el registro francés. La web es una página renderizada por JS; fundadores y enlaces LinkedIn extraídos del contenido de ispiron.com. VCPost (2024-10) también los cita como cofundadores. Vinculada a la incubadora Spartners by Servier & BioLabs (Golden Ticket), sin importe.",
+  "fuentes": [
+   "https://ispiron.com/",
+   "https://www.vcpost.com/articles/128609/20241029/harnessing-technology-healthcare-ispirons-mission-streamline-aav-production.htm",
+   "https://recherche-entreprises.api.gouv.fr/search?q=ispiron",
+   "https://servier.com/en/newsroom/golden-ticket-several-start-ups-therapeutic-advancement/"
+  ]
+ },
+ {
+  "n": "Augmenteeth",
+  "match": "sure",
+  "w": "https://augmenteeth.com/",
+  "w_src": "https://augmenteeth.com/",
+  "y": "2024",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=augmenteeth",
+  "fos": [],
+  "fin": [],
+  "notes": "Registro francés: AUGMENTEETH, SIREN 930115134, creada 2024-06-07, sede en Osselle-Routelle; la web da dirección en Pirey (25480). El registro cita a Eric Relange (presidente) y Anthony Agustinos (director general), pero ninguna fuente los califica de fundadores. La web cita como socios a PMT Innovation, Bpifrance y Région Bourgogne-Franche-Comté, sin importes. Sin equipo ni LinkedIn personales en la web.",
+  "fuentes": [
+   "https://augmenteeth.com/",
+   "https://recherche-entreprises.api.gouv.fr/search?q=augmenteeth"
+  ]
+ },
+ {
+  "n": "Procope",
+  "match": "sure",
+  "w": "https://procope-medicals.com/",
+  "w_src": "https://procope-medicals.com/",
+  "y": "2018",
+  "y_src": "https://procope-medicals.com/lequipe/",
+  "fos": [
+   {
+    "n": "Samuel Plumejault",
+    "role": "cofundador y director técnico",
+    "src": "https://procope-medicals.com/lequipe/",
+    "li": "https://www.linkedin.com/in/samuel-plumejault-21327a93/",
+    "li_src": "https://procope-medicals.com/lequipe/"
+   },
+   {
+    "n": "Stéphanie Gouraud",
+    "role": "cofundadora, responsable de operaciones y comunicación",
+    "src": "https://procope-medicals.com/lequipe/",
+    "li": "https://www.linkedin.com/in/stephanie-gouraud-162759193/",
+    "li_src": "https://procope-medicals.com/lequipe/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://procope-medicals.com/lequipe/",
+  "mk_note": "preclínico; próximos objetivos: versión funcional biocompatible y ensayos in vivo",
+  "notes": "La home habla de '3 fondateurs'; la página de equipo solo marca como cofundadores a Plumejault y Gouraud; Saïd Chabane figura como CEO-director científico (y presidente de la SAS en el registro), sin la palabra fundador: no incluido. La web indica '2,6M fonds levés depuis la création' (acumulado, sin desglose por rondas). Registro: SIREN 840974646, creada 2018-07-04 (coincide con la web).",
+  "fuentes": [
+   "https://procope-medicals.com/",
+   "https://procope-medicals.com/lequipe/",
+   "https://procope-medicals.com/investir/",
+   "https://recherche-entreprises.api.gouv.fr/search?q=procope%20medicals"
+  ]
+ },
+ {
+  "n": "Kiur",
+  "match": "sure",
+  "w": "https://kiur.es/",
+  "w_src": "https://kiur.es/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://kiur.es/",
+  "mk_note": "en evaluación de conformidad como producto sanitario clase IIa (MDR)",
+  "notes": "Herramienta surgida del centro tecnológico Gradiant con SERGAS; según Vigo-E (2025-04) 'será lanzada próximamente como spin-off' y Óscar Pérez García es 'CEO de la futura spin-off'. El aviso legal de kiur.es muestra CIF G36997229 (una fundación, no una S.L.), lo que no cuadra con 'Kiur Healthcare S.L.' de la ficha BioExpert. No consta año de constitución ni fundadores. Apoyo del programa Ignicia (GAIN), sin importe.",
+  "fuentes": [
+   "https://kiur.es/",
+   "https://kiur.es/aviso-legal/",
+   "https://www.vigoe.es/?p=599039"
+  ]
+ },
+ {
+  "n": "VG2D Pharma",
+  "match": "sure",
+  "w": "https://vg2dpharma.com/",
+  "w_src": "https://vg2dpharma.com/",
+  "y": "2024",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=vg2d%20pharma",
+  "fos": [
+   {
+    "n": "Stéphane Gérard",
+    "role": "cofundador y CSO química",
+    "src": "https://www.satt.fr/wp-content/uploads/2025/03/CP-VG2DPHARMA-Final.pdf"
+   },
+   {
+    "n": "Frédéric Velard",
+    "role": "cofundador y CSO biológicos",
+    "src": "https://www.satt.fr/wp-content/uploads/2025/03/CP-VG2DPHARMA-Final.pdf"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Premio/ayuda i-Lab",
+    "d": "2024",
+    "src": "https://www.satt.fr/wp-content/uploads/2025/03/CP-VG2DPHARMA-Final.pdf"
+   },
+   {
+    "r": "Subvención pública Bourse French Tech Emergence (Bpifrance)",
+    "src": "https://www.satt.fr/wp-content/uploads/2025/03/CP-VG2DPHARMA-Final.pdf"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://vg2dpharma.com/",
+  "mk_note": "preclínico",
+  "notes": "Registro: SIREN 984188870, creada 2024-01-29 en Reims. Imane Wild es CEO; la página about la incluye bajo 'Founding and Management Team' sin llamarla fundadora, y la nota de SATT Nord dice que fue reclutada como CEO: no incluida. La SATT Nord financió la maduración previa del proyecto con 445000 € (antes de la empresa). La nota (2025-03) dice que buscaba una ronda semilla de 400 k€ (no cerrada); sin importes de i-Lab ni BFTE. Solo LinkedIn de empresa en la web.",
+  "fuentes": [
+   "https://vg2dpharma.com/",
+   "https://vg2dpharma.com/about-us/",
+   "https://www.satt.fr/wp-content/uploads/2025/03/CP-VG2DPHARMA-Final.pdf",
+   "https://recherche-entreprises.api.gouv.fr/search?q=vg2d%20pharma"
+  ]
+ },
+ {
+  "n": "Ansana",
+  "match": "sure",
+  "w": "https://ansana.health/",
+  "w_src": "https://siliconcanals.com/dutch-health-tech-ansana-raises-e1-5m/",
+  "y": "2022",
+  "y_src": "https://siliconcanals.com/dutch-health-tech-ansana-raises-e1-5m/",
+  "fos": [
+   {
+    "n": "Dominique Surinx",
+    "role": "cofundador y CEO",
+    "src": "https://ansana.health/our-team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€850K",
+    "d": "2023-12",
+    "src": "https://siliconcanals.com/dutch-ansana-raises-850k/"
+   },
+   {
+    "r": "Seed",
+    "a": "€1.5M",
+    "d": "2025-09",
+    "src": "https://siliconcanals.com/dutch-health-tech-ansana-raises-e1-5m/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://siliconcanals.com/dutch-health-tech-ansana-raises-e1-5m/",
+  "mk_note": "la ronda de 2025 financia el MVP, ISO 13485 y pilotos",
+  "notes": "Producto: SteriWatch (esterilización/trazabilidad de instrumental quirúrgico), con módulos para planificación del quirófano; el pitch BioExpert habla de utilización del quirófano. Silicon Canals llama 'seed round' tanto a la de €850K (2023, con préstamo Rabo Innovation Loan) como a la de €1.5M (2025). La web no enlaza perfiles LinkedIn personales. La web no indica año.",
+  "fuentes": [
+   "https://ansana.health/",
+   "https://ansana.health/our-team/",
+   "https://siliconcanals.com/dutch-health-tech-ansana-raises-e1-5m/",
+   "https://siliconcanals.com/dutch-ansana-raises-850k/"
+  ]
+ },
+ {
+  "n": "BrainOmega",
+  "match": "sure",
+  "w": "https://brainomega.ai/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/brainomega/7701",
+  "y": "2026",
+  "y_src": "https://brainomega.ai/company/",
+  "fos": [],
+  "fin": [],
+  "notes": "Razón social BRAINOMEGA TECH (Barcelona). La web y Catalonia Startup Hub coinciden en fundación 2026. La web dice 'product in private development/private beta'; no nombra fundadores. No es producto sanitario.",
+  "fuentes": [
+   "https://brainomega.ai/",
+   "https://brainomega.ai/company/",
+   "https://startupshub.catalonia.com/startup/barcelona/brainomega/7701"
+  ]
+ },
+ {
+  "n": "Lifesome",
+  "match": "sure",
+  "w": "https://lifesometherapeutics.com/",
+  "w_src": "https://www.asebio.com/en/members/directory/lifesome-therapeutics",
+  "y": "2022",
+  "y_src": "https://capital-riesgo.es/en/articles/cdti-innovaci-n-and-european-mrr-funds-support-lifesome-therapeutics-nanoparticle-technology-to-advance-toward-clinical-trials/",
+  "fos": [
+   {
+    "n": "Ana Bouchet",
+    "role": "cofundadora y CEO",
+    "src": "https://lifesometherapeutics.com/company/"
+   },
+   {
+    "n": "Christophe Vandier",
+    "role": "cofundador y CTO",
+    "src": "https://lifesometherapeutics.com/company/"
+   },
+   {
+    "n": "Jean-Marie Ruysschaert",
+    "role": "cofundador y COO",
+    "src": "https://lifesometherapeutics.com/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública CDTI Neotec 2023",
+    "a": "€325,000",
+    "d": "2023",
+    "src": "https://lifesometherapeutics.com/"
+   },
+   {
+    "r": "Subvención pública Comunidad de Madrid Start-up 2023 (FEDER)",
+    "src": "https://lifesometherapeutics.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://capital-riesgo.es/en/articles/cdti-innovaci-n-and-european-mrr-funds-support-lifesome-therapeutics-nanoparticle-technology-to-advance-toward-clinical-trials/",
+  "mk_note": "preclínico; próximo hito toxicología GLP",
+  "notes": "Lifesome Therapeutics S.L. (Madrid). Año 2022 según Capital-Riesgo (entrevista); la web no lo indica. Capital-Riesgo dice que recibió 'más de €1.5 million' en financiación pública en dos años (acumulado). La web no enlaza perfiles LinkedIn de los fundadores (solo de otros miembros/asesores). El proyecto Neotec figura con 'Initial approved budget: €325,000' y ejecución enero 2023 - marzo 2025.",
+  "fuentes": [
+   "https://lifesometherapeutics.com/",
+   "https://lifesometherapeutics.com/company/",
+   "https://www.asebio.com/en/members/directory/lifesome-therapeutics",
+   "https://capital-riesgo.es/en/articles/cdti-innovaci-n-and-european-mrr-funds-support-lifesome-therapeutics-nanoparticle-technology-to-advance-toward-clinical-trials/"
+  ]
+ },
+ {
+  "n": "New Leap",
+  "match": "sure",
+  "w": "https://newleapbiotech.com/",
+  "w_src": "https://newleapbiotech.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "NewLeap Biotech, sociedad limitada con laboratorio en Barcelona; psilocibina de origen fúngico estandarizada para investigación (autorización AEMPS). La web no indica año ni fundadores ni equipo. Es proveedor B2B de material de investigación ('No human use'); no es producto sanitario.",
+  "fuentes": [
+   "https://newleapbiotech.com/",
+   "https://newleapbiotech.com/?page_id=202"
+  ]
+ },
+ {
+  "n": "FatrixGel",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Pablo Sanchez-Rey",
+    "role": "fundador y CEO",
+    "src": "https://www.b2match.com/e/sustainablesolutionsmatch2026/participations/701156"
+   }
+  ],
+  "fin": [],
+  "notes": "No se encontró web oficial (fatrixgel.com/.es/.eu sin respuesta). Fundador según perfil de evento b2match (autodeclarado). SPRI (2024-10) describía el proyecto (Bilbao/Donostia, fabricación por Tecnalia) y una necesidad de €350,000 en fase 1 (buscada, no cerrada); en 2024 SPRI buscaba un CEO para el proyecto.",
+  "fuentes": [
+   "https://www.b2match.com/e/sustainablesolutionsmatch2026/participations/701156",
+   "https://www.spri.eus/en/blog/entrepreneurship-news/fatrixgel-universal-biomaterial-for-3d-cell-cultures/"
+  ]
+ },
+ {
+  "n": "kurae health",
+  "match": "unsure",
+  "notes": "kurae.es ('kurae health') es un pasaporte de salud con QR y seguimiento; no menciona úlceras de pie diabético ni monitorización visual por IA. Coincide el nombre y el país, no el producto: no se rellenan datos. La web lista a Marc Mayral (CEO y fundador), Jesús de Pablos y Luna Bellver (cofundadores), sin confirmar que sea la misma empresa.",
+  "fuentes": [
+   "https://kurae.es",
+   "https://kurae.es/equipo/"
+  ]
+ },
+ {
+  "n": "Biometriks",
+  "match": "unsure",
+  "notes": "Resultados de búsqueda apuntan a Biometriks Health (plataforma de neuromodulación TRIVIUM para daño cerebral, País Vasco), pero solo a través de LinkedIn, que no es fuente válida; no se encontró web oficial (biometriks.com es un dominio aparcado). Sin datos.",
+  "fuentes": []
+ },
+ {
+  "n": "Terapet",
+  "match": "sure",
+  "w": "https://terapet.ch/",
+  "w_src": "https://terapet.ch/",
+  "y": "2019",
+  "y_src": "https://terapet.ch/company/",
+  "fos": [
+   {
+    "n": "Christina Vallgren",
+    "role": "fundadora y CEO",
+    "src": "https://terapet.ch/company/",
+    "li": "http://www.linkedin.com/in/christina-vallgren",
+    "li_src": "https://terapet.ch/company/"
+   },
+   {
+    "n": "Marcus Palm",
+    "role": "fundador y CTO",
+    "src": "https://terapet.ch/company/",
+    "li": "https://www.linkedin.com/in/drpalm/",
+    "li_src": "https://terapet.ch/company/"
+   },
+   {
+    "n": "Raymond Miralbell",
+    "role": "fundador y CSO",
+    "src": "https://terapet.ch/company/",
+    "li": "https://www.linkedin.com/in/raymond-miralbell-055a9123/",
+    "li_src": "https://terapet.ch/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención Eurostars (consorcio con RaySearch, Uppsala University y Skandion Clinic)",
+    "src": "https://terapet.ch"
+   }
+  ],
+  "notes": "Terapet SA, spin-off del CERN en Ginebra (Satigny). Los tres aparecen bajo el encabezado 'Founders'. La web habla de 'installations and validation activities in Sweden and South Korea' y de validación preclínica de Qualyscan QA, sin marcado CE/FDA explícito: no se rellena mk. Sin importe de la ayuda Eurostars.",
+  "fuentes": [
+   "https://terapet.ch",
+   "https://terapet.ch/company/",
+   "https://terapet.ch/particle-therapy/qualyscan-qa/"
+  ]
+ },
+ {
+  "n": "HD Immune",
+  "match": "sure",
+  "w": "https://www.hdimmune.com/",
+  "w_src": "https://www.hdimmune.com/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Pre-seed y seed (aws, banco federal austriaco de desarrollo)",
+    "src": "https://www.hdimmune.com/team/"
+   },
+   {
+    "r": "Financiación programa Comet24 (ACIB)",
+    "src": "https://www.hdimmune.com/team/"
+   },
+   {
+    "r": "Subvención pública Wirtschaftsagentur Wien (estudios in vivo)",
+    "src": "https://www.hdimmune.com/team/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.hdimmune.com/",
+  "mk_note": "en desarrollo (anticuerpos para Huntington)",
+  "notes": "HD Immune GmbH, Viena (registro FN605981z). La web no indica año ni fundadores; Stefan Bartl (CEO/CSO) y Lionel Wightman (CFO/COO) no figuran como fundadores. Las ayudas no tienen importe ni fecha en la web.",
+  "fuentes": [
+   "https://www.hdimmune.com/",
+   "https://www.hdimmune.com/team/",
+   "https://www.hdimmune.com/legal-notice/"
+  ]
+ },
+ {
+  "n": "Allogenica",
+  "match": "sure",
+  "w": "https://www.allogenica.com/",
+  "w_src": "https://www.allogenica.com/",
+  "y": "2022",
+  "y_src": "https://recherche-entreprises.api.gouv.fr/search?q=allogenica",
+  "fos": [
+   {
+    "n": "Inna Menkova",
+    "role": "cofundadora y CEO",
+    "src": "https://www.allogenica.com/",
+    "li": "https://www.linkedin.com/in/inna-menkova-58a775133/",
+    "li_src": "https://www.allogenica.com/"
+   },
+   {
+    "n": "Jean-Guillaume Lafay",
+    "role": "cofundador y presidente del consejo",
+    "src": "https://www.allogenica.com/",
+    "li": "https://www.linkedin.com/in/jean-guillaume-lafay-798544116/",
+    "li_src": "https://www.allogenica.com/"
+   },
+   {
+    "n": "Jean-Marie Grumel",
+    "role": "cofundador y consejero",
+    "src": "https://www.allogenica.com/",
+    "li": "https://www.linkedin.com/in/jean-marie-grumel-4a991166/",
+    "li_src": "https://www.allogenica.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública France 2030",
+    "a": "€2.5 million",
+    "d": "2025-03",
+    "src": "https://www.allogenica.com/post/allogenica-secures-2-5-million-grant-to-advance-universal-car-t-therapy-and-strengthen-france-s-bio"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.allogenica.com/",
+  "mk_note": "preclínico; primer candidato previsto en ensayos clínicos en 2026",
+  "notes": "Registro: SIREN 909634958, creada 2022-01-22 en Lyon; la web no indica año.",
+  "fuentes": [
+   "https://www.allogenica.com/",
+   "https://www.allogenica.com/post/allogenica-secures-2-5-million-grant-to-advance-universal-car-t-therapy-and-strengthen-france-s-bio",
+   "https://recherche-entreprises.api.gouv.fr/search?q=allogenica"
+  ]
+ },
+ {
+  "n": "Start Tric 🖖",
+  "match": "sure",
+  "w": "https://startric.eu/",
+  "w_src": "https://startric.eu/",
+  "fos": [
+   {
+    "n": "Eugenio Passanante",
+    "role": "cofundador, CFO y COO",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Francesco Napolitano",
+    "role": "cofundador y presidente",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Ottavio Alfieri",
+    "role": "cofundador y asesor clínico",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Michele De Bonis",
+    "role": "cofundador y CMO",
+    "src": "https://startric.eu/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión de NLC Health Ventures y EIC Accelerator (UE)",
+    "src": "https://startric.eu/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://startric.eu/",
+  "mk_note": "TriClover en desarrollo, no disponible para uso clínico; preclínico",
+  "notes": "StarTric (Milán). La ficha BioExpert indica 'Development, Clinical Trial' pero la web se define como 'preclinical-stage'. CEO: Daniele Zanotti (no fundador). La web no indica año, ni importes, ni enlaza perfiles LinkedIn personales.",
+  "fuentes": [
+   "https://startric.eu/",
+   "https://startric.eu/about-us/"
+  ]
+ },
+ {
+  "n": "Fecundis",
+  "match": "sure",
+  "w": "https://fecundis.com/",
+  "w_src": "https://fecundis.com/",
+  "fos": [
+   {
+    "n": "Mariano Buffone",
+    "role": "cofundador y CSO",
+    "src": "https://fecundis.com/",
+    "li": "https://www.linkedin.com/in/mariano-buffone-65068828/",
+    "li_src": "https://fecundis.com/"
+   },
+   {
+    "n": "Dario Krapf",
+    "role": "cofundador y CSO",
+    "src": "https://fecundis.com/",
+    "li": "https://www.linkedin.com/in/dario-krapf-a717132/",
+    "li_src": "https://fecundis.com/"
+   }
+  ],
+  "fin": [],
+  "notes": "Fecundis Lab S.L., sede en Barcelona Science Park. Producto HyperSperm con estudios clínicos publicados (ESHRE 2026); la web no indica explícitamente comercialización ni marcado CE: no se rellena mk. CEO Arina Rogozina (no consta como fundadora). Sin año en la web.",
+  "fuentes": [
+   "https://fecundis.com/"
+  ]
+ },
+ {
+  "n": "Microomics",
+  "match": "sure",
+  "w": "https://www.microomics.com/",
+  "w_src": "https://www.microomics.com/",
+  "y": "2017",
+  "y_src": "https://www.microomics.com/conocenos/",
+  "fos": [
+   {
+    "n": "Pedro González",
+    "role": "cofundador y director científico",
+    "src": "https://www.microomics.com/conocenos/",
+    "li": "https://www.linkedin.com/in/pedro-i%C3%B1aki-gonzalez-torres-30519b136/",
+    "li_src": "https://www.microomics.com/conocenos/"
+   },
+   {
+    "n": "Toni Gabaldón",
+    "role": "cofundador y asesor científico",
+    "src": "https://www.microomics.com/conocenos/",
+    "li": "https://www.linkedin.com/in/toni-gabaldon-37b74315/",
+    "li_src": "https://www.microomics.com/conocenos/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública CDTI Neotec",
+    "d": "2020",
+    "src": "https://www.microomics.com/conocenos/"
+   }
+  ],
+  "notes": "Microomics Systems S.L., spin-off del CRG (Barcelona). La web escribe 'TONI GALBADÓN' en el equipo y 'Toni Gabaldón' en la historia. CEO actual Jordi Navarro (no fundador). Es una CRO de microbioma con clientes en España; no es producto sanitario, mk omitido. Sin importe del Neotec.",
+  "fuentes": [
+   "https://www.microomics.com/",
+   "https://www.microomics.com/conocenos/"
+  ]
+ },
+ {
+  "n": "See2Cure",
+  "match": "sure",
+  "w": "https://www.see2cure.com/",
+  "w_src": "https://www.see2cure.com/",
+  "y": "2024",
+  "y_src": "https://www.see2cure.com/",
+  "fos": [
+   {
+    "n": "Mathilde Coustets",
+    "role": "cofundadora y CEO",
+    "src": "https://www.see2cure.com/",
+    "li": "https://www.linkedin.com/in/mathilde-coustets/",
+    "li_src": "https://www.see2cure.com/"
+   },
+   {
+    "n": "Laurent Paquereau",
+    "role": "cofundador y CSO",
+    "src": "https://www.see2cure.com/",
+    "li": "https://www.linkedin.com/in/laurent-paquereau/",
+    "li_src": "https://www.see2cure.com/"
+   },
+   {
+    "n": "Gwenaël Ferron",
+    "role": "cofundador y CMO",
+    "src": "https://www.see2cure.com/",
+    "li": "https://www.linkedin.com/in/gwenael-ferron-7a0889118/",
+    "li_src": "https://www.see2cure.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.see2cure.com/",
+  "mk_note": "preclínico; primeros ensayos en humanos previstos 2028-2030",
+  "notes": "La web indica 'Incorporation of See2cure' en 2024; el registro francés da SIREN 983882390, creada 2024-01-24 en Toulouse (coincide).",
+  "fuentes": [
+   "https://www.see2cure.com/",
+   "https://recherche-entreprises.api.gouv.fr/search?q=see2cure"
+  ]
+ },
+ {
+  "n": "MoAskin Therapeutics",
+  "match": "notfound",
+  "notes": "Sin rastro verificable. El dominio moaskin.com corresponde a 'Moä Skincare' (cosmética, 'Launching soon'), sin relación confirmada con una terapéutica para psoriasis en España. Presupuesto de búsquedas web agotado antes de poder profundizar.",
+  "fuentes": [
+   "https://moaskin.com"
+  ]
+ }
+]

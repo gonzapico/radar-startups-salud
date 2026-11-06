@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Womed",
+  "c": "France",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€10,000,000",
+  "t": "Targeted Intrauterine Therapies ()",
+  "d": "20 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/womed/"
+ },
+ {
+  "n": "NxNeuro",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€4,000,000",
+  "t": "Safe Efficient Neuropathy for Epilepsy ()",
+  "d": "20 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nxneuro/"
+ },
+ {
+  "n": "P3 Therapeutics",
+  "c": "Croatia",
+  "s": [
+   "Immunology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€900,000",
+  "t": "Causal Treatment of Chronic Inflammation ()",
+  "d": "17 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/p3-therapeutics-ltd/"
+ },
+ {
+  "n": "Loomee Health",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€500,000",
+  "t": "A Clinical Co-Pilot for Psychiatrists ()",
+  "d": "17 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/loomee-health/"
+ },
+ {
+  "n": "Genicity",
+  "c": "Ireland",
+  "s": [
+   "Oncology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Preventing T-Cell Exhaustion in Solid Tumours ()",
+  "d": "14 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/genicity-limited/"
+ },
+ {
+  "n": "Minduo",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€250,000",
+  "t": "AI Emotional Voice Platform ()",
+  "d": "14 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/minduo/"
+ },
+ {
+  "n": "Teleph0s",
+  "c": "Malta",
+  "s": [
+   "Neurology",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,500,000",
+  "t": "Clinical Mental Health Scoring Tools ()",
+  "d": "9 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/teleph0s/"
+ },
+ {
+  "n": "Annaida",
+  "c": "Switzerland",
+  "s": [
+   "Obstetrics",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trials",
+  "f": "€6,000,000",
+  "t": "Embryo Fingerprinting for IVF ()",
+  "d": "9 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/annaida-technologies-sa/"
+ },
+ {
+  "n": "Odix",
+  "c": "Belgium",
+  "s": [
+   "Rehabilitation",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€400,000",
+  "t": "Lower Back Pain Rehabilitation Device ()",
+  "d": "8 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/odix/"
+ },
+ {
+  "n": "PerFormS",
+  "c": "Italy",
+  "s": [
+   "Dermatology",
+   "Nanotechnology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€700,000",
+  "t": "Non-Steroidal Psoriasis Treatment ()",
+  "d": "8 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/performs/"
+ },
+ {
+  "n": "Symbiontics",
+  "c": "Spain",
+  "s": [
+   "Agritech",
+   "Microbiology"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€300,000",
+  "t": "Microbiotech for Sustainable Agriculture ()",
+  "d": "8 Jan 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/symbiontics-developments-s-l/"
+ },
+ {
+  "n": "Pelican Health",
+  "c": "France",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "Non-Invasive Gut Diagnostics ()",
+  "d": "19 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/pelican-health/"
+ },
+ {
+  "n": "Flavii Therapeutics",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Pharmacology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Targeting CNS Pathologies ()",
+  "d": "19 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/flavii-therapeutics/"
+ },
+ {
+  "n": "Valux Medical",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "Improving Angioplasty Precision ()",
+  "d": "19 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/valux-medical/"
+ },
+ {
+  "n": "CardiaWave",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€3,000,000",
+  "t": "Stopping Aortic Stenosis Progression ()",
+  "d": "17 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cardiawave/"
+ },
+ {
+  "n": "MB Therapeutics",
+  "c": "France",
+  "s": [
+   "Healthcare",
+   "Pharmacology"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,800,000",
+  "t": "Automated Custom Medicine Production ()",
+  "d": "17 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mb-therapeutics/"
+ },
+ {
+  "n": "Time is Brain",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Development, market Readiness",
+  "f": "€2,500,000",
+  "t": "Stroke Diagnosis and Monitoring ()",
+  "d": "17 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/time-is-brain/"
+ },
+ {
+  "n": "Akrivision",
+  "c": "France",
+  "s": [
+   "Ophthalmology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€550,000",
+  "t": "Rethinking Eye Drop Administration ()",
+  "d": "12 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/akrivision-technologies/"
+ },
+ {
+  "n": "Rosetta Omics",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€3,000,000",
+  "t": "An AI-enabled Multiomics Platform ()",
+  "d": "12 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rosetta-omics/"
+ },
+ {
+  "n": "MPC Therapeutics",
+  "c": "Switzerland",
+  "s": [
+   "Longevity",
+   "Regenerative Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€750,000",
+  "t": "Reprogramming Mitochondria ()",
+  "d": "11 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mpc-therapeutics/"
+ },
+ {
+  "n": "En Carta Diagnostics",
+  "c": "France",
+  "s": [
+   "Infectious Diseases",
+   "Synthetic Biology"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€5,000,000",
+  "t": "Rapid Testing for Lyme Disease and STIs ()",
+  "d": "4 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/en-carta-diagnostics/"
+ },
+ {
+  "n": "Violet Pharmaceuticals",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Nanotechnology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€400,000",
+  "t": "Making Immunotherapies Visible ()",
+  "d": "4 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/violet-pharmaceuticals/"
+ },
+ {
+  "n": "CleanOS",
+  "c": "Italy",
+  "s": [
+   "Oral Health",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phase",
+  "f": "€2,200,000",
+  "t": "Custom Smart Toothbrushes ()",
+  "d": "1 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cleanos/"
+ }
+]

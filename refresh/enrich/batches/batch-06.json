@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Praetorian Bio",
+  "c": "USA",
+  "s": [
+   "Oral Health",
+   "Vaccines"
+  ],
+  "st": "In Vitro, Proof of Concept",
+  "f": "€1,000,000",
+  "t": "The World’s First Oral Health Vaccine ",
+  "d": "11 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/praetorian-bio/"
+ },
+ {
+  "n": "in.bio.motion",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€3,000,000",
+  "t": "Enabling personalized adjuvant therapy for breast cancer ",
+  "d": "9 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/inbiomotion-sl/"
+ },
+ {
+  "n": "Altum Sequencing",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€5,000,000",
+  "t": "A Liquid Biopsy Platform for ctDNA Analysis",
+  "d": "9 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/altum-sequencing-2/"
+ },
+ {
+  "n": "Neuhera",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "Immersive Neurotechnology for Cognitive Improvement in ADHD",
+  "d": "8 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/neuhera/"
+ },
+ {
+  "n": "Anocis",
+  "c": "United KIngdom",
+  "s": [
+   "Pain Management",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "£1,750,000",
+  "t": "Novel Treatments for Pain and Itch",
+  "d": "2 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/anocis-therapeutics-ltd/"
+ },
+ {
+  "n": "MedIAgent",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€300,000",
+  "t": "Clinical Data Management",
+  "d": "1 Apr 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mediagent/"
+ },
+ {
+  "n": "FCEA Innovation",
+  "c": "France",
+  "s": [
+   "Sleep Disorders",
+   "Digital Health"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€2,000,000",
+  "t": "Improved Sleep Apnea Management",
+  "d": "31 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fcea-innovation/"
+ },
+ {
+  "n": "Mygene Therapeutics",
+  "c": "Netherlands",
+  "s": [
+   "Cardiology",
+   "Gene Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Reactivating the Regenerative Ability of the Human Heart",
+  "d": "30 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/myogene-therapeutics-b-v/"
+ },
+ {
+  "n": "HAON Life Sciences",
+  "c": "Ireland",
+  "s": [
+   "Neurology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Scalable Endothelial Colony-Forming Cell (ECFC) Therapies",
+  "d": "26 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/haon-life-sciences-2/"
+ },
+ {
+  "n": "Nanogrow",
+  "c": "Spain",
+  "s": [
+   "Immunology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Nanobodies for immune disorders and cancer",
+  "d": "25 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nanogrow-biotech/"
+ },
+ {
+  "n": "Magic Genomix",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Genomics"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€700,000",
+  "t": "Unlocking Genomic Instability for Oncology Drug Discovery and Treatment",
+  "d": "24 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/magic-genomix-2/"
+ },
+ {
+  "n": "Neuroplast",
+  "c": "Netherlands",
+  "s": [
+   "Longevity",
+   "Cell Therapy"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€3,000,000",
+  "t": "Autologous Stem Cells for CNS Disorders",
+  "d": "24 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/neuroplast/"
+ },
+ {
+  "n": "TeraDx Diagnostics",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "Saliva-Based Diagnosis of Head and Neck Cancer",
+  "d": "23 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/teradx-diagnostics-s-l/"
+ },
+ {
+  "n": "Percevia",
+  "c": "Brazil, Spain",
+  "s": [
+   "Infectious Diseases",
+   "Diagnostics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€2,000,000",
+  "t": "Five-Minute Sepsis Diagnosis",
+  "d": "23 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/percevia-diagnostics/"
+ },
+ {
+  "n": "CureDiab Metabolic Research",
+  "c": "Germany",
+  "s": [
+   "Hepatology",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,500,000",
+  "t": "A New Therapeutic Axis in Metabolic Liver Diseases",
+  "d": "19 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cmr-curediab-metabolic-research-gmbh/"
+ },
+ {
+  "n": "Cebiotex",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Bioengineering"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,500,000",
+  "t": "Nanofiber Drug‑Delivery Platform for Solid Tumours",
+  "d": "18 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cebiotex-sl/"
+ },
+ {
+  "n": "BioLibrary",
+  "c": "Italy",
+  "s": [
+   "Orthopaedics",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€800,000",
+  "t": "Automated Custom Orthoses",
+  "d": "17 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biolibrary-s-r-l-s/"
+ },
+ {
+  "n": "Ninsun Biotech",
+  "c": "Switzerland",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Development, Clinical Trials",
+  "f": "€2,000,000",
+  "t": "Cancer Stem Cell Biomarkers for Diagnosis",
+  "d": "13 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ninsun-biotech/"
+ },
+ {
+  "n": "Rethink Medical",
+  "c": "Spain",
+  "s": [
+   "Urology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Improved Urinary Control for Long-Term Catheterization",
+  "d": "13 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rethink-medical-sl-2/"
+ },
+ {
+  "n": "Brain Innovations",
+  "c": "Belgium",
+  "s": [
+   "Allergology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€6,000,000",
+  "t": "Short Course Immunotherapies for Allergies",
+  "d": "11 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/alexeia/"
+ },
+ {
+  "n": "Evexta Bio",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Pharmacology"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€6,000,000",
+  "t": "Overcoming Endocrine Resistance in Breast Cancer",
+  "d": "10 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/evexta-bio/"
+ },
+ {
+  "n": "BFlow",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Bioengineering"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€800,000",
+  "t": "Vascularised Organ-on-Chip Models",
+  "d": "9 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bflow/"
+ },
+ {
+  "n": "Protein Alternatives",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Bi-Specific Antibodies for Metastatic Colorectal Cancer",
+  "d": "6 Mar 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/protein-alternatives-sl/"
+ }
+]

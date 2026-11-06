@@ -1,0 +1,324 @@
+[
+ {
+  "n": "IMD Pharma",
+  "c": "France",
+  "s": [
+   "Immunology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Resolving Inflammation without Immunosuppression",
+  "d": "5 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/imd-pharma/"
+ },
+ {
+  "n": "Artiness",
+  "c": "Italy",
+  "s": [
+   "Cardiology",
+   "Medical Imaging"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€5,000,000",
+  "t": "The Heart in 3D",
+  "d": "5 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/artiness/"
+ },
+ {
+  "n": "Ovocia",
+  "c": "France",
+  "s": [
+   "Fertility",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€800,000",
+  "t": "The right embryo at the right time",
+  "d": "4 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ovocia/"
+ },
+ {
+  "n": "Golden Gait Biotech",
+  "c": "Spain",
+  "s": [
+   "Neurology",
+   "Drug Development"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,200,000",
+  "t": "Helping Parkinson's Patients Walk Safely Again",
+  "d": "3 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/golden-gait-biotech/"
+ },
+ {
+  "n": "MediVie",
+  "c": "France",
+  "s": [
+   "Critical Care",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€850,000",
+  "t": "Vital Signs at any Time",
+  "d": "3 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medivie-tech/"
+ },
+ {
+  "n": "OSMO Medtech",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Fluid volume: The crucial factor in heart failure care",
+  "d": "12 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/osmo-medtech/"
+ },
+ {
+  "n": "Aceso Therapeutics",
+  "c": "France",
+  "s": [
+   "Respiratory Diseases",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "RNA Therapy to Restore Breath",
+  "d": "8 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/aceso-therapeutics/"
+ },
+ {
+  "n": "VitroScan",
+  "c": "Netherlands",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,900,000",
+  "t": "Predictive AI for Ovarian Cancer Diagnosis",
+  "d": "8 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vitroscan/"
+ },
+ {
+  "n": "BotaniX",
+  "c": "France",
+  "s": [
+   "Transversal",
+   "Drug Delivery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,500,000",
+  "t": "Will Plant-Derived Nanovesicles take over Drug Delivery?",
+  "d": "7 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/botanix-tower-farm/"
+ },
+ {
+  "n": "Telendo",
+  "c": "France",
+  "s": [
+   "Urology",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Mapping the bladder for improved endoscopy analysis and documentation",
+  "d": "6 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/telendo/"
+ },
+ {
+  "n": "Kahimmune",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,500,000",
+  "t": "Unlocking the dark genome against cancer",
+  "d": "5 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kahimmune-therapeutics/"
+ },
+ {
+  "n": "OWL Lifesciences",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Brain Models with Perfusion",
+  "d": "30 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/owl-lifesciences-2/"
+ },
+ {
+  "n": "Neocor Therapeutics",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Regenerative Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,000,000",
+  "t": "Dual-Action Cardiac Regeneration",
+  "d": "30 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/neocor-therapeutics/"
+ },
+ {
+  "n": "Vacuum Cancer",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "A vacuum cleaner for the tumour microenvironment",
+  "d": "29 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vacuum-cancer-2/"
+ },
+ {
+  "n": "Endostart",
+  "c": "Italy",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing",
+  "f": "€4,500,000",
+  "t": "A magnetic balloon for advanced endoscopy",
+  "d": "28 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kinergy-technologies-s-l/"
+ },
+ {
+  "n": "Kinergy",
+  "c": "Spain",
+  "s": [
+   "Rehabilitation",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Avoiding sports injuries with adaptive resistance",
+  "d": "24 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kinergy-technologies-s-l/"
+ },
+ {
+  "n": "Ai.Qimia",
+  "c": "Switzerland",
+  "s": [
+   "Oncology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€850,000",
+  "t": "Simulating scalability in process chemistry",
+  "d": "24 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ai-qimia/"
+ },
+ {
+  "n": "BioVie",
+  "c": "United Kingdom",
+  "s": [
+   "Psychiatry",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "£750,000",
+  "t": "An at-home device to break the cycle of depression?",
+  "d": "22 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biovie-ltd/"
+ },
+ {
+  "n": "Paindrainer AB",
+  "c": "Sweden",
+  "s": [
+   "Pain Management",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€3,000,000",
+  "t": "Reducing pain by more than 70% with AI?",
+  "d": "18 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/paindrainer-ab/"
+ },
+ {
+  "n": "Healshape",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€9,000,000",
+  "t": "Complication-Free Breast Reconstruction",
+  "d": "16 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/healshape/"
+ },
+ {
+  "n": "BioQ",
+  "c": "USA",
+  "s": [
+   "Dermatology",
+   "Regenerative Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2500,000",
+  "t": "Female Baldness - An Underaddressed Issue",
+  "d": "16 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bioq/"
+ },
+ {
+  "n": "Haermonics",
+  "c": "Netherlands",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,000,000",
+  "t": "Preventing Cardiac Surgery Bleeding Complications",
+  "d": "15 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/haermonics-bv/"
+ },
+ {
+  "n": "nawu Diagnostics",
+  "c": "France",
+  "s": [
+   "Infectious Diseases",
+   "Diagnostics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,000,000",
+  "t": "No Swab, no Lab, just Breath",
+  "d": "14 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nawu-diagnostics/"
+ }
+]

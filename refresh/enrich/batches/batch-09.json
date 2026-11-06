@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Tenasors Medical",
+  "c": "Cyprus",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,200,000",
+  "t": "A Smart Endoscopy Steering Device ()",
+  "d": "1 Dec 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/tenasors-medical/"
+ },
+ {
+  "n": "BioPhenyx",
+  "c": "Denmark",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,000,000",
+  "t": "A CRISPR Select Tool to Predict Drug Success ()",
+  "d": "27 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biophenyx-aps/"
+ },
+ {
+  "n": "Abcely",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€10,500,000",
+  "t": "Transforming Mucosal Disease Paradigms ()",
+  "d": "27 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/abcely/"
+ },
+ {
+  "n": "Beams",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Near Complete Tumour Resection ()",
+  "d": "21 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/beams/"
+ },
+ {
+  "n": "Spartha Medical",
+  "c": "France",
+  "s": [
+   "Infectious Disease",
+   "Preventative Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,500,000",
+  "t": "Anti-infectious Biological Coatings ()",
+  "d": "21 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/spartha-medical/"
+ },
+ {
+  "n": "Therasonic",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Drug Delivery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,500,000",
+  "t": "Ultrasound Drug Delivery to the Brain ()",
+  "d": "21 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/therasonic/"
+ },
+ {
+  "n": "Selmod",
+  "c": "Switzerland",
+  "s": [
+   "Infectious Diseases",
+   "Microbiology"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€6,500,000",
+  "t": "Selective Mode AMR Therapeutics ()",
+  "d": "21 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/selmod/"
+ },
+ {
+  "n": "Quodria",
+  "c": "United Kingdom",
+  "s": [
+   "Dermatology",
+   "Drug Discovery"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€750,000",
+  "t": "First-in-Class Drugs for Skin Conditions ()",
+  "d": "21 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/quodria-limited/"
+ },
+ {
+  "n": "Slimbeez",
+  "c": "France",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€350,000",
+  "t": "An Affordable Hybrid Intragastric Balloon ()",
+  "d": "14 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/slimbeez/"
+ },
+ {
+  "n": "BeLiver",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Optimizing Heterogenous Tumour Treatment ()",
+  "d": "14 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/beliver/"
+ },
+ {
+  "n": "MyMind",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€250,000",
+  "t": "AI-Driven Mental Health & Mindfulness ()",
+  "d": "13 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/mymind/"
+ },
+ {
+  "n": "Cordys Analytics",
+  "c": "Netherlands",
+  "s": [
+   "Cardiology",
+   "Diagnostics"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,000,000",
+  "t": "AI-Powered ECG Diagnostics ()",
+  "d": "13 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cordys-analytics/"
+ },
+ {
+  "n": "Gynetek",
+  "c": "Spain",
+  "s": [
+   "Gynaecology",
+   "Diagnostics"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€600,000",
+  "t": "New Treatments for Peri- and Menopause ()",
+  "d": "7 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/gynetek/"
+ },
+ {
+  "n": "Detera Therapeutics",
+  "c": "France",
+  "s": [
+   "Urology",
+   "Pharmacology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Targeting Rare Kidney Diseases ()",
+  "d": "7 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/detera-therapeutics/"
+ },
+ {
+  "n": "Tailor Surgery",
+  "c": "Spain",
+  "s": [
+   "Orthopaedics",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€800,000",
+  "t": "Targeting Rare Kidney Diseases ()",
+  "d": "7 Nov 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/tailor-surgery/"
+ },
+ {
+  "n": "React4Life",
+  "c": "Italy",
+  "s": [
+   "Immunology",
+   "Bioengineering"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€7,000,000",
+  "t": "Multi-Organ In vitro Human-on-a-Chip ()",
+  "d": "31 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/react4life/"
+ },
+ {
+  "n": "Advance Medicinal Consulting",
+  "c": "United Kingdom",
+  "s": [
+   "Immunology",
+   "Bioengineering"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Stimulating Natural Immunity ()",
+  "d": "31 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/advance-medicinal-consulting-ltd/"
+ },
+ {
+  "n": "Eodyne Systems",
+  "c": "Spain",
+  "s": [
+   "Rehabilitation",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€1,500,000",
+  "t": "AI-Driven Neurorehabilitation ()",
+  "d": "30 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/eodyne-systems-2/"
+ },
+ {
+  "n": "Genevation",
+  "c": "United Kingdom",
+  "s": [
+   "Oncology",
+   "Vaccines"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,000,000",
+  "t": "Personalized Cancer Vaccines ()",
+  "d": "24 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/genevation-ltd/"
+ },
+ {
+  "n": "Liftya",
+  "c": "Netherlands",
+  "s": [
+   "Orthopaedics",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "AI-Driven Power-Assisted Shoulder Brace ()",
+  "d": "23 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/liftya/"
+ },
+ {
+  "n": "Medsol AI",
+  "c": "South Africa",
+  "s": [
+   "Oncology",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€2,500,000",
+  "t": "Early Accurate Breast Cancer Detection ()",
+  "d": "23 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medsol-ai-solutions/"
+ },
+ {
+  "n": "PK Med",
+  "c": "France",
+  "s": [
+   "Rheumatology",
+   "Drug Delivery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€20,000,000",
+  "t": "An Intra-Articular Treatment for Gout Flares ()",
+  "d": "23 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/pk-med/"
+ },
+ {
+  "n": "Phagenix",
+  "c": "France",
+  "s": [
+   "Infectious Diseases",
+   "Microbiology"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€500,000",
+  "t": "Phage Therapies for Drug-Resistant Bacteria ()",
+  "d": "17 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/phagenix/"
+ }
+]

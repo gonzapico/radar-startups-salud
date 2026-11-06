@@ -1,0 +1,273 @@
+[
+ {
+  "n": "StromaCare",
+  "c": "France",
+  "s": [
+   "Oncology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€6.000.000",
+  "t": "Immuno-modulating the tumor stroma",
+  "d": "11 Apr 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/stromacare/"
+ },
+ {
+  "n": "Pregenerate",
+  "c": "Austria",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, market readiness",
+  "f": "€3.800.000",
+  "t": "Precision Arthritis Solutions",
+  "d": "10 Apr 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/pregenerate-gmbh/"
+ },
+ {
+  "n": "a:head bio",
+  "c": "Austria",
+  "s": [
+   "Biotech"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1.100.000",
+  "t": "Brain organoids for novel CNS drugs",
+  "d": "4 Apr 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ahead-bio-ag/"
+ },
+ {
+  "n": "Karla Therapeutics",
+  "c": "France",
+  "s": [
+   "Drug Discovery"
+  ],
+  "st": "Proof of concept",
+  "f": "€3.000.000",
+  "t": "Antibodies against Anxiety",
+  "d": "2 Apr 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/karla-therapeutics/"
+ },
+ {
+  "n": "Heuristik",
+  "c": "Spain",
+  "s": [
+   "Digital Health"
+  ],
+  "st": "Sales, Licencing",
+  "f": "€300.000",
+  "t": "Patient identification with fingerprints and AI",
+  "d": "19 Mar 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/heuristik-2/"
+ },
+ {
+  "n": "Keyron Medical Technology",
+  "c": "UK",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Developement, Clinical Trial",
+  "f": "€1.500.000",
+  "t": "Bariatric surgery without a single cut",
+  "d": "18 Mar 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/keyron-ltd/"
+ },
+ {
+  "n": "Amparo Prosthetics",
+  "c": "UK",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Sales, Licensing",
+  "f": "1.500.000£",
+  "t": "Adjustable prosthetic sockets",
+  "d": "13 Mar 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/amparo-prosthetics/"
+ },
+ {
+  "n": "Swibrace",
+  "c": "Switzerland",
+  "s": [
+   "Medical Device"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1.250.000",
+  "t": "Customized 3D-printed orthopaedic casts",
+  "d": "12 Mar 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/swibrace/"
+ },
+ {
+  "n": "Improfit.ai",
+  "c": "Spain",
+  "s": [
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€500.000",
+  "t": "Remote training and physical therapy ",
+  "d": "11 Mar 2024",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/improfit-ai/"
+ },
+ {
+  "n": "Veravas",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Veravas is pushing the frontier of blood-based detection with an active tau test that identifies pathology before symptoms appear.",
+  "d": "18 Feb 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Neotiv",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Neotiv brings early Alzheimer’s screening into everyday life by turning smartphones into scalable cognitive assessment tools.",
+  "d": "18 Feb 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "VIBEcare",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "VIBEcare shows how behavioral health can truly work inside primary care.",
+  "d": "11 Feb 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "CAREgivers Insight",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "CAREgivers Insight empowers caregivers as the front door to better health.",
+  "d": "11 Feb 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "CX Precision Medicine",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "CX Precision Medicine brings early dementia triage to primary care.",
+  "d": "3 Jan 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Stem Pharm",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Stem Pharm helps slow cognitive decline in early Alzheimer's.",
+  "d": "3 Jan 2026",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Boomerang Ventures",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Boomerang Ventures is backing StartUp Health community member SynchNeuro’s pioneering effort to build the world’s first brain-based, non-invasive continuous glucose monit",
+  "d": "26 Nov 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Access TeleCare",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Access TeleCare has become the go-to provider of in-hospital telemedicine, reaching one million annual patient encounters, and they’re launching more than 300 new virtual",
+  "d": "5 Jul 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Ciatrix",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Ciatrix is revolutionizing brain health through the science of movement, combining ancient movement practices with modern medical technology to treat neurodegenerative di",
+  "d": "5 Jul 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Imaginostics",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Imaginostics is taking imaging diagnostics beyond geographic and scientific frontiers, pioneering a novel MRI platform that could detect Alzheimer’s earlier and make full",
+  "d": "5 Jul 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "SmartCare Health",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "SmartCare Health helps healthcare providers deliver Medicare-reimbursed 24/7 remote monitoring to complex patients while generating new revenue. (https://startuphealth.us",
+  "d": "5 Jul 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Predictive Healthcare",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Predictive Healthcare uses an AI-based algorithm to prevent surgical site infections remotely.",
+  "d": "30 Apr 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Kernel Flow",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Kernel Flow headset provides an affordable, scalable, and portable 10-minute brain scan.",
+  "d": "22 Jan 2025",
+  "src": "StartUp Health",
+  "u": ""
+ },
+ {
+  "n": "Punto Health",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Punto Health offers care plans and remote monitoring for people with dementia.",
+  "d": "5 Jan 2025",
+  "src": "StartUp Health",
+  "u": ""
+ }
+]

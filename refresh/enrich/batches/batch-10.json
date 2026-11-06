@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Innovotex",
+  "c": "USA",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "$5,000,000",
+  "t": "Addressing Tumour Heterogeneity ()",
+  "d": "10 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/innovotex/"
+ },
+ {
+  "n": "Bsure",
+  "c": "Spain",
+  "s": [
+   "Immunology",
+   "Bioengineering"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€600,000",
+  "t": "Improving Cosmetic Surgery Safety ()",
+  "d": "10 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bsure-medical-2/"
+ },
+ {
+  "n": "CTX Lab",
+  "c": "France",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,300,000",
+  "t": "The First Urinary Antimicrobial Barrier ()",
+  "d": "9 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ctx-lab/"
+ },
+ {
+  "n": "SoleCooler",
+  "c": "France",
+  "s": [
+   "Metabolic Diseases",
+   "Medical Devices"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€5,000,000",
+  "t": "Preventing Diabetic Foot Ulcers ()",
+  "d": "9 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/solecooler/"
+ },
+ {
+  "n": "biaNergy",
+  "c": "Netherlands",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Wireless Electricity Transfer ()",
+  "d": "9 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nicola-bv/"
+ },
+ {
+  "n": "Serendo Therapeutics",
+  "c": "Sweden",
+  "s": [
+   "Immunology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€800,000",
+  "t": "Lasting Autoimmune Remission ()",
+  "d": "9 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/serendo-therapeutics/"
+ },
+ {
+  "n": "Biotactical",
+  "c": "Netherlands",
+  "s": [
+   "Internal Medicine",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,250,000",
+  "t": "Making Advanced Therapies Accessible ()",
+  "d": "6 Oct 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biotactical/"
+ },
+ {
+  "n": "Embryomic",
+  "c": "Ireland",
+  "s": [
+   "Gynaecology",
+   "Diagnostics"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,000,000",
+  "t": "Non-Invasive Embryo Viability Test ()",
+  "d": "26 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/embryomic-limited/"
+ },
+ {
+  "n": "Innovare Genetics",
+  "c": "Spain",
+  "s": [
+   "Longevity",
+   "Genomics"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,000,000",
+  "t": "AI-Powered Genomic Analysis ()",
+  "d": "26 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ai-innovare-group-s-l-u/"
+ },
+ {
+  "n": "ReST",
+  "c": "France",
+  "s": [
+   "Psychiatry",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,000,000",
+  "t": "Patient-Centric Precision Neuropsychiatry ()",
+  "d": "23 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rest-therapeutics-inc/"
+ },
+ {
+  "n": "MedSanix",
+  "c": "Spain",
+  "s": [
+   "Infectious disease",
+   "Microbiology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,500,000",
+  "t": "Precoital Antimicrobials against STDs ()",
+  "d": "23 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medsanix/"
+ },
+ {
+  "n": "Virion X",
+  "c": "United Kingdom",
+  "s": [
+   "Infectious Diseases",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "Viral Pseudotypes for Safer Research ()",
+  "d": "19 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/virion-x/"
+ },
+ {
+  "n": "Methys Dx",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€700,000",
+  "t": "Real-time Cancer Monitoring ()",
+  "d": "19 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/methys-dx/"
+ },
+ {
+  "n": "Airway Shield",
+  "c": "Spain",
+  "s": [
+   "Anaesthesiology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licencing Phases",
+  "f": "€800,000",
+  "t": "Simpler, Faster and Safer Intubation ()",
+  "d": "15 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/airway-shield/"
+ },
+ {
+  "n": "IDP Pharma",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Therapeutics"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€800,000",
+  "t": "Breaking Drug Discovery Boundaries ()",
+  "d": "5 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/idp-pharma-2/"
+ },
+ {
+  "n": "CanChip",
+  "c": "Germany",
+  "s": [
+   "Oncology",
+   "Precision Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€800,000",
+  "t": "Replicating the Tumour Microenvironment ()",
+  "d": "4 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/canchip-gmbh/"
+ },
+ {
+  "n": "Osta Therapeutics",
+  "c": "France",
+  "s": [
+   "Infectious Diseases",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€3,000,000",
+  "t": "Smart Drugs against Superbugs ()",
+  "d": "4 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/osta-therapeutics-2/"
+ },
+ {
+  "n": "Avipero Bio",
+  "c": "USA",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€225,000",
+  "t": "Reversing Cancer Metastasis ()",
+  "d": "4 Sep 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/avipero-bio/"
+ },
+ {
+  "n": "Real Research",
+  "c": "Poland",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,500,000",
+  "t": "3D Cell Cultures for Preclinical Research ()",
+  "d": "29 Aug 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/real-research-s-a/"
+ },
+ {
+  "n": "Missia Care",
+  "c": "France",
+  "s": [
+   "Elderly Care",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,500,000",
+  "t": "Detecting Dependency in the Elderly ()",
+  "d": "29 Aug 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/missia-care/"
+ },
+ {
+  "n": "FEN EP",
+  "c": "United Kingdom",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,700,000",
+  "t": "Preventing Sudden Cardiac Death ()",
+  "d": "22 Aug 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fen-ep-limited/"
+ },
+ {
+  "n": "Vectiopep",
+  "c": "Estonia",
+  "s": [
+   "Oncology",
+   "Drug Delivery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Precise Immune Activation against Cancer ()",
+  "d": "22 Aug 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vectiopep/"
+ },
+ {
+  "n": "Cementic",
+  "c": "France",
+  "s": [
+   "Dentistry",
+   "Nanotechnology"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,000,000",
+  "t": "Eliminating Root Canal Complications ()",
+  "d": "22 Aug 2025",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cementic/"
+ }
+]

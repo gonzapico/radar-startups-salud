@@ -1,0 +1,324 @@
+[
+ {
+  "n": "Noctua Care",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Digital Therapy for Cardiovascular Health",
+  "d": "10 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/noctua-care/"
+ },
+ {
+  "n": "LeoMab",
+  "c": "Switzerland",
+  "s": [
+   "Hematology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€2,000,000",
+  "t": "Non-Toxic Stem Cell Transplant Conditioning",
+  "d": "8 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/leomab/"
+ },
+ {
+  "n": "MicroBrain",
+  "c": "France",
+  "s": [
+   "Transversal",
+   "Diagnostics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€600,000",
+  "t": "Animal-free cardiotoxicity testing",
+  "d": "8 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/microbrain-biotech-sas/"
+ },
+ {
+  "n": "Noctuamed",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Monitoring Heartbeat 365 Days a Year",
+  "d": "28 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/noctuamed/"
+ },
+ {
+  "n": "VRAIn",
+  "c": "Spain",
+  "s": [
+   "Trauma & Surgery",
+   "Artificial Intelligence"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€660,000",
+  "t": "Bringing Bioimages to Life",
+  "d": "27 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vrain-2/"
+ },
+ {
+  "n": "Cambridge CardioMatrix",
+  "c": "United Kingdom",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "£1,000,000",
+  "t": "Non-blood-contact cardiac support for heart failure",
+  "d": "26 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cambridge-cardiomatrix-ltd/"
+ },
+ {
+  "n": "MSInsight",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Diagnostics"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€1,000,000",
+  "t": "Identifying MSI for Better Immunotherapy Selection",
+  "d": "24 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/msinsight-2/"
+ },
+ {
+  "n": "RNAlead",
+  "c": "France",
+  "s": [
+   "Drug Delivery",
+   "Bioengineering"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "A delivery platform for next generation RNA therapeutics",
+  "d": "24 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rnalead/"
+ },
+ {
+  "n": "fetaLife",
+  "c": "Spain",
+  "s": [
+   "Obstetrics",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€8,000,000",
+  "t": "A radical new approach to preterm newborn care",
+  "d": "21 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fetalife-technologies-s-l/"
+ },
+ {
+  "n": "Quidditas",
+  "c": "Belgium",
+  "s": [
+   "Oncology",
+   "Genomics & Gene Therapy"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "Gene editing with 10x higher efficiency than CRISPR?",
+  "d": "14 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/quidditas-sa/"
+ },
+ {
+  "n": "Alia Santé",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Artificial Intelligence"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€750,000",
+  "t": "Are synthetic patients the future of clinical research?",
+  "d": "14 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/alia-sante/"
+ },
+ {
+  "n": "IBH",
+  "c": "Spain",
+  "s": [
+   "Elderly Care",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€700,000",
+  "t": "Beyond health monitoring to comprehensive elderly care",
+  "d": "13 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ibh-inteligencia-para-el-bienestar-humano/"
+ },
+ {
+  "n": "GreenBone",
+  "c": "Italy",
+  "s": [
+   "Orthopaedics",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€20,000,000",
+  "t": "A bone regeneration technology to replace autografts",
+  "d": "13 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/greenbone-ortho-spa/"
+ },
+ {
+  "n": "Tinniless",
+  "c": "United Kingdom",
+  "s": [
+   "Otolaryngology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,400,000",
+  "t": "Addressing one of the largest untreated neurological markets",
+  "d": "12 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/jtg-solutions-s-l/"
+ },
+ {
+  "n": "Kyrexa",
+  "c": "United Kingdom",
+  "s": [
+   "Animal Health",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "£1,500,000",
+  "t": "Dogs get cancer too... and they need a treatment that works",
+  "d": "10 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kyrexa-ltd/"
+ },
+ {
+  "n": "Longevity Hub",
+  "c": "Spain",
+  "s": [
+   "Longevity",
+   "Digital Health"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€400,000",
+  "t": "Converting longevity science into actual healthy lifespan increases ",
+  "d": "29 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/longevity-hub/"
+ },
+ {
+  "n": "ICHORtec",
+  "c": "Germany",
+  "s": [
+   "Oncology",
+   "Biochemistry"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,500,000",
+  "t": "The right antibody for the right patient",
+  "d": "29 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ichortec-gmbh/"
+ },
+ {
+  "n": "VRET",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€300,000",
+  "t": "Curing phobias with VR exposure therapy",
+  "d": "28 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vret/"
+ },
+ {
+  "n": "IPCure",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€800,000",
+  "t": "A dual-mechanism disease-modifying treatment for dementia",
+  "d": "28 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ipcure/"
+ },
+ {
+  "n": "Precise Health",
+  "c": "Switzerland",
+  "s": [
+   "Infectious Diseases",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€6,000,000",
+  "t": "Reinforcing antibiotics instead of replacing them?",
+  "d": "27 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/precise-health-sa/"
+ },
+ {
+  "n": "HemaVision",
+  "c": "France",
+  "s": [
+   "Hematology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Preventing cell therapy batch failure",
+  "d": "24 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/hemavision/"
+ },
+ {
+  "n": "Nataly",
+  "c": "Spain",
+  "s": [
+   "Gynecology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Lifesaving quantification of postpartum hemorrhage",
+  "d": "23 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nataly/"
+ },
+ {
+  "n": "Bypa Medical Solutions",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Improving survival rates for cardiogenic shock from 40% to 70%",
+  "d": "21 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bypa-medical-solutions/"
+ }
+]

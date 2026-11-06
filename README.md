@@ -22,11 +22,21 @@ pipeline/
   merge.py                  fusiona candidatos sin duplicar, actualiza contadores, escribe resumen
   validate.py               JSON válido, campos, sin duplicados (código 1 si falla)
   make_standalone.py        genera radar.html con el JSON incrustado para abrir en local
+  fetch.py                  abre una web vía el proxy y la devuelve como texto (+ enlaces LinkedIn)
+  enrich_merge.py           fusiona resultados de enriquecimiento exigiendo fuente en cada dato
   tests/fixtures.json       correos reales de ejemplo (uno por formato)
 refresh/
   PROMPT.md                 prompt de la tarea programada semanal
   reports/AAAA-MM-DD.md     resumen de cada refresco
+  enrich/BRIEF.md           instrucciones para los subagentes de enriquecimiento (Tarea 2)
+  enrich/batches/           lotes de entrada · enrich/out/ resultados · enrich/REPORT-*.md informes
 ```
+
+La web (`index.html`) carga jsvectormap 1.6.0 desde jsDelivr para el atlas; el resto es HTML/CSS/JS propio.
+Módulos: pulso mensual (fichas por mes, 36 meses), atlas por país (clic = filtro; "Europa"/"Mundo"), nube de
+especialidades (tamaño = nº de startups; al seleccionar una, las demás se reagrupan por coincidencia; azul =
+tecnología/plataforma, tinta = área clínica), chips de filtros activos y fichas con los datos ampliados enlazando
+la fuente de cada dato. Los nombres de especialidad se unifican solo en pantalla (p. ej. Gynecology → Gynaecology).
 
 ## Tarea 1 · Refresco semanal (viernes 09:00 Atlantic/Canary)
 
@@ -63,8 +73,21 @@ Para cada startup, completar `y` (año de fundación), `fo` (fundadores, con enl
 la propia web de la startup lo publica), financiación cerrada hasta la fecha (importe y fecha), web oficial
 y si tiene producto sanitario en mercado. Fuentes: web oficial, registros públicos (Crunchbase público, prensa).
 Cada dato con su fuente; sin dato = campo en blanco; las discrepancias entre fuentes se reportan, no se resuelven.
-Campos adicionales sugeridos al enriquecer: `w` (web oficial), `fin` (rondas cerradas, lista de `{importe, fecha, fuente}`),
-`mk` (producto en mercado: true/false/""), `fuentes` (lista de URLs). `validate.py` avisa de campos desconocidos pero no falla.
+
+Cómo se hace (primera pasada: 2026-11-05/06):
+
+1. `refresh/enrich/batches/batch-NN.json`: lotes de 23 startups (fichas BioExpert completas primero).
+2. Un subagente por lote sigue `refresh/enrich/BRIEF.md` y escribe `refresh/enrich/out/batch-NN.json`.
+   Herramientas: WebSearch para localizar y `pipeline/fetch.py URL [--links linkedin]` para abrir webs
+   (WebFetch está bloqueado en el entorno; las fichas de BioExpert exigen login y no se leen).
+3. `pipeline/enrich_merge.py --data startups-data.json --inputs "refresh/enrich/out/*.json"` fusiona exigiendo
+   fuente en cada dato (lo que no la tenga se descarta y se lista), nunca sobrescribe un valor distinto (lo anota
+   como discrepancia) y escribe `refresh/enrich/REPORT-AAAA-MM-DD.md`. Solo guarda si `validate.py` pasa.
+
+Campos que añade (todos opcionales): `w` web oficial · `y_src` fuente del año · `fos` fundadores
+`[{n, role, src, li, li_src}]` (`li` solo si `li_src` es una página de la web oficial) · `fin` rondas cerradas
+`[{r, a, d, src}]` · `mk` producto sanitario en mercado (true/false) con `mk_src` y `mk_note` · `enr` fecha de
+revisión · `enr_src` URLs consultadas · `enr_notes` discrepancias y dudas. `validate.py` exige fuente en cada uno.
 
 ## Estructura del JSON
 
