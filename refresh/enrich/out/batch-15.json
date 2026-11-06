@@ -315,9 +315,7 @@
    {
     "n": "Jay Campbell",
     "role": "cofundador y CTO",
-    "src": "https://www.preventscripts.com/company",
-    "li": "https://www.linkedin.com/in/cocoadev/",
-    "li_src": "https://www.preventscripts.com/company"
+    "src": "https://www.preventscripts.com/company"
    },
    {
     "n": "Natalie Davis",
@@ -335,7 +333,7 @@
     "src": "https://www.businesswire.com/news/home/20231024090074/en/A-Surging-Epidemic-Metabolic-Disease-Rates-Soar-in-Middle-America-%E2%80%93-PreventScripts-Secures-1.5-Million-Funding-to-Arm-Physicians-with-New-Tools"
    }
   ],
-  "notes": "Paducah, Kentucky (EE. UU.). Plataforma software, no producto sanitario. Importe tomado del titular de BusinessWire (página 403). Tracxn (búsqueda) indica fundación en 2014 y $1.65M en total; no verificado en web oficial. LinkedIn de cada cofundador asignado por orden en la página de equipo (Natalie Davis = Natalie Hodge en la URL).",
+  "notes": "LinkedIn asignado solo por el orden del equipo en la web (slug cocoadev no identifica a la persona): se retira. Paducah, Kentucky (EE. UU.). Plataforma software, no producto sanitario. Importe tomado del titular de BusinessWire (página 403). Tracxn (búsqueda) indica fundación en 2014 y $1.65M en total; no verificado en web oficial. LinkedIn de cada cofundador asignado por orden en la página de equipo (Natalie Davis = Natalie Hodge en la URL).",
   "fuentes": [
    "https://www.preventscripts.com/",
    "https://www.preventscripts.com/company",

@@ -1,0 +1,1127 @@
+[
+ {
+  "n": "Doctolib",
+  "match": "sure",
+  "w": "https://www.doctolib.fr/",
+  "w_src": "https://about.doctolib.fr/",
+  "y": "2013",
+  "y_src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/",
+  "fos": [
+   {
+    "n": "Stanislas Niox-Chateau",
+    "role": "cofundador",
+    "src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/"
+   },
+   {
+    "n": "Ivan Schneider",
+    "role": "cofundador",
+    "src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/"
+   },
+   {
+    "n": "Jessy Bernal",
+    "role": "cofundador",
+    "src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de crecimiento (Eurazeo, Bpifrance)",
+    "a": "€500M",
+    "d": "2022-03",
+    "src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/"
+   },
+   {
+    "r": "Ronda de crecimiento (liderada por General Atlantic)",
+    "a": "€150M",
+    "d": "2019-03",
+    "src": "https://www.generalatlantic.com/media-article/doctolib-raises-e150-million-to-accelerate-the-digital-transformation-of-healthcare/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/",
+  "mk_note": "plataforma de citas y teleconsulta comercializada (Francia, Alemania, Italia); software, no consta como producto sanitario",
+  "notes": "La web oficial (doctolib.fr/.com) devuelve 403 y about.doctolib.fr carga por JS: año y fundadores tomados de prensa. Valoración de €5,8B confirmada (ronda de 2022). El 'captado' de la referencia ($842M) no se confirma con fuente. Otras fuentes no admitidas citan a Steve Abou Rjeily como cuarto cofundador; no verificado. Ciudad (París) no verificada.",
+  "fuentes": [
+   "https://www.doctolib.fr/",
+   "https://about.doctolib.fr/",
+   "https://siecledigital.fr/2022/03/16/doctolib-leve-500-millions-deuros-et-devient-la-start-up-la-mieux-valorisee-de-france/",
+   "https://www.generalatlantic.com/media-article/doctolib-raises-e150-million-to-accelerate-the-digital-transformation-of-healthcare/",
+   "https://www.maddyness.com/2022/03/15/doctolib-leve-500-millions-euros-ambitionne-creer-3-500-emplois/"
+  ]
+ },
+ {
+  "n": "Alan",
+  "match": "sure",
+  "w": "https://alan.com/",
+  "w_src": "https://alan.com/en/about",
+  "y": "2016",
+  "y_src": "https://www.siliconrepublic.com/start-ups/french-insurtech-alan-surges-to-e5bn-valuation-mark",
+  "fos": [
+   {
+    "n": "Jean-Charles Samuelian-Werve",
+    "role": "cofundador y CEO",
+    "src": "https://www.siliconrepublic.com/start-ups/french-insurtech-alan-surges-to-e5bn-valuation-mark"
+   },
+   {
+    "n": "Charles Gorintin",
+    "role": "cofundador",
+    "src": "https://www.siliconrepublic.com/start-ups/french-insurtech-alan-surges-to-e5bn-valuation-mark"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie G (liderada por Prosus)",
+    "a": "€480M",
+    "d": "2026-06",
+    "src": "https://insurtechanalyst.com/2026/06/26/prosus-backs-alans-e480m-series-g-at-e5-5bn-valuation/"
+   },
+   {
+    "r": "Ronda (liderada por Index Ventures)",
+    "a": "€100M",
+    "d": "2026-03",
+    "src": "https://www.siliconrepublic.com/start-ups/french-insurtech-alan-surges-to-e5bn-valuation-mark"
+   },
+   {
+    "r": "Serie F (liderada por Belfius)",
+    "a": "€173M",
+    "d": "2024-09",
+    "src": "https://alan.com/en/blog/discover-alan/a/alan-and-belfius-a-strategic-partnership-to-transform-the-healthcare-sector"
+   },
+   {
+    "r": "Serie E (liderada por OTPP)",
+    "a": "€183M",
+    "d": "2022",
+    "src": "https://www.goodwinlaw.com/fr/news-and-events/news/2022/05/05_05-alan-raises-183-million"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://alan.com/en/blog/discover-alan/a/alan-and-belfius-a-strategic-partnership-to-transform-the-healthcare-sector",
+  "mk_note": "aseguradora de salud en operación (>1M de miembros, 2024); no es producto sanitario",
+  "notes": "Pitch desactualizado: tras la Serie F (€173M, sept. 2024, confirmada) Alan levantó €100M (mar. 2026, valoración €5B) y una Serie G de €480M liderada por Prosus (jun. 2026, valoración €5,5B). Prosus indica que su aportación es €400M dentro de la ronda (primaria y secundaria). El 'captado' de la referencia (€666M) no se confirma.",
+  "fuentes": [
+   "https://alan.com/",
+   "https://alan.com/en/about",
+   "https://www.siliconrepublic.com/start-ups/french-insurtech-alan-surges-to-e5bn-valuation-mark",
+   "https://insurtechanalyst.com/2026/06/26/prosus-backs-alans-e480m-series-g-at-e5-5bn-valuation/",
+   "https://alan.com/en/blog/discover-alan/a/alan-and-belfius-a-strategic-partnership-to-transform-the-healthcare-sector",
+   "https://www.goodwinlaw.com/fr/news-and-events/news/2022/05/05_05-alan-raises-183-million",
+   "https://www.prosus.com/news-insights/2026/prosus-leads-euros-480-million-funding-round-in-alan-to-shape-the-future-of-ai-powered-healthcare"
+  ]
+ },
+ {
+  "n": "Owkin",
+  "match": "sure",
+  "w": "https://www.owkin.com/",
+  "w_src": "https://www.owkin.com/about-us",
+  "y": "2016",
+  "y_src": "https://www.owkin.com/about-us",
+  "fos": [
+   {
+    "n": "Thomas Clozel",
+    "role": "cofundador y CEO",
+    "src": "https://www.owkin.com/about-us"
+   },
+   {
+    "n": "Gilles Wainrib",
+    "role": "cofundador",
+    "src": "https://www.owkin.com/about-us"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión estratégica de Sanofi (capital)",
+    "a": "$180M",
+    "d": "2021-11",
+    "src": "https://www.sanofi.com/en/media-room/press-releases/2021/2021-11-18-06-30-00-2336966"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.owkin.com/newsfeed/owkins-msintuit-crc-wins-the-best-medical-technology-prix-galien-award",
+  "mk_note": "MSIntuit CRC con marcado CE-IVD (diagnóstico IA cáncer colorrectal); v2 clase C IVDR, hoy comercializado vía Waiv",
+  "notes": "Unicornio con la inversión de $180M de Sanofi (confirmado). El 'captado' de la referencia ($300M+) no se confirma. La web de Waiv (waiv.com) indica que MSIntuit CRC v1 es CE-IVD y v2 clase C IVDR, no aprobado por FDA. Ciudad (París) no verificada.",
+  "fuentes": [
+   "https://www.owkin.com/",
+   "https://www.owkin.com/about-us",
+   "https://www.sanofi.com/en/media-room/press-releases/2021/2021-11-18-06-30-00-2336966",
+   "https://www.owkin.com/newsfeed/owkins-msintuit-crc-wins-the-best-medical-technology-prix-galien-award",
+   "https://waiv.com/precision-testing/msintuit-suite",
+   "https://www.owkin.com/newsfeed/owkin-becomes-unicorn-with-180m-investment-from-sanofi-and-four-new-collaborative-projects"
+  ]
+ },
+ {
+  "n": "Lifen",
+  "match": "sure",
+  "w": "https://www.lifen.fr/",
+  "w_src": "https://www.lifen.fr/",
+  "y": "2015",
+  "y_src": "https://www.usine-digitale.fr/article/lifen-leve-50-millions-d-euros-pour-accelerer-la-digitalisation-des-etablissements-de-sante.N1159977",
+  "fos": [
+   {
+    "n": "Franck Le Ouay",
+    "role": "cofundador",
+    "src": "https://www.usine-digitale.fr/article/lifen-leve-50-millions-d-euros-pour-accelerer-la-digitalisation-des-etablissements-de-sante.N1159977"
+   },
+   {
+    "n": "Alexandre Hucker",
+    "role": "cofundador",
+    "src": "https://www.usine-digitale.fr/article/lifen-leve-50-millions-d-euros-pour-accelerer-la-digitalisation-des-etablissements-de-sante.N1159977"
+   },
+   {
+    "n": "Philippe Douste-Blazy",
+    "role": "cofundador",
+    "src": "https://www.usine-digitale.fr/article/lifen-leve-50-millions-d-euros-pour-accelerer-la-digitalisation-des-etablissements-de-sante.N1159977"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (Creadev, Lauxera)",
+    "a": "€50M",
+    "d": "2021-11",
+    "src": "https://www.lifen.fr/ressources/blog/lifen-leve-50meu-pour-porter-la-sante-numerique-au-coeur-de-lhopital"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.lifen.fr/",
+  "mk_note": "plataforma comercializada; la web indica más de 800 establecimientos clientes",
+  "notes": "Antes llamada Honestica. La referencia habla de una Serie C de $58M; las fuentes dan €50M (Serie C, nov. 2021). La extensión 'Series C1' no se ha podido confirmar. La referencia dice 1.500+ hospitales: la web actual indica 800+ establecimientos y la nota de 2021 hablaba de 1.500 hospitales como objetivo para 2025. Año 2015 según prensa (Usine Digitale, Les Echos); la web oficial no lo indica.",
+  "fuentes": [
+   "https://www.lifen.fr/",
+   "https://www.usine-digitale.fr/article/lifen-leve-50-millions-d-euros-pour-accelerer-la-digitalisation-des-etablissements-de-sante.N1159977",
+   "https://www.lifen.fr/ressources/blog/lifen-leve-50meu-pour-porter-la-sante-numerique-au-coeur-de-lhopital",
+   "https://www.goodwinlaw.com/fr/news-and-events/news/2021/11/11_17-lifen-raises-50-million-in-series-c",
+   "https://www.lesechos.fr/start-up/deals/lifen-leve-50-millions-pour-developper-son-infrastructure-numerique-dans-la-sante-1363896"
+  ]
+ },
+ {
+  "n": "Diabeloop",
+  "match": "sure",
+  "w": "https://www.diabeloop.com/",
+  "w_src": "https://www.diabeloop.com/",
+  "y": "2015",
+  "y_src": "https://www.diabeloop.com/",
+  "fos": [
+   {
+    "n": "Guillaume Charpentier",
+    "role": "cofundador",
+    "src": "https://www.diabeloop.com/"
+   },
+   {
+    "n": "Erik Huneker",
+    "role": "cofundador",
+    "src": "https://www.diabeloop.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (liderada por LBO France)",
+    "a": "€70M",
+    "d": "2022-06",
+    "src": "https://www.diabeloop.com/media-press/press-releases/diabeloop-therapeutic-ai-applied-to-insulin-delivery-new-financing-round"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.diabeloop.com/",
+  "mk_note": "DBLG1 con marcado CE y comercializado en Europa; DBLG2 marcado CE (MDR) y FDA 510(k) K251152 (dic. 2025)",
+  "notes": "Serie C de €70M confirmada (Drug Delivery Business: ~$74,9M). El 'captado' de la referencia ($148M) no se confirma. Grenoble confirmado en la web oficial.",
+  "fuentes": [
+   "https://www.diabeloop.com/",
+   "https://www.diabeloop.com/media-press/press-releases/diabeloop-therapeutic-ai-applied-to-insulin-delivery-new-financing-round",
+   "https://www.drugdeliverybusiness.com/diabeloop-raises-74-9m-series-c/"
+  ]
+ },
+ {
+  "n": "Bioptimus",
+  "match": "sure",
+  "w": "https://www.bioptimus.com/",
+  "w_src": "https://www.bioptimus.com/",
+  "fos": [
+   {
+    "n": "Jean-Philippe Vert",
+    "role": "cofundador y CEO",
+    "src": "https://www.bioptimus.com/about"
+   },
+   {
+    "n": "Rodolphe Jenatton",
+    "role": "cofundador y CTO",
+    "src": "https://www.bioptimus.com/about"
+   },
+   {
+    "n": "Felipe Llinares-López",
+    "role": "cofundador y VP de IA",
+    "src": "https://www.bioptimus.com/about"
+   },
+   {
+    "n": "Zelda Mariet",
+    "role": "cofundadora y VP de investigación",
+    "src": "https://www.bioptimus.com/about"
+   },
+   {
+    "n": "David Cahané",
+    "role": "cofundador y director general",
+    "src": "https://www.bioptimus.com/about"
+   },
+   {
+    "n": "Charlie Saillard",
+    "role": "cofundador",
+    "src": "https://www.bioptimus.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (liderada por Sofinnova)",
+    "a": "$35M",
+    "d": "2024-02",
+    "src": "https://sofinnovapartners.com/news/ex-google-deepmind-owkin-scientists-team-up-create-bioptimus"
+   },
+   {
+    "r": "Ampliación (liderada por Cathay Innovation)",
+    "a": "$41M",
+    "d": "2025-01",
+    "src": "https://www.bioptimus.com/news/bioptimus-hits-76m-funding"
+   }
+  ],
+  "notes": "Año de fundación no confirmado: salió del modo stealth en feb. 2024 (Sofinnova); bases de datos no admitidas dan 2023 o 2024. El total de $76M de la referencia sí lo confirma la propia empresa (seed $35M + $41M). Jones Day habla de €41M en lugar de $41M. Sin producto sanitario: desarrolla modelos fundacionales (H-Optimus, M-Optimus) para investigación; no consta marcado CE/FDA.",
+  "fuentes": [
+   "https://www.bioptimus.com/",
+   "https://www.bioptimus.com/about",
+   "https://sofinnovapartners.com/news/ex-google-deepmind-owkin-scientists-team-up-create-bioptimus",
+   "https://www.bioptimus.com/news/bioptimus-hits-76m-funding",
+   "https://www.jonesday.com/en/practices/experience/2025/01/bioptimus-receives-41-million-financing"
+  ]
+ },
+ {
+  "n": "Kry / Livi",
+  "match": "sure",
+  "w": "https://www.kry.se/",
+  "w_src": "https://www.kry.se/en/about/",
+  "y": "2015",
+  "y_src": "https://www.kry.se/en/about/",
+  "fos": [
+   {
+    "n": "Johannes Schildt",
+    "role": "fundador (CEO en 2021)",
+    "src": "https://www.kry.se/en/about/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie D (CPP Investments, Fidelity)",
+    "a": "$312M",
+    "d": "2021-04",
+    "src": "https://techcrunch.com/2021/04/27/kry-closes-312m-series-d-after-use-of-its-telehealth-tools-surged-100-yoy/"
+   },
+   {
+    "r": "Serie C",
+    "a": "€140M",
+    "d": "2020-01",
+    "src": "https://techcrunch.com/2021/04/27/kry-closes-312m-series-d-after-use-of-its-telehealth-tools-surged-100-yoy/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.kry.se/en/about/",
+  "mk_note": "servicio de atención médica digital en operación (millones de consultas)",
+  "notes": "La web oficial menciona a Johannes Schildt como fundador y 2015; fuentes no admitidas dan 2014 como año de fundación y citan como cofundadores a Fredrik Jung Abbou, Josefin Landgård y Joachim Hedenius (no verificado con fuente admitida). La web menciona Suecia, Noruega, Francia y Reino Unido; la referencia incluye Alemania, que no aparece. El 'captado' de la referencia (€516M) no se confirma.",
+  "fuentes": [
+   "https://www.kry.se/",
+   "https://www.kry.se/en/about/",
+   "https://techcrunch.com/2021/04/27/kry-closes-312m-series-d-after-use-of-its-telehealth-tools-surged-100-yoy/"
+  ]
+ },
+ {
+  "n": "Natural Cycles",
+  "match": "sure",
+  "w": "https://www.naturalcycles.com/",
+  "w_src": "https://www.naturalcycles.com/about",
+  "y": "2013",
+  "y_src": "https://www.naturalcycles.com/about",
+  "fos": [
+   {
+    "n": "Elina Berglund Scherwitzl",
+    "role": "cofundadora y CEO",
+    "src": "https://www.naturalcycles.com/about"
+   },
+   {
+    "n": "Raoul Scherwitzl",
+    "role": "cofundador",
+    "src": "https://www.naturalcycles.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (liderada por Lauxera)",
+    "a": "$55M",
+    "d": "2024-05",
+    "src": "https://lauxera.com/wp-content/uploads/2025/10/Press-release-Lauxera-X-Natural-Cycles-052924.pdf"
+   },
+   {
+    "r": "Serie B (liderada por EQT Ventures)",
+    "a": "$30M",
+    "d": "2017-11",
+    "src": "https://techcrunch.com/2017/11/09/natural-cycles-gets-30m-for-its-eu-certified-digital-contraception/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.naturalcycles.com/about",
+  "mk_note": "app anticonceptiva con autorización FDA y marcado CE",
+  "notes": "La referencia indica una Serie C de €50,8M; la nota de Lauxera da $55M (mayo 2024). El 'captado' de la referencia ($120M+) no se confirma. La web dice que el proyecto empezó en 2013 y la app se lanzó en 2014.",
+  "fuentes": [
+   "https://www.naturalcycles.com/",
+   "https://www.naturalcycles.com/about",
+   "https://lauxera.com/wp-content/uploads/2025/10/Press-release-Lauxera-X-Natural-Cycles-052924.pdf",
+   "https://techcrunch.com/2017/11/09/natural-cycles-gets-30m-for-its-eu-certified-digital-contraception/",
+   "https://lauxera.com/portfolio/natural-cycles/"
+  ]
+ },
+ {
+  "n": "Mindler",
+  "match": "sure",
+  "w": "https://www.mindlercare.com/",
+  "w_src": "https://www.mindlercare.com/",
+  "y": "2018",
+  "y_src": "https://mindler.se/om-oss/",
+  "fos": [
+   {
+    "n": "Rickard Lagerqvist",
+    "role": "cofundador (exCEO)",
+    "src": "https://siliconcanals.com/mindler-swedens-largest-digital-service-for-mental-health-raises-e8m-funding/"
+   },
+   {
+    "n": "Rickard Färdig",
+    "role": "cofundador",
+    "src": "https://siliconcanals.com/mindler-swedens-largest-digital-service-for-mental-health-raises-e8m-funding/"
+   },
+   {
+    "n": "Johannes Hatem",
+    "role": "cofundador",
+    "src": "https://siliconcanals.com/mindler-swedens-largest-digital-service-for-mental-health-raises-e8m-funding/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (Ventech, Schibsted Growth)",
+    "a": "€8M",
+    "d": "2020-04",
+    "src": "https://siliconcanals.com/mindler-swedens-largest-digital-service-for-mental-health-raises-e8m-funding/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.mindlercare.com/",
+  "mk_note": "servicio de psicología digital operativo en Suecia, Reino Unido, Países Bajos, Dinamarca y Noruega",
+  "notes": "La adquisición fue de ieso Digital Health UK (el negocio británico de Ieso), completada en ago. 2025 (nota de Mindler). Según Psykologtidningen (dic. 2023), los tres fundadores ya han dejado la empresa. La web lista también Noruega, además de los países de la referencia. El 'captado' de la referencia (€35M+) no se confirma.",
+  "fuentes": [
+   "https://www.mindlercare.com/",
+   "https://mindler.se/om-oss/",
+   "https://siliconcanals.com/mindler-swedens-largest-digital-service-for-mental-health-raises-e8m-funding/",
+   "https://mindlercare.com/press/mindler-acquires-ieso-digital-health-uk/",
+   "https://psykologtidningen.se/2023/12/07/grundaren-lamnar-mindler/"
+  ]
+ },
+ {
+  "n": "Ada Health",
+  "match": "sure",
+  "w": "https://ada.com/",
+  "w_src": "https://ada.com/about/",
+  "fos": [
+   {
+    "n": "Daniel Nathrath",
+    "role": "cofundador y CEO",
+    "src": "https://about.ada.com/company/"
+   },
+   {
+    "n": "Claire Novorol",
+    "role": "cofundadora y CMO",
+    "src": "https://about.ada.com/company/"
+   },
+   {
+    "n": "Martin Hirsch",
+    "role": "cofundador y asesor científico jefe",
+    "src": "https://about.ada.com/company/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B (liderada por Leaps by Bayer)",
+    "a": "$90M",
+    "d": "2021-05",
+    "src": "https://techcrunch.com/2021/05/27/ada-health-closes-90m-series-b-led-by-leaps-by-bayer/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://about.ada.com/press/221215-ada-health-receives-eu-mdr-certification/",
+  "mk_note": "Ada Assess certificado como producto sanitario clase IIa (EU-MDR), dic. 2022",
+  "notes": "La referencia dice Serie B de $120M; TechCrunch y Stout dan $90M (mayo 2021). Año 2011 solo aparece en Wikipedia y bases no admitidas; la web oficial no lo indica, por eso se deja en blanco.",
+  "fuentes": [
+   "https://ada.com/",
+   "https://ada.com/about/",
+   "https://about.ada.com/company/",
+   "https://techcrunch.com/2021/05/27/ada-health-closes-90m-series-b-led-by-leaps-by-bayer/",
+   "https://about.ada.com/press/221215-ada-health-receives-eu-mdr-certification/",
+   "https://www.stout.com/en/experience/advised-global-digital-health-pioneer-series-b-funding"
+  ]
+ },
+ {
+  "n": "Kaia Health",
+  "match": "sure",
+  "w": "https://kaiahealth.com/",
+  "w_src": "https://kaiahealth.com/about-kaia/our-mission/",
+  "y": "2016",
+  "y_src": "https://kaiahealth.com/about-kaia/our-mission/",
+  "fos": [
+   {
+    "n": "Konstantin Mehl",
+    "role": "cofundador (exCEO)",
+    "src": "https://kaiahealth.com/about-kaia/our-mission/"
+   },
+   {
+    "n": "Manuel Thurner",
+    "role": "cofundador",
+    "src": "https://kaiahealth.com/about-kaia/our-mission/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C",
+    "a": "$75M",
+    "d": "2021-04",
+    "src": "https://kaiahealth.com/newsroom/press-releases/kaia-health-raises-dollar75-million-series-c-to-optimize-msk-and-copd-care-in-the-u-s-and-europe/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://kaiahealth.com/newsroom/press-releases/kaia-health-joins-sword-health/",
+  "mk_note": "terapia digital reembolsada en Alemania (vía DiGA) y comercializada en EE. UU.; producto sanitario con ISO 13485",
+  "notes": "Adquirida por Sword Health (anuncio 28-ene-2026; operación valorada en $285M según Sword). La web dice 'lanzada oficialmente en 2016'. El total de $125M de la referencia coincide con lo que dice la nota de la Serie C (2021).",
+  "fuentes": [
+   "https://kaiahealth.com/",
+   "https://kaiahealth.com/about-kaia/our-mission/",
+   "https://kaiahealth.com/newsroom/press-releases/kaia-health-raises-dollar75-million-series-c-to-optimize-msk-and-copd-care-in-the-u-s-and-europe/",
+   "https://kaiahealth.com/newsroom/press-releases/kaia-health-joins-sword-health/",
+   "https://sword.com/newsroom/sword-acquires-kaia-health"
+  ]
+ },
+ {
+  "n": "Caresyntax",
+  "match": "sure",
+  "w": "https://caresyntax.com/",
+  "w_src": "https://ipfpartners.com/https-caresyntax-com-news-caresyntax-raises-180-million-funding-to-accelerate-growth-and-adoption-of-precision-surgery-2/",
+  "fin": [
+   {
+    "r": "Serie C + deuda (Serie C liderada por PFM Health Sciences)",
+    "a": "$180M",
+    "d": "2024-08",
+    "src": "https://ipfpartners.com/https-caresyntax-com-news-caresyntax-raises-180-million-funding-to-accelerate-growth-and-adoption-of-precision-surgery-2/"
+   }
+  ],
+  "notes": "Caresyntax GmbH (Berlín) solicitó la insolvencia (Business Insider/Gründerszene, 4-jun-2026). caresyntax.com redirige ahora a truspera.com, que dice haber adquirido los productos ORI, ORION y RWE. La nota de IPF habla de $180M en total, incluida una Serie C de $100M; otras fuentes hablan de una extensión de $80M: no resuelto. Año (2013) y fundadores (Björn von Siemens, Dennis Kogan) solo aparecen en bases no admitidas; Business Insider presenta a Björn von Siemens como impulsor de la empresa, pero no lo llama fundador. Bases de datos sitúan la sede en Boston (EE. UU.), no en Berlín. El Premio Alemán de IA 2024 y el 'captado' de la referencia ($310M) no se confirman. Sin web operativa, no se puede confirmar si el producto sigue en el mercado.",
+  "fuentes": [
+   "https://caresyntax.com/",
+   "https://ipfpartners.com/https-caresyntax-com-news-caresyntax-raises-180-million-funding-to-accelerate-growth-and-adoption-of-precision-surgery-2/",
+   "https://www.businessinsider.de/gruenderszene/caresyntax-gmbh-krankenhaus-startup-des-siemens-erben-meldet-insolvenz-an/",
+   "https://www.truspera.com/"
+  ]
+ },
+ {
+  "n": "Patient21",
+  "match": "sure",
+  "w": "https://www.patient21.com/",
+  "w_src": "https://patient21.com/en/company",
+  "y": "2020",
+  "y_src": "https://patient21.com/en/company",
+  "fos": [
+   {
+    "n": "Christopher Muhr",
+    "role": "cofundador y CEO",
+    "src": "https://techcrunch.com/2023/05/21/patient21-a-digital-healthcare-startup-with-brick-and-mortar-clinics-raises-108m-to-expand-beyond-germany/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (liderada por Pitango; capital y deuda de IPF)",
+    "a": "€100M",
+    "d": "2023-05",
+    "src": "https://techcrunch.com/2023/05/21/patient21-a-digital-healthcare-startup-with-brick-and-mortar-clinics-raises-108m-to-expand-beyond-germany/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2023/05/21/patient21-a-digital-healthcare-startup-with-brick-and-mortar-clinics-raises-108m-to-expand-beyond-germany/",
+  "mk_note": "más de 50 clínicas ambulatorias operativas (sobre todo dentales) con software propio",
+  "notes": "Discrepancia de año: la web oficial dice que Chris Muhr empezó Patient21 en 2020; TechCrunch (y la referencia) dicen 2019. Según TechCrunch, más del 80% de las clínicas son dentales y el resto de ginecología y medicina general; la referencia habla de oftalmología y dermatología, que no se confirman. Según TechCrunch, antes de la Serie C había captado unos €66M; el total de €166M de la referencia cuadra con esa suma, pero ninguna fuente lo da como total.",
+  "fuentes": [
+   "https://www.patient21.com/",
+   "https://patient21.com/en/company",
+   "https://techcrunch.com/2023/05/21/patient21-a-digital-healthcare-startup-with-brick-and-mortar-clinics-raises-108m-to-expand-beyond-germany/",
+   "https://tech.eu/2023/05/22/germany-s-patient21-raises-100-million-to-take-its-hybrid-healthcare-platform-and-outpatient-clinics-to-new-european-markets/"
+  ]
+ },
+ {
+  "n": "HelloBetter",
+  "match": "sure",
+  "w": "https://hellobetter.de/",
+  "w_src": "https://hellobetter.de/about/",
+  "y": "2015",
+  "y_src": "https://hellobetter.de/about/",
+  "fos": [
+   {
+    "n": "David Ebert",
+    "role": "fundador y CSO",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Hanne Horvath",
+    "role": "fundadora y CCO",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Elena Heber",
+    "role": "fundadora y CCO clínica, directora general",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Hannes Klöpper",
+    "role": "fundador y CEO",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Philip Ihde",
+    "role": "cofundador y COO",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Pierre Cantegril",
+    "role": "cofundador y CPO",
+    "src": "https://hellobetter.de/about/"
+   },
+   {
+    "n": "Amit Gupta",
+    "role": "cofundador y CTO",
+    "src": "https://hellobetter.de/about/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (liderada por Mutuelles Impact/XAnge; incluye media-for-equity)",
+    "a": "€6M",
+    "d": "2025-03",
+    "src": "https://www.mainsights.io/ma-news/digital-mental-health-pioneer-hellobetter-secures-euro6m-to-expand-into-france-and-advance-ai-powered-therapies"
+   },
+   {
+    "r": "Extensión de Serie A (liderada por MassMutual Ventures; ronda total €20M)",
+    "a": "€7M",
+    "d": "2023-05",
+    "src": "https://startupcity.hamburg/news-events/news/health-startup-hellobetter-raises-7-million-euros"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://hellobetter.de/",
+  "mk_note": "6 programas certificados como DiGA, reembolsados con receta en Alemania",
+  "notes": "Razón social GET.ON Institut für Online Gesundheitstrainings GmbH. La ronda de 2025 se describe como 'más de €6M', con la que el total captado llega a €31M (cuadra con el '€30M+' de la referencia). La referencia sitúa la sede en Hamburgo; la prensa sitúa la empresa en Berlín (y Hamburgo).",
+  "fuentes": [
+   "https://hellobetter.de/",
+   "https://hellobetter.de/about/",
+   "https://www.mainsights.io/ma-news/digital-mental-health-pioneer-hellobetter-secures-euro6m-to-expand-into-france-and-advance-ai-powered-therapies",
+   "https://startupcity.hamburg/news-events/news/health-startup-hellobetter-raises-7-million-euros",
+   "https://www.startbase.com/news/hellobetter-sammelt-ueber-sechs-millionen-euro-ein/"
+  ]
+ },
+ {
+  "n": "EGYM",
+  "match": "sure",
+  "w": "https://egym.com/",
+  "w_src": "https://us.egym.com/en-us/series-g-200-million-dollars",
+  "y": "2010",
+  "y_src": "https://www.highlandeurope.com/stories/philipp-roesch-schlanderer/",
+  "fos": [
+   {
+    "n": "Philipp Roesch-Schlanderer",
+    "role": "fundador y CEO",
+    "src": "https://techcrunch.com/2024/09/24/egym-a-connected-fitness-startup-conceived-after-the-founder-hit-a-wall-at-the-gym-is-ramping-up-with-200m-at-a-1-2b-valuation/"
+   },
+   {
+    "n": "Florian Sauter",
+    "role": "cofundador",
+    "src": "https://omr.com/de/daily/philipp-roesch-schlanderer-egym"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie G (L Catterton, Meritech)",
+    "a": "$200M",
+    "d": "2024-09",
+    "src": "https://us.egym.com/en-us/series-g-200-million-dollars"
+   },
+   {
+    "r": "Ronda anterior (Serie F)",
+    "a": "$225M",
+    "d": "2023-07",
+    "src": "https://techcrunch.com/2024/09/24/egym-a-connected-fitness-startup-conceived-after-the-founder-hit-a-wall-at-the-gym-is-ramping-up-with-200m-at-a-1-2b-valuation/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2024/09/24/egym-a-connected-fitness-startup-conceived-after-the-founder-hit-a-wall-at-the-gym-is-ramping-up-with-200m-at-a-1-2b-valuation/",
+  "mk_note": "equipos de fitness conectados y red Wellpass comercializados (~18.000 centros); no es producto sanitario",
+  "notes": "La web oficial no se ha podido leer (contenido por JS); año y cofundador tomados de Highland Europe (inversor) y OMR. TechCrunch indica que la Serie G valoró la empresa en más de $1.200M. En TechCrunch la ronda de 2023 aparece como '$225M'; no se califica allí como Serie F. El 'captado' de la referencia ($400M+) no se confirma.",
+  "fuentes": [
+   "https://egym.com/",
+   "https://us.egym.com/en-us/series-g-200-million-dollars",
+   "https://www.highlandeurope.com/stories/philipp-roesch-schlanderer/",
+   "https://techcrunch.com/2024/09/24/egym-a-connected-fitness-startup-conceived-after-the-founder-hit-a-wall-at-the-gym-is-ramping-up-with-200m-at-a-1-2b-valuation/",
+   "https://omr.com/de/daily/philipp-roesch-schlanderer-egym"
+  ]
+ },
+ {
+  "n": "Aignostics",
+  "match": "sure",
+  "w": "https://www.aignostics.com/",
+  "w_src": "https://www.aignostics.com/",
+  "y": "2018",
+  "y_src": "https://www.aignostics.com/company/about",
+  "fos": [
+   {
+    "n": "Viktor Matyas",
+    "role": "cofundador y CEO",
+    "src": "https://www.aignostics.com/company/about",
+    "li": "https://www.linkedin.com/in/viktormatyas/",
+    "li_src": "https://www.aignostics.com/company/about"
+   },
+   {
+    "n": "Maximilian Alber",
+    "role": "cofundador y CTO",
+    "src": "https://www.aignostics.com/company/about",
+    "li": "https://www.linkedin.com/in/maximilian-alber-038092194/",
+    "li_src": "https://www.aignostics.com/company/about"
+   },
+   {
+    "n": "Frederick Klauschen",
+    "role": "cofundador y asesor médico principal",
+    "src": "https://www.aignostics.com/company/about",
+    "li": "https://www.linkedin.com/in/klauschen-frederick-695ba96b/",
+    "li_src": "https://www.aignostics.com/company/about"
+   },
+   {
+    "n": "Klaus-Robert Müller",
+    "role": "cofundador y asesor técnico principal",
+    "src": "https://www.aignostics.com/company/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B",
+    "a": "$34M",
+    "d": "2024-10",
+    "src": "https://www.aignostics.com/news/aignostics-secures-34-million-series-b-to-enhance-precision-medicine-with-ai"
+   },
+   {
+    "r": "Serie A (liderada por Wellington Partners)",
+    "a": "€14M",
+    "d": "2022-09",
+    "src": "https://www.goingpublic.de/life-sciences/charite-ausgruendung-aignostics-erhaelt-14-mio-eur/"
+   },
+   {
+    "r": "Seed (liderada por Boehringer Ingelheim Venture Fund)",
+    "a": "€5M",
+    "d": "2020-08",
+    "src": "https://www.bihealth.org/en/notices/aignostics-raises-eur5m-seed-round-to-advance-ai-powered-pathology/"
+   }
+  ],
+  "notes": "Discrepancia de año: la web dice que empezó en 2018 dentro de Charité/BIH y se escindió en 2020; la referencia da 2020. El total 'más de $55M' de la referencia lo confirma la nota de PR Newswire (2024). Producto: la web muestra certificación ISO 13485 y la línea HETA Clinical, pero esta se rotula 'solo para investigación, no para diagnóstico'; no consta marcado CE-IVD, por eso no se rellena mk.",
+  "fuentes": [
+   "https://www.aignostics.com/",
+   "https://www.aignostics.com/company/about",
+   "https://www.aignostics.com/news/aignostics-secures-34-million-series-b-to-enhance-precision-medicine-with-ai",
+   "https://www.goingpublic.de/life-sciences/charite-ausgruendung-aignostics-erhaelt-14-mio-eur/",
+   "https://www.bihealth.org/en/notices/aignostics-raises-eur5m-seed-round-to-advance-ai-powered-pathology/",
+   "https://www.prnewswire.com/news-releases/aignostics-secures-34-million-series-b-to-enhance-precision-medicine-with-ai-302288949.html",
+   "https://www.aignostics.com/clinical/heta-clinical"
+  ]
+ },
+ {
+  "n": "Vara",
+  "match": "sure",
+  "w": "https://www.vara.ai/",
+  "w_src": "https://www.vara.ai/about",
+  "y": "2018",
+  "y_src": "https://www.vara.ai/about",
+  "fos": [
+   {
+    "n": "Jonas Muff",
+    "role": "cofundador y CEO",
+    "src": "https://finance.yahoo.com/news/vara-raises-8-9m-funding-111000714.html"
+   },
+   {
+    "n": "Stefan Bunk",
+    "role": "cofundador y CTO",
+    "src": "https://finance.yahoo.com/news/vara-raises-8-9m-funding-111000714.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (co-liderada por IBB Ventures, Smart Family Office, FJH)",
+    "a": "$8.9M",
+    "d": "2024",
+    "src": "https://finance.yahoo.com/news/vara-raises-8-9m-funding-111000714.html"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.vara.ai/",
+  "mk_note": "marcado CE clase IIb (MDR) para cribado mamográfico, también para triaje autónomo (sept. 2026); desplegado en el programa alemán de cribado",
+  "notes": "Las cifras de la referencia no coinciden: la nota de 2024 habla de casi un 40% del cribado alemán, la web actual de más del 50%; las cifras de 17,6% de detección y 43% de menos carga de trabajo no aparecen (la nota habla de un 43% más de cánceres detectados y hasta un 73% menos de carga de trabajo). La ronda de $8.9M (€8M) se cerró a principios de 2024 y se anunció en oct. 2024. El 'captado' de la referencia ($20M) no se confirma con fuente admitida.",
+  "fuentes": [
+   "https://www.vara.ai/",
+   "https://www.vara.ai/about",
+   "https://finance.yahoo.com/news/vara-raises-8-9m-funding-111000714.html",
+   "https://finance.yahoo.com/healthcare/articles/vara-receives-world-first-ce-060000026.html"
+  ]
+ },
+ {
+  "n": "Clue (BioWink)",
+  "match": "sure",
+  "w": "https://helloclue.com/",
+  "w_src": "https://helloclue.com/about-clue",
+  "y": "2012",
+  "y_src": "https://helloclue.com/about-clue",
+  "fos": [
+   {
+    "n": "Ida Tin",
+    "role": "cofundadora y presidenta",
+    "src": "https://helloclue.com/about-clue"
+   },
+   {
+    "n": "Hans Raffauf",
+    "role": "cofundador",
+    "src": "https://helloclue.com/about-clue"
+   },
+   {
+    "n": "Moritz von Buttlar",
+    "role": "cofundador",
+    "src": "https://helloclue.com/about-clue"
+   },
+   {
+    "n": "Mike LaVigne",
+    "role": "cofundador",
+    "src": "https://helloclue.com/about-clue"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión de crecimiento de Verdane (importe no publicado)",
+    "d": "2026-01",
+    "src": "https://www.mainsights.io/ma-news/verdane-invests-in-womenrsquos-health-and-wellness-app-clue"
+   },
+   {
+    "r": "Ronda (Balderton, Union Square Ventures) + crowdfunding",
+    "a": "€7M",
+    "d": "2023-04",
+    "src": "https://www.balderton.com/news/clue-raises-e7m-and-invites-community-to-become-owners/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193330.pdf",
+  "mk_note": "Clue Birth Control con autorización FDA 510(k) K193330 (2021); app comercializada",
+  "notes": "La web habla de 10 millones de personas en más de 190 países (la referencia dice 15M+ en 180). Verdane entró en ene. 2026 como mayor inversor, sin importe publicado. El 'captado' de la referencia (€32M+) no se confirma. La app se lanzó en 2013 (web).",
+  "fuentes": [
+   "https://helloclue.com/",
+   "https://helloclue.com/about-clue",
+   "https://www.mainsights.io/ma-news/verdane-invests-in-womenrsquos-health-and-wellness-app-clue",
+   "https://www.balderton.com/news/clue-raises-e7m-and-invites-community-to-become-owners/",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K193330.pdf"
+  ]
+ },
+ {
+  "n": "Flo Health",
+  "match": "sure",
+  "w": "https://flo.health/",
+  "w_src": "https://flo.health/about-us",
+  "y": "2015",
+  "y_src": "https://flo.health/about-us",
+  "fos": [
+   {
+    "n": "Dmitry Gurski",
+    "role": "cofundador y CEO",
+    "src": "https://flo.health/newsroom/flo-health-raises-over-200m"
+   },
+   {
+    "n": "Yuri Gurski",
+    "role": "cofundador",
+    "src": "https://unicorns.lt/en/news/story-dmitry-gurski-co-founder-and-ceo-flo-health-how-two-self-taught-brothers-founded-womens-health-app-worth-800-million"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C (General Atlantic)",
+    "a": "más de $200M",
+    "d": "2024-07",
+    "src": "https://flo.health/newsroom/flo-health-raises-over-200m"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://flo.health/newsroom/flo-health-raises-over-200m",
+  "mk_note": "app comercializada: casi 70M usuarios activos al mes y ~5M suscriptores de pago (jun. 2024)",
+  "notes": "Fundada en abril de 2015 según la web. Yuri Gurski aparece como cofundador solo en el titular de unicorns.lt (no se abrió la página). El 'captado' de la referencia ($265M) no se confirma. La web lista oficinas en Vilnius, Londres, San Francisco y Ámsterdam.",
+  "fuentes": [
+   "https://flo.health/",
+   "https://flo.health/about-us",
+   "https://flo.health/newsroom/flo-health-raises-over-200m",
+   "https://unicorns.lt/en/news/story-dmitry-gurski-co-founder-and-ceo-flo-health-how-two-self-taught-brothers-founded-womens-health-app-worth-800-million",
+   "https://www.generalatlantic.com/media-article/flo-health-secures-more-than-200m-investment-from-general-atlantic-to-revolutionize-womens-health-first-purely-digital-consumer-womens-health-app-to-achieve-unicorn-status/"
+  ]
+ },
+ {
+  "n": "Huma",
+  "match": "sure",
+  "w": "https://www.huma.com/",
+  "w_src": "https://www.huma.com/about",
+  "y": "2011",
+  "y_src": "https://www.huma.com/about",
+  "fos": [
+   {
+    "n": "Dan Vahdat",
+    "role": "fundador y CEO",
+    "src": "https://www.huma.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie D (AstraZeneca, Hitachi Ventures, Leaps by Bayer y otros)",
+    "a": "más de $80m",
+    "d": "2024-07",
+    "src": "https://www.huma.com/newsroom/press-release-series-d-launches-huma-cloud-platform-genai"
+   },
+   {
+    "r": "Serie C (liderada por Leaps by Bayer y Hitachi Ventures)",
+    "a": "$130M",
+    "d": "2021-05",
+    "src": "https://techcrunch.com/2021/05/11/huma-which-uses-ai-and-biomarkers-to-monitor-patients-and-for-medical-research-raises-130m/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.huma.com/newsroom/press-release-series-d-launches-huma-cloud-platform-genai",
+  "mk_note": "plataforma SaMD con FDA 510(k) clase II, EU MDR clase IIb y MHRA clase IIb (2023)",
+  "notes": "Antes Medopad (cambió de nombre en 2020). La propia nota de la Serie D confirma más de $300M captados en total, como dice la referencia. El nombre de la Serie C sale de TechCrunch, que la presenta como ronda de $130M. Absorbió BioBeats en 2020.",
+  "fuentes": [
+   "https://www.huma.com/",
+   "https://www.huma.com/about",
+   "https://www.huma.com/newsroom/press-release-series-d-launches-huma-cloud-platform-genai",
+   "https://techcrunch.com/2021/05/11/huma-which-uses-ai-and-biomarkers-to-monitor-patients-and-for-medical-research-raises-130m/",
+   "https://www.fiercebiotech.com/medtech/huma-rakes-200m-to-grow-digital-health-ecosystem-surrounding-its-remote-care-platform"
+  ]
+ },
+ {
+  "n": "Zava",
+  "match": "sure",
+  "w": "https://www.zavamed.com/",
+  "w_src": "https://www.zavamed.com/uk/about-us.html",
+  "y": "2010",
+  "y_src": "https://www.zavamed.com/uk/about-us.html",
+  "fos": [
+   {
+    "n": "David Meinertz",
+    "role": "cofundador y CEO",
+    "src": "https://www.zavamed.com/uk/about-us.html"
+   },
+   {
+    "n": "Amit Khutti",
+    "role": "cofundador",
+    "src": "https://www.zavamed.com/uk/about-us.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (liderada por HPE Growth)",
+    "a": "$32m",
+    "d": "2019-06",
+    "src": "https://www.hpegrowth.com/news/zava-raises-32m-in-series-a-funding-round-to-roll-out-its-healthcare-platform-across-europe"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.zavamed.com/uk/about-us.html",
+  "mk_note": "consulta médica online y farmacia regulada (CQC, GPhC); más de 15M de consultas en Europa",
+  "notes": "Discrepancia de año: la web dice fundada en 2010 y lanzada online como DrEd en nov. 2011 (la referencia dice 2011). Hims & Hers anunció su acuerdo para adquirir ZAVA (jun. 2025). Ese anuncio menciona Reino Unido, Alemania, Francia e Irlanda; la referencia también incluye Austria y Suiza (la web dice que se lanzó en ambos países tras la ronda inicial). Los $32M de la referencia corresponden a la Serie A, no al total.",
+  "fuentes": [
+   "https://www.zavamed.com/",
+   "https://www.zavamed.com/uk/about-us.html",
+   "https://www.hpegrowth.com/news/zava-raises-32m-in-series-a-funding-round-to-roll-out-its-healthcare-platform-across-europe",
+   "https://investors.hims.com/news/news-details/2025/Hims--Hers-Announces-Plans-to-Acquire-ZAVA-Accelerating-Major-European-Growth-Across-the-UK-Germany-France-and-Ireland/default.aspx",
+   "https://www.eu-startups.com/2019/06/london-based-zava-raises-e28-million-in-series-a-funding-round-to-roll-out-its-healthcare-platform-across-europe/"
+  ]
+ },
+ {
+  "n": "Medbelle",
+  "match": "sure",
+  "w": "https://www.medbelle.com/",
+  "w_src": "https://www.medbelle.com/",
+  "y": "2016",
+  "y_src": "https://www.medbelle.com/",
+  "fos": [
+   {
+    "n": "Leander de Laporte",
+    "role": "cofundador",
+    "src": "https://www.laingbuissonnews.com/healthcare-markets-content/medbelle-ceases-trading-after-major-hospital-group-stops-accepting-patients/"
+   },
+   {
+    "n": "Daniel Kolb",
+    "role": "cofundador",
+    "src": "https://www.laingbuissonnews.com/healthcare-markets-content/medbelle-ceases-trading-after-major-hospital-group-stops-accepting-patients/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (liderada por Signals Venture Capital)",
+    "a": "$7M",
+    "d": "2019-04",
+    "src": "https://techcrunch.com/2019/04/15/medbelle/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.medbelle.com/",
+  "mk_note": "cesó operaciones en 2026; su plataforma tecnológica pasó a otra empresa",
+  "notes": "Empresa cerrada: la web oficial es una despedida ('2016–2026, ha cesado operaciones') y LaingBuisson (20-mar-2026) informa del cierre tras dejar de aceptar pacientes un gran grupo hospitalario. Ya no es 'Early Stage' activa. Talis Capital da $7M (€6M) para la Serie A, que cuadra con los $7M de la referencia.",
+  "fuentes": [
+   "https://www.medbelle.com/",
+   "https://www.laingbuissonnews.com/healthcare-markets-content/medbelle-ceases-trading-after-major-hospital-group-stops-accepting-patients/",
+   "https://techcrunch.com/2019/04/15/medbelle/",
+   "https://www.taliscapital.com/medbelle-raises-7m-e6m-in-series-a-to-build-worlds-first-digital-hospital/"
+  ]
+ },
+ {
+  "n": "BioBeats",
+  "match": "sure",
+  "w": "https://biobeats.com/",
+  "w_src": "https://biobeats.com",
+  "y": "2013",
+  "y_src": "https://hbuk.co.uk/my-startup-biobeats",
+  "fos": [
+   {
+    "n": "David Plans",
+    "role": "cofundador y CEO",
+    "src": "https://www.digitalhealth.net/2020/04/medopad-rebrands-huma/"
+   },
+   {
+    "n": "Davide Morelli",
+    "role": "cofundador",
+    "src": "https://www.cambridgenetwork.co.uk/news/biobeats-closes-ps24m-funding-round"
+   },
+   {
+    "n": "Nadeem Kassam",
+    "role": "cofundador",
+    "src": "https://hbuk.co.uk/my-startup-biobeats"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (liderada por Oxford Sciences Innovation, White Cloud, IQ Capital)",
+    "a": "£2.4M",
+    "d": "2018-08",
+    "src": "https://www.cambridgenetwork.co.uk/news/biobeats-closes-ps24m-funding-round"
+   }
+  ],
+  "notes": "Adquirida por Huma (antes Medopad) en abr. 2020 (TechCrunch); la web dice 'BioBeats is a Huma company', así que ya no es independiente. Discrepancia de año: hbuk.co.uk da 2013; bases no admitidas (Tracxn, StartupIntros) dan 2012. Dealroom (fragmento de búsqueda) da $6,23M captados en total y valora la compra en $10M; no confirma los $7M+ de la referencia. La referencia sitúa la empresa en Oxford; la prensa la sitúa en Londres (sus fundadores hicieron el doctorado en Oxford). Sin evidencia de producto en el mercado tras la adquisición.",
+  "fuentes": [
+   "https://biobeats.com/",
+   "https://biobeats.com",
+   "https://hbuk.co.uk/my-startup-biobeats",
+   "https://www.digitalhealth.net/2020/04/medopad-rebrands-huma/",
+   "https://www.cambridgenetwork.co.uk/news/biobeats-closes-ps24m-funding-round",
+   "https://techcrunch.com/2020/04/15/medopad-rebrands-as-huma-acquires-biobeats-and-tlt-to-expand-its-biomarker-platform/",
+   "https://app.dealroom.co/companies/biobeats"
+  ]
+ },
+ {
+  "n": "Oura Health",
+  "match": "sure",
+  "w": "https://ouraring.com/",
+  "w_src": "https://ouraring.com/about-us",
+  "y": "2013",
+  "y_src": "https://ouraring.com/blog/history-of-oura/",
+  "fos": [
+   {
+    "n": "Petteri Lahtela",
+    "role": "cofundador",
+    "src": "https://ouraring.com/blog/history-of-oura/"
+   },
+   {
+    "n": "Kari Kivelä",
+    "role": "cofundador",
+    "src": "https://ouraring.com/blog/history-of-oura/"
+   },
+   {
+    "n": "Markku Koskela",
+    "role": "cofundador",
+    "src": "https://ouraring.com/blog/history-of-oura/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie E (liderada por Fidelity)",
+    "a": "$900M",
+    "d": "2025-10",
+    "src": "https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity/"
+   },
+   {
+    "r": "Serie D",
+    "a": "$200 Million",
+    "d": "2024-12",
+    "src": "https://www.businesswire.com/news/home/20241219533815/en/URA-Secures-%24200-Million-in-Series-D-Funding"
+   },
+   {
+    "r": "Inversión estratégica de Dexcom dentro de la Serie D",
+    "a": "$75 million",
+    "d": "2024",
+    "src": "https://investors.dexcom.com/news/news-details/2024/Dexcom-and-URA-Announce-Strategic-Partnership/default.aspx"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://ouraring.com/about-us",
+  "mk_note": "anillo comercializado (5M+ vendidos); dispositivo de consumo, sin autorización FDA (en oct. 2025 buscaba la de una función de presión arterial)",
+  "notes": "La referencia lo llama anillo 'de grado médico', pero no consta autorización FDA ni marcado CE como producto sanitario (MedTech Dive, oct. 2025: busca autorización FDA para una función de presión arterial). Valoración de ~$11B tras la Serie E de $900M confirmada. El 'captado' de la referencia ($1.5B+) no se confirma. La nota de la Serie D en Business Wire solo se vio como resultado de búsqueda (403 al abrirla).",
+  "fuentes": [
+   "https://ouraring.com/",
+   "https://ouraring.com/about-us",
+   "https://ouraring.com/blog/history-of-oura/",
+   "https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity/",
+   "https://www.businesswire.com/news/home/20241219533815/en/URA-Secures-%24200-Million-in-Series-D-Funding",
+   "https://investors.dexcom.com/news/news-details/2024/Dexcom-and-URA-Announce-Strategic-Partnership/default.aspx",
+   "https://www.medtechdive.com/news/oura-fda-clearance-smart-ring-blood-pressure/803181/"
+  ]
+ },
+ {
+  "n": "SOPHiA GENETICS",
+  "match": "sure",
+  "w": "https://www.sophiagenetics.com/",
+  "w_src": "https://www.sophiagenetics.com/company/about-us/",
+  "y": "2011",
+  "y_src": "https://www.sophiagenetics.com/company/about-us/",
+  "fos": [
+   {
+    "n": "Jurgi Camblong",
+    "role": "cofundador (CEO)",
+    "src": "https://pharmaboardroom.com/interviews/jurgi-camblong-co-founder-ceo-sophia-genetics/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Salida a bolsa (IPO en Nasdaq)",
+    "a": "$234 Million",
+    "d": "2021-07",
+    "src": "https://www.sophiagenetics.com/news/sophia-genetics-announces-closing-of-234-million-initial-public-offering-and-20-million-private-placement/"
+   },
+   {
+    "r": "Serie F",
+    "a": "$110 million",
+    "d": "2020-10",
+    "src": "https://www.sophiagenetics.com/news/sophia-genetics-raises-110-million-in-oversubscribed-new-funding-round/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://ir.sophiagenetics.com/2024-08-14-SOPHiA-DDM-TM-Platform-Certified-Under-IVDR",
+  "mk_note": "plataforma SOPHiA DDM con marcado CE bajo IVDR (ago. 2024); más de 1.000 instituciones sanitarias en su red",
+  "notes": "Cotiza en Nasdaq (SOPH) desde 2021: la IPO captó $234M, más una colocación privada de $20M (nota de cierre de la IPO). El 'captado' de la referencia ($235M+) parece corresponder a la IPO, no al capital riesgo. La web dice que la fundaron 'biólogos' en 2011. Otros cofundadores (Pierre Hutter, Lars Steinmetz) solo constan en Wikipedia y LinkedIn. ceo.wiki (no admitida) dice que Camblong dejó de ser CEO el 1-jul-2026: no verificado. Sede: notas recientes citan Rolle y Boston; en 2021 aparecía Saint-Sulpice.",
+  "fuentes": [
+   "https://www.sophiagenetics.com/",
+   "https://www.sophiagenetics.com/company/about-us/",
+   "https://pharmaboardroom.com/interviews/jurgi-camblong-co-founder-ceo-sophia-genetics/",
+   "https://www.sophiagenetics.com/news/sophia-genetics-announces-closing-of-234-million-initial-public-offering-and-20-million-private-placement/",
+   "https://www.sophiagenetics.com/news/sophia-genetics-raises-110-million-in-oversubscribed-new-funding-round/",
+   "https://ir.sophiagenetics.com/2024-08-14-SOPHiA-DDM-TM-Platform-Certified-Under-IVDR",
+   "https://www.nasdaq.com/articles/swiss-health-tech-company-sophia-genetics-sets-terms-for-%24234-million-us-ipo-2021-07-19"
+  ]
+ }
+]

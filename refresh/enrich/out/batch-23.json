@@ -1,0 +1,652 @@
+[
+ {
+  "n": "Spartha",
+  "match": "sure",
+  "w": "https://sparthamedical.eu/",
+  "w_src": "https://sparthamedical.eu/",
+  "y": "2019",
+  "y_src": "https://sparthamedical.eu/",
+  "fos": [
+   {
+    "n": "Nihal Engin Vrana",
+    "role": "cofundador y CEO",
+    "src": "https://sparthamedical.eu/about-us/",
+    "li": "https://www.linkedin.com/in/nihal-engin-vrana-36761643/",
+    "li_src": "https://sparthamedical.eu/about-us/"
+   },
+   {
+    "n": "Philippe Lavalle",
+    "role": "cofundador y CSO",
+    "src": "https://sparthamedical.eu/about-us/",
+    "li": "https://www.linkedin.com/in/philippe-lavalle-7366b720/",
+    "li_src": "https://sparthamedical.eu/about-us/"
+   },
+   {
+    "n": "Angela Mutschler",
+    "role": "cofundadora",
+    "src": "https://sparthamedical.eu/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "EIC Accelerator (subvención + equity)",
+    "a": "2.4 M€ grant + 1.7 M€ equity",
+    "d": "2021",
+    "src": "https://sparthamedical.eu/research-and-innovation/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.eiceu.com/report/spartha-medical-eic-accelerator-antimicrobial-coatings",
+  "mk_note": "sin ensayos clínicos iniciados; protect|ION (clase IIb) en desarrollo; sin ingresos en 2024",
+  "notes": "Nombre legal Spartha Medical SAS (Estrasburgo). Según eiceu.com (citando BODACC), un tribunal abrió redressement judiciaire (concurso) el 31/08/2026 con fecha de cesación de pagos 01/02/2026. La web dice EIC 2.4 M€ subvención + 1.7 M€ equity; eiceu indica €2,389,625 de subvención para un proyecto de €3.41M (SPARTHACUS, ago 2022-jul 2025). Fecha 2021 = selección EIC a finales de 2021 según ala.associates. Angela Mutschler figura en la historia como cocreadora, pero la sección CO-FOUNDERS solo lista a Vrana y Lavalle.",
+  "fuentes": [
+   "https://sparthamedical.eu/",
+   "https://sparthamedical.eu/about-us/",
+   "https://sparthamedical.eu/research-and-innovation/",
+   "https://www.eiceu.com/report/spartha-medical-eic-accelerator-antimicrobial-coatings",
+   "https://ala.associates/funding/spartha-medical-receives-e2-4m-in-financing-from-european-innovation-council/"
+  ]
+ },
+ {
+  "n": "Advance Medical Consulting",
+  "match": "unsure",
+  "notes": "Solo se encontró ADVANCED MEDICINAL CONSULTING LTD (Companies House 16567473, Londres; la ficha BioExpert usa el slug advance-medicinal-consulting-ltd, constituida 8 jul 2025, SIC 70229 consultoría de gestión). No hay web ni fuente que la vincule con el pitch de ARN de doble cadena; no se rellenan datos.",
+  "fuentes": [
+   "https://find-and-update.company-information.service.gov.uk/company/16567473"
+  ]
+ },
+ {
+  "n": "Tolergyx",
+  "match": "sure",
+  "w": "https://www.tolergyx.com/",
+  "w_src": "https://www.tolergyx.com/",
+  "y": "2025",
+  "y_src": "https://www.lefigaro.fr/entrepreneur/tolergyx-traiter-l-allergie-a-l-arachide-en-ciblant-l-intestin-20260910",
+  "fos": [
+   {
+    "n": "Paul Carpentier",
+    "role": "cofundador y director general",
+    "src": "https://www.lefigaro.fr/entrepreneur/tolergyx-traiter-l-allergie-a-l-arachide-en-ciblant-l-intestin-20260910"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.lefigaro.fr/entrepreneur/tolergyx-traiter-l-allergie-a-l-arachide-en-ciblant-l-intestin-20260910",
+  "mk_note": "candidato TOL-101 en desarrollo clínico (fase IIb prevista)",
+  "notes": "Año: creación en diciembre de 2025 según Le Figaro (contenido publirreportaje, no redacción). Bertrand Evrard (dirección científica) y Jean-Luc Fauquert (comité científico) originaron la tecnología en el CHU de Clermont-Ferrand, pero la fuente no los llama cofundadores. Le Journal des Entreprises titula 'Tolergyx lève 6 millions d'euros' pero el extracto habla de 'engage une levée de fonds globale de 6 millions'; no se pudo abrir (connection reset), así que no se incluye como ronda cerrada. La web oficial carga casi sin texto.",
+  "fuentes": [
+   "https://www.tolergyx.com/",
+   "https://www.lefigaro.fr/entrepreneur/tolergyx-traiter-l-allergie-a-l-arachide-en-ciblant-l-intestin-20260910",
+   "https://www.lejournaldesentreprises.com/article/tolergyx-leve-6-millions-deuros-pour-developper-son-traitement-contre-lallergie-larachide-2141773"
+  ]
+ },
+ {
+  "n": "Eodyne",
+  "match": "sure",
+  "w": "https://eodynesystems.com/",
+  "w_src": "https://eodynesystems.com/en/",
+  "fos": [
+   {
+    "n": "Paul Verschure",
+    "role": "fundador y director científico",
+    "src": "https://eodynesystems.com/en/about-us/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://eodynesystems.com/en/about-us/",
+  "mk_note": "sistema RGS a la venta ('Purchase RGS today') y usado por centros",
+  "notes": "Eodyne Systems S.L. (Barcelona). Según F6S (resultado de búsqueda) es spin-off del laboratorio SPECS de la Universitat Pompeu Fabra. No se encontró año de fundación en fuente abierta. Santiago Brandi es CEO pero no consta como fundador.",
+  "fuentes": [
+   "https://eodynesystems.com/en/",
+   "https://eodynesystems.com/en/about-us/",
+   "https://www.f6s.com/company/eodynesystemssl/"
+  ]
+ },
+ {
+  "n": "Papilio.bio",
+  "match": "sure",
+  "w": "https://papilio.bio/",
+  "w_src": "https://papilio.bio/",
+  "fos": [
+   {
+    "n": "Chiara Cespi Polisiani",
+    "role": "cofundadora",
+    "src": "https://trumedical.co.uk/blog/papillomavirus-this-start-up-wants-to-facilitate-screening-at-home-for-all-women/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://trumedical.co.uk/blog/papillomavirus-this-start-up-wants-to-facilitate-screening-at-home-for-all-women/",
+  "mk_note": "en fase de I+D (2025); la web ofrece lista de espera",
+  "notes": "Autotest de VPH con resultado en 15 minutos, incubada en Paris-Saclay (Biolabs). La web es una SPA y no muestra texto con fetch; el rol de Chiara Cespi Polisiani se deduce de la entrevista presentada como 'one of the founders'. CentraleSupélec 21st indica que busca cerrar una ronda. Sin año de fundación en fuente abierta.",
+  "fuentes": [
+   "https://papilio.bio/",
+   "https://papilio.bio/for-ai",
+   "https://trumedical.co.uk/blog/papillomavirus-this-start-up-wants-to-facilitate-screening-at-home-for-all-women/",
+   "https://21st.centralesupelec.com/en/nos-startups/papilio-bio"
+  ]
+ },
+ {
+  "n": "biaEnergy",
+  "match": "sure",
+  "w": "https://www.bianergy.com/",
+  "w_src": "https://www.bianergy.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "biaNergy es marca registrada de Nicola BV según su web (coincide con la ficha BioExpert 'nicola-bv'); tecnología MRT-E de transferencia inalámbrica de energía, con diseño de referencia para audífonos. Spreds (campaña cerrada, importe no visible) la describe como 'Nicola Srl, incorporated a few months ago in Brussels' (discrepancia BV/Srl). No figura nombre del fundador ni año.",
+  "fuentes": [
+   "https://www.bianergy.com/",
+   "https://www.spreds.com/en/compartments/10790-nicola"
+  ]
+ },
+ {
+  "n": "Serendo",
+  "match": "sure",
+  "w": "https://serendotx.com/",
+  "w_src": "https://serendotx.com/",
+  "y": "2024",
+  "y_src": "https://biobase.whitefordresearch.com/companies/serendo-therapeutics",
+  "fos": [
+   {
+    "n": "Ulrika Norin",
+    "role": "fundadora y CEO",
+    "src": "https://serendotx.com/team-advisors/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://biobase.whitefordresearch.com/companies/serendo-therapeutics",
+  "mk_note": "preclínico, sin productos aprobados",
+  "notes": "Serendo Therapeutics AB (Suecia). Año 2024 tomado de Whiteford Biobase, que cita el registro sueco (inscrita 2024-12-17); la misma fuente cita un documento que habla de 'starting in 2025'. Ganó el AbbVie Scandinavia Golden Ticket 2026 (no es ronda). Sin rondas cerradas publicadas.",
+  "fuentes": [
+   "https://serendotx.com/",
+   "https://serendotx.com/team-advisors/",
+   "https://serendotx.com/news/",
+   "https://biobase.whitefordresearch.com/companies/serendo-therapeutics"
+  ]
+ },
+ {
+  "n": "Innovare",
+  "match": "sure",
+  "w": "https://www.innovaregenetics.com/",
+  "w_src": "https://www.innovaregenetics.com/contact/",
+  "fos": [],
+  "fin": [],
+  "notes": "Innovare Genetics, razón social AI Innovare Group S.L.U. (Madrid), igual que la ficha BioExpert. La plataforma se declara software Research Use Only (no diagnóstico); los servicios genómicos se ofrecen aparte. No se verificó en la web la cifra de 26.000 genes. Sin fundadores ni año en la web.",
+  "fuentes": [
+   "https://www.innovaregenetics.com/",
+   "https://www.innovaregenetics.com/about/",
+   "https://www.innovaregenetics.com/contact/",
+   "https://www.innovaregenetics.com/services/"
+  ]
+ },
+ {
+  "n": "Synergia Medical",
+  "match": "sure",
+  "w": "https://www.synergia-medical.com/",
+  "w_src": "https://www.synergia-medical.com/",
+  "y": "2015",
+  "y_src": "https://www.synergia-medical.com/about-us/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Serie B",
+    "a": "€9 million",
+    "d": "2022-09",
+    "src": "https://www.synergia-medical.com/investor-relations/"
+   },
+   {
+    "r": "Subvención EIC Accelerator",
+    "a": "€2.5 million",
+    "d": "2022-10",
+    "src": "https://www.synergia-medical.com/investor-relations/"
+   },
+   {
+    "r": "Serie B (ampliación)",
+    "a": "€3.8 million (total Serie B €12.8 million)",
+    "d": "2023-01",
+    "src": "https://www.synergia-medical.com/investor-relations/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.synergia-medical.com/",
+  "mk_note": "NAO.VNS dispositivo en investigación, no aprobado para uso comercial; estudio first-in-human completado 2025",
+  "notes": "Synergia Medical SA (Mont-Saint-Guibert, Bélgica). La web no identifica fundadores. CEO Charles Nolet desde ene 2025 (sucede a Attila Borbath). Startup Intros/Tracxn (no abiertos) hablan de $14.2M en total.",
+  "fuentes": [
+   "https://www.synergia-medical.com/",
+   "https://www.synergia-medical.com/about-us/",
+   "https://www.synergia-medical.com/investor-relations/"
+  ]
+ },
+ {
+  "n": "Symbiotica Therapeutics",
+  "match": "sure",
+  "w": "https://www.symbioticatherapeutics.org/",
+  "w_src": "https://www.symbioticatherapeutics.org/",
+  "fos": [
+   {
+    "n": "Francesco Morabito",
+    "role": "fundador y CTO",
+    "src": "https://www.symbioticatherapeutics.org/about-us",
+    "li": "https://www.linkedin.com/in/francescomorabito/",
+    "li_src": "https://www.symbioticatherapeutics.org/about-us"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.symbioticatherapeutics.org/about-us",
+  "mk_note": "tecnología pendiente de pruebas preclínicas/clínicas",
+  "notes": "Symbiotica Therapeutics S.r.l. (Pisa, Italia). Gabriele Morabito es CEO/CSO pero la web no lo llama fundador. Whiteford Biobase cita F6S: fundada en 2024 y USD 200,000 de SPRIND (no dilutivo) y una ronda seed de ~EUR 2.3M en curso (abril 2026); no verificado en fuente primaria, no se incluye.",
+  "fuentes": [
+   "https://www.symbioticatherapeutics.org/",
+   "https://www.symbioticatherapeutics.org/about-us",
+   "https://biobase.whitefordresearch.com/companies/symbiotica-therapeutics"
+  ]
+ },
+ {
+  "n": "Spes Immunotherapeutics",
+  "match": "sure",
+  "w": "https://www.spesimmuno.com/",
+  "w_src": "https://www.spesimmuno.com/",
+  "y": "2024",
+  "y_src": "https://www.spesimmuno.com/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://secal.es/wp-content/uploads/2026/10/Spes_Junior_Scientist_Job_Offer_2026.pdf",
+  "mk_note": "preclínico; primer ensayo en humanos previsto 2027",
+  "notes": "Spes Immunotherapeutics S.L., spin-off del Hospital Sant Joan de Déu (Barcelona), en PRBB. La web (SPA; texto leído del bundle JS) da 2024 'Company founded, seed round' sin importe; el Startup Hub de Catalonia indica 'Founded: 2025'. Respaldada por ENISA y Torres Quevedo (sin importes). La web lista equipo (Josep Ballesté CEO, Ricky Tirtakusuma presidente y CSO, Katharine D'Amico) con LinkedIn, pero no indica quiénes son fundadores.",
+  "fuentes": [
+   "https://www.spesimmuno.com/",
+   "https://www.spesimmuno.com/assets/index-B1nebCHj.js",
+   "https://startupshub.catalonia.com/startup/barcelona/spes-immuno/7771",
+   "https://secal.es/wp-content/uploads/2026/10/Spes_Junior_Scientist_Job_Offer_2026.pdf"
+  ]
+ },
+ {
+  "n": "VSA Innovation",
+  "match": "sure",
+  "w": "https://vsainnovation.com/",
+  "w_src": "https://vsainnovation.com/",
+  "y": "2020",
+  "y_src": "https://biobase.whitefordresearch.com/companies/vsa-innovation",
+  "fos": [
+   {
+    "n": "Peidi Liu",
+    "role": "cofundadora y CEO",
+    "src": "https://biobase.whitefordresearch.com/companies/vsa-innovation"
+   },
+   {
+    "n": "Marouane Bousfiha",
+    "role": "cofundador",
+    "src": "https://biobase.whitefordresearch.com/companies/vsa-innovation"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Såddfinansiering, Västra Götalandsregionen)",
+    "a": "SEK 35,000",
+    "d": "2021-03",
+    "src": "https://biobase.whitefordresearch.com/companies/vsa-innovation"
+   },
+   {
+    "r": "Subvención pública (Såddfinansiering, Västra Götalandsregionen)",
+    "a": "SEK 450,000",
+    "d": "2023-02",
+    "src": "https://biobase.whitefordresearch.com/companies/vsa-innovation"
+   }
+  ],
+  "notes": "VSA Innovation AB (Gotemburgo), producto SmartUrine (10 parámetros en orina). La web oficial apenas muestra texto y enlaza a 'Zeravion' (posible cambio de marca, no confirmado). Fundadores, año (registro 2020) y subvenciones proceden de Whiteford Biobase, que cita la web y registros públicos; no se pudieron verificar en la web. Piloto con Vereen (Zwolle) desde sept 2025 según Interreg; sin evidencia de comercialización.",
+  "fuentes": [
+   "https://vsainnovation.com/",
+   "https://vsainnovation.com/smarturine",
+   "https://biobase.whitefordresearch.com/companies/vsa-innovation",
+   "https://www.interregnorthsea.eu/ace/pilots/vsa-innovation-smarturine"
+  ]
+ },
+ {
+  "n": "Sleepiz",
+  "match": "sure",
+  "w": "https://sleepiz.com/",
+  "w_src": "https://sleepiz.com/en/",
+  "y": "2018",
+  "y_src": "https://sleepiz.com/team-en/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Serie A (segundo cierre)",
+    "a": "CHF 1.8 million (total Serie A CHF 6.2 million)",
+    "d": "2022-03",
+    "src": "https://sleepiz.com/en/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.venture-leaders.ch/sleepiz",
+  "mk_note": "FDA 510(k) clase II y marcado CE clase IIa (MDR)",
+  "notes": "Sleepiz AG (Zúrich). La web oficial dice fundada a comienzos de 2018 por tres graduados de ETH y uno de St. Gallen (dato del extracto de búsqueda; la web redirige a us.sleepiz.com y no se pudo leer); Tracxn dice 2017 y nombra fundadores (Marc Rullan, Max Sieghold, Soumya Sunder Dash), no verificados en la web. Venture Leaders lista además titulares de rondas (CHF 4.4M Serie A, USD 1M, EUR 800,000) sin fechas.",
+  "fuentes": [
+   "https://sleepiz.com/en/",
+   "https://sleepiz.com/team-en/",
+   "https://us.sleepiz.com/",
+   "https://www.venture-leaders.ch/sleepiz",
+   "https://tracxn.com/d/companies/sleepiz/__3Srp3gxozHAHLxeURNM_B5lIrpseerN1mUtU0cnSX9U"
+  ]
+ },
+ {
+  "n": "TT3A",
+  "match": "sure",
+  "w": "https://www.tt3a.com/",
+  "w_src": "https://www.tt3a.com/",
+  "fos": [
+   {
+    "n": "Corrado Tamburino",
+    "role": "médico fundador",
+    "src": "https://www.toscanalifesciences.org/it/news-e-eventi/intervista-a-tt3a-startup-vincitrice-di-startup-breeze-2025/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (POR Campania FESR 2014-2020)",
+    "a": "euro 53.825,29",
+    "d": "2024-04",
+    "src": "https://www.tt3a.com/"
+   },
+   {
+    "r": "Préstamo Smart&Start Italia (Invitalia)",
+    "a": "euro 933.332,80 (di cui Euro 256.203,84 non soggetti a rimborso)",
+    "d": "",
+    "src": "https://www.tt3a.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.medicalsdir.com/listing/tt3a",
+  "mk_note": "entrando en fase preclínica; primeros casos en humanos previstos 2027",
+  "notes": "TT3A Srl (Milán). Solicitud Smart&Start presentada el 15/06/2021; la web no da fecha de concesión. El CEO Alessandro Pizzo declaró (Toscana Life Sciences, 2025) unos €1,2 millones captados entre family & friends y fondos no dilutivos, y que busca un seed de €2M. La idea nace en 2021 (dibujo en servilleta), pero no hay año de constitución en fuente abierta.",
+  "fuentes": [
+   "https://www.tt3a.com/",
+   "https://www.toscanalifesciences.org/it/news-e-eventi/intervista-a-tt3a-startup-vincitrice-di-startup-breeze-2025/",
+   "https://www.medicalsdir.com/listing/tt3a"
+  ]
+ },
+ {
+  "n": "Renalyse",
+  "match": "sure",
+  "w": "https://renalyse.com/",
+  "w_src": "https://renalyse.com/",
+  "y": "2017",
+  "y_src": "https://renalyse.com/",
+  "fos": [
+   {
+    "n": "Adrià Maceira",
+    "role": "cofundador y CEO",
+    "src": "https://renalyse.com/about-renalyse/"
+   },
+   {
+    "n": "Marta Novell",
+    "role": "cofundadora y CTO",
+    "src": "https://renalyse.com/about-renalyse/"
+   },
+   {
+    "n": "Tomàs Guinovart",
+    "role": "cofundador y COO",
+    "src": "https://renalyse.com/about-renalyse/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda capital público y privado (liderada por Mind the Gap, Fundación Botín)",
+    "a": "1 M€",
+    "d": "2023-10",
+    "src": "https://renalyse.com/2023/10/renalyse-has-successfully-closed-an-investment-round-of-1me/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://renalyse.com/about-renalyse/",
+  "mk_note": "dispositivo point-of-care en desarrollo",
+  "notes": "Renalyse es el producto de CreatSens Health S.L., spin-off de la URV, fundada en septiembre de 2017 en Tarragona (sede actual Reus).",
+  "fuentes": [
+   "https://renalyse.com/",
+   "https://renalyse.com/about-renalyse/",
+   "https://renalyse.com/news/",
+   "https://renalyse.com/2023/10/renalyse-has-successfully-closed-an-investment-round-of-1me/"
+  ]
+ },
+ {
+  "n": "MicroA",
+  "match": "sure",
+  "w": "https://microa.no/",
+  "w_src": "https://mtec-sc.org/life-sciences/microa",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://mtec-sc.org/life-sciences/microa",
+  "mk_note": "MA001 candidato preclínico inhalado para EPOC",
+  "notes": "Empresa noruega; la web oficial microa.no tiene el certificado caducado y no se pudo abrir. Identificada por MTEC y BIO-Europe (polisacárido sulfatado de microalgas MA001, antiviral y antiinflamatorio en EPOC). Un extracto de Næringsforeningen i Stavanger cita a Rune Haddeland como 'daglig leder' (no como fundador). Sin año ni fundadores en fuente abierta.",
+  "fuentes": [
+   "https://mtec-sc.org/life-sciences/microa",
+   "https://informaconnect.com/bioeurope/sponsors/microa/",
+   "https://www.naeringsforeningen.no/nyheter/mikroalger-gjoer-deg-frisk"
+  ]
+ },
+ {
+  "n": "Kairos",
+  "match": "sure",
+  "w": "https://www.kairos-discovery.com/",
+  "w_src": "https://www.kairos-discovery.com/",
+  "y": "2022",
+  "y_src": "https://www.kairos-discovery.com/",
+  "fos": [
+   {
+    "n": "Alexandre Bancet",
+    "role": "fundador y CEO",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "David Neves",
+    "role": "cofundador, jefe de I+D preclínica",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Alexandre Arnaud",
+    "role": "cofundador, química y calidad",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Jean-Guillaume Lafay",
+    "role": "cofundador y presidente del consejo",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Jean-Marie Grumel",
+    "role": "cofundador y consejero",
+    "src": "https://www.kairos-discovery.com/about-us"
+   },
+   {
+    "n": "Stéphane Legastelois",
+    "role": "cofundador y consejero",
+    "src": "https://www.kairos-discovery.com/about-us"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/kairos/",
+  "mk_note": "KDX-350 en fase preclínica",
+  "notes": "Kairos Discovery (Lyon). Constituida en octubre de 2022 según la web. Campaña en Capital Cell en curso (>€1.5M, de ellos €850,000 en equity): no es ronda cerrada. La web muestra un contador de fondos captados que no se pudo leer. La página de equipo tiene botones 'Linkedin' pero fetch no extrajo URLs personales, solo la de empresa.",
+  "fuentes": [
+   "https://www.kairos-discovery.com/",
+   "https://www.kairos-discovery.com/about-us",
+   "https://capitalcell.com/en/campaign/kairos/"
+  ]
+ },
+ {
+  "n": "Arterya",
+  "match": "sure",
+  "w": "https://www.arterya.com/",
+  "w_src": "https://www.arterya.com/home",
+  "fos": [
+   {
+    "n": "Lucile Derly",
+    "role": "fundadora y CEO",
+    "src": "https://www.arterya.com/the-team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Primera ronda (no especificada)",
+    "a": "€1.1 million",
+    "d": "",
+    "src": "https://www.arterya.com/our-story"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.arterya.com/our-story",
+  "mk_note": "dispositivo Blood'Up en primeros ensayos clínicos (CHU de Caen)",
+  "notes": "LinkedIn asignado solo por el orden del equipo (URL interna ACoAA…): se retira. Arterya (Caen/Hérouville, Normandie Incubation). La web no da año de fundación ('6 years of existence'); Medical Devices Directory dice 'around 2019-2020' y que los €1.1M se captaron hacia 2022. El enlace LinkedIn de la fundadora en la web es una URL interna (ACoAA...), asignada por el orden del equipo. Un medio indica que la fundaron dos emprendedores; solo Lucile Derly figura como fundadora en la web. Participó en 'Qui veut être mon associé ?' (M6, ene 2026).",
+  "fuentes": [
+   "https://www.arterya.com/home",
+   "https://www.arterya.com/the-team",
+   "https://www.arterya.com/our-story",
+   "https://www.medicalsdir.com/listing/arterya"
+  ]
+ },
+ {
+  "n": "Aniling",
+  "match": "sure",
+  "w": "https://www.aniling.com/",
+  "w_src": "https://www.aniling.com/m/",
+  "fos": [],
+  "fin": [],
+  "notes": "Aniling SL, spin-off del IMPPC (hoy IGTP, Badalona); tecnología GEUS y producto GEUS-CLL. La web lista a Llorenç Coll (CEO) y Miguel A. Peinado (CSO) sin indicar fundadores, y no da año de fundación. Ha recibido ayudas RETOS-COLABORACIÓN (2015, 2017) sin importe en la web. Whiteford Biobase menciona una ronda seed con BAGi en oct 2018 según Dealroom (no verificado) y certificación ISO 13485; no se encontró evidencia clara de comercialización (marcado CE-IVD).",
+  "fuentes": [
+   "https://www.aniling.com/m/",
+   "https://www.aniling.com/m/about-us/",
+   "https://www.aniling.com/m/about/",
+   "https://biobase.whitefordresearch.com/companies/aniling"
+  ]
+ },
+ {
+  "n": "Medetia",
+  "match": "sure",
+  "w": "https://medetia.com/",
+  "w_src": "https://medetia.com/",
+  "y": "2019",
+  "y_src": "https://medetia.com/",
+  "fos": [
+   {
+    "n": "Jean-Philippe Annereau",
+    "role": "cofundador y CEO",
+    "src": "https://medetia.com/",
+    "li": "https://www.linkedin.com/in/jean-philippe-annereau-31b78549/",
+    "li_src": "https://medetia.com/"
+   },
+   {
+    "n": "Luis Briseño Roa",
+    "role": "cofundador y CTO",
+    "src": "https://medetia.com/",
+    "li": "https://www.linkedin.com/in/luisbrisenoroa/",
+    "li_src": "https://medetia.com/"
+   }
+  ],
+  "fin": [],
+  "notes": "Medetia (Institut Imagine, París), ciliopatías pediátricas; acuerdo con Ipsen (2023, programa Hybridge). Año: 'Supported since its creation in 2019' en la web. Sin rondas publicadas.",
+  "fuentes": [
+   "https://medetia.com/",
+   "https://www.institutimagine.org/en/medetia-towards-first-treatment-severe-ciliopathy-children-1040"
+  ]
+ },
+ {
+  "n": "Telara",
+  "match": "sure",
+  "w": "https://www.telarapharmahealth.com/",
+  "w_src": "https://www.telarapharmahealth.com/en/",
+  "fos": [
+   {
+    "n": "Alberto Lázaro",
+    "role": "cofundador y CSO",
+    "src": "https://www.telarapharmahealth.com/en/leadership/",
+    "li": "https://www.linkedin.com/in/alberto-lazaro-fern%C3%A1ndez-49b61725/",
+    "li_src": "https://www.telarapharmahealth.com/en/leadership/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Neotec, no reembolsable)",
+    "a": "€325,000",
+    "d": "2024-02",
+    "src": "https://www.telarapharmahealth.com/en/"
+   },
+   {
+    "r": "Subvención pública (colaboración público-privada)",
+    "a": "€841.000",
+    "d": "2024-10",
+    "src": "https://www.telarapharmahealth.com/en/"
+   },
+   {
+    "r": "Seed (liderada por GENESIS Biomed)",
+    "a": "€ 100,000",
+    "d": "",
+    "src": "https://genesis-biomed.com/the-gregorio-maranon-hospital-creates-a-spin-off-to-market-the-drug-that-protects-the-kidney/"
+   },
+   {
+    "r": "Ronda liderada por Esade BAN",
+    "a": "400.000 euros",
+    "d": "",
+    "src": "https://www.lavanguardia.com/dinero/20260509/11528270/telara-pharma-startup-proteccion-vista-glaucoma.html"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.lavanguardia.com/dinero/20260509/11528270/telara-pharma-startup-proteccion-vista-glaucoma.html",
+  "mk_note": "preclínico; ensayos en humanos previstos 2S 2027",
+  "notes": "Telara Pharma, spin-off del Hospital Gregorio Marañón (IiSGM), sede en Parc Científic de Barcelona. La Vanguardia (mayo 2026) cita como investigadores detrás a Alberto Lázaro, Amparo Bravo y Rafael Casado (fallecido) y dice que la ronda de 400.000 € se cerró 'en diciembre' (sin año explícito) y 1,5 M€ de financiación pública acumulada. La CEO Teresa Tarragó fue fichada después; no consta como fundadora. Licencia de patentes de nefroprotección a Arch Biopartners (2021). Sin año de fundación en fuente abierta; ENISA 'Emerging Company' 2025.",
+  "fuentes": [
+   "https://www.telarapharmahealth.com/en/",
+   "https://www.telarapharmahealth.com/en/leadership/",
+   "https://www.lavanguardia.com/dinero/20260509/11528270/telara-pharma-startup-proteccion-vista-glaucoma.html",
+   "https://genesis-biomed.com/the-gregorio-maranon-hospital-creates-a-spin-off-to-market-the-drug-that-protects-the-kidney/"
+  ]
+ },
+ {
+  "n": "Ascenscia",
+  "match": "sure",
+  "w": "https://www.ascenscia.ai/",
+  "w_src": "https://www.ascenscia.ai/?trk=public_post-text",
+  "fos": [
+   {
+    "n": "Ahmed Mamdouh Khalil",
+    "role": "fundador",
+    "src": "https://www.iamsterdam.com/en/business/startupamsterdam/insights-interviews/foundersfridays-meet-ahmed-mamdouh-khalil"
+   }
+  ],
+  "fin": [],
+  "notes": "Asistente de voz con IA para laboratorios (Ámsterdam). La web oficial falla por TLS (handshake) y no se pudo abrir; URL tomada del resultado de búsqueda. I amsterdam escribe 'ASCENCIA' y 'ASCENSCIA'. En 2023 planeaba un seed de €800,000 (no consta cierre). Whiteford Biobase indica razón social Elementa Labs (no verificado). No es producto sanitario; campo mk omitido.",
+  "fuentes": [
+   "https://www.iamsterdam.com/en/business/startupamsterdam/insights-interviews/foundersfridays-meet-ahmed-mamdouh-khalil",
+   "https://novelt.com/en/cases/211/ascenscia",
+   "https://biobase.whitefordresearch.com/companies/elementa-labs"
+  ]
+ },
+ {
+  "n": "Paperdrop",
+  "match": "sure",
+  "w": "https://paperdropdx.com/",
+  "w_src": "http://paperdropdx.com/",
+  "y": "2016",
+  "y_src": "https://icn2.cat/en/innovation/spin-offs/paperdrop-diagnostics",
+  "fos": [
+   {
+    "n": "Arben Merkoçi",
+    "role": "cofundador",
+    "src": "https://www.neoenergy.cat/en/nanobioelectronics-and-biosensors-group/arben-merkoci"
+   }
+  ],
+  "fin": [],
+  "notes": "Paperdrop Diagnostics S.L., spin-off del ICN2 (pruebas en papel). La web paperdropdx.com no se pudo abrir (DNS / certificado); URL tomada del resultado de búsqueda. Año 2016 en la ficha de ICN2 (campo sin etiqueta). Marc Gallegos aparece como CEO y cofundador solo en LinkedIn/F6S: no incluido. MTEC cita producto Resistgene (genes AMR); sin evidencia de comercialización.",
+  "fuentes": [
+   "http://paperdropdx.com/",
+   "https://icn2.cat/en/innovation/spin-offs/paperdrop-diagnostics",
+   "https://mtec-sc.org/life-sciences/paperdropdx",
+   "https://www.neoenergy.cat/en/nanobioelectronics-and-biosensors-group/arben-merkoci"
+  ]
+ }
+]

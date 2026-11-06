@@ -33,10 +33,19 @@ refresh/
 ```
 
 La web (`index.html`) carga jsvectormap 1.6.0 desde jsDelivr para el atlas; el resto es HTML/CSS/JS propio.
-Módulos: pulso mensual (fichas por mes, 36 meses), atlas por país (clic = filtro; "Europa"/"Mundo"), nube de
-especialidades (tamaño = nº de startups; al seleccionar una, las demás se reagrupan por coincidencia; azul =
-tecnología/plataforma, tinta = área clínica), chips de filtros activos y fichas con los datos ampliados enlazando
-la fuente de cada dato. Los nombres de especialidad se unifican solo en pantalla (p. ej. Gynecology → Gynaecology).
+Módulos: pulso mensual (fichas por mes, 36 meses; excluye la fuente Referencia), indicadores (startups, países,
+especialidades, ronda buscada y capital cerrado sumados por moneda, en mercado), atlas por país (clic = filtro;
+"Europa"/"Mundo"), nube de especialidades (tamaño = nº de startups; al seleccionar una, las demás se reagrupan por
+coincidencia; azul = tecnología/plataforma, tinta = área clínica), pipeline de fase (de idea a ventas, más la
+madurez de las scale-ups de referencia; clic = filtro), filtros de fase, mercado y fuente, vista fichas/tabla
+ordenable, chips de filtros activos y fichas con los datos ampliados enlazando la fuente de cada dato. Los nombres
+de especialidad y de fase se unifican solo en pantalla (p. ej. Gynecology → Gynaecology; "Sales, Licensing Phases"
+→ "Sales, Licensing"). Inspiración: la web previa de Gon con Perplexity
+(https://ia.gonzapico.com/salud_digital/startups_europe/): tiles de KPIs, filtros de fase/madurez y tabla.
+
+Fuente **Referencia**: las 49 scale-ups europeas de esa web previa, importadas con `pipeline/import_referencia.py`
+(`refresh/enrich/referencia-perplexity-2026-04.json`) con `src: "Referencia"`, `d: "Apr 2026"` y nota "pendientes
+de contrastar" hasta que el enriquecimiento las verifica con fuentes. No entran en el pulso ni en el refresco semanal.
 
 ## Tarea 1 · Refresco semanal (viernes 09:00 Atlantic/Canary)
 
@@ -115,3 +124,7 @@ La lista va de más reciente a más antigua. Lo que no consta en el correo queda
 - 2026-11-05 · Puesta en marcha. JSON de partida con 553 fichas; fusionados 2 duplicados reales
   (Paindrainer / Paindrainer AB, IRM-Life / IRM.Life) → 551. Ver `refresh/reports/2026-11-05.md`.
   Web publicada en privado; tarea semanal creada (primera ejecución: viernes 6 nov 2026, 09:00 Canarias).
+- 2026-11-06 · Web v2 (pulso, atlas, nube de especialidades) y v3 (indicadores, pipeline de fase, tabla, filtros
+  de fase y mercado). Fuente Referencia (+49) → 600. Tarea 2: enriquecimiento por lotes con fuentes
+  (`refresh/enrich/REPORT-2026-11-06.md`). Refresco semanal ejecutado a mano (la tarea programada coincidió con un
+  reinicio del contenedor): +1 (CleoCare) → 601. Red del entorno abierta (sin restricciones) para abrir webs.

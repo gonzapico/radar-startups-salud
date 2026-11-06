@@ -1,0 +1,613 @@
+[
+ {
+  "n": "Star Tric",
+  "match": "sure",
+  "w": "https://startric.eu/",
+  "w_src": "https://startric.eu/",
+  "y": "2017",
+  "y_src": "https://www.cbinsights.com/company/startric",
+  "fos": [
+   {
+    "n": "Eugenio Passanante",
+    "role": "cofundador, CFO y COO",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Francesco Napolitano",
+    "role": "cofundador y presidente",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Ottavio Alfieri",
+    "role": "cofundador y asesor clínico",
+    "src": "https://startric.eu/about-us/"
+   },
+   {
+    "n": "Michele De Bonis",
+    "role": "cofundador y CMO",
+    "src": "https://startric.eu/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (NLC Health Impact Fund, Growth Engine, business angels)",
+    "a": "",
+    "d": "2024-07",
+    "src": "https://siliconcanals.com/nlc-health-ventures-backs-startric/"
+   },
+   {
+    "r": "Subvención pública EIC Accelerator (Horizon Europe)",
+    "a": "€2,499,999.00",
+    "d": "2025-06",
+    "src": "https://cordis.europa.eu/project/id/101217016"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://startric.eu/",
+  "mk_note": "TriClover en desarrollo, no disponible para uso clínico",
+  "notes": "La web no da año de fundación; 2017 procede de CB Insights (el registro Atoka indica 9 años de antigüedad para Star Tric Srl, Milán). Importe del seed no divulgado. Signalbase cifra la subvención EIC en '$2.5M' (marzo 2025) frente a €2.499.999 en CORDIS (firma 3-jun-2025). La web solo enlaza el LinkedIn corporativo, no perfiles personales. CEO: Daniele Zanotti (no consta como fundador).",
+  "fuentes": [
+   "https://startric.eu/",
+   "https://startric.eu/about-us/",
+   "https://siliconcanals.com/nlc-health-ventures-backs-startric/",
+   "https://cordis.europa.eu/project/id/101217016",
+   "https://www.cbinsights.com/company/startric",
+   "https://atoka.io/public/it/azienda/star-tric-srl/409a56bae0a8",
+   "https://www.trysignalbase.com/news/funding/startric-secures-25m-grant-to-revolutionize-minimally-invasive-tricuspid-valve-repair"
+  ]
+ },
+ {
+  "n": "Protevo Bio",
+  "match": "sure",
+  "w": "https://www.protevo.bio/",
+  "w_src": "https://www.protevo.bio/",
+  "notes": "Purificación de proteínas sin cromatografía (Martinsried/Múnich). Protevo Bio UG nace como consorcio de inversores y emprendedores que en junio de 2025 adquirió activos de mk2 Biotechnologies (insolvente), según IZB; no consta año de fundación explícito. El Impressum cita como administradores a Dr. Konstantinos Antonopoulos (CEO según IZB) y Dr. Marco Giuman, pero ninguna fuente abierta los califica de fundadores. Sin rondas públicas. No es producto sanitario (mk omitido).",
+  "fuentes": [
+   "https://www.protevo.bio/",
+   "https://www.protevo.bio/impressum",
+   "https://www.protevo.bio/technology",
+   "https://www.izb-online.de/en/izb-biotech-news/protevo-bio-acquires-platform-technologies-for-scalable-protein-production/"
+  ]
+ },
+ {
+  "n": "Iguana",
+  "match": "sure",
+  "w": "https://www.iguana-biotec.com/",
+  "w_src": "https://www.bionity.com/en/companies/1043629/iguana-biotechnology-gmbh.html",
+  "y": "2021",
+  "y_src": "https://www.iguana-biotec.com/",
+  "fos": [
+   {
+    "n": "Volker Wedershoven",
+    "role": "cofundador y CEO",
+    "src": "https://www.iguana-biotec.com/"
+   },
+   {
+    "n": "Behnam Kalali",
+    "role": "cofundador y CSO",
+    "src": "https://www.iguana-biotec.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.bionity.com/en/news/1181799/collaboration-to-develop-vaccine-against-helicobacter-pylori.html",
+  "mk_note": "vacuna ACT21 contra H. pylori en fase preclínica tardía (2023)",
+  "notes": "Iguana Biotechnology GmbH, Múnich. La web solo enlaza el LinkedIn corporativo.",
+  "fuentes": [
+   "https://www.iguana-biotec.com/",
+   "https://www.bionity.com/en/companies/1043629/iguana-biotechnology-gmbh.html",
+   "https://www.bionity.com/en/news/1181799/collaboration-to-develop-vaccine-against-helicobacter-pylori.html"
+  ]
+ },
+ {
+  "n": "MIMA",
+  "match": "sure",
+  "w": "https://www.mima-technologies.com/",
+  "w_src": "https://www.mima-technologies.com/",
+  "fos": [
+   {
+    "n": "Agathi (Angie) Fasoula",
+    "role": "cofundadora y CSTO",
+    "src": "https://www.mima-technologies.com/our-team",
+    "li": "https://www.linkedin.com/in/angie-fasoula-18b78a221/",
+    "li_src": "https://www.mima-technologies.com/our-team"
+   },
+   {
+    "n": "Michael Kerin",
+    "role": "cofundador, responsable clínico",
+    "src": "https://www.mima-technologies.com/our-team"
+   },
+   {
+    "n": "Luc Duchesne",
+    "role": "cofundador y COO",
+    "src": "https://www.mima-technologies.com/our-team",
+    "li": "https://www.linkedin.com/in/luc-duchesne/",
+    "li_src": "https://www.mima-technologies.com/our-team"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.mima-technologies.com/",
+  "mk_note": "imagen mamaria por microondas en desarrollo; solo pruebas clínicas tempranas",
+  "notes": "Microwave Imaging for Medical Applications P.C. (Grecia, con bases en Francia e Irlanda). Año de fundación no encontrado. Listada en Elevate Greece (ago-2026).",
+  "fuentes": [
+   "https://www.mima-technologies.com/",
+   "https://www.mima-technologies.com/our-team",
+   "https://www.mima-technologies.com/latest-news"
+  ]
+ },
+ {
+  "n": "Elixion",
+  "match": "sure",
+  "w": "https://elixionbiotech.com/",
+  "w_src": "https://elixionbiotech.com/",
+  "fos": [
+   {
+    "n": "Marco Piccinini",
+    "role": "cofundador y CEO",
+    "src": "https://elixionbiotech.com/who-we-are/"
+   },
+   {
+    "n": "Carla Sofia Carvalho",
+    "role": "cofundadora y CDO",
+    "src": "https://elixionbiotech.com/pipeline/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://elixionbiotech.com/pipeline/",
+  "mk_note": "dianas validadas in silico; sin producto",
+  "notes": "Zúrich. Salió de 'stealth' en oct-2025; autofinanciada hasta pre-seed y abriendo ronda seed (Bio-IT World), por lo que no hay rondas cerradas. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://elixionbiotech.com/",
+   "https://elixionbiotech.com/who-we-are/",
+   "https://elixionbiotech.com/pipeline/",
+   "https://www.bio-itworld.com/news/2025/10/24/elixion-biotech-validates-its-quantum-informed-r-d-process-proving-readiness-to-advance-precision-medicines"
+  ]
+ },
+ {
+  "n": "Blue Route",
+  "match": "sure",
+  "w": "https://blue-route.ai/",
+  "w_src": "https://blue-route.ai/",
+  "notes": "Web (SPA) solo muestra la descripción: app de identificación temprana de señales compatibles con TEA. No se pudieron leer equipo ni fundadores. Caplight (agregador, no abierto) indica Gijón, fundada en 2025 y $50K de Goo Ventures/GooApps en oct-2024 (fechas incoherentes); no se usan como dato.",
+  "fuentes": [
+   "https://blue-route.ai/",
+   "https://www.caplight.com/company/blue-route"
+  ]
+ },
+ {
+  "n": "Anocis Therapeutics",
+  "match": "sure",
+  "w": "https://www.anocis.com/",
+  "w_src": "https://www.anocis.com/",
+  "fos": [
+   {
+    "n": "Andy McElroy",
+    "role": "cofundador y CEO (interino según la web)",
+    "src": "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/"
+   },
+   {
+    "n": "Dermott O'Callaghan",
+    "role": "cofundador y CSO",
+    "src": "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed (liderada por Zinc)",
+    "a": "",
+    "d": "2026-06",
+    "src": "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.anocis.com/about/",
+  "mk_note": "compuestos líderes en fase de descubrimiento/preclínica",
+  "notes": "Reino Unido; surge de TRN – The Research Network Ltd. Importe de la pre-seed no divulgado. Gunnar Staaf figura en el equipo pero no consta como fundador. Los LinkedIn personales solo aparecen en la web de Zinc, no en la oficial. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://www.anocis.com/",
+   "https://www.anocis.com/about/",
+   "https://www.anocis.com/team/",
+   "https://www.zinc.vc/blog/meet-anocis-building-a-new-generation-of-safer-pain-and-itch-treatments/"
+  ]
+ },
+ {
+  "n": "Myogene Therapeutics",
+  "match": "sure",
+  "w": "https://myogene.nl/",
+  "w_src": "https://www.hubrecht.eu/spinoffs/",
+  "y": "2024",
+  "y_src": "https://www.hubrecht.eu/spinoffs/",
+  "mk": false,
+  "mk_src": "https://www.hubrecht.eu/spinoffs/",
+  "mk_note": "terapia génica en desarrollo",
+  "notes": "Myogene Therapeutics B.V., spin-off del Hubrecht Institute (abril 2024), basada en el grupo Bakkers. La web oficial no se pudo abrir (certificado caducado). Una declaración de conflicto de intereses en EurekAlert cita a 'JB' como cofundador (probablemente Jeroen Bakkers), sin confirmarlo: no se incluye.",
+  "fuentes": [
+   "https://www.hubrecht.eu/spinoffs/",
+   "https://www.eurekalert.org/news-releases/1069052"
+  ]
+ },
+ {
+  "n": "Magic Genomics",
+  "match": "sure",
+  "w": "https://www.magic-genomix.com/",
+  "w_src": "https://www.eurobiomed.org/en/communaute/membres/magic-genomix/",
+  "fin": [
+   {
+    "r": "Subvención/apoyo financiero a la innovación BioMan4R2",
+    "a": "",
+    "d": "2024",
+    "src": "https://www.clustercollaboration.eu/content/success-story-advancing-precision-medicine-oncology-magic-genomix"
+   }
+  ],
+  "notes": "Nombre real: Magic Genomix (software MAGIC X de inestabilidad genómica). CIERRE: liquidación judicial simplificada abierta por el Tribunal de Commerce de Toulouse (BODACC 13-sep-2026, cese de pagos 17-ago-2026; SIREN 953851805). La web muestra 'Account Suspended'. Importe BioMan4R2 no indicado. Año de fundación y fundadores no confirmados (un directorio cita 2023, no abierto).",
+  "fuentes": [
+   "https://www.eurobiomed.org/en/communaute/membres/magic-genomix/",
+   "https://solvenda.fr/procedure/A202601752225",
+   "https://www.clustercollaboration.eu/content/success-story-advancing-precision-medicine-oncology-magic-genomix",
+   "https://www.magic-genomix.com/"
+  ]
+ },
+ {
+  "n": "TeraDx",
+  "match": "sure",
+  "w": "https://www.teradx.com/",
+  "w_src": "https://www.teradx.com/",
+  "fos": [
+   {
+    "n": "Vicente Navarro",
+    "role": "fundador y CSO",
+    "src": "https://www.teradx.com/"
+   },
+   {
+    "n": "Iryna Biliaieva",
+    "role": "cofundadora",
+    "src": "https://www.teradx.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.teradx.com/",
+  "mk_note": "en desarrollo regulatorio; solo uso en investigación",
+  "notes": "Test en saliva por qPCR de microbioma (Alloprevotella, Rothia) para cáncer de cabeza y cuello. CEO: Isabel Jiménez (no consta como fundadora). Respaldo de Zubi Labs. La web menciona un préstamo cofinanciado por FEDER Comunitat Valenciana 2021-2027 sin importe ni fecha. Año no encontrado.",
+  "fuentes": [
+   "https://www.teradx.com/"
+  ]
+ },
+ {
+  "n": "CureDiab",
+  "match": "sure",
+  "w": "https://curediab.de/",
+  "w_src": "https://curediab.de/",
+  "fos": [
+   {
+    "n": "Jürgen Eckel",
+    "role": "fundador y CEO",
+    "src": "https://curediab.de/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Financiación inicial NRW.SeedBridge (préstamo de socios + préstamo convertible NRW.BANK)",
+    "a": "400.000 Euro",
+    "d": "",
+    "src": "https://www.nrwbank.de/de/info-und-service/presseinformationen/erfolgsgeschichten/curediab.html"
+   },
+   {
+    "r": "Subvención Eurostars (proyecto STOP-MASH)",
+    "a": "",
+    "d": "2025-04",
+    "src": "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/"
+   },
+   {
+    "r": "Subvención EFRE.NRW (GESÜNDER.IN.NRW)",
+    "a": "",
+    "d": "2026-01",
+    "src": "https://curediab.de/curediab-receives-efre-nrw-funding/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/",
+  "mk_note": "HK3 en desarrollo preclínico",
+  "notes": "CMR CureDiab Metabolic Research GmbH (Düsseldorf), spin-off del DDZ. Ojo: curediab.com es un centro indio de diabetes sin relación. Fecha de la financiación NRW.SeedBridge no indicada; importes Eurostars/EFRE no publicados. Año de fundación no explícito.",
+  "fuentes": [
+   "https://curediab.de/",
+   "https://curediab.de/team/",
+   "https://curediab.de/news/",
+   "https://curediab.de/curediab-receives-eurostars-grant-for-pioneering-mash-therapy-project/",
+   "https://curediab.de/curediab-receives-efre-nrw-funding/",
+   "https://www.nrwbank.de/de/info-und-service/presseinformationen/erfolgsgeschichten/curediab.html"
+  ]
+ },
+ {
+  "n": "eyelumina",
+  "match": "sure",
+  "w": "http://www.eyelumina.com/",
+  "w_src": "http://www.eyelumina.com/",
+  "mk": false,
+  "mk_src": "https://ibecbarcelona.eu/ibec-led-consortium-develops-light-activated-drugs-that-restore-sight-in-blind-mice/",
+  "mk_note": "fotointerruptores probados en ratones ciegos; spin-off en formación",
+  "notes": "Spin-off en formación (jul-2026) ligada al grupo de Pau Gorostiza (IBEC, Barcelona). La web aparece en buscador pero no se pudo abrir (DNS/certificado). Sin fundadores, año ni rondas confirmados.",
+  "fuentes": [
+   "http://www.eyelumina.com/",
+   "https://ibecbarcelona.eu/ibec-led-consortium-develops-light-activated-drugs-that-restore-sight-in-blind-mice/"
+  ]
+ },
+ {
+  "n": "Alexeia",
+  "match": "unsure",
+  "notes": "Sin rastro claro. Solo un perfil de RocketReach de 'ALEXEIA' sobre fórmulas infantiles hipoalergénicas, que no cuadra con inmunoterapias de ciclo corto. Dominios alexeia.com/.fr/.eu no responden.",
+  "fuentes": [
+   "https://rocketreach.co/alexeia-profile_b71abd62c4898e0c"
+  ]
+ },
+ {
+  "n": "Mautilus Ehealth",
+  "match": "sure",
+  "mk": false,
+  "mk_src": "https://www.b2match.com/e/farmaforum-partnering-day-2026/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI2NTU0Nw==",
+  "mk_note": "busca ensayo prospectivo para obtener marcado CE",
+  "notes": "MAUTILUS EHEALTH SL (Madrid): sensor pasivo en app de smartphone para monitorizar EM y predecir PIRA. CEO: Jose Valle (no consta como fundador). No se halló web oficial (mautilus.com es un sitio ajeno; mautilus.es no responde).",
+  "fuentes": [
+   "https://www.b2match.com/e/farmaforum-partnering-day-2026/opportunities/UGFydGljaXBhdGlvbk9wcG9ydHVuaXR5OjI2NTU0Nw==",
+   "https://app.dealroom.co/companies/mautilus_1"
+  ]
+ },
+ {
+  "n": "Akira",
+  "match": "sure",
+  "w": "https://akirascience.com/",
+  "w_src": "https://akirascience.com/",
+  "fin": [
+   {
+    "r": "Subvención Vinnova (Medtech4Health)",
+    "a": "SEK 200 000",
+    "d": "2024-01",
+    "src": "https://www.vinnova.se/en/p/akimed-c12-the-next-gen-bioresorbable-breast-implant/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://akirascience.com/",
+  "mk_note": "implante AkiMed con resultados preclínicos",
+  "notes": "AKIRA Science AB (Estocolmo), spin-off de KTH. La web devuelve 403 al abrirla; datos de mercado vistos en el fragmento del buscador de la web oficial. Fecha de la subvención = inicio del proyecto (ene-2024 a feb-2025). Fundadores y año no confirmados.",
+  "fuentes": [
+   "https://akirascience.com/",
+   "https://www.vinnova.se/en/p/akimed-c12-the-next-gen-bioresorbable-breast-implant/",
+   "https://www.3dnatives.com/en/akira-science-3d-printing-biomaterials-310320255/"
+  ]
+ },
+ {
+  "n": "Polygon Therapeutics",
+  "match": "sure",
+  "w": "https://www.polygon.care/",
+  "w_src": "https://www.polygon.care/",
+  "y": "2021",
+  "y_src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf",
+  "fos": [
+   {
+    "n": "Mohamed Abou Ali",
+    "role": "cofundador y CEO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/mohamed-abou-ali/",
+    "li_src": "https://www.polygon.care/about"
+   },
+   {
+    "n": "Hafid Ait-Oufella",
+    "role": "cofundador y CSO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/hafid-aitoufella/",
+    "li_src": "https://www.polygon.care/about"
+   },
+   {
+    "n": "Tatiana Monseur",
+    "role": "cofundadora, COO y CFO",
+    "src": "https://www.polygon.care/about",
+    "li": "https://www.linkedin.com/in/tatiana-monseur/",
+    "li_src": "https://www.polygon.care/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$7.5M",
+    "d": "2024-11",
+    "src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf",
+  "mk_note": "PLG-101 preclínico; fase I prevista a finales de 2025",
+  "notes": "París. Año 2021 según nota de prensa de la empresa (la web no lo indica). Fecha del seed = fecha de la nota que lo da por completado. No se confirmó el inicio del ensayo en humanos.",
+  "fuentes": [
+   "https://www.polygon.care/",
+   "https://www.polygon.care/about",
+   "https://france-biotech.fr/wp-content/uploads/2024/11/241107-CP-PLG-Q4-2024-vF.pdf"
+  ]
+ },
+ {
+  "n": "Alpha Onco",
+  "match": "sure",
+  "w": "https://alphaonco.fr/",
+  "w_src": "https://alphaonco.fr/",
+  "fos": [
+   {
+    "n": "Edouard Alphandéry",
+    "role": "fundador, CEO y CTO",
+    "src": "https://alphaonco.fr/about-us/",
+    "li": "https://www.linkedin.com/in/edouard-alphand%C3%A9ry-27a940265/",
+    "li_src": "https://alphaonco.fr/about-us/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://alphaonco.fr/about-us/",
+  "mk_note": "magnetosomas + ultrasonidos: pruebas en ratones y un perro; preparación de ensayo clínico",
+  "notes": "Antes llamada Nanobacterie. La web cita la financiación de 3 proyectos Eurostars sin importes ni fechas. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://alphaonco.fr/",
+   "https://alphaonco.fr/about-us/",
+   "https://alphaonco.fr/investors/",
+   "https://alphaonco.fr/roadmap/"
+  ]
+ },
+ {
+  "n": "ahtida",
+  "match": "sure",
+  "w": "https://ahtidahealth.com/",
+  "w_src": "https://ahtidahealth.com/en/",
+  "fos": [
+   {
+    "n": "Evangelia (Eva) Vaoutsi",
+    "role": "cofundadora",
+    "src": "https://ahtidahealth.com/en/about-us/"
+   },
+   {
+    "n": "Michalis Lappas",
+    "role": "cofundador y CTO",
+    "src": "https://ahtidahealth.com/en/about-us/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://ahtidahealth.com/en/",
+  "mk_note": "servicio suizo de telemedicina operativo con precios publicados (no es un dispositivo)",
+  "notes": "ahtida Health Clinic GmbH (Suiza). La web solo enlaza el LinkedIn corporativo. Año y rondas no encontrados (la web tiene sección 'Become an Investor').",
+  "fuentes": [
+   "https://ahtidahealth.com/en/",
+   "https://ahtidahealth.com/en/about-us/"
+  ]
+ },
+ {
+  "n": "Vital Signs",
+  "match": "sure",
+  "w": "https://www.vitalsigns.fi/",
+  "w_src": "https://www.vitalsigns.fi/",
+  "fos": [
+   {
+    "n": "Alexis Kouros",
+    "role": "fundador y CEO",
+    "src": "https://www.vitalsigns.fi/"
+   },
+   {
+    "n": "Thomas Andreae",
+    "role": "fundador y CBO",
+    "src": "https://www.vitalsigns.fi/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-seed (inversores privados y públicos)",
+    "a": "€2.2 million",
+    "d": "",
+    "src": "https://www.vitalsigns.fi/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.vitalsigns.fi/",
+  "mk_note": "lanzamiento previsto a principios de 2027 en los países nórdicos",
+  "notes": "VitalSigns Oy (Espoo, Finlandia), spin-off de Aalto. Identificada por el pitch exacto (captura simultánea de múltiples bioseñales); existe un homónimo VitalSigns Technology Co. Ltd (Taiwán) sin relación. Fecha de la pre-seed no indicada; buscan seed de hasta €2.5m. Año no confirmado (un resumen de búsqueda cita constitución en sep-2022, no abierto).",
+  "fuentes": [
+   "https://www.vitalsigns.fi/",
+   "https://www.aalto.fi/en/innovation-portfolio/vitalsigns"
+  ]
+ },
+ {
+  "n": "Qaelon Medical",
+  "match": "sure",
+  "w": "https://www.qaelonmedical.com/",
+  "w_src": "https://www.qaelonmedical.com/",
+  "fos": [
+   {
+    "n": "Eran Shlomovitz",
+    "role": "cofundador y CMO",
+    "src": "https://www.qaelonmedical.com/leadership"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.qaelonmedical.com/leadership",
+  "mk_note": "en desarrollo; sin autorización FDA ni venta en EE. UU./Europa",
+  "notes": "Estrasburgo (IHU). CEO actual: Liam Burns (no consta como fundador). Ganó el SAGES 2026 Shark Tank (premio $30,000; es un premio, no una ronda). Dealroom (no abierto) cita a Thierry Sarda como CEO y fundación en dic-2020: discrepancia no verificada. Seleccionada en el programa STeP de la FDA.",
+  "fuentes": [
+   "https://www.qaelonmedical.com/",
+   "https://www.qaelonmedical.com/leadership",
+   "https://www.sages.org/qaelon-medical-wins-sages-2026-shark-tank/",
+   "https://app.dealroom.co/companies/qaelon_medical"
+  ]
+ },
+ {
+  "n": "Cogniscan",
+  "match": "sure",
+  "w": "https://www.cogniscan.fr/",
+  "w_src": "https://www.cogniscan.fr/",
+  "y": "2022",
+  "y_src": "https://www.lejournaldesentreprises.com/article/cogniscan-veut-financer-son-scanner-portable-pour-le-diagnostic-des-avc-2064886",
+  "mk": false,
+  "mk_src": "https://www.cogniscan.fr/actualites",
+  "mk_note": "STCAN en ensayos preclínicos en conejos (nov-2025)",
+  "notes": "Limoges; nace del laboratorio XLIM (CNRS) y el CHU de Limoges. Ojo: cogniscan.com es otro producto (neuromonitorización) sin relación. Año 2022 (abril) tomado del fragmento de prensa; el artículo no se pudo abrir (conexión reiniciada). Equipo: Mohammad Ojaroudi (PDG), Sahand Rasm (CTO), sin indicación de fundador. Dealroom cita un seed de $500k y una sede en EE. UU. (no abierto, no verificado).",
+  "fuentes": [
+   "https://www.cogniscan.fr/",
+   "https://www.cogniscan.fr/nouvelle-page",
+   "https://www.cogniscan.fr/actualites",
+   "https://www.lejournaldesentreprises.com/article/cogniscan-veut-financer-son-scanner-portable-pour-le-diagnostic-des-avc-2064886"
+  ]
+ },
+ {
+  "n": "Loomee",
+  "match": "sure",
+  "w": "https://www.loomee.health/",
+  "w_src": "https://www.loomee.health/",
+  "fos": [
+   {
+    "n": "Francisco José Tavira",
+    "role": "cofundador y CEO",
+    "src": "https://www.loomee.health/nosotros"
+   },
+   {
+    "n": "Rocío Fausor",
+    "role": "cofundadora y CSO",
+    "src": "https://www.loomee.health/nosotros"
+   },
+   {
+    "n": "Guillermo Cubells",
+    "role": "cofundador y COO",
+    "src": "https://www.loomee.health/nosotros"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.loomee.health/",
+  "mk_note": "software comercializado (19,99€/mes; 120+ profesionales); aún sin certificación MDR clase IIa (prevista 2027)",
+  "notes": "Techalth Labs, S.L. (España). La web declara '700 K€ financiación movilizada' sin desglose de rondas. Según entrevista al CEO (HackerNoon, ago-2026) buscan certificar Loomee como producto sanitario clase IIa en 2027. La web solo enlaza el LinkedIn corporativo.",
+  "fuentes": [
+   "https://www.loomee.health/",
+   "https://www.loomee.health/nosotros",
+   "https://hackernoon.com/startup-founder-interview-how-loomee-is-using-agentic-ai-to-transform-clinical-mental-health-care"
+  ]
+ },
+ {
+  "n": "Tenasors",
+  "match": "sure",
+  "w": "https://www.tenasors.com/",
+  "w_src": "https://www.tenasors.com/",
+  "fos": [
+   {
+    "n": "Sigal Avraham",
+    "role": "cofundadora, CEO y COO",
+    "src": "https://www.tenasors.com/our-team",
+    "li": "https://il.linkedin.com/in/sigal-avraham",
+    "li_src": "https://www.tenasors.com/our-team"
+   },
+   {
+    "n": "Sandra Perel Haytov",
+    "role": "cofundadora, CFO y CMO",
+    "src": "https://www.tenasors.com/our-team",
+    "li": "https://www.linkedin.com/in/sandra-perel-haytov-90128b14",
+    "li_src": "https://www.tenasors.com/our-team"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.tenasors.com/our-story",
+  "mk_note": "dispositivos para endoscopia GI en desarrollo",
+  "notes": "Tenasors Medical Ltd. (Israel, con sede en Brasil). Año y rondas no encontrados.",
+  "fuentes": [
+   "https://www.tenasors.com/",
+   "https://www.tenasors.com/our-team",
+   "https://www.tenasors.com/our-story"
+  ]
+ }
+]

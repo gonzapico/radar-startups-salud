@@ -1,0 +1,895 @@
+[
+ {
+  "n": "Oviva",
+  "match": "sure",
+  "w": "https://oviva.com",
+  "w_src": "https://oviva.com/global/en/about-us/",
+  "y": "2014",
+  "y_src": "https://oviva.com/global/en/about-us/",
+  "fos": [
+   {
+    "n": "Kai Eberhardt",
+    "role": "cofundador y CEO",
+    "src": "https://oviva.com/global/en/about-us/",
+    "li": "https://www.linkedin.com/in/kai-eberhardt-b1a90aa/",
+    "li_src": "https://oviva.com/global/en/about-us/"
+   },
+   {
+    "n": "Manuel Baumann",
+    "role": "cofundador y CTO",
+    "src": "https://oviva.com/global/en/about-us/",
+    "li": "https://www.linkedin.com/in/manuelbaumann/",
+    "li_src": "https://oviva.com/global/en/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$800k",
+    "d": "2016",
+    "src": "https://oviva.com/global/en/about-us/"
+   },
+   {
+    "r": "Serie A",
+    "a": "$11 million",
+    "d": "2017",
+    "src": "https://oviva.com/global/en/about-us/"
+   },
+   {
+    "r": "Serie B",
+    "a": "$21 million",
+    "d": "2019",
+    "src": "https://oviva.com/global/en/about-us/"
+   },
+   {
+    "r": "Serie C",
+    "a": "$80 million",
+    "d": "2021",
+    "src": "https://oviva.com/global/en/about-us/"
+   },
+   {
+    "r": "Serie D (primaria + secundaria, liderada por Kinnevik)",
+    "a": "€200 million",
+    "d": "2026-01",
+    "src": "https://oviva.com/global/wp-content/uploads/2026/01/PM-Series-D-ENG-fur-Webseite.pdf"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://oviva.com/global/en/about-us/",
+  "mk_note": "App certificada como producto sanitario; DiGA Oviva Direkt (obesidad) en directorio BfArM desde 2021 y DiGA de hipertensión en 2026; NHS y Suiza",
+  "notes": "El pitch dice 'Series D de $220M'; la nota oficial da €200M (Venturelab dice USD 200M; europesays ≈US$234M). La Serie B de $21M se cerró a finales de 2019 y se finalizó a principios de 2021 según la web. Total captado de la referencia ($330M+) no confirmado. Ciudad: referencia Zurich; prensa la sitúa en Berlín (techfundingnews) o Suiza; Tracxn dice Londres. Tracxn/StartupIntros añaden a Yves Nordmann como cofundador; la web oficial solo cita a Eberhardt y Baumann; Venturelab añade a Mark Jenkins.",
+  "fuentes": [
+   "https://oviva.com/global/en/about-us/",
+   "https://oviva.com/global/wp-content/uploads/2026/01/PM-Series-D-ENG-fur-Webseite.pdf",
+   "https://albion.vc/spotlight/news/oviva-secures-e200m-series-d/",
+   "https://www.venturelab.swiss/oviva",
+   "https://techfundingnews.com/oviva-200m-series-d-ai-chronic-care/",
+   "https://tracxn.com/d/companies/oviva/__5_hCccTW5z1msZ12KMoqEKCJlmHPgBYo1sELQevzxLw"
+  ]
+ },
+ {
+  "n": "DocPlanner",
+  "match": "sure",
+  "w": "https://www.docplanner.com",
+  "w_src": "https://www.docplanner.com/",
+  "y": "2012",
+  "y_src": "https://www.onepeak.tech/insights/leading-global-healthcare-booking-platform-docplanner-raises-eur80-million-led-by-one-peak-to-fuel-further-growth",
+  "fos": [
+   {
+    "n": "Mariusz Gralewski",
+    "role": "fundador y CEO",
+    "src": "https://www.onepeak.tech/insights/leading-global-healthcare-booking-platform-docplanner-raises-eur80-million-led-by-one-peak-to-fuel-further-growth"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda liderada por One Peak",
+    "a": "€15 million",
+    "d": "2017-06",
+    "src": "https://www.onepeak.tech/insights/leading-global-healthcare-booking-platform-docplanner-raises-eur80-million-led-by-one-peak-to-fuel-further-growth"
+   },
+   {
+    "r": "Serie E (One Peak y Goldman Sachs Private Capital)",
+    "a": "€80 million",
+    "d": "2019-05",
+    "src": "https://www.onepeak.tech/insights/leading-global-healthcare-booking-platform-docplanner-raises-eur80-million-led-by-one-peak-to-fuel-further-growth"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.docplanner.com/",
+  "mk_note": "Plataforma comercializada (marketplace + SaaS): 25M citas/mes, 300.000 médicos activos, 13 países; no es producto sanitario regulado",
+  "notes": "La web oficial sitúa la sede (HQ) en Amsterdam, no en Varsovia como la referencia; fundada en Polonia en 2012 (One Peak). La web habla de 13 países (la referencia dice 30+; en 2019 One Peak citaba 30 países listados). Total captado de la referencia ($300M+) no confirmado: One Peak daba ~€130M acumulados en 2019; el snippet de Crunchbase dice ~€400M; Tracxn $141M. No se encontró en fuentes abiertas otro cofundador.",
+  "fuentes": [
+   "https://www.docplanner.com/",
+   "https://www.docplanner.com/about-us",
+   "https://www.onepeak.tech/insights/leading-global-healthcare-booking-platform-docplanner-raises-eur80-million-led-by-one-peak-to-fuel-further-growth",
+   "https://www.crunchbase.com/organization/docplanner",
+   "https://tracxn.com/d/companies/docplanner/__KCgaS_DKPvV6f0BwaWANO3K9sQcOAkKjrEj8rMmxGfs/funding-and-investors"
+  ]
+ },
+ {
+  "n": "Infermedica",
+  "match": "sure",
+  "w": "https://infermedica.com",
+  "w_src": "https://infermedica.com/about",
+  "y": "2012",
+  "y_src": "https://infermedica.com/about",
+  "fos": [
+   {
+    "n": "Piotr Orzechowski",
+    "role": "cofundador y CEO",
+    "src": "https://infermedica.com/newsroom/press-releases",
+    "li": "https://www.linkedin.com/in/piotrorzechowski1/",
+    "li_src": "https://infermedica.com/about"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (co-lideran EBRD y Heal Capital)",
+    "a": "$10.25M",
+    "d": "2020-08",
+    "src": "https://infermedica.com/blog/articles/infermedica-raises-usd-10-25m-in-series-a-funding"
+   },
+   {
+    "r": "Serie B (lidera One Peak)",
+    "a": "$30 million",
+    "d": "2022-01",
+    "src": "https://infermedica.com/blog/articles/infermedica-raises-30-m-in-series-b-funding"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://infermedica.com/blog/articles/infermedica-raises-30-m-in-series-b-funding",
+  "mk_note": "Producto comercializado (clientes Allianz, Microsoft, Optum…; 30+ países); el blog cita certificación MDR Clase IIb en 2025",
+  "notes": "Irving Loh y Roberto Sicconi figuran en la web oficial como 'Founding Chief Medical/Science Advisor', no como cofundadores (Crunchbase/Tracxn sí los llaman cofundadores): no se incluyen en fundadores. La web oficial presenta a Loh y Sicconi como 'Founding Chief Medical/Science Advisor'; su condición de cofundadores viene de Crunchbase (Loh) y Tracxn (ambos). One Peak cifra el total en $44M tras la Serie B (la referencia dice $45M, igual que Tracxn). Ciudad: Tracxn dice Varsovia; otras fuentes Wrocław.",
+  "fuentes": [
+   "https://infermedica.com/about",
+   "https://infermedica.com/blog/articles/infermedica-raises-30-m-in-series-b-funding",
+   "https://infermedica.com/blog/articles/infermedica-raises-usd-10-25m-in-series-a-funding",
+   "https://infermedica.com/newsroom/press-releases",
+   "https://www.onepeak.tech/insights/infermedica-raises-usd30-million-series-b-funding-from-one-peak-to-expand-ai-driven-medical-guidance-platform",
+   "https://www.crunchbase.com/person/irving-loh",
+   "https://tracxn.com/d/companies/infermedica/__DbuCpBTURNAv3qi7XiNigIL5Ui1ub7FFX6rYs9GBHgQ"
+  ]
+ },
+ {
+  "n": "SkinVision",
+  "match": "sure",
+  "w": "https://www.skinvision.com",
+  "w_src": "https://www.skinvision.com/",
+  "y": "2012",
+  "y_src": "https://www.skinvision.com/press-release/skinvision-earns-europes-top-medical-certification-for-ai-powered-skin-cancer-detection",
+  "fos": [
+   {
+    "n": "Mircea Popa",
+    "role": "cofundador",
+    "src": "https://www.businessinsider.com/how-skinvision-app-works-2014-11?op=1"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversión liderada por LEO Pharma (con PHS Capital)",
+    "a": "$3.4 million",
+    "d": "",
+    "src": "https://cloudhealthuk.com/leo-pharma-leads-3-4m-investment-in-melanoma-app-skinvision-mobihealthnews/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.skinvision.com/press-release/skinvision-earns-europes-top-medical-certification-for-ai-powered-skin-cancer-detection",
+  "mk_note": "App con marcado CE, EU MDR Clase IIa (2025); antes CE bajo MDD; no disponible en EE. UU. (pendiente FDA)",
+  "notes": "Año: nota oficial dice fundada en 2012 en Amsterdam; Tracxn y VBHC Prize dicen 2011 (fundada en Bucarest y trasladada a Amsterdam en 2012). La ronda de LEO Pharma no trae fecha en la fuente abierta (Tracxn sitúa la última ronda en jul-2018). Total captado de la referencia ($25M+) no confirmado: Tracxn/ZoomInfo dan $11M. Prezi cita a Victor Anastasiu como cofundador (fuente no fiable, no incluido). CEO actual: Erik de Heus.",
+  "fuentes": [
+   "https://www.skinvision.com/",
+   "https://www.skinvision.com/press-release/skinvision-earns-europes-top-medical-certification-for-ai-powered-skin-cancer-detection",
+   "https://tracxn.com/d/companies/skinvision/__DhqzhTBc6R5o99Y_oFNp--2sF7rDu6OeVR812oYu8q4",
+   "https://vbhcprize.com/skinvision-app/",
+   "https://www.businessinsider.com/how-skinvision-app-works-2014-11?op=1",
+   "https://cloudhealthuk.com/leo-pharma-leads-3-4m-investment-in-melanoma-app-skinvision-mobihealthnews/"
+  ]
+ },
+ {
+  "n": "LetsGetChecked",
+  "match": "sure",
+  "w": "https://www.letsgetchecked.com",
+  "w_src": "https://www.letsgetchecked.com/about-us/",
+  "y": "2014",
+  "y_src": "https://www.letsgetchecked.com/about-us/",
+  "fos": [
+   {
+    "n": "Peter Foley",
+    "role": "fundador y ex-CEO",
+    "src": "https://businessandfinance.com/news/business-person-of-the-month-march-2025-peter-foley-ceo-of-letsgetchecked-oversees-a-soar-in-revenues/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie D (lidera Casdin Capital)",
+    "a": "$150 million",
+    "d": "2021",
+    "src": "https://www.mobihealthnews.com/news/remote-diagnostic-letsgetchecked-lands-150m-series-d-funding"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.letsgetchecked.com/about-us/",
+  "mk_note": "Tests domiciliarios comercializados (15M pacientes, 5.000+ empresas); dispositivo ImPress con FDA clearance",
+  "notes": "Año: la web oficial dice fundada en 2014; la referencia y la prensa (Business & Finance) dicen 2015. La web oficial cifra el total captado en $263M (referencia: $260M). LetsGetChecked forma ahora parte de Fuze Health (fusión con Truepill 2024 y Alto Pharmacy 2025); CEO actual Oonagh O'Brien; Peter Foley dejó el cargo de CEO en abril de 2025.",
+  "fuentes": [
+   "https://www.letsgetchecked.com/about-us/",
+   "https://businessandfinance.com/news/business-person-of-the-month-march-2025-peter-foley-ceo-of-letsgetchecked-oversees-a-soar-in-revenues/",
+   "https://www.mobihealthnews.com/news/remote-diagnostic-letsgetchecked-lands-150m-series-d-funding",
+   "https://hlth.com/insights/news/fuze-health-launches-integrated-platform-to-enable-personalized-home-healthcare-2025-05-26",
+   "https://yespress.io/peter-foley"
+  ]
+ },
+ {
+  "n": "OncoDNA",
+  "match": "sure",
+  "w": "https://www.oncodna.com",
+  "w_src": "https://oncodna.com/contact/",
+  "y": "2012",
+  "y_src": "https://en.wikipedia.org/wiki/OncoDNA",
+  "fos": [
+   {
+    "n": "Jean-Pol Detiffe",
+    "role": "fundador (hoy observador en el consejo)",
+    "src": "https://oncodna.com/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (importe agregado)",
+    "a": "€19M",
+    "d": "",
+    "src": "https://funding.tech.eu/companies/oncodna-8a1130aa"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://oncodna.com/for-healthcare-institutions/oncodeep-our-comprehensive-cancer-biomarker-test/",
+  "mk_note": "Test OncoDEEP con marcado CE-IVD, laboratorio ISO 15189",
+  "notes": "La web oficial no se pudo abrir (connection reset); fundador, año y CE-IVD tomados de snippets de oncodna.com y Wikipedia ('fundada en diciembre de 2012'; Equilar también 2012). Financiación: funding.tech.eu da €19M en 1 ronda sin fecha visible (FundedIQ: feb-2020); Tracxn $44.5M en 6 rondas; StartupIntros $29.2M. Total de la referencia (€35M+) no confirmado. Sede Gosselies confirmada (BioWin/essenscia).",
+  "fuentes": [
+   "https://oncodna.com/team/",
+   "https://oncodna.com/contact/",
+   "https://en.wikipedia.org/wiki/OncoDNA",
+   "https://funding.tech.eu/companies/oncodna-8a1130aa",
+   "https://oncodna.com/for-healthcare-institutions/oncodeep-our-comprehensive-cancer-biomarker-test/",
+   "https://www.essenscia.be/en/member_company/oncodna/",
+   "https://tracxn.com/d/companies/oncodna/__NH31UUokUlXG60tCxA3sFk5IY9PqnN7E82CVxy3LdOI"
+  ]
+ },
+ {
+  "n": "Healee",
+  "match": "sure",
+  "w": "https://www.healee.com",
+  "w_src": "https://www.healee.com/en/white-label",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Seed (lidera Nina Capital)",
+    "a": "$2 million",
+    "d": "2022-08",
+    "src": "https://nordic9.com/news/healee-raised-2-million-in-a-seed-round-led-by-nina-capital/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.healee.com/en/white-label",
+  "mk_note": "Plataforma de telesalud comercializada (marketplace propio: 1M+ pacientes, 200+ clínicas); no es producto sanitario",
+  "notes": "La web oficial devuelve contenido comprimido ilegible con fetch.py; datos de snippets. Año (referencia 2014) y fundadores no confirmados. StartupIntros menciona además una seed de €800K en 2020 (no verificada). Total de la referencia ($3M) próximo a PitchBook ($3.08M), no verificado. Fecha de la seed tomada de la página de Nordic9 (29-ago-2022).",
+  "fuentes": [
+   "https://www.healee.com/en/white-label",
+   "https://nordic9.com/news/healee-raised-2-million-in-a-seed-round-led-by-nina-capital/",
+   "https://pitchbook.com/profiles/company/435741-85",
+   "https://startupintros.com/orgs/healee"
+  ]
+ },
+ {
+  "n": "Corti",
+  "match": "sure",
+  "w": "https://www.corti.ai",
+  "w_src": "https://www.corti.ai/about",
+  "y": "2016",
+  "y_src": "https://corti.ai/newsroom/corti-announces-key-partnerships-and-record-us-growth",
+  "fos": [
+   {
+    "n": "Andreas Cleve",
+    "role": "cofundador y CEO",
+    "src": "https://corti.ai/newsroom/corti-announces-key-partnerships-and-record-us-growth"
+   },
+   {
+    "n": "Lars Maaløe",
+    "role": "cofundador y CTO",
+    "src": "https://corti.ai/blog/corti-raises-60m-in-series-b-funding-to-accelerate-healthcare-ai-innovation-and-expand-work-in-public-safety"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B (co-lideran Prosus Ventures y Atomico)",
+    "a": "$60M",
+    "d": "2023-09",
+    "src": "https://corti.ai/blog/corti-raises-60m-in-series-b-funding-to-accelerate-healthcare-ai-innovation-and-expand-work-in-public-safety"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://corti.ai/newsroom/corti-announces-key-partnerships-and-record-us-growth",
+  "mk_note": "Producto comercializado: usado por el Seattle Fire Department para triaje 112/911 desde 2019; >100.000 interacciones/día en EE. UU. No se verificó marcado CE/FDA",
+  "notes": "Seedtable da $87M en 2 rondas (Serie B + una ronda de 2021 no verificada); la referencia dice $87M. Øresund Startup News expresa la Serie B como €56M.",
+  "fuentes": [
+   "https://www.corti.ai/about",
+   "https://corti.ai/newsroom/corti-announces-key-partnerships-and-record-us-growth",
+   "https://corti.ai/blog/corti-raises-60m-in-series-b-funding-to-accelerate-healthcare-ai-innovation-and-expand-work-in-public-safety",
+   "https://seedtable.com/companies/corti/funding-rounds",
+   "https://techcrunch.com/2023/09/20/corti-an-ai-co-pilot-for-healthcare-clinicians-raises-60m/"
+  ]
+ },
+ {
+  "n": "Liva Healthcare",
+  "match": "sure",
+  "w": "https://www.livahealthcare.com",
+  "w_src": "https://www.livahealthcare.com/about-us",
+  "y": "2015",
+  "y_src": "https://techround.co.uk/interviews/interview-with-rune-bech-liva-healthcare/",
+  "fos": [
+   {
+    "n": "Rune Bech (Rune Nygaard Bech Pedersen)",
+    "role": "cofundador y presidente",
+    "src": "https://techround.co.uk/interviews/interview-with-rune-bech-liva-healthcare/"
+   },
+   {
+    "n": "Carl Brandt",
+    "role": "cofundador; director médico",
+    "src": "https://techround.co.uk/interviews/interview-with-rune-bech-liva-healthcare/"
+   },
+   {
+    "n": "Kristoffer From",
+    "role": "cofundador; CPO",
+    "src": "https://techround.co.uk/interviews/interview-with-rune-bech-liva-healthcare/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B (lidera Verlinvest, dos tramos)",
+    "a": "€24.5m",
+    "d": "2021-01",
+    "src": "https://www.businesswire.com/news/home/20210105005831/en/Liva-Healthcare-secures-%25E2%2582%25AC24.5m-funding---led-by-Verlinvest---to-drive-European-leadership-in-digital-chronic-disease-prevention-and-management"
+   },
+   {
+    "r": "Ampliación liderada por IBL Group/Nupo (importe no divulgado)",
+    "a": "no divulgado",
+    "d": "2025-02",
+    "src": "https://www.livahealthcare.com/resources/liva-healthcare-acquires-momenta"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.livahealthcare.com/resources/liva-healthcare-acquires-momenta",
+  "mk_note": "Programas comercializados; uno de los mayores proveedores del NHS en Inglaterra; 80.000+ pacientes tratados",
+  "notes": "Año: entrevista a un cofundador (TechRound) y Tracxn dicen 2015; referencia y funding.tech.eu dicen 2014; la web oficial dice 'empezó hace 10 años' (©2025). Ronda previa de €8M/$9M (MIG, Santo VC, Digital Health Ventures) citada por prensa, sin fecha verificada. Total de la referencia (€38M+) no confirmado; la nota de 2021 da €32M acumulados; Tracxn $38.1M. CEO actual: Shahram Sharif. LinkedIn enlazados en la web son de directivos, no de fundadores.",
+  "fuentes": [
+   "https://www.livahealthcare.com/about-us",
+   "https://www.livahealthcare.com/resources/liva-healthcare-acquires-momenta",
+   "https://techround.co.uk/interviews/interview-with-rune-bech-liva-healthcare/",
+   "https://www.businesswire.com/news/home/20210105005831/en/Liva-Healthcare-secures-%25E2%2582%25AC24.5m-funding---led-by-Verlinvest---to-drive-European-leadership-in-digital-chronic-disease-prevention-and-management",
+   "https://funding.tech.eu/companies/E06A9BEF-BE99-4DD3-9B98-989373D383BE",
+   "https://tracxn.com/d/companies/liva-healthcare/__Z4o40jIOY6HUATAQ_Ja4PobufYPyYtGcwbKRJoKxxgM"
+  ]
+ },
+ {
+  "n": "Sword Health",
+  "match": "sure",
+  "w": "https://sword.com",
+  "w_src": "https://sword.com/about-us",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "Virgílio Bento",
+    "role": "fundador y CEO",
+    "src": "https://sword.com/authors/virgilio-bento"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda a valoración de $2B",
+    "a": "$163 million",
+    "d": "",
+    "src": "https://sword.com/newsroom/sword-health-raises-dollar163m-and-reaches-dollar2b-valuation-as-the-fastest-growing-digital-msk-company"
+   },
+   {
+    "r": "Ronda a valoración de $3B",
+    "a": "$130M",
+    "d": "2024-06",
+    "src": "https://techcrunch.com/2024/06/04/sword-healths-raises-130m-valuation-3b-ai-physical-therapy/"
+   },
+   {
+    "r": "Ronda a valoración de $4B (lidera General Catalyst)",
+    "a": "$40 million",
+    "d": "2025-06",
+    "src": "https://techcrunch.com/2025/06/17/sword-health-nabs-40m-at-4b-valuation-pushes-ipo-plans-to-at-least-2028/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://techcrunch.com/2024/06/04/sword-healths-raises-130m-valuation-3b-ai-physical-therapy/",
+  "mk_note": "Servicio de fisioterapia digital comercializado (clientes empleadores/aseguradoras); no se verificó marcado CE/FDA",
+  "notes": "Año de fundación sin fuente admitida (Wikipedia dice 2015; MarketScreener 2013): en blanco. Cofundador Márcio Colunas solo en Wikipedia: no se incluye. sword.com devolvió 429 en todas las peticiones; fundador desde snippet de sword.com; año y cofundador Márcio Colunas solo vía Wikipedia (perfiles de MarketScreener mencionan 2013 para Sword Health SA). El pitch dice valoración $3.4B; TechCrunch da $3B (2024) y $4B (2025). Fecha de la ronda de $163M no visible en la fuente abierta. Total de la referencia ($340M+) no confirmado.",
+  "fuentes": [
+   "https://sword.com/authors/virgilio-bento",
+   "https://en.wikipedia.org/wiki/Sword_Health",
+   "https://sword.com/newsroom/sword-health-raises-dollar163m-and-reaches-dollar2b-valuation-as-the-fastest-growing-digital-msk-company",
+   "https://techcrunch.com/2024/06/04/sword-healths-raises-130m-valuation-3b-ai-physical-therapy/",
+   "https://techcrunch.com/2025/06/17/sword-health-nabs-40m-at-4b-valuation-pushes-ipo-plans-to-at-least-2028/",
+   "https://siliconvalleyinvestclub.com/companies/swordhealth/"
+  ]
+ },
+ {
+  "n": "Idoven",
+  "match": "sure",
+  "w": "https://www.idoven.ai",
+  "w_src": "https://www.idoven.ai/",
+  "y": "2018",
+  "y_src": "https://www.idoven.ai/about-us",
+  "fos": [
+   {
+    "n": "Manuel Marina Breysse",
+    "role": "cofundador y CEO; cardiólogo",
+    "src": "https://www.startupreporter.eu/basketball-legend-pau-gasol-joins-healthtech-scaleup-idoven-in-a-new-round-of-investment/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (co-lideran Insight Partners y Northzone)",
+    "a": "€18.5M",
+    "d": "2022",
+    "src": "https://www.idoven.ai/about-us"
+   },
+   {
+    "r": "Nueva ronda liderada por Northzone (entra Pau Gasol), importe no divulgado",
+    "a": "no divulgado",
+    "d": "2023-09",
+    "src": "https://www.startupreporter.eu/basketball-legend-pau-gasol-joins-healthtech-scaleup-idoven-in-a-new-round-of-investment/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.idoven.ai/",
+  "mk_note": "Plataforma Willem con marcado CE Clase IIa (EU MDR), 2024; 22 patrones cardiacos y 4 intervalos",
+  "notes": "Año: la web oficial dice fundada en 2018; la referencia dice 2019. Serie A: la web dice €18.5M; StartupReporter dice €19.8M (jun-2022); otras fuentes $12.9M de Serie A + $6.9M de EIC Accelerator. El pitch dice '86 alteraciones cardiacas'; la web oficial certifica 22 patrones + 4 intervalos. Otros posibles cofundadores (José María Lillo, Íñigo Juantegui) aparecen en un artículo de Emprendedores no accesible (403): no incluidos. Total de la referencia ($22M) no confirmado.",
+  "fuentes": [
+   "https://www.idoven.ai/",
+   "https://www.idoven.ai/about-us",
+   "https://www.startupreporter.eu/basketball-legend-pau-gasol-joins-healthtech-scaleup-idoven-in-a-new-round-of-investment/"
+  ]
+ },
+ {
+  "n": "Tucuvi",
+  "match": "sure",
+  "w": "https://www.tucuvi.com",
+  "w_src": "https://www.tucuvi.com/",
+  "y": "2019",
+  "y_src": "https://www.forbes.com/profile/tucuvi/",
+  "fos": [
+   {
+    "n": "María González Manso",
+    "role": "cofundadora y CEO",
+    "src": "https://www.tucuvi.com/news/tucuvis-co-founders-featured-in-forbes-30-under-30-europe-2025"
+   },
+   {
+    "n": "Marcos Rubio Rubio",
+    "role": "cofundador",
+    "src": "https://www.tucuvi.com/news/tucuvis-co-founders-featured-in-forbes-30-under-30-europe-2025"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (co-lideran Cathay Innovation y Leadwind/Kfund)",
+    "a": "$20 million",
+    "d": "2026-01",
+    "src": "https://nordic9.com/news/tucuvi-raised-20-million-in-series-a-funding-co-led-by-cathay-innovation-and-leadwind-joined-by-frontline-ventures-seaya-ventures-and-shilling"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.tucuvi.com/",
+  "mk_note": "LOLA, IA de voz clínica certificada como producto sanitario Clase IIb; en uso en organizaciones sanitarias",
+  "notes": "Año 2019 según el perfil de Forbes (no confirmado en la web oficial). BeBeez expresa la Serie A como €17M. Dealroom menciona €5M del ICO y Born2Invest €5.5M del EIC Accelerator (sin fechas verificadas). Total de la referencia ($20M) coincide solo con la Serie A; CB Insights da $25.54M en 10 rondas.",
+  "fuentes": [
+   "https://www.tucuvi.com/",
+   "https://www.tucuvi.com/news/tucuvis-co-founders-featured-in-forbes-30-under-30-europe-2025",
+   "https://www.forbes.com/profile/tucuvi/",
+   "https://nordic9.com/news/tucuvi-raised-20-million-in-series-a-funding-co-led-by-cathay-innovation-and-leadwind-joined-by-frontline-ventures-seaya-ventures-and-shilling",
+   "https://bebeez.eu/2026/01/09/spains-healthtech-startup-tucuvi-raises-e17-million-to-scale-lola-voice-ai-reporting-up-to-80-automation-in-nursing-follow-up/",
+   "https://dealroom.co/news/155694-spains-ico-backs-healthcare-ai-startup-tucuvi-with-5m/"
+  ]
+ },
+ {
+  "n": "Viveo Health",
+  "match": "sure",
+  "w": "https://www.viveohealth.com",
+  "w_src": "https://www.viveohealth.com/",
+  "fos": [
+   {
+    "n": "Raul Källo",
+    "role": "fundador y CEO",
+    "src": "https://www.aritehnoloogia.ee/news/2020/03/13/healthtech-startup-viveo-health-raised-2m",
+    "li": "https://www.linkedin.com/in/raul-kallo",
+    "li_src": "https://www.viveohealth.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (Ain Hanschmidt, Anders Anderson)",
+    "a": "€2 million",
+    "d": "2020-03",
+    "src": "https://www.aritehnoloogia.ee/news/2020/03/13/healthtech-startup-viveo-health-raised-2m"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.aritehnoloogia.ee/news/2020/03/13/healthtech-startup-viveo-health-raised-2m",
+  "mk_note": "Servicio de telemedicina operativo en Estonia en 2020 (recetas, derivaciones, videoconsulta); plataforma marca blanca",
+  "notes": "Año no confirmado: la web oficial dice que la plataforma se pilotó en Estonia en 2017; la referencia dice 2018. Financiación: €2M en 2020 más una inversión previa del fundador 'del mismo tamaño' (Äripäev); Invest in Estonia cita €4M (cifra de la referencia), no verificada como ronda.",
+  "fuentes": [
+   "https://www.viveohealth.com/",
+   "https://www.aritehnoloogia.ee/news/2020/03/13/healthtech-startup-viveo-health-raised-2m",
+   "https://investinestonia.com/?p=9480"
+  ]
+ },
+ {
+  "n": "Empatica",
+  "match": "sure",
+  "w": "https://www.empatica.com",
+  "w_src": "https://www.empatica.com/",
+  "fos": [
+   {
+    "n": "Rosalind Picard",
+    "role": "cofundadora; Chief Scientist",
+    "src": "https://www.technologyreview.com/s/532811/a-sleek-wristband-that-can-track-seizures/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B (lideran Sanofi Ventures y RA Capital), importe no divulgado",
+    "a": "no divulgado",
+    "d": "2022-11",
+    "src": "https://www.biospace.com/empatica-receives-new-fda-clearance-for-its-health-monitoring-platform-and-announces-series-b-financing"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.empatica.com/",
+  "mk_note": "Plataforma y wearables con FDA clearance y marcado CE MDR; primer biomarcador digital en neurología con FDA",
+  "notes": "Año no confirmado: la referencia dice 2012; otras fuentes 2011; MIT Technology Review (nov-2014) dice que Picard cofundó Empatica 'este año'. Matteo Lai es CEO según la web oficial, pero no se encontró fuente abierta que lo llame fundador (prensa lo da como cofundador con Simone Tognetti). Serie B: Crunchbase citaría ~$26M (ago-2022), no verificado. Sedes: Cambridge MA y Milán. Total de la referencia ($42M) no confirmado.",
+  "fuentes": [
+   "https://www.empatica.com/",
+   "https://www.empatica.com/company",
+   "https://www.technologyreview.com/s/532811/a-sleek-wristband-that-can-track-seizures/",
+   "https://www.biospace.com/empatica-receives-new-fda-clearance-for-its-health-monitoring-platform-and-announces-series-b-financing"
+  ]
+ },
+ {
+  "n": "Dedalus Group",
+  "match": "sure",
+  "w": "https://www.dedalus.com",
+  "w_src": "https://www.dedalus.com/",
+  "y": "1982",
+  "y_src": "https://www.dedalus.com/anz/about-us/history/",
+  "fos": [
+   {
+    "n": "Giorgio Moretti",
+    "role": "fundador",
+    "src": "https://www.dedalus.com/anz/about-us/history/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Compra de participación mayoritaria (60%) por Ardian",
+    "a": "no divulgado",
+    "d": "2016-07",
+    "src": "https://www.unquote.com/southern-europe/official-record/3001062/ardian-buys-60-stake-in-dedalus"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.dedalus.com/",
+  "mk_note": "Software clínico (EHR, LIS, PACS) comercializado a hospitales; #1 Best in KLAS 2026",
+  "notes": "Empresa madura, no startup. Año 1982 en la web oficial; Unquote y otras fuentes dan 1990. 'Captado €3B+' de la referencia no confirmado (es empresa participada por PE, no rondas). Adquirió partes de Agfa HealthCare IT (2020) y DXC healthcare software (2021).",
+  "fuentes": [
+   "https://www.dedalus.com/",
+   "https://www.dedalus.com/anz/about-us/history/",
+   "https://www.unquote.com/southern-europe/official-record/3001062/ardian-buys-60-stake-in-dedalus"
+  ]
+ },
+ {
+  "n": "Hedia",
+  "match": "sure",
+  "w": "https://www.hedia.co",
+  "w_src": "https://www.hedia.co/",
+  "y": "2015",
+  "y_src": "https://dealroom.co/companies/hedia/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€3 million",
+    "d": "2021-12",
+    "src": "https://www.eu-startups.com/2021/12/danish-medtech-startup-hedia-raises-e3-million-and-plans-european-expansion/"
+   },
+   {
+    "r": "Ampliación de seed",
+    "a": "€3M",
+    "d": "2024-02",
+    "src": "https://bebeez.eu/2024/02/27/hedia-raises-e3m-seed-extension-to-expand-digital-health-portfolio"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.hedia.co/",
+  "mk_note": "Hedia Diabetes Assistant: producto sanitario Clase IIb comercializado (suscripción desde 2026)",
+  "notes": "Año: Dealroom dice 2015; otras fuentes 2016 (CVR 37664618). Fundadores no confirmados (se citan Christina Kildentoft, Andreas Jespensgaard y el CEO Peter Lucas sin fuente abierta). La web enlaza una noticia danesa: 'ha captado 32,5 mio. kr. recientemente' y busca más capital. Total de la referencia ($11.7M) no confirmado (CB Insights $9.93M).",
+  "fuentes": [
+   "https://www.hedia.co/",
+   "https://dealroom.co/companies/hedia/",
+   "https://www.eu-startups.com/2021/12/danish-medtech-startup-hedia-raises-e3-million-and-plans-european-expansion/",
+   "https://bebeez.eu/2024/02/27/hedia-raises-e3m-seed-extension-to-expand-digital-health-portfolio"
+  ]
+ },
+ {
+  "n": "Lifecare",
+  "match": "sure",
+  "w": "https://lifecare.no",
+  "w_src": "https://lifecare.no/",
+  "fos": [],
+  "fin": [],
+  "notes": "Cotizada (Lifecare ASA, ticker LIFE) confirmado en la web oficial; desarrolla el sensor implantable Sencell. Año (referencia 2006), ciudad (Bergen) y fundadores no confirmados en fuentes abiertas. Ha financiado su actividad con colocaciones privadas y ofertas públicas (2021–2024, p. ej. ~NOK 26M en oct-2021 y NOK 42.5M en oct-2023 según avisos bursátiles) que no se pudieron abrir; 'NOK ~100M' de la referencia no confirmado. Sin evidencia de producto en mercado (mk omitido).",
+  "fuentes": [
+   "https://lifecare.no/",
+   "https://uk.marketscreener.com/quote/stock/LIFECARE-44644729/news/Lifecare-Information-from-Lifecare-October-2021-36656960/"
+  ]
+ },
+ {
+  "n": "Symptoma",
+  "match": "sure",
+  "w": "https://www.symptoma.com",
+  "w_src": "https://magazine.startus.cc/symptoma-right-diagnosis",
+  "fos": [
+   {
+    "n": "Jama Nateqi",
+    "role": "cofundador y CEO",
+    "src": "https://magazine.startus.cc/symptoma-right-diagnosis"
+   },
+   {
+    "n": "Thomas Lutz",
+    "role": "cofundador",
+    "src": "https://magazine.startus.cc/symptoma-right-diagnosis"
+   }
+  ],
+  "fin": [],
+  "notes": "Web oficial bloqueada (403). Año no confirmado: referencia 2013; CB Insights 2007; el registro mercantil austriaco muestra a Nateqi como gerente desde 18-02-2009. Ciudad: referencia Viena; algunas fuentes la vinculan a Salzburgo (no verificado). Financiación de la referencia ($10M+) no confirmada (StartupBlink: $2.9M). Marcado CE no verificado.",
+  "fuentes": [
+   "https://magazine.startus.cc/symptoma-right-diagnosis",
+   "https://www.evi.gv.at/f/323397i",
+   "https://www.cbinsights.com/company/symptoma",
+   "https://startupblink.com/startup/symptoma"
+  ]
+ },
+ {
+  "n": "Quibim",
+  "match": "sure",
+  "w": "https://quibim.ai",
+  "w_src": "https://quibim.ai/",
+  "fos": [
+   {
+    "n": "Ángel Alberich-Bayarri",
+    "role": "cofundador y CEO",
+    "src": "https://fundacionbotin.org/wp-content/uploads/2024/12/5.-Quibim.pdf"
+   },
+   {
+    "n": "Luis Martí-Bonmatí",
+    "role": "cofundador",
+    "src": "https://fundacionbotin.org/wp-content/uploads/2024/12/5.-Quibim.pdf"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (lideran Asabys y Buenavista Equity Partners)",
+    "a": "$50m",
+    "d": "2025-01",
+    "src": "https://businessweekly.co.uk/posts/quibim-closes-50m-series-a-funding-round"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://quibim.ai/",
+  "mk_note": "Software como producto sanitario: QP-Prostate, QP-Brain; QP-Breast con marcado CE y UKCA (2026)",
+  "notes": "quibim.com redirige a quibim.ai. Año no confirmado: Wikipedia 2015 (= referencia); Capital Riesgo y BeBeez 2012; spin-off de IIS La Fe (Valencia). La referencia da €17M captados; la Serie A sola son $50M. Hubo una ronda temprana de €550.000 (Valencia Plaza) sin fecha verificada.",
+  "fuentes": [
+   "https://quibim.ai/",
+   "https://fundacionbotin.org/wp-content/uploads/2024/12/5.-Quibim.pdf",
+   "https://businessweekly.co.uk/posts/quibim-closes-50m-series-a-funding-round",
+   "https://en.wikipedia.org/wiki/Quibim",
+   "https://capital-riesgo.es/es/articles/quibim-cierra-una-ronda-de-inversi-n-de-550-000-/"
+  ]
+ },
+ {
+  "n": "Babylon Health",
+  "match": "sure",
+  "y": "2013",
+  "y_src": "https://www.Wikipedia.org/wiki/Babylon_Health",
+  "fos": [
+   {
+    "n": "Ali Parsa",
+    "role": "fundador y CEO",
+    "src": "https://www.Wikipedia.org/wiki/Babylon_Health"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie C",
+    "a": "$550 million",
+    "d": "2019-08",
+    "src": "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia"
+   }
+  ],
+  "notes": "Empresa cerrada: entró en administración en 2023 y su negocio clínico en Reino Unido (GP at Hand) fue vendido a eMed. babylonhealth.com no responde (502), web no confirmada. Año y fundador solo vía Wikipedia. Salió a bolsa vía SPAC con Alkuri Global (2021, valoración ~$4.2B). Total de la referencia ($600M+) no confirmado como suma. Sin producto en mercado actualmente (mk omitido).",
+  "fuentes": [
+   "https://www.Wikipedia.org/wiki/Babylon_Health",
+   "https://techcrunch.com/2019/08/02/babylon-health-confirms-550m-raise-to-expand-its-ai-based-health-services-to-the-us-and-asia",
+   "https://www.fiercehealthcare.com/digital-health/another-day-another-spac-digital-health-player-babylon-health-to-go-public-via-4-2b?mrkid=936233"
+  ]
+ },
+ {
+  "n": "TeleClinic",
+  "match": "sure",
+  "w": "https://www.teleclinic.com",
+  "w_src": "https://www.teleclinic.com/",
+  "y": "2015",
+  "y_src": "https://www.teleclinic.com/",
+  "fos": [
+   {
+    "n": "Katharina Jünger",
+    "role": "cofundadora (ex-CEO)",
+    "src": "https://www.munich-startup.de/en/62619/teleclinic-acquired-by-zur-rose-group/"
+   },
+   {
+    "n": "Patrick Palacín",
+    "role": "cofundador",
+    "src": "https://www.munich-startup.de/en/62619/teleclinic-acquired-by-zur-rose-group/"
+   },
+   {
+    "n": "Reinhard Meier",
+    "role": "cofundador",
+    "src": "https://www.munich-startup.de/en/62619/teleclinic-acquired-by-zur-rose-group/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.teleclinic.com/",
+  "mk_note": "Telemedicina comercializada; cubierta por todas las Krankenkassen desde 2020; eRezept (2022) y eAU (2023)",
+  "notes": "Adquirida por Zur Rose Group (hoy DocMorris) en julio de 2020 por un importe 'de dos cifras medias de millones' (prensa: €40–43M); no es ronda. Rondas previas y el total de la referencia (€30M+) no confirmados. Jünger dejó la empresa en 2022; Palacín y Meier en 2019.",
+  "fuentes": [
+   "https://www.teleclinic.com/",
+   "https://www.munich-startup.de/en/62619/teleclinic-acquired-by-zur-rose-group/",
+   "https://www.pplaw.com/en/transactions/pp-advises-zur-rose-group-acquisition-teleclinic",
+   "https://www.startbase.com/news/teleclinic-gruenderin-katharina-juenger-hoert-auf/"
+  ]
+ },
+ {
+  "n": "Medikura (XO Life)",
+  "match": "sure",
+  "w": "https://www.xo-life.com",
+  "w_src": "https://www.medikura.com/",
+  "fos": [
+   {
+    "n": "Johannes Bachhuber",
+    "role": "cofundador",
+    "src": "https://www.vestbee.com/blog/articles/xo-life-secures-7-m"
+   },
+   {
+    "n": "Friderike Bruchmann",
+    "role": "cofundadora y CEO",
+    "src": "https://www.vestbee.com/blog/articles/xo-life-secures-7-m"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (SeedLink, MediVentures, Aescuvest)",
+    "a": "más de €2 millones",
+    "d": "2022-02",
+    "src": "https://www.startbase.com/news/xo-life-bekommt-zwei-millionen-euro"
+   },
+   {
+    "r": "Ronda (lideran Sandwater y Grazia Equity)",
+    "a": "€7 millones",
+    "d": "2024-08",
+    "src": "https://www.munich-startup.de/en/news/xo-life-secures-e7-million-in-funding"
+   },
+   {
+    "r": "Ronda (lidera Fil Rouge Capital)",
+    "a": "€4 millones",
+    "d": "2026-04",
+    "src": "https://www.munich-startup.de/en/news/xo-life-secures-4-million-euros"
+   }
+  ],
+  "notes": "Medikura cambió de nombre a XO Life (medikura.com redirige a xo-life.com). Año no confirmado: Vestbee 2018, CB Insights 2017 (= referencia), Munich Startup 2021. Total de la referencia ($5M) superado por las rondas encontradas. Fechas de rondas según resúmenes de búsqueda; Munich Startup tiene además una nota antigua 'Medikura completes first financing round' sin fecha verificada. Mercado: plataforma brite para farmacovigilancia, sin evidencia verificada de clientes (mk omitido).",
+  "fuentes": [
+   "https://www.xo-life.com/en",
+   "https://www.vestbee.com/blog/articles/xo-life-secures-7-m",
+   "https://www.startbase.com/news/xo-life-bekommt-zwei-millionen-euro",
+   "https://www.munich-startup.de/en/news/xo-life-secures-e7-million-in-funding",
+   "https://www.munich-startup.de/en/news/xo-life-secures-4-million-euros",
+   "https://www.cbinsights.com/company/xo-life"
+  ]
+ },
+ {
+  "n": "nyra health",
+  "match": "sure",
+  "w": "https://www.nyra.health",
+  "w_src": "https://nyra.health/",
+  "fos": [
+   {
+    "n": "Moritz Schöllauf",
+    "role": "cofundador y CEO",
+    "src": "https://vestbee.com/insights/articles/nyra-health-raises-20-m"
+   },
+   {
+    "n": "Mario Zusag",
+    "role": "cofundador",
+    "src": "https://vestbee.com/insights/articles/nyra-health-raises-20-m"
+   },
+   {
+    "n": "Philipp Schöllauf",
+    "role": "cofundador",
+    "src": "https://vestbee.com/insights/articles/nyra-health-raises-20-m"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (lidera Armira Growth)",
+    "a": "€20 million",
+    "d": "2026-02",
+    "src": "https://pulse2.com/nyra-health-e20-million-series-a-raised-for-ai-based-neurotherapy-platform-expansion"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://nyra.health/",
+  "mk_note": "myReha: producto sanitario con marcado CE (Clase IIa MDR según prensa), en uso en 100+ clínicas y reembolsado por aseguradoras",
+  "notes": "Año no confirmado: Agetech World 2021 (= referencia), Vestbee 2018, CB Insights/Crunchbase 2020. Antes se llamaba myReha.",
+  "fuentes": [
+   "https://www.nyra.health/",
+   "https://vestbee.com/insights/articles/nyra-health-raises-20-m",
+   "https://pulse2.com/nyra-health-e20-million-series-a-raised-for-ai-based-neurotherapy-platform-expansion",
+   "https://www.trendingtopics.eu/nyra-health-wiener-scale-up-holt-20-millionen-euro-in-der-series-a/",
+   "https://agetechworld.co.uk/news/nyra-health-raises-e20m-for-digital-neurotherapy/?amp=1"
+  ]
+ },
+ {
+  "n": "Methinksai",
+  "match": "sure",
+  "w": "https://www.methinks.ai",
+  "w_src": "https://methinks.ai/",
+  "y": "2016",
+  "y_src": "https://elreferente.es/startups/methinks-ai-tratamientos-que-salvan-vidas-mediante-ai",
+  "fos": [
+   {
+    "n": "Cristian Martí",
+    "role": "fundador",
+    "src": "https://elreferente.es/startups/methinks-ai-tratamientos-que-salvan-vidas-mediante-ai"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda (lidera Nina Capital, con Capital Cell)",
+    "a": "€1.2 million",
+    "d": "",
+    "src": "https://catalonia.health/news/methinks-aixeca-1-2-milions-deuros-de-nina-capital-i-capital-cell/?lang=en"
+   },
+   {
+    "r": "Préstamo convertible (EIC Fund y otros)",
+    "a": "€2.5 million",
+    "d": "",
+    "src": "https://catalonia.health/news/methinks-ai-capta-2-5-milions-deuros-del-european-innovatinon-council-i-altres-inversors/?lang=en"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://methinks.ai/",
+  "mk_note": "Marcado CE para Methinks Ischemia (2026) y herramienta de detección de ictus",
+  "notes": "Año: El Referente dice 2016 (otra fuente 2017); la referencia dice 2019. CEO Pau Rodríguez (desde 2019), no fundador. Fechas de las rondas no verificadas. Total de la referencia (€5M) no confirmado (trackers: €4.7M–$10M).",
+  "fuentes": [
+   "https://www.methinks.ai/",
+   "https://elreferente.es/startups/methinks-ai-tratamientos-que-salvan-vidas-mediante-ai",
+   "https://catalonia.health/news/methinks-aixeca-1-2-milions-deuros-de-nina-capital-i-capital-cell/?lang=en",
+   "https://catalonia.health/news/methinks-ai-capta-2-5-milions-deuros-del-european-innovatinon-council-i-altres-inversors/?lang=en",
+   "https://funding.tech.eu/companies/9AF98842-5DB3-447D-A9A0-A01A1E625E12"
+  ]
+ }
+]

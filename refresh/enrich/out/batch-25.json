@@ -1,0 +1,691 @@
+[
+ {
+  "n": "OSMO Medtech",
+  "match": "sure",
+  "w": "https://osmo-medtech.com/",
+  "w_src": "https://www.lafrenchcare.fr/membre/degeneve-thibault/",
+  "y": "2025",
+  "y_src": "https://www.euroquity.com/en/company/osmo-medtech",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.euroquity.com/en/company/osmo-medtech",
+  "mk_note": "dispositivo wearable de hidratación en desarrollo",
+  "notes": "Identidad confirmada: EuroQuity (París) describe un wearable que mide la hidratación/sobrecarga de fluidos en insuficiencia cardiaca; La French Care enlaza osmo-medtech.com. La web oficial solo muestra 'Coming Soon'. Fecha de creación 2025-04-25 en EuroQuity; Pappers (resultado de búsqueda) da 24/04/2025 (SIREN 943921254). Thibault Degenève figura como CEO/Presidente, pero ninguna fuente admitida lo llama fundador: no se incluye. EuroQuity registra que la empresa 'canceló su fundraising' hace ~1 año.",
+  "fuentes": [
+   "https://www.euroquity.com/en/company/osmo-medtech",
+   "https://www.lafrenchcare.fr/membre/degeneve-thibault/",
+   "https://www.osmo-medtech.com/",
+   "https://www.pappers.fr/dirigeant/thibault_degeneve_1995-09"
+  ]
+ },
+ {
+  "n": "OWL Lifesciences",
+  "match": "sure",
+  "w": "https://www.owl-lifesciences.tech/",
+  "w_src": "https://www.owl-lifesciences.tech/",
+  "y": "2024",
+  "y_src": "https://www.pappers.fr/dirigeant/antoni_homs%20corbera_1973-07",
+  "fos": [
+   {
+    "n": "Antoni Homs Corbera",
+    "role": "cofundador, presidente y CEO",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Alexis Peyroles",
+    "role": "cofundador, CFO y presidente del consejo estratégico",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Cecile M. Perrault",
+    "role": "cofundadora y asesora",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Tsuneaki Tanabe",
+    "role": "cofundador y asesor",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Thibaut Mercey",
+    "role": "cofundador y asesor",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Leo van Grunsven",
+    "role": "cofundador y asesor",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Peter McCourt",
+    "role": "cofundador y asesor",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   },
+   {
+    "n": "Altuna Akalin",
+    "role": "cofundador y asesor",
+    "src": "https://www.owl-lifesciences.tech/team/"
+   }
+  ],
+  "fin": [],
+  "notes": "Web oficial: modelos de cerebro humano vascularizados y perfundidos (pitch 'Brain Models with Perfusion'), sede en París (SIREN 931797674 en el pie). La web no da año; Pappers (resultado de búsqueda) indica creación 31/07/2024, Legl 01/08/2024 y VentureRadar 'Founded in 2024'. La página de equipo solo enlaza el LinkedIn de la empresa, no perfiles personales. Ganadora del premio del jurado de Brain Innovation Days 2025 (braininnovationdays.eu). Sin rondas cerradas localizadas.",
+  "fuentes": [
+   "https://www.owl-lifesciences.tech/",
+   "https://www.owl-lifesciences.tech/team/",
+   "https://www.owl-lifesciences.tech/contact/",
+   "https://www.pappers.fr/dirigeant/antoni_homs%20corbera_1973-07",
+   "https://legl.fr/entreprise/931797674/owl-lifesciences",
+   "https://www.ventureradar.com/organisation/OWL%20Lifesciences/f0ad1a98-0a0d-4653-822d-2c64eedcc97f",
+   "https://www.braininnovationdays.eu/new-brain-talks-episode-jury-prize-winner-bids-2025/"
+  ]
+ },
+ {
+  "n": "Vacuum Cancer",
+  "match": "sure",
+  "w": "https://vacuumcancer.com/",
+  "w_src": "https://annuaire.frenchtechbordeaux.com/organisations/vacuum-cancer",
+  "y": "2025",
+  "y_src": "https://www.pappers.fr/dirigeant/sebastien_groyer_1980-01",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://oeil-esante.media/focus-startup/dispositif-medical-et-cancer-solide-la-rupture-technologique-de-vacuum-cancer/",
+  "mk_note": "preclínico: prueba de concepto en modelo animal, prepara ensayos clínicos",
+  "notes": "Identidad confirmada: startup de Bordeaux/Bègles que desarrolla un dispositivo médico implantable que aspira el microentorno tumoral e inyecta fármacos (L'Œil de la E-santé, French Tech Bordeaux, Unitec), con ronda pre-seed abierta de 500.000 € (coincide con 'f'). La hipótesis previa (Fosca Biotech) era errónea. La web vacuumcancer.com aparece en buscador pero devolvió 'connection reset' en todos los intentos; w_src es el directorio French Tech (por buscador). Año: Pappers indica creación 20/03/2025 (SIREN 941976490); Tracxn 2025; La Gazette 21/03/2025. Sébastien Groyer (CEO) y Simon Menand (CTO) citados en prensa, pero la condición de cofundador de Groyer solo consta en LinkedIn/RocketReach: no se incluyen.",
+  "fuentes": [
+   "https://oeil-esante.media/focus-startup/dispositif-medical-et-cancer-solide-la-rupture-technologique-de-vacuum-cancer/",
+   "https://annuaire.frenchtechbordeaux.com/organisations/vacuum-cancer",
+   "https://unitec.fr/entreprises/vacuum-cancer/",
+   "https://www.pappers.fr/dirigeant/sebastien_groyer_1980-01",
+   "https://tracxn.com/d/companies/vacuum-cancer/__Qq-wVRwsFoeT0PImUxFOmyzBC0QrB8sgeOOljoXYv9A",
+   "https://vacuumcancer.com/"
+  ]
+ },
+ {
+  "n": "IBH",
+  "match": "sure",
+  "w": "https://amycontigo.com/",
+  "w_src": "https://amycontigo.com/",
+  "y": "2025",
+  "y_src": "https://www.iberinform.es/empresa/11206966/inteligencia-para-el-bienestar-humano",
+  "fos": [],
+  "fin": [],
+  "notes": "IBH = Inteligencia para el Bienestar Humano SL (Madrid, CIF B22642672), creadora de AMY, asistente de IA para acompañamiento de personas mayores en el hogar (CEOMA, oct. 2025); coincide con el slug BioExpert y el pitch. La web del producto amycontigo.com indica 'by Inteligencia para el Bienestar Humano' y '© 2026 IBH'; no se halló otra web corporativa. Constitución 23/06/2025 según Iberinform. José María Pujol figura como CEO (capital.es) y administrador único (Iberinform, truncado), pero ninguna fuente lo llama fundador. En fase piloto con CEOMA; no es producto sanitario, se omite 'mk'.",
+  "fuentes": [
+   "https://amycontigo.com/",
+   "https://ceoma.org/ceoma-colabora-en-la-primera-herramienta-de-ia-que-interpreta-emociones-y-ayuda-a-las-personas-mayores-en-casa/",
+   "https://capital.es/tecnologia/ia/ceoma-colabora-en-el-desarrollo-de-una-ia-al-servicio-de-las-personas-mayores-amy-la-asistente-de-ia/184082/",
+   "https://www.iberinform.es/empresa/11206966/inteligencia-para-el-bienestar-humano",
+   "https://www.geriatricarea.com/ceoma-colabora-en-el-desarrollo-de-amy-una-aplicacion-que-interpreta-emociones-y-ayuda-a-los-mayores/"
+  ]
+ },
+ {
+  "n": "Longevity Hub",
+  "match": "notfound",
+  "notes": "Búsquedas (nombre + pitch, + España, + longevidad/startup, dominio) solo devuelven homónimos sin relación: Longevity Hub de Clinique La Prairie (clínica en Madrid), European Longevity Hub (aceleradora), longevidadhub.com (blog de protocolos de longevidad), el 'Longevity Hub' de CUDIS (cripto). longevityhub.app no resuelve; longevityhub.com/.health aparcados (pasada previa). No figura entre las finalistas del Longevity World Forum 2026. Ficha BioExpert con login.",
+  "fuentes": [
+   "https://longevity-hub.cliniquelaprairie.com/madrid/es/",
+   "https://www.europeanlongevityhub.com/",
+   "https://longevidadhub.com/",
+   "https://www.longevityworldforum.com/ocho-startups-espanolas-finalistas-en-el-longevity-world-forum-2026/"
+  ]
+ },
+ {
+  "n": "HemaVision",
+  "match": "sure",
+  "w": "https://hemavision.lovable.app/",
+  "w_src": "https://www.innovativetherapiesdays.com/exhibitor/hemavision/",
+  "y": "2024",
+  "y_src": "https://journal-du-palais.fr/au-sommaire/hommes-et-chiffres/hemavision-revolutionne-la-cartographie-sanguine",
+  "fos": [
+   {
+    "n": "André (Andrei) Constantinescu",
+    "role": "fundador",
+    "src": "https://journal-du-palais.fr/au-sommaire/hommes-et-chiffres/hemavision-revolutionne-la-cartographie-sanguine"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Subvención pública (Bourse French Tech Émergence, Bpifrance)",
+    "a": "",
+    "d": "2024-12",
+    "src": "https://journal-du-palais.fr/au-sommaire/hommes-et-chiffres/hemavision-revolutionne-la-cartographie-sanguine"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://journal-du-palais.fr/au-sommaire/hommes-et-chiffres/hemavision-revolutionne-la-cartographie-sanguine",
+  "mk_note": "prototipo en desarrollo (finalización prevista oct. 2025)",
+  "notes": "Identidad confirmada: HemaVision (Dijon) desarrolla imagen celular 3D con IA para control de calidad celular en bioproducción y terapia celular/génica (Innovative Therapies Days, PMT, France Bioproduction), coherente con 'Preventing cell therapy batch failure'. La web enlazada desde Innovative Therapies Days (hemavision.lovable.app) se renderiza por JS y no muestra contenido; otros dominios (hemavision.fr/.com/.eu/.tech/.io) no responden. Año: Journal du Palais 'fondée en novembre 2024'; el registro (SIREN 934072224) indica creación 2024-10-02 y LinkedIn 'created in October 2024'. El registro nombra al presidente 'Andrei Constantinescu'; la prensa, 'André Constantinescu'. Importe de la Bourse French Tech Émergence no publicado. La prensa mencionaba una primera ronda prevista para inicios de 2026 (no cerrada según las fuentes).",
+  "fuentes": [
+   "https://journal-du-palais.fr/au-sommaire/hommes-et-chiffres/hemavision-revolutionne-la-cartographie-sanguine",
+   "https://www.innovativetherapiesdays.com/exhibitor/hemavision/",
+   "https://annuaire.lafrenchtechbfc.fr/organisations/hemavision",
+   "https://www.pmt-innovation.com/structures/hemavision-2/",
+   "https://www.france-bioproduction.com/e/congres-france-bioproduction/fr/partner/98bd8715-d81b-f111-9a49-6045bd9541be/hemavision",
+   "https://deca-bfc.com/nos-startups/143",
+   "https://www.euroquity.com/en/company/hemavision"
+  ]
+ },
+ {
+  "n": "Nataly",
+  "match": "sure",
+  "w": "https://www.natalylife.com/",
+  "w_src": "https://www.natalylife.com/",
+  "y": "2025",
+  "y_src": "https://www.empresia.es/empresa/nataly-life/",
+  "fos": [
+   {
+    "n": "Olivia Genova",
+    "role": "cofundadora y CEO",
+    "src": "https://www.natalylife.com/aboutus"
+   },
+   {
+    "n": "Berni (Bernat) Beneria",
+    "role": "cofundador y COO",
+    "src": "https://www.natalylife.com/aboutus"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.natalylife.com/",
+  "mk_note": "dispositivo en desarrollo; estudio clínico con 500 pacientes previsto",
+  "notes": "Nataly (Nataly Life SL, Barcelona): compresa posparto no electrónica que cuantifica la pérdida de sangre para detectar la hemorragia posparto. La web no da año; Empresia: constitución 22/01/2025 (DatosCif da 03/02/2025, inicio de actividad); el proyecto nació en 2021 en la UPF (VIA Empresa). La web nombra a 'Berni Beneria'; VIA Empresa, a 'Bernat Beneria'. Sin LinkedIn personales en la página About. Premios Innovatia 8.3 y Joven Relevante del Círculo Ecuestre; la startup preparaba su primera ronda (VIA Empresa): sin rondas cerradas.",
+  "fuentes": [
+   "https://www.natalylife.com/",
+   "https://www.natalylife.com/aboutus",
+   "https://www.viaempresa.cat/es/empresa/nataly-compresa-posparto-reduce-mortalidad-materna-barcelona_2238162_102.html",
+   "https://www.empresia.es/empresa/nataly-life/",
+   "https://www.datoscif.es/empresa/nataly-life-sl",
+   "https://www.circuloecuestre.es/noticias/una-solucion-para-detectar-hemorragias-posparto-convierte-a-nataly-en-la-ganadora-del-x-premio-circulo-ecuestre-joven-relevante"
+  ]
+ },
+ {
+  "n": "Bypa Medical Solutions",
+  "match": "sure",
+  "w": "https://www.cardiodyn.com/",
+  "w_src": "https://www.cardiodyn.com/",
+  "y": "2020",
+  "y_src": "https://www.cardiodyn.com/",
+  "fos": [
+   {
+    "n": "Frédéric Gouze",
+    "role": "fundador y presidente",
+    "src": "https://ax.polytechnique.org/fr/article/x-bordelais-l-aventure-cardiodyn-une-start-up-biotech-le-22-06-2026/14/05/2026/1221"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.cardiodyn.com/",
+  "mk_note": "CardioDyn (clase III) en desarrollo; busca socios para la certificación",
+  "notes": "Bypa Medical Solutions (BMS, Dijon, SIREN 882868029) desarrolla CardioDyn, asistencia cardiaca temporal pulsátil y autorregulada para la insuficiencia cardiaca aguda/shock cardiogénico (la web cita supervivencias del 35–50 % con ECMO). Web: 'Fondée en 2020'; Datalegal: creación 10/04/2020. Equipo web: Bertrand de Brosses (DG), Frédéric Gouze (presidente), Daniel Carbognani (director médico); solo Gouze consta como fundador (AX Polytechnique). Sin LinkedIn personales en la web. Sin rondas cerradas localizadas.",
+  "fuentes": [
+   "https://www.cardiodyn.com/",
+   "https://ax.polytechnique.org/fr/article/x-bordelais-l-aventure-cardiodyn-une-start-up-biotech-le-22-06-2026/14/05/2026/1221",
+   "https://datalegal.fr/entreprises/882868029/",
+   "https://patents.justia.com/assignee/bypa-medical-solutions",
+   "https://www.cbinsights.com/company/bypa-medical-solutions"
+  ]
+ },
+ {
+  "n": "kurae health",
+  "match": "sure",
+  "w": "https://kurae.es/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/kurae-health/7618",
+  "y": "2026",
+  "y_src": "https://startupshub.catalonia.com/startup/barcelona/kurae-health/7618",
+  "fos": [
+   {
+    "n": "Marc Mayral",
+    "role": "fundador y CEO",
+    "src": "https://kurae.es/Home_Page/index.html"
+   }
+  ],
+  "fin": [],
+  "notes": "La pasada previa vio kurae.es como pasaporte de salud con QR; hoy la web (Home_Page) es una plataforma de seguimiento clínico remoto, visual y trazable de heridas y pie diabético, y el Startup Hub de Catalunya (KURAE HEALTHCARE SL) la describe igual: reorientación del producto. Año: Startup Hub 'Founded: 2026'; Tracxn también 2026. Equipo web: Dr. Marc Mayral (Founder & CEO), Claudia Guerra (CPO), Luna Bellver, Jesús de Pablos (mentor y CTO interino); sin enlaces de LinkedIn. Sin evidencia sobre producto en mercado.",
+  "fuentes": [
+   "https://kurae.es/Home_Page/index.html",
+   "https://startupshub.catalonia.com/startup/barcelona/kurae-health/7618",
+   "https://www.cbinsights.com/company/kurae-health",
+   "https://tracxn.com/d/companies/kurae/__b6ICQMIq1N2SgqYKH-NYL3_Dpcv91oNdN3ixRuMg4tI"
+  ]
+ },
+ {
+  "n": "Biometriks",
+  "match": "sure",
+  "w": "https://biometriks.es/",
+  "w_src": "https://biometriks.es/",
+  "y": "2021",
+  "y_src": "https://www.iberinform.es/empresa/9648344/biometriks-health",
+  "fos": [
+   {
+    "n": "Nagore Fernández",
+    "role": "fundadora",
+    "src": "https://tele7.tv/videos/bic-ezkerraldea-biometriks/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://tele7.tv/videos/bic-ezkerraldea-biometriks/",
+  "mk_note": "prototipo probado en clínicas; a punto de iniciar ensayos clínicos",
+  "notes": "Biometriks Health SL (Barakaldo, Bizkaia; incubada en BIC Ezkerraldea): neurorrehabilitación con neuromodulación no invasiva (dispositivo TRIVIUM) para daño cerebral. biometriks.es aparece en el buscador ('tecnología pionera para la neurorrehabilitación') pero devolvió 'connection reset' en todos los intentos, por lo que no se pudo revisar equipo/LinkedIn. Constitución 30/06/2021 (Iberinform).",
+  "fuentes": [
+   "https://biometriks.es/",
+   "https://tele7.tv/videos/bic-ezkerraldea-biometriks/",
+   "https://www.iberinform.es/empresa/9648344/biometriks-health",
+   "https://www.empresia.es/empresa/biometriks-health/"
+  ]
+ },
+ {
+  "n": "MoAskin Therapeutics",
+  "match": "notfound",
+  "notes": "Fuera de la ficha BioExpert (cuyo resumen en buscador solo muestra la dirección del Barcelona Health Hub, que es la de BioExpert) no hay rastro. 'Moaskin' solo da homónimos de cosmética (moaskin.co en Colombia, Moaskin Indonesia, Moä Skincare). Hipótesis no confirmada: el proyecto CaixaImpulse 2025 del IDIBELL sobre TREX2 en queratinocitos para tratar la psoriasis sin inmunosupresión encaja con el pitch, pero no se encontró ningún vínculo con 'MoAskin'.",
+  "fuentes": [
+   "https://idibell.cat/en/2025/09/the-11th-edition-of-caixaimpulse-health-innovation-selects-two-idibell-projects-led-by-ancor-serrano-and-sara-preciado/",
+   "https://www.moaskin.co/productos/"
+  ]
+ },
+ {
+  "n": "Dheart",
+  "match": "sure",
+  "w": "https://dheart.es/",
+  "w_src": "https://dheart.es/aviso-legal",
+  "y": "2024",
+  "y_src": "https://www.iberinform.es/empresa/10815197/dheart-escuchando-al-corazon",
+  "fos": [],
+  "fin": [],
+  "notes": "Razón social DHEART ESCUCHANDO AL CORAZÓN SL (= slug BioExpert), San Javier (Murcia), CIF B55476378; objeto social: software médico de IA para cardiología (Iberinform). Constitución 30/05/2024. El aviso legal de dheart.es (visto en el buscador) muestra la razón social y el CIF, pero la web dio 502 en todos los intentos, así que no se pudo ver equipo ni LinkedIn. Fundadores no confirmados (Carlos Jiménez Muñoz figura como coinventor del sistema BEATWISE solo en LinkedIn). Homónimo sin relación: D-Heart (ECG portátil italiano).",
+  "fuentes": [
+   "https://www.iberinform.es/empresa/10815197/dheart-escuchando-al-corazon",
+   "https://dheart.es/aviso-legal",
+   "https://www.axesor.es/Informes-Empresas/11242862/DHEART_ESCUCHANDO_AL_CORAZON_SL.html"
+  ]
+ },
+ {
+  "n": "Humanithics",
+  "match": "sure",
+  "w": "https://www.humanithics.eu/",
+  "w_src": "https://elreferente.es/startup/humanithics/",
+  "y": "2022",
+  "y_src": "https://elreferente.es/startup/humanithics/",
+  "fos": [],
+  "fin": [],
+  "notes": "Humanithics, Ética Algorítmica SL (Madrid, NIF B72794068; constitución publicada en BORME el 01/12/2022). En el buscador, humanithics.eu dice 'DNAID, nuestra plataforma insignia. Una plataforma portátil de lectura genética ultrarrápida', que coincide con el slug 'humanithics-dnaid' y el pitch. La web dio 403 o error de DNS al abrirla. El Referente la describe como consultora de cumplimiento normativo de IA (año de fundación 2022): parece un giro de actividad hacia DNAID. Fundadores no localizados.",
+  "fuentes": [
+   "https://humanithics.eu/",
+   "https://elreferente.es/startup/humanithics/",
+   "https://empresas.jurilia.com/empresa/humanithics-etica-algoritmica-sl-7358690",
+   "https://www.iberinform.es/empresa/10107575/humanithics-etica-algoritmica"
+  ]
+ },
+ {
+  "n": "VitalDoc",
+  "match": "sure",
+  "w": "https://www.vitaldoc.org/",
+  "w_src": "https://www.vitaldoc.org/sobre-vitaldoc",
+  "y": "2025",
+  "y_src": "https://www.iberinform.es/empresa/11294990/vitaldoc-europe",
+  "fos": [],
+  "fin": [],
+  "notes": "La web vitaldoc.org identifica a VitalDoc Europe SL (CIF B24858763, Ceuta) como titular de una plataforma de telemedicina y gestión sanitaria con IA (coincide con el slug 'vitaldoc-europe-sl'). También opera vitaldocglobal.com y apps en Google Play/App Store; la web afirma tener más de 12.000 pacientes y 340 médicos (dato no verificado). Constitución 17/11/2025 (Iberinform); administrador único 'HAMZA E...' (nombre truncado), sin fuente que nombre fundadores. Plataforma de software, no producto sanitario: se omite 'mk'. Descartados: vitaldoc.eu (aparcado) y Vitaldoc Chile.",
+  "fuentes": [
+   "https://www.vitaldoc.org/sobre-vitaldoc",
+   "https://www.vitaldoc.org/",
+   "https://www.vitaldocglobal.com/sobre-vitaldoc",
+   "https://www.iberinform.es/empresa/11294990/vitaldoc-europe",
+   "https://play.google.com/store/apps/details?id=com.vitaldoc.app&hl=es"
+  ]
+ },
+ {
+  "n": "Percevia",
+  "match": "unsure",
+  "notes": "Existe Percevia Diagnostics Ltda. (São Paulo, CNPJ 49.591.230/0001-61, abierta 14/02/2023), que coincide en nombre y país (Brasil). Pero en A Lavoura (nov. 2025) su cofundador y CEO, Marcus Araújo de Ataide, describe biosensores para detectar patógenos en alimentos. Y percevia.ai/en/sobre (2026) dice que es la marca de Peptina Biotech Ltda (mismo CNPJ), un laboratorio analítico industrial, y que 'no es una empresa de diagnóstico sanitario'. No hay ninguna mención de sepsis ni vínculo con España: identidad no confirmada, sin datos.",
+  "fuentes": [
+   "https://atlaspublico.com.br/empresa/49591230000161",
+   "https://alavoura.com.br/colunas/startups/solucao-de-diagnostico-portatil-sensivel-e-de-alta-confiabilidade/",
+   "https://percevia.ai/en/sobre/"
+  ]
+ },
+ {
+  "n": "Cebiotex",
+  "match": "sure",
+  "w": "https://www.cebiotex.com/",
+  "w_src": "https://www.cebiotex.com/",
+  "y": "2012",
+  "y_src": "https://www.cebiotex.com/about-us/",
+  "fos": [
+   {
+    "n": "Joan Bertran",
+    "role": "fundador; actual presidente (chairman)",
+    "src": "https://www.cebiotex.com/our-history/",
+    "li": "https://www.linkedin.com/in/joan-bertran-llavina-3283a328/",
+    "li_src": "https://www.cebiotex.com/about-us/team/"
+   },
+   {
+    "n": "José Antonio Tornero",
+    "role": "cofundador (según Tracxn); actual CTO",
+    "src": "https://tracxn.com/d/companies/cebiotex/__rZ5X7BvJw_Y9U4rB3sk5nK3awm2cYqBab0EKYhDuHm8",
+    "li": "https://www.linkedin.com/in/jose-antonio-tornero-89716bb/",
+    "li_src": "https://www.cebiotex.com/about-us/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de inversión de impacto",
+    "a": "€1.8M",
+    "d": "2017-02",
+    "src": "https://www.barcinno.com/startups/cebiotex/"
+   },
+   {
+    "r": "Ronda (tipo no especificado)",
+    "a": "€700K",
+    "d": "2018-09",
+    "src": "https://www.barcinno.com/startups/cebiotex/"
+   },
+   {
+    "r": "Crowdfunding equity (Capital Cell)",
+    "a": "€750K",
+    "d": "2021-01",
+    "src": "https://www.barcinno.com/startups/cebiotex/"
+   },
+   {
+    "r": "Subvención pública",
+    "a": "€154K",
+    "d": "2023-08",
+    "src": "https://www.barcinno.com/startups/cebiotex/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.cebiotex.com/about-us/",
+  "mk_note": "CEB-01 en ensayos clínicos (fase II en cáncer de páncreas)",
+  "notes": "Spin-off de la UPC y el Hospital Sant Joan de Déu (Barcelona): membranas de nanofibras para liberación local de fármacos oncológicos. Año: la web dice 'established in 2012' y que empezó a operar como spin-off en 2015 tras la primera ronda; Barcinno/Startup Hub dan 'founded 2015'. Joan Bertran figura como fundador en la web (our-history, joan-bertran). Tornero como cofundador solo consta en Tracxn. CEO actual: Joan Torrejón (no fundador). Rondas según Barcinno; la web confirma que la campaña de Capital Cell alcanzó 750.000 € (125 % del objetivo de 600.000 €, 174 inversores). Rondas solo abiertas (no cerradas): Serie A de 4 M€ (capital-riesgo.es) y 5.ª ronda de 7 M€ (The Objective, 2025-11-03; la web: 'raising €7M'). EMA le concedió la designación de medicamento huérfano a CEB-01 en cáncer de páncreas (noticia en la web).",
+  "fuentes": [
+   "https://www.cebiotex.com/",
+   "https://www.cebiotex.com/about-us/",
+   "https://www.cebiotex.com/about-us/team/",
+   "https://www.cebiotex.com/our-history/",
+   "https://www.cebiotex.com/joan-bertran/",
+   "https://www.barcinno.com/startups/cebiotex/",
+   "https://www.cebiotex.com/category/news-en/",
+   "https://tracxn.com/d/companies/cebiotex/__rZ5X7BvJw_Y9U4rB3sk5nK3awm2cYqBab0EKYhDuHm8",
+   "https://theobjective.com/economia/2025-11-03/cebiotex-ronda-terapia-oncologica/",
+   "https://capital-riesgo.es/es/articles/cebiotex-abre-una-ronda-serie-a-de-cuatro-millones-para-acelerar-ensayos-cl-nicos/"
+  ]
+ },
+ {
+  "n": "Brain Innovations",
+  "match": "unsure",
+  "notes": "braininnovations.eu es Brain Innovations srl (Roma, Parkinson): no encaja con el pitch de inmunoterapia para alergias. El slug BioExpert es 'alexeia'. Existe ALEXEIA SA (Marche-en-Famenne, Bélgica, KBO 1043.223.221, investigación científica, constituida 29/09/2026 según companybelgium.be; la página dio 403). RocketReach describe una ALEXEIA (Luxemburgo) de fórmulas infantiles hipoalergénicas. Ninguna fuente confirma inmunoterapias de ciclo corto ni el vínculo con 'Brain Innovations': sin datos.",
+  "fuentes": [
+   "https://www.braininnovations.eu/",
+   "https://companybelgium.be/nl/1043.223.221/alexeia",
+   "https://www.companyweb.be/en/1043223221/alexeia"
+  ]
+ },
+ {
+  "n": "Systol Dynamics",
+  "match": "sure",
+  "w": "http://www.eyelumina.com/",
+  "w_src": "https://ibecbarcelona.eu/ibec-led-consortium-develops-light-activated-drugs-that-restore-sight-in-blind-mice/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://ibecbarcelona.eu/ibec-led-consortium-develops-light-activated-drugs-that-restore-sight-in-blind-mice/",
+  "mk_note": "preclínico (fármacos fotoconmutables probados en ratones)",
+  "notes": "El nombre del lote no corresponde: el único 'Systol Dynamics' es una medtech francesa de asistencia ventricular. El slug BioExpert ('eyelumina') y el pitch remiten a Eyelumina, spin-off 'en formación' del IBEC (Barcelona) que desarrolla moléculas fotoconmutables para devolver la visión en la retinosis pigmentaria (IBEC, jul. 2026; Pau Gorostiza dirige la investigación). Los datos son de Eyelumina. La web eyelumina.com aparece en el buscador pero falló al abrirla (DNS y certificado no válido). Sin año: empresa aún en constitución en julio de 2026. Fundadores no confirmados.",
+  "fuentes": [
+   "https://ibecbarcelona.eu/ibec-led-consortium-develops-light-activated-drugs-that-restore-sight-in-blind-mice/",
+   "http://www.eyelumina.com/",
+   "https://medicalxpress.com/news/2026-07-drugs-sight-mice.html",
+   "https://eyewire.news/news/spanish-researchers-show-photoswitchable-drug-candidates-restore-vision-related-behaviors-in-retinal-degeneration-models?c4src=article%3Ainfinite-scroll"
+  ]
+ },
+ {
+  "n": "Baseline Bio",
+  "match": "notfound",
+  "notes": "Búsquedas de 'Baseline Bio', 'Baseline Bio Therapeutics Inc', + diabetes/fármaco oral, sin resultado pertinente. Homónimos sin relación: Baseline Therapeutics Inc (San Francisco, adicciones, GLP-1 inyectable BT-001), Baseline Bioscience (diagnóstico neurológico en saliva). baselinebio.com es un dominio en venta (pasada previa).",
+  "fuentes": [
+   "https://baseline-tx.com/",
+   "https://mtec-sc.org/life-sciences/baseline-bioscience"
+  ]
+ },
+ {
+  "n": "Electroducer",
+  "match": "sure",
+  "w": "https://www.electroducer.io/",
+  "w_src": "https://www.electroducer.io/",
+  "y": "2018",
+  "y_src": "https://www.electroducer.io/electroducer-medical-devices-company/",
+  "fos": [
+   {
+    "n": "Benjamin Faurie",
+    "role": "fundador, presidente y director general",
+    "src": "https://www.industrie-mag.com/article29879.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda inicial",
+    "a": "un million d'euros",
+    "d": "2018",
+    "src": "https://www.industrie-mag.com/article29879.html"
+   },
+   {
+    "r": "Ronda (inversores privados y actores públicos)",
+    "a": "3 millions d'euros",
+    "d": "2021",
+    "src": "https://www.industrie-mag.com/article29879.html"
+   }
+  ],
+  "notes": "Electroducer (Meylan/Grenoble): Electroducer Sleeve, dispositivo de estimulación directa por guía (DWP) para TAVI/ICP, que encaja con 'Safer, Easier, Cheaper Pacing Devices'. Estudio first-in-human con 60 pacientes (EuroIntervention 2023). ISO 13485 certificado por TÜV SÜD en enero de 2021; laureado i-Lab de Bpifrance en 2019 (importe no indicado). Ronda de 3 M€ anunciada en junio/julio de 2021 (Industrie Mag publicada en julio de 2021; nota de prensa de 23/06/2021). En 2021 se esperaba el marcado CE y la FDA para 2022; no se encontró confirmación de que se obtuvieran ('awaits CE and FDA' en X), por lo que se omite 'mk'. Sin LinkedIn personales en la web.",
+  "fuentes": [
+   "https://www.electroducer.io/",
+   "https://www.electroducer.io/electroducer-medical-devices-company/",
+   "https://www.industrie-mag.com/article29879.html",
+   "https://ala.associates/wp-content/uploads/2021/06/20210623_Electroducer_Pilot-study-results-fundraising_VDEF_FR-2.pdf",
+   "https://eurointervention.pcronline.com/article/a-direct-wire-pacing-device-for-transcatheter-heart-valve-and-coronary-interventions-a-first-in-human-multicentre-study-of-the-electroducer-sleeve",
+   "https://www.annuaire-startups.pro/electroducer/"
+  ]
+ },
+ {
+  "n": "Inn’Pulse",
+  "match": "sure",
+  "w": "https://www.inn-pulse.com/",
+  "w_src": "https://www.inn-pulse.com/",
+  "y": "2023",
+  "y_src": "https://www.lejournaldesentreprises.com/breve/avec-son-defibrillateur-miniature-innpulse-remporte-le-prix-sante-entrepreneurs-dharmonie-mutuelle-2107295",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.inn-pulse.com/",
+  "mk_note": "desfibrilador de bolsillo 'disponible en 2027'",
+  "notes": "INN'PULSE SAS (Grasse, RCS Cannes 948 203 179): desfibrilador externo de bolsillo (300 g, 160 J) conectado a una app. Año: Le Journal des Entreprises 'deeptech fondée en 2023'; el Annuaire des Entreprises (buscador) da creación el 1/1/2023. La web solo da nombres de pila (Guillaume, CEO; Pierre-Henri, presidente; Yves, VP comercial), sin decir quién es fundador: no se incluyen. Premio Santé Entrepreneurs de Harmonie Mutuelle. Sin rondas cerradas verificables.",
+  "fuentes": [
+   "https://www.inn-pulse.com/",
+   "https://www.inn-pulse.com/en",
+   "https://www.lejournaldesentreprises.com/breve/avec-son-defibrillateur-miniature-innpulse-remporte-le-prix-sante-entrepreneurs-dharmonie-mutuelle-2107295",
+   "https://annuaire-entreprises.data.gouv.fr/entreprise/inn-pulse-948203179",
+   "https://tribuca.net/numerique_135998293-le-defibrillateur-qui-tient-dans-la-poche-c-est-pour-bientot/",
+   "https://s2xpeed.com/Startups/inn-pulse/"
+  ]
+ },
+ {
+  "n": "Teleph0s",
+  "match": "sure",
+  "w": "https://teleph0s.com/",
+  "w_src": "https://teleph0s.com/",
+  "fos": [],
+  "fin": [],
+  "notes": "Identidad por nombre idéntico (con cero) y pitch: teleph0s.com = 'Telephōs Intelligence – Clinical Assessment Platform'. HealthTech Alpha la describe como herramienta de evaluación clínica que reduce la variabilidad entre evaluadores y el efecto placebo en ensayos del SNC. La web es JS y dio HTTP 500, y HealthTech Alpha 503, así que la descripción sale de los fragmentos del buscador. Malta no confirmado en ninguna fuente. Ioannis Tarnanas figura como CEO solo en LinkedIn/SignalHire: no se incluye. Homónimo sin relación: telephos.ai (Delaware).",
+  "fuentes": [
+   "https://teleph0s.com/",
+   "https://www.healthtechalpha.com/venture/telephos-inteligence",
+   "https://app.telephos.ai/login"
+  ]
+ },
+ {
+  "n": "Flavii Therapeutics",
+  "match": "sure",
+  "w": "https://flaviitherapeutics.com/",
+  "w_src": "https://flaviitherapeutics.com/",
+  "y": "2025",
+  "y_src": "https://flaviitherapeutics.com/",
+  "fos": [
+   {
+    "n": "Aina Bellver Sanchis",
+    "role": "cofundadora, consejera y CSO",
+    "src": "https://flaviitherapeutics.com/",
+    "li": "https://www.linkedin.com/in/aina-bellver-sanchis-982805176/",
+    "li_src": "https://flaviitherapeutics.com/"
+   },
+   {
+    "n": "Christian Griñán Ferré",
+    "role": "cofundador, asesor científico y consejero",
+    "src": "https://flaviitherapeutics.com/",
+    "li": "https://www.linkedin.com/in/christian-gri%C3%B1%C3%A1n-ferr%C3%A9-81306417/",
+    "li_src": "https://flaviitherapeutics.com/"
+   },
+   {
+    "n": "Ariadna Boloix Amenós",
+    "role": "cofundadora, consejera y CEO",
+    "src": "https://flaviitherapeutics.com/",
+    "li": "https://www.linkedin.com/in/ariadna-boloix-510848187/",
+    "li_src": "https://flaviitherapeutics.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda liderada por Grow Venture Partners (con ICF y WA4STEAM)",
+    "a": "€843,000",
+    "d": "2026-10",
+    "src": "https://www.fbg.ub.edu/en/news/ub-spin-off-flavii-therapeutics-raises-nearly-e1-million-to-develop-new-therapies-for-neurological-disorders/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://flaviitherapeutics.com/science/",
+  "mk_note": "preclínico (FLAV-27, inhibidor de G9a)",
+  "notes": "Discrepancia de país: el lote dice Francia, pero Flavii Therapeutics S.L. es una spin-off de la Universidad de Barcelona (España), 'founded in October 2025'. Coinciden el nombre exacto y el pitch (terapias epigenéticas para el SNC). Ronda de 843.000 € anunciada el 14-10-2026 (FBG-UB; también en Dealroom).",
+  "fuentes": [
+   "https://flaviitherapeutics.com/",
+   "https://flaviitherapeutics.com/science/",
+   "https://www.fbg.ub.edu/en/news/ub-spin-off-flavii-therapeutics-raises-nearly-e1-million-to-develop-new-therapies-for-neurological-disorders/",
+   "https://dealroom.co/news/162849-flavii-therapeutics-raises-843-000-for-neurological-disease-therapies/",
+   "https://www.neurociencies.ub.edu/flavii-therapeutics-a-new-spin-off-developing-epigenetic-therapies-against-alzheimers-disease-from-ubneuro-researchers/"
+  ]
+ },
+ {
+  "n": "Time is Brain",
+  "match": "sure",
+  "w": "https://www.tibtimeisbrain.com/",
+  "w_src": "https://www.tibtimeisbrain.com/es/about-tib/",
+  "y": "2020",
+  "y_src": "https://www.tibtimeisbrain.com/es/about-tib/",
+  "fos": [
+   {
+    "n": "Alicia Martínez (Martínez-Piñeiro)",
+    "role": "cofundadora y CEO",
+    "src": "https://www.tibtimeisbrain.com/es/about-tib/"
+   },
+   {
+    "n": "Antoni Dávalos",
+    "role": "cofundador (LCSO)",
+    "src": "https://www.tibtimeisbrain.com/es/about-tib/"
+   },
+   {
+    "n": "Jaume Coll",
+    "role": "cofundador",
+    "src": "https://www.tibtimeisbrain.com/es/about-tib/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Pre-Serie A",
+    "a": "€3 million",
+    "d": "2026-07",
+    "src": "https://www.tibtimeisbrain.com/time-is-brain-secures-e3-million-and-achieves-ce-mdr-approval-to-accelerate-the-adoption-of-real-time-stroke-intelligence-across-europe/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.tibtimeisbrain.com/time-is-brain-secures-e3-million-and-achieves-ce-mdr-approval-to-accelerate-the-adoption-of-real-time-stroke-intelligence-across-europe/",
+  "mk_note": "BraiN20 con marcado CE/MDR (julio 2026); despliegue europeo previsto",
+  "notes": "Spin-off del Instituto Germans Trias i Pujol (Badalona), fundada en 2020: BraiN20, diadema portátil de monitorización neurológica en tiempo real para el ictus. La ronda Pre-Serie A de 3 M€ (sobresuscrita) y el marcado CE/MDR se anunciaron el 10/07/2026. Ganó EIT Health Catapult 2023 (premio de 40.000 €, Forbes/EIT Health; no es una ronda). Tiene una campaña en Capital Cell (importe no leído). Sin LinkedIn personales en la web.",
+  "fuentes": [
+   "https://www.tibtimeisbrain.com/",
+   "https://www.tibtimeisbrain.com/es/about-tib/",
+   "https://www.tibtimeisbrain.com/time-is-brain-secures-e3-million-and-achieves-ce-mdr-approval-to-accelerate-the-adoption-of-real-time-stroke-intelligence-across-europe/",
+   "https://barcelonahealthhub.com/en/news/time-is-brain-oversubscribes-a-e3-million-funding-round-and-obtains-ce-mdr-approval-to-accelerate-the-adoption-of-real-time-stroke-intelligence-in-europe/",
+   "https://forbes.es/ultima-hora/299749/la-startup-espanola-time-is-brain-gana-la-competicion-europea-eit-health-catapult/",
+   "https://capitalcell.com/en/campaign/timeisbrain/"
+  ]
+ },
+ {
+  "n": "Akrivision",
+  "match": "sure",
+  "w": "https://www.akrivisiontech.com/",
+  "w_src": "https://www.akrivisiontech.com/",
+  "y": "2022",
+  "y_src": "https://www.akrivisiontech.com/",
+  "fos": [
+   {
+    "n": "Philippe Daull",
+    "role": "cofundador",
+    "src": "https://www.akrivisiontech.com/",
+    "li": "https://www.linkedin.com/in/philippe-daull-41007ba/",
+    "li_src": "https://www.akrivisiontech.com/"
+   },
+   {
+    "n": "Pierre Roy",
+    "role": "cofundador",
+    "src": "https://www.akrivisiontech.com/",
+    "li": "https://www.linkedin.com/in/pierre-roy-1423704",
+    "li_src": "https://www.akrivisiontech.com/"
+   }
+  ],
+  "fin": [],
+  "notes": "Akrivision Technologies SAS (Truchtersheim, Francia): dispensador de colirio multidosis para aplicarlo con la cabeza erguida (patente WO2023135376A1). La web dice 'startup created in 2022'. Estudios de usabilidad presentados en ARVO 2023; sin evidencia de comercialización ni de rondas cerradas.",
+  "fuentes": [
+   "https://www.akrivisiontech.com/",
+   "https://www.ondrugdelivery.com/companies/akrivision-technologies/",
+   "https://downloads.regulations.gov/FDA-2023-D-4177-0030/attachment_1.pdf",
+   "https://patents.google.com/patent/WO2023135376A1/fr"
+  ]
+ },
+ {
+  "n": "CleanOS",
+  "match": "sure",
+  "w": "https://www.thecleanos.com/",
+  "w_src": "https://www.thecleanos.com/",
+  "y": "2024",
+  "y_src": "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/",
+  "fos": [
+   {
+    "n": "Giovanni Tuccari",
+    "role": "cofundador y CEO",
+    "src": "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/"
+   },
+   {
+    "n": "Pietro Pastore",
+    "role": "cofundador; CMO/CMedO (dentista)",
+    "src": "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/"
+   },
+   {
+    "n": "Francesco Anzalone",
+    "role": "cofundador y CTO",
+    "src": "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/",
+  "mk_note": "Smartbrush a la venta (≈200 €; suscripción desde nov. 2026); no consta marcado CE como producto sanitario",
+  "notes": "Clean OS S.r.l. (Milán): cepillo eléctrico Smartbrush con cabezal personalizado a partir de un escaneo intraoral. Startup Reporter (26/09/2026): fundada en 2024 por tres amigos y '≈1,8 M€ captados hasta la fecha' (cifra acumulada, no una ronda; no se desglosa). Hizo equity crowdfunding en CrowdFundMe: '330K+' (Born2Invest) y '300mila euro' (01health) con la campaña aún abierta; el importe final no está verificado y no se incluye en 'fin'. Pasó por Techstars; tiene a BlueThink como inversor. La web solo enlaza el LinkedIn de la empresa.",
+  "fuentes": [
+   "https://www.thecleanos.com/",
+   "https://www.thecleanos.com/pages/chi-siamo",
+   "https://www.thecleanos.com/products/smartbrush",
+   "https://www.startupreporter.eu/cleanos-rebuilding-oral-care-italy-hardware/",
+   "https://born2invest.com/articles/clean-os-smartbrush-crowdfunding-campaign/",
+   "https://www.01health.it/tecnologie/igiene-orale-nasce-il-primo-spazzolino-elettrico-personalizzato-clean-os/"
+  ]
+ }
+]

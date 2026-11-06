@@ -1,0 +1,764 @@
+[
+ {
+  "n": "Conveyxo",
+  "match": "sure",
+  "w": "https://conveyxo.com/",
+  "w_src": "https://conveyxo.com/our-team",
+  "y": "2019",
+  "y_src": "https://conveyxo.com/our-team",
+  "fos": [],
+  "fin": [],
+  "notes": "Empresa belga (BioPark Charleroi). La web dice 'fundada en 2019' por un equipo de expertos pero no identifica a nadie como fundador (Jean-Paul Prieels, presidente ejecutivo; Frédéric Tonglet, CEO). No se encontraron rondas cerradas con fuente. Filial EXO-Harvest y joint venture XomeXBio (2023) con SomesTech, según su web de noticias.",
+  "fuentes": [
+   "https://conveyxo.com/",
+   "https://conveyxo.com/our-team",
+   "https://conveyxo.com/blogs"
+  ]
+ },
+ {
+  "n": "Phlecs",
+  "match": "sure",
+  "w": "https://www.phlecs.com/",
+  "w_src": "https://www.phlecs.com/",
+  "fos": [
+   {
+    "n": "Willeke Wisse",
+    "role": "cofundadora y directora médica (CMO)",
+    "src": "https://www.phlecs.com/meet-the-team/"
+   },
+   {
+    "n": "David Aubert",
+    "role": "cofundador, CEO y CFO",
+    "src": "https://www.phlecs.com/meet-the-team/"
+   },
+   {
+    "n": "Joost den Hollander",
+    "role": "cofundador y COO",
+    "src": "https://www.phlecs.com/meet-the-team/"
+   },
+   {
+    "n": "Rene Wenmekers",
+    "role": "cofundador, responsable de calidad y regulatorio",
+    "src": "https://www.phlecs.com/meet-the-team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "subvención pública (programa OP-Zuid, a consorcio liderado por Phlecs)",
+    "a": "€1 million",
+    "d": "2025-05",
+    "src": "https://www.phlecs.com/news/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.phlecs.com/news/",
+  "mk_note": "sistema profesional de cuerpo entero disponible en clínicas dermatológicas europeas; dispositivo domiciliario previsto EE. UU. 2027 / Europa 2028",
+  "notes": "Empresa neerlandesa (Vlissingen). Año de fundación no encontrado en fuente válida (CB Insights indica 2019, no verificado). La subvención OP-Zuid de €1M es para un consorcio (Unitron, DermaTeam, CIC y Phlecs). La home indica que la nueva aplicación de balneofototerapia aún no tiene marcado CE. La web solo enlaza el LinkedIn corporativo.",
+  "fuentes": [
+   "https://www.phlecs.com/",
+   "https://www.phlecs.com/meet-the-team/",
+   "https://www.phlecs.com/the-story-behind-phlecs/",
+   "https://www.phlecs.com/news/"
+  ]
+ },
+ {
+  "n": "Moovet",
+  "match": "sure",
+  "w": "https://moovet.it/",
+  "w_src": "https://moovet.it/",
+  "y": "2025",
+  "y_src": "https://moovet.it/chi-siamo/",
+  "fos": [
+   {
+    "n": "Cristina Lecchi",
+    "role": "cofundadora",
+    "src": "https://divas.unimi.it/en/research/research-activities-and-findings/spin/moovet-dxc-srl"
+   },
+   {
+    "n": "Emmanuel Pauze",
+    "role": "cofundador",
+    "src": "https://divas.unimi.it/en/research/research-activities-and-findings/spin/moovet-dxc-srl"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://moovet.it/chi-siamo/",
+  "mk_note": "test veterinario (no producto sanitario humano): lanzamiento comercial de VetVisionDXC MMVD en clínicas en 2025",
+  "notes": "Moovet DXC S.r.l., spin-off de la Università degli Studi di Milano (Lodi); investigación en miRNA desde 2008, sociedad constituida en 2025. CEO: Luiz Gustavo de Matos (no consta como fundador). Premio Seed4Innovation 2024 (sin importe). Sin rondas cerradas con fuente.",
+  "fuentes": [
+   "https://moovet.it/",
+   "https://moovet.it/chi-siamo/",
+   "https://divas.unimi.it/en/research/research-activities-and-findings/spin/moovet-dxc-srl"
+  ]
+ },
+ {
+  "n": "MagiA",
+  "match": "sure",
+  "w": "https://magia-diagnostics.com/",
+  "w_src": "https://mtec-sc.org/life-sciences/magia-diagnostics",
+  "fos": [
+   {
+    "n": "Paul Kauffmann",
+    "role": "fundador y CEO",
+    "src": "https://www.crunchbase.com/person/paul-kauffmann"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ampliación de capital (equity)",
+    "a": "€1.3m",
+    "d": "2020-07",
+    "src": "https://globalventuring.com/university/daily-deal-net-july-15-2020/"
+   }
+  ],
+  "notes": "MagIA Diagnostics (Grenoble, Francia), test multiplex point-of-care VIH/hepatitis B y C/sífilis. La web oficial devuelve 403 y no se pudo abrir: fundador tomado de Crunchbase (resultado de búsqueda, no verificado en la web oficial). Año de fundación: fuentes secundarias apuntan a 2017 (julio o agosto según la fuente), no verificado. Se citan además €1M en 2019 y totales distintos entre agregadores (EU-Startups, VCBacked, CB Insights). Estudio de rendimiento clínico del MagIA H3S en curso (NCT07170748); no se pudo confirmar comercialización.",
+  "fuentes": [
+   "https://mtec-sc.org/life-sciences/magia-diagnostics",
+   "https://globalventuring.com/university/daily-deal-net-july-15-2020/",
+   "https://www.crunchbase.com/person/paul-kauffmann",
+   "https://clinicaltrials.gov/study/NCT07170748",
+   "https://www.benkei.eu/support-offering/deployment_management/magia/"
+  ]
+ },
+ {
+  "n": "ADMIR",
+  "match": "sure",
+  "w": "https://www.admir-analysis.com/",
+  "w_src": "https://www.admir-analysis.com/",
+  "y": "2022",
+  "y_src": "https://www.admir-analysis.com/about-admir-start-up/",
+  "fos": [
+   {
+    "n": "Laurent Duraffourg",
+    "role": "cofundador y CEO",
+    "src": "https://www.admir-analysis.com/about-admir-start-up/",
+    "li": "https://www.linkedin.com/in/laurent-duraffourg-healthcare/",
+    "li_src": "https://www.admir-analysis.com/about-admir-start-up/"
+   },
+   {
+    "n": "Mathieu Dupoy",
+    "role": "cofundador y CTO",
+    "src": "https://www.admir-analysis.com/about-admir-start-up/",
+    "li": "https://www.linkedin.com/in/mathieu-dupoy-biophotonics/",
+    "li_src": "https://www.admir-analysis.com/about-admir-start-up/"
+   },
+   {
+    "n": "Philippe Andreucci",
+    "role": "cofundador y presidente",
+    "src": "https://www.admir-analysis.com/about-admir-start-up/",
+    "li": "https://www.linkedin.com/in/philippe-andreucci-776634/",
+    "li_src": "https://www.admir-analysis.com/about-admir-start-up/"
+   }
+  ],
+  "fin": [],
+  "notes": "Spin-off del CEA (Grenoble, Francia); el CEA también indica fundación en 2022. Imagen espectroscópica infrarroja sin marcaje + IA. Sin rondas cerradas con fuente ni evidencia de comercialización.",
+  "fuentes": [
+   "https://www.admir-analysis.com/",
+   "https://www.admir-analysis.com/about-admir-start-up/",
+   "https://www.cea.fr/english/Pages/innovation/start-ups/admir.aspx"
+  ]
+ },
+ {
+  "n": "ArthroSave",
+  "match": "sure",
+  "w": "https://arthrosave.com/",
+  "w_src": "https://arthrosave.com/",
+  "y": "2016",
+  "y_src": "https://siliconcanals.com/arthrosave-bags-2-6m/",
+  "fos": [
+   {
+    "n": "Karianne Lindenhovius",
+    "role": "cofundadora y CEO",
+    "src": "https://siliconcanals.com/arthrosave-bags-2-6m/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ronda de financiación (liderada por Oost NL y Essential Investments)",
+    "a": "€2.6M",
+    "d": "2023-01",
+    "src": "https://siliconcanals.com/arthrosave-bags-2-6m/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://oostnl.nl/en/success-stories/arthrosave",
+  "mk_note": "KneeReviver introducido en 2016; 250 pacientes tratados en Países Bajos; reto pendiente: reembolso por aseguradoras",
+  "notes": "ArthroSave B.V. (Culemborg, Países Bajos), spin-off de UMC Utrecht. La web oficial no indica año ni fundadores; datos de prensa. Agregadores (Tracxn, PitchBook) dan ~$2.77M en total, probablemente la misma ronda convertida a dólares.",
+  "fuentes": [
+   "https://arthrosave.com/",
+   "https://oostnl.nl/en/success-stories/arthrosave",
+   "https://siliconcanals.com/arthrosave-bags-2-6m/"
+  ]
+ },
+ {
+  "n": "Flomics",
+  "match": "sure",
+  "w": "https://www.flomics.com/",
+  "w_src": "https://www.flomics.com/",
+  "y": "2018",
+  "y_src": "https://biotech-spain.com/en/articles/barcelona-based-flomics-biotech-closes-seed-round-of-1-000-000-to-develop-its-multicancer-screening-solution/",
+  "fos": [
+   {
+    "n": "João Curado",
+    "role": "cofundador y CEO",
+    "src": "https://www.flomics.com/about/",
+    "li": "https://www.linkedin.com/in/joaocurado/",
+    "li_src": "https://www.flomics.com/about/"
+   },
+   {
+    "n": "André Guedes",
+    "role": "cofundador y asesor de negocio",
+    "src": "https://www.flomics.com/about/",
+    "li": "https://www.linkedin.com/in/aaguedes/",
+    "li_src": "https://www.flomics.com/about/"
+   },
+   {
+    "n": "Luís Korrodi",
+    "role": "cofundador y asesor de acceso a mercado",
+    "src": "https://www.flomics.com/about/",
+    "li": "https://www.linkedin.com/in/lu%C3%ADs-korrodi-gregório-001a1716/",
+    "li_src": "https://www.flomics.com/about/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "€1.000.000",
+    "d": "2022-03",
+    "src": "https://biotech-spain.com/en/articles/barcelona-based-flomics-biotech-closes-seed-round-of-1-000-000-to-develop-its-multicancer-screening-solution/"
+   },
+   {
+    "r": "crowdequity Capital Cell",
+    "a": "798.502€",
+    "d": "2024-07",
+    "src": "https://capitalcell.com/en/campaign/flomics-2024/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/flomics-2024/",
+  "mk_note": "prototipo/preclínico; entrada en mercado prevista en 2027 (kit de cáncer de colon)",
+  "notes": "Flomics Biotech SL (Barcelona), constituida en octubre de 2018 según la nota de prensa; la web oficial no indica año. Campaña Capital Cell del 18/06/2024 al 12/07/2024 (objetivo 600.000€). Tracxn indica $2.3M y FundedIQ $1.7M en total (agregadores, no verificados).",
+  "fuentes": [
+   "https://www.flomics.com/",
+   "https://www.flomics.com/about/",
+   "https://capitalcell.com/en/campaign/flomics-2024/",
+   "https://biotech-spain.com/en/articles/barcelona-based-flomics-biotech-closes-seed-round-of-1-000-000-to-develop-its-multicancer-screening-solution/"
+  ]
+ },
+ {
+  "n": "Algentech",
+  "match": "sure",
+  "w": "https://www.algentech.com/",
+  "w_src": "https://www.algentech.com/",
+  "fos": [
+   {
+    "n": "Alexander Sorokin",
+    "role": "cofundador, presidente y CEO",
+    "src": "https://www.algentech.com/about-us"
+   },
+   {
+    "n": "Isabelle Malcuit",
+    "role": "cofundadora y directora ejecutiva",
+    "src": "https://www.algentech.com/about-us"
+   }
+  ],
+  "fin": [],
+  "notes": "Algentech SAS (Évry, Genopole, Francia): bioproducción en cloroplastos de plantas. Año de fundación no confirmado en web oficial ni prensa abierta (directorios como AgroPages/MarketScreener citan marzo de 2009, no verificado). Genopole menciona financiación de Scientipôle IDF Capital y apoyo de Bpifrance sin importes. Comparte fundadores científicos con AlgenScribe (mismo lote).",
+  "fuentes": [
+   "https://www.algentech.com/",
+   "https://www.algentech.com/about-us",
+   "https://www.genopole.com/highlights/media-center/press-releases/algentech-molecular-farming-chloroplasts/"
+  ]
+ },
+ {
+  "n": "Sensars",
+  "match": "sure",
+  "w": "https://www.sensars.com/",
+  "w_src": "https://www.sensars.com/",
+  "fos": [
+   {
+    "n": "Francesco M. Petrini",
+    "role": "cofundador y CEO",
+    "src": "https://www.sensars.com/team",
+    "li": "https://www.linkedin.com/in/francesco-maria-petrini-806b4837/",
+    "li_src": "https://www.sensars.com/team"
+   },
+   {
+    "n": "Guy Siman",
+    "role": "cofundador y COO",
+    "src": "https://www.sensars.com/team",
+    "li": "https://www.linkedin.com/in/guy-siman-66bb1b1/",
+    "li_src": "https://www.sensars.com/team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "subvención UE (Fast Track to Innovation / Horizonte)",
+    "a": "3 million EUR",
+    "d": "2019-04",
+    "src": "https://actu.epfl.ch/news/funding-boost-for-sensars-neuroprosthetics"
+   },
+   {
+    "r": "inversión + subvenciones (HTH €350.000, Eurostars €500.000, BMBF €600.000)",
+    "a": "€1.4M",
+    "src": "https://www.sensars.com/newsupdates"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.sensars.com/team",
+  "mk_note": "dispositivo en investigación (uso restringido a investigación)",
+  "notes": "Sensars Neuroprosthetics Sàrl, spin-off de la EPFL (Suiza). Discrepancia: la página de noticias dice €1.4M y la home/Venturelab €1.1M para la misma financiación del producto SENSY (fecha no indicada). El importe de 3M EUR consta en la web de Sensars; la fecha (abril 2019) en EPFL, que dice 'hasta €3m'. EPFL atribuye la dirección a Petrini, Stanisa Raspopovic y Silvestro Micera (Micera figura como asesor en la web). Todd Hauser figura como 'Founding CFO' (no incluido). Año de fundación no encontrado (existía ya en 2015).",
+  "fuentes": [
+   "https://www.sensars.com/",
+   "https://www.sensars.com/team",
+   "https://www.sensars.com/newsupdates",
+   "https://actu.epfl.ch/news/funding-boost-for-sensars-neuroprosthetics",
+   "https://www.venturelab.swiss/Sensars-secures-EUR-11-million-in-funding-to-advance-revolutionary-neuromodulation-technology"
+  ]
+ },
+ {
+  "n": "Open Stent",
+  "match": "sure",
+  "w": "https://www.openstentsolution.com/",
+  "w_src": "https://www.openstentsolution.com/en",
+  "y": "2018",
+  "y_src": "https://capitalcell.com/en/campaign/open-stent-solution/",
+  "fos": [
+   {
+    "n": "Doron Carmi",
+    "role": "fundador y CEO",
+    "src": "https://www.openstentsolution.com/en/team"
+   }
+  ],
+  "fin": [
+   {
+    "r": "crowdequity Capital Cell",
+    "a": "€500k",
+    "d": "2024",
+    "src": "https://capitalcell.com/en/campaign/open-stent-solution/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://capitalcell.com/en/campaign/open-stent-solution/",
+  "mk_note": "preclínico; primer ensayo en humanos previsto en 2026",
+  "notes": "Open Stent Solution (Amiens, Francia), válvula transcatéter Cornelis para mitral/tricúspide. En Capital Cell hay una nueva ronda de €1.5M abierta (no cerrada, no incluida). La web oficial no indica año de fundación.",
+  "fuentes": [
+   "https://www.openstentsolution.com/en",
+   "https://www.openstentsolution.com/en/team",
+   "https://capitalcell.com/en/campaign/open-stent-solution/"
+  ]
+ },
+ {
+  "n": "FreeOx",
+  "match": "sure",
+  "w": "https://freeoxbiotech.com/",
+  "w_src": "https://freeoxbiotech.com/",
+  "fos": [
+   {
+    "n": "Ángel Chamorro",
+    "role": "fundador y asesor científico sénior",
+    "src": "https://freeoxbiotech.com/team/"
+   },
+   {
+    "n": "Carlos Lurigados",
+    "role": "cofundador, controller financiero y consejero",
+    "src": "https://freeoxbiotech.com/team/"
+   },
+   {
+    "n": "Tudor G. Jovin",
+    "role": "cofundador, asesor médico sénior y consejero",
+    "src": "https://freeoxbiotech.com/team/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://freeoxbiotech.com/about/",
+  "mk_note": "fármaco en investigación (Ox-01), listo para fase III",
+  "notes": "FreeOx Biotech (Barcelona). Año no confirmado: Tracxn indica 2017 y lo atribuye a 'Angel Honrado', nombre que no aparece en la web oficial. Capital-riesgo.es informó de la apertura de una ronda de €2,5M (no consta cierre); FundedIQ cita un Seed de $1.8M en dic. 2023 (agregador, no verificado).",
+  "fuentes": [
+   "https://freeoxbiotech.com/",
+   "https://freeoxbiotech.com/about/",
+   "https://freeoxbiotech.com/team/",
+   "https://capital-riesgo.es/en/articles/freeox-opens-funding-round-of-2-5-million-to-finance-ischemic-stroke-therapy/"
+  ]
+ },
+ {
+  "n": "AtG",
+  "match": "sure",
+  "w": "https://www.atgtx.com/",
+  "w_src": "https://www.atgtx.com/about/",
+  "fos": [
+   {
+    "n": "Oriol Casanovas",
+    "role": "cofundador y CEO interino",
+    "src": "https://www.atgtx.com/team/",
+    "li": "https://www.linkedin.com/in/oriol-casanovas2/?originalSubdomain=es",
+    "li_src": "https://www.atgtx.com/team/"
+   },
+   {
+    "n": "Gabriela Jiménez",
+    "role": "cofundadora y COO",
+    "src": "https://www.atgtx.com/team/",
+    "li": "https://www.linkedin.com/in/gabrielajimenezvalerio/",
+    "li_src": "https://www.atgtx.com/team/"
+   },
+   {
+    "n": "Bart Huisken",
+    "role": "cofundador, estratega de negocio y finanzas",
+    "src": "https://www.atgtx.com/team/",
+    "li": "https://www.linkedin.com/in/barthuisken/",
+    "li_src": "https://www.atgtx.com/team/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.atgtx.com/about/",
+  "mk_note": "fase preclínica",
+  "notes": "AtG Therapeutics (Barcelona), origen en ICO/IDIBELL. Año no confirmado en web oficial (CB Insights y The Company Check indican 2021). Su web de noticias menciona el nombramiento de Itziar Canamasas como CEO, pero el equipo la lista hoy como presidenta y a Casanovas como CEO interino. Sin rondas cerradas con fuente.",
+  "fuentes": [
+   "https://www.atgtx.com/about/",
+   "https://www.atgtx.com/team/"
+  ]
+ },
+ {
+  "n": "NIB Biotec",
+  "match": "sure",
+  "w": "https://www.nibbiotec.com/",
+  "w_src": "https://www.nibbiotec.com/en/",
+  "y": "2017",
+  "y_src": "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/",
+  "fos": [
+   {
+    "n": "Sergio Occhipinti",
+    "role": "cofundador y CEO",
+    "src": "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/",
+    "li": "https://www.linkedin.com/in/sergio-occhipinti-95469180",
+    "li_src": "https://www.nibbiotec.com/en/team/"
+   },
+   {
+    "n": "Fabio Di Nardo",
+    "role": "cofundador",
+    "src": "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/",
+    "li": "https://www.linkedin.com/in/fabio-di-nardo-a6889182",
+    "li_src": "https://www.nibbiotec.com/en/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "inversión de aceleradora (G-Factor, Fondazione Golinelli)",
+    "a": "no indicado",
+    "d": "2020",
+    "src": "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/"
+   },
+   {
+    "r": "financiación EIT Health",
+    "a": "no indicado",
+    "d": "2022",
+    "src": "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.nibbiotec.com/en/",
+  "mk_note": "ZenPSA-pro no disponible para la venta, solo investigación clínica; estudio para marcado CE próximo",
+  "notes": "Spin-off de la Università di Torino (incubadora 2i3T). La entrevista llama explícitamente cofundador a Di Nardo; Occhipinti se presenta como co-creador de la empresa. Importes de G-Factor y EIT Health no publicados.",
+  "fuentes": [
+   "https://www.nibbiotec.com/en/",
+   "https://www.nibbiotec.com/en/team/",
+   "https://www.innlifes.com/startup/nib-biotech-test-rapido-tumore-prostata/"
+  ]
+ },
+ {
+  "n": "Algenscribe",
+  "match": "sure",
+  "w": "https://www.algenscribe.fr/",
+  "w_src": "https://www.algenscribe.fr/",
+  "y": "2022",
+  "y_src": "https://www.algenscribe.fr/",
+  "fos": [
+   {
+    "n": "Frédéric Zampatti",
+    "role": "cofundador, presidente y CEO",
+    "src": "https://www.algenscribe.fr/"
+   },
+   {
+    "n": "Isabelle Malcuit",
+    "role": "cofundadora científica",
+    "src": "https://www.algenscribe.fr/"
+   },
+   {
+    "n": "Alexander Sorokin",
+    "role": "cofundador científico",
+    "src": "https://www.algenscribe.fr/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ampliación de capital (equity)",
+    "a": "€470,000",
+    "d": "2025-11",
+    "src": "https://www.algenscribe.fr/post/algenscribe-secures-equity-financing-and-signs-collaboration-agreement-on-base-editing"
+   }
+  ],
+  "notes": "AlgenScribe SAS (Niza, Francia), 'fondée fin 2022' según su web; tecnología procedente de Algentech (mismos cofundadores científicos). En enero de 2025 anunció otra refinanciación con socios históricos sin importe visible.",
+  "fuentes": [
+   "https://www.algenscribe.fr/",
+   "https://www.algenscribe.fr/post/algenscribe-secures-equity-financing-and-signs-collaboration-agreement-on-base-editing"
+  ]
+ },
+ {
+  "n": "Clarity",
+  "match": "sure",
+  "w": "https://www.clarity-technologies.com/",
+  "w_src": "https://www.clarity-technologies.com/",
+  "fos": [
+   {
+    "n": "Raphael Certain",
+    "role": "fundador y CEO",
+    "src": "https://www.clarity-technologies.com/about"
+   },
+   {
+    "n": "Carolina Reis",
+    "role": "fundadora y directora científica (CSO)",
+    "src": "https://www.clarity-technologies.com/about"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.clarity-technologies.com/",
+  "mk_note": "OSMOSIS solo en ensayos clínicos, no disponible para la venta",
+  "notes": "Identificada por pitch (estimulación gamma 40 Hz + realidad virtual para Alzheimer), coincidente con su web y con Creative Destruction Lab (cohorte 2025/26). No confundir con ClarityTek (terapia cognitiva VR, EE. UU.). Fuentes secundarias la sitúan entre París y San Francisco y citan un seed en 2024 (~$1.3M), no verificado. Año de fundación no encontrado.",
+  "fuentes": [
+   "https://www.clarity-technologies.com/",
+   "https://www.clarity-technologies.com/about",
+   "https://creativedestructionlab.com/companies/clarity/"
+  ]
+ },
+ {
+  "n": "EVIS Bioscience",
+  "match": "sure",
+  "w": "https://evisbioscience.com/",
+  "w_src": "https://evisbioscience.com/",
+  "y": "2024",
+  "y_src": "https://capitalcell.com/en/campaign/evis-bioscience/",
+  "fos": [
+   {
+    "n": "Tommaso Caselli",
+    "role": "cofundador y CCO",
+    "src": "https://evisbioscience.com/team/",
+    "li": "https://www.linkedin.com/in/tommaso-caselli-0b4988105/",
+    "li_src": "https://evisbioscience.com/team/"
+   },
+   {
+    "n": "Elita Montanari",
+    "role": "cofundadora y CTO",
+    "src": "https://evisbioscience.com/team/",
+    "li": "https://www.linkedin.com/in/elita-montanari-643418a4/",
+    "li_src": "https://evisbioscience.com/team/"
+   },
+   {
+    "n": "Gianfranco Vento",
+    "role": "listado en 'Founders'; CFO y CEO en funciones",
+    "src": "https://evisbioscience.com/team/",
+    "li": "https://www.linkedin.com/in/gianfranco-vento-phd-00162b26",
+    "li_src": "https://evisbioscience.com/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "crowdequity Capital Cell",
+    "a": "701.239€",
+    "d": "2026-02",
+    "src": "https://capitalcell.com/en/campaign/evis-bioscience/"
+   }
+  ],
+  "notes": "EVis Bioscience AG (Schlieren, Suiza), spin-off de ETH Zúrich constituida en junio de 2024 (Capital Cell). Campaña Capital Cell del 20/11/2025 al 20/02/2026 (objetivo 700.000€), completada. Vento aparece bajo 'Founders' pero sin el título de cofundador. Vende kits de investigación (no producto sanitario).",
+  "fuentes": [
+   "https://evisbioscience.com/",
+   "https://evisbioscience.com/team/",
+   "https://capitalcell.com/en/campaign/evis-bioscience/"
+  ]
+ },
+ {
+  "n": "Veinsound",
+  "match": "sure",
+  "w": "https://www.veinsound.com/",
+  "w_src": "https://www.veinsound.com/",
+  "y": "2017",
+  "y_src": "https://www.veinsound.com/company",
+  "fos": [
+   {
+    "n": "Bernard Greillier",
+    "role": "fundador y asesor técnico",
+    "src": "https://www.veinsound.com/company"
+   },
+   {
+    "n": "Thomas Charrel",
+    "role": "cofundador, presidente y CEO",
+    "src": "https://www.veinsound.com/company"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.veinsound.com/",
+  "mk_note": "dispositivo en investigación clínica, no comercializado",
+  "notes": "Año deducido de la frase 'se unió en la creación de la empresa en 2017' (página de empresa). Stéphane Lavallée figura como presidente del consejo (no consta como fundador de Veinsound). Tecnología con el LabTAU INSERM (Francia). Sin rondas cerradas con fuente.",
+  "fuentes": [
+   "https://www.veinsound.com/",
+   "https://www.veinsound.com/company",
+   "https://venousnews.com/veinsound-launches-easy-vein-nt/"
+  ]
+ },
+ {
+  "n": "Oragen Therapeutics",
+  "match": "sure",
+  "y": "2025",
+  "y_src": "https://lyonbiopole.com/en/news/nouveau-membre-oragen-therapeutics",
+  "fos": [
+   {
+    "n": "Henri Pierre",
+    "role": "cofundador y CEO",
+    "src": "https://lyonbiopole.com/en/news/nouveau-membre-oragen-therapeutics"
+   }
+  ],
+  "fin": [
+   {
+    "r": "crowdequity Capital Cell",
+    "a": "717.823€",
+    "d": "2026-04",
+    "src": "https://capitalcell.com/en/campaign/oragen/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://lyonbiopole.com/en/news/nouveau-membre-oragen-therapeutics",
+  "mk_note": "fase preclínica (ORA-251, ARN oral para EII)",
+  "notes": "Sin web oficial localizada. Fecha de creación 31/07/2025 (Lyonbiopôle); sedes en Lyon y Besançon. Campaña Capital Cell del 17/02/2026 al 16/04/2026 (objetivo 600.000€), completada. No confundir con Oragenics (EE. UU.).",
+  "fuentes": [
+   "https://lyonbiopole.com/en/news/nouveau-membre-oragen-therapeutics",
+   "https://capitalcell.com/en/campaign/oragen/"
+  ]
+ },
+ {
+  "n": "Ephion Health",
+  "match": "sure",
+  "w": "https://www.ephion.health/",
+  "w_src": "https://www.ephion.health/",
+  "y": "2021",
+  "y_src": "https://startupshub.catalonia.com/startup/barcelona/ephion-health/5553",
+  "fos": [
+   {
+    "n": "Quique Llaudet",
+    "role": "cofundador y CEO",
+    "src": "https://elreferente.es/startups/ephion-health-revoluciona-los-ensayos-clinicos-y-la-evaluacion-clinica-de-pacientes/",
+    "li": "https://www.linkedin.com/in/enriquellaudet/",
+    "li_src": "https://www.ephion.health/"
+   },
+   {
+    "n": "Mireia Claramunt",
+    "role": "cofundadora y CTO",
+    "src": "https://elreferente.es/startups/ephion-health-revoluciona-los-ensayos-clinicos-y-la-evaluacion-clinica-de-pacientes/",
+    "li": "https://www.linkedin.com/in/mireiaclaramunt/",
+    "li_src": "https://www.ephion.health/"
+   },
+   {
+    "n": "Sebastián Idelsohn",
+    "role": "cofundador y CSO",
+    "src": "https://elreferente.es/startups/ephion-health-revoluciona-los-ensayos-clinicos-y-la-evaluacion-clinica-de-pacientes/",
+    "li": "https://www.linkedin.com/in/sebastian-idelsohn-zielonka/",
+    "li_src": "https://www.ephion.health/"
+   },
+   {
+    "n": "Felip Miralles",
+    "role": "cofundador (consejo asesor; Eurecat)",
+    "src": "https://www.ephion.health/",
+    "li": "https://www.linkedin.com/in/felip-miralles-8640558/",
+    "li_src": "https://www.ephion.health/"
+   }
+  ],
+  "fin": [],
+  "notes": "Spin-off de Eurecat y Hospital Sant Joan de Déu (Barcelona). El Referente (2025) indica 1,5 M€ levantados en total y una ronda puente de 500.000€ en curso (no cerrada), sin desglose por rondas. Agregadores dan cifras distintas (CB Insights ~$1.46M). Plataforma descrita como 'clínicamente validada'; sin evidencia clara de certificación como producto sanitario.",
+  "fuentes": [
+   "https://www.ephion.health/",
+   "https://elreferente.es/startups/ephion-health-revoluciona-los-ensayos-clinicos-y-la-evaluacion-clinica-de-pacientes/",
+   "https://startupshub.catalonia.com/startup/barcelona/ephion-health/5553"
+  ]
+ },
+ {
+  "n": "DiaPee",
+  "match": "sure",
+  "w": "https://diapee.net/",
+  "w_src": "https://diapee.net/",
+  "fos": [
+   {
+    "n": "Sabina Prosen",
+    "role": "cofundadora y CEO",
+    "src": "https://www.startup.si/en-us/startup-map/startups-scaleups/diapee",
+    "li": "https://si.linkedin.com/in/sabina-prosen-56299833",
+    "li_src": "https://diapee.net/"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://diapee.net/",
+  "mk_note": "la web afirma que Dedisol ha desarrollado y comercializado el sistema DiaPee",
+  "notes": "Empresa: DEDISOL d.o.o. (Maribor, Eslovenia); la ficha BioExpert usa el slug 'dedisol'. El Prof. Andraž Stožer (COO) tuvo la idea original según startup.si, pero no consta como fundador. Año de fundación no encontrado. Sin rondas con fuente.",
+  "fuentes": [
+   "https://diapee.net/",
+   "https://www.startup.si/en-us/startup-map/startups-scaleups/diapee"
+  ]
+ },
+ {
+  "n": "Inrobics",
+  "match": "sure",
+  "w": "https://inrobics.com/",
+  "w_src": "https://inrobics.com/",
+  "y": "2020",
+  "y_src": "https://elreferente.es/inversiones/inrobics-obtiene-350000-ronda-liderada-por-grow-vp/",
+  "fos": [
+   {
+    "n": "José Carlos Pulido",
+    "role": "cofundador y CEO",
+    "src": "https://en.inrobics.com/What-is-inrobics/",
+    "li": "https://www.linkedin.com/in/jcpulido/",
+    "li_src": "https://en.inrobics.com/What-is-inrobics/"
+   },
+   {
+    "n": "José Carlos González",
+    "role": "cofundador y CTO",
+    "src": "https://en.inrobics.com/What-is-inrobics/",
+    "li": "https://www.linkedin.com/in/josecargd/",
+    "li_src": "https://en.inrobics.com/What-is-inrobics/"
+   },
+   {
+    "n": "Fernando Fernández",
+    "role": "cofundador y CSO",
+    "src": "https://en.inrobics.com/What-is-inrobics/",
+    "li": "https://www.linkedin.com/in/fernando-fernandez-rebollo/",
+    "li_src": "https://en.inrobics.com/What-is-inrobics/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ronda (liderada por Grow Venture Partners)",
+    "a": "350.000€",
+    "d": "2022",
+    "src": "https://elreferente.es/inversiones/inrobics-obtiene-350000-ronda-liderada-por-grow-vp/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://en.inrobics.com/",
+  "mk_note": "producto sanitario clase I con marcado CE (MDR 2017/745); en uso en más de 20 centros",
+  "notes": "Spin-off de la Universidad Carlos III de Madrid (Leganés). El Referente dice que la pusieron en marcha Pulido y Fernández en 2020; la web lista tres fundadores (incluye a González) y muestra premios desde 2019. Innovaspain menciona financiación Neotec y Enisa sin importes.",
+  "fuentes": [
+   "https://inrobics.com/",
+   "https://en.inrobics.com/",
+   "https://en.inrobics.com/What-is-inrobics/",
+   "https://elreferente.es/inversiones/inrobics-obtiene-350000-ronda-liderada-por-grow-vp/"
+  ]
+ },
+ {
+  "n": "BioExpert Network",
+  "match": "notfound",
+  "notes": "No es una startup: la entrada corresponde a un comunicado de BioExpert Network ('Investment Credits Q3 2024'). No se buscaron datos.",
+  "fuentes": []
+ }
+]

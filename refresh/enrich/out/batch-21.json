@@ -1,0 +1,545 @@
+[
+ {
+  "n": "Conversa Health",
+  "match": "sure",
+  "w": "https://www.conversahealth.com/",
+  "w_src": "https://www.technology-innovators.com/conversa-health/",
+  "y": "2014",
+  "y_src": "https://www.geekwire.com/2020/portland-virtual-care-provider-conversa-raises-12m-investors-bet-big-digital-health-startups/",
+  "fos": [
+   {
+    "n": "West Shell",
+    "role": "cofundador, CEO y presidente",
+    "src": "https://www.technology-innovators.com/conversa-health/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie B",
+    "a": "$12M",
+    "d": "2020-06",
+    "src": "https://www.geekwire.com/2020/portland-virtual-care-provider-conversa-raises-12m-investors-bet-big-digital-health-startups/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.geekwire.com/2020/portland-virtual-care-provider-conversa-raises-12m-investors-bet-big-digital-health-startups/",
+  "mk_note": "plataforma de atención virtual usada por sistemas de salud de EE. UU. (2020)",
+  "notes": "Adquirida por Amwell (cierre 31-08-2021); conversahealth.com redirige hoy a business.amwell.com. Tracxn indica fundación en 2013 por Philip Marshall y West Shell; GeekWire y technology-innovators dicen 2014. TechCrunch (2021-01) informa ampliación de la Serie B a $20M (solo visto en resultado de búsqueda). Año y fundador no confirmables en web oficial (ya no existe).",
+  "fuentes": [
+   "https://www.conversahealth.com/",
+   "https://www.technology-innovators.com/conversa-health/",
+   "https://www.geekwire.com/2020/portland-virtual-care-provider-conversa-raises-12m-investors-bet-big-digital-health-startups/",
+   "https://business.amwell.com/about-us/news/press-releases/2021/amwell-closes-acquisitions-of-silvercloud-health-and-conversa-health",
+   "https://www.businesswire.com/news/home/20200611005501/en/Leading-Virtual-Care-Platform-Conversa-Health-Raises-12-Million-as-COVID-19-Accelerates-the-Need-for-Digital-Health",
+   "https://techcrunch.com/2021/01/19/conversa-health-expands-its-series-b-round-to-20m/",
+   "https://tracxn.com/d/companies/conversa-health/__N4SR3d1eV1nCZwnEmoao4d_XSDObsr9gGxWruKXWjC0"
+  ]
+ },
+ {
+  "n": "AdhereTech",
+  "match": "sure",
+  "w": "https://www.adheretech.com/",
+  "w_src": "https://blog.adheretech.com/",
+  "y": "2011",
+  "y_src": "https://startupintros.com/orgs/adheretech",
+  "fos": [
+   {
+    "n": "Josh Stein",
+    "role": "cofundador y CEO (2014)",
+    "src": "https://mhealthspot.com/2014/07/interview-adheretechs-ceo-cofounder-josh-stein/"
+   },
+   {
+    "n": "Michael Morena",
+    "role": "cofundador",
+    "src": "https://startupintros.com/orgs/adheretech"
+   },
+   {
+    "n": "John Langhauser",
+    "role": "cofundador",
+    "src": "https://www.cnbc.com/make-it/2017/06/05/a-start-up-helping-patients-stay-on-top-of-their-meds.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A",
+    "a": "$1.8M",
+    "d": "2014-07",
+    "src": "https://startupintros.com/orgs/adheretech"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://startupintros.com/orgs/adheretech",
+  "mk_note": "botes inteligentes distribuidos a decenas de miles de pacientes",
+  "notes": "La web oficial devolvió 502 en dos intentos; año y fundadores no confirmados en la web. Startup Intros dice además >$25M de financiación total pero lista una sola ronda de $1.8M (incoherencia interna). Langhauser solo visto en fragmento de CNBC (no se pudo abrir). En 2020 AdhereTech anunció nuevo CEO; Stein pasó a presidente (blog, fragmento).",
+  "fuentes": [
+   "https://www.adheretech.com/",
+   "https://blog.adheretech.com/",
+   "https://startupintros.com/orgs/adheretech",
+   "https://mhealthspot.com/2014/07/interview-adheretechs-ceo-cofounder-josh-stein/",
+   "https://www.cnbc.com/make-it/2017/06/05/a-start-up-helping-patients-stay-on-top-of-their-meds.html",
+   "https://tracxn.com/d/companies/adheretech/__r7UT2wSxI0k7kKHHoI3W-dZBgI5KnVKhzj6AO2lW73M"
+  ]
+ },
+ {
+  "n": "Ride Health",
+  "match": "sure",
+  "w": "https://www.ridehealth.com/",
+  "w_src": "https://www.ridehealth.com/about",
+  "y": "2016",
+  "y_src": "https://www.healthcare-brew.com/stories/2023/05/24/ride-health-s-imran-cronk-wants-to-fill-medical-transportation-gaps",
+  "fos": [
+   {
+    "n": "Imran Cronk",
+    "role": "fundador",
+    "src": "https://news.crunchbase.com/venture/ride-health-raises-6-2m-seed-round-for-healthcare-transportation/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$6.2M",
+    "d": "2020-01",
+    "src": "https://news.crunchbase.com/venture/ride-health-raises-6-2m-seed-round-for-healthcare-transportation/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.ridehealth.com/about",
+  "mk_note": "servicio de coordinación de transporte sanitario en operación (no es producto sanitario)",
+  "notes": "La web no indica año ni fundadores. Healthcare Brew dice que Cronk lo 'cofundó' en 2016; Crunchbase News lo llama 'founder'.",
+  "fuentes": [
+   "https://www.ridehealth.com/about",
+   "https://news.crunchbase.com/venture/ride-health-raises-6-2m-seed-round-for-healthcare-transportation/",
+   "https://www.healthcare-brew.com/stories/2023/05/24/ride-health-s-imran-cronk-wants-to-fill-medical-transportation-gaps",
+   "https://startupintros.com/orgs/ride-health"
+  ]
+ },
+ {
+  "n": "RC21X",
+  "match": "sure",
+  "w": "https://www.rc21x.com/",
+  "w_src": "https://www.rc21x.com/",
+  "mk": true,
+  "mk_src": "https://www.rc21x.com/",
+  "mk_note": "plataforma web de evaluación cognitiva/neuromotora con clientes industriales y sanitarios",
+  "notes": "El pitch (StartUp Health) llama cofundadores a Clarence Carlos y Mark Cavicchia, pero la web solo los presenta como CEO y Chief Digital Officer, sin 'founder'; no se añaden como fundadores. Sin año ni rondas verificables.",
+  "fuentes": [
+   "https://www.rc21x.com/",
+   "https://www.rc21x.com/news",
+   "https://www.newswire.com/news/rc21x-provides-lifetime-brain-performance-monitoring-to-former"
+  ]
+ },
+ {
+  "n": "GuideWell",
+  "match": "sure",
+  "w": "https://www.guidewell.com/",
+  "w_src": "https://www.guidewell.com/",
+  "notes": "No es una startup: GuideWell es el grupo matriz de Florida Blue (aseguradora). La entrada del correo era una convocatoria de soluciones COVID-19, no una empresa a enriquecer.",
+  "fuentes": [
+   "https://www.guidewell.com/",
+   "https://en.wikipedia.org/wiki/GuideWell"
+  ]
+ },
+ {
+  "n": "Sen-Jam",
+  "match": "sure",
+  "w": "https://sen-jam.com/",
+  "w_src": "https://sen-jam.com/about/",
+  "fos": [
+   {
+    "n": "Jacqueline Iversen",
+    "role": "cofundadora y directora clínica",
+    "src": "https://sen-jam.com/about/"
+   },
+   {
+    "n": "Jim Iversen",
+    "role": "cofundador y CEO",
+    "src": "https://sen-jam.com/about/"
+   }
+  ],
+  "notes": "Nombre legal Sen-Jam Pharmaceutical (Huntington, NY). La web no enlaza LinkedIn ni indica año. Tiene campaña en Wefunder y documentos en SEC (no abiertos con éxito); sin rondas confirmadas.",
+  "fuentes": [
+   "https://sen-jam.com/about/",
+   "https://sen-jam.com/",
+   "https://wefunder.com/senjam"
+  ]
+ },
+ {
+  "n": "Henry Health",
+  "match": "sure",
+  "fos": [
+   {
+    "n": "Kevin Dedner",
+    "role": "fundador",
+    "src": "https://newsone.com/3821229/henry-health-black-men-mental-health/"
+   }
+  ],
+  "notes": "Sin web oficial operativa: henry-health.com es hoy un blog ajeno. Según resultados de búsqueda (Medium 'Introducing Hurdle', no abierto) la empresa pasó a llamarse Hurdle; no verificado. Lanzamiento en 2018 según Black Enterprise; sin año de fundación ni rondas confirmadas.",
+  "fuentes": [
+   "https://newsone.com/3821229/henry-health-black-men-mental-health/",
+   "https://www.blackenterprise.com/digital-mental-health-black-men/",
+   "https://henry-health.com/",
+   "https://medium.com/hurdle-co/introducing-hurdle-a1ee507998d9"
+  ]
+ },
+ {
+  "n": "SOLVE Health Tech",
+  "match": "sure",
+  "w": "https://solvehealthtech.ucsf.edu/",
+  "w_src": "https://solvehealthtech.ucsf.edu/node/156",
+  "notes": "No es una startup: es una aceleradora/programa de UCSF para tecnología sanitaria orientada a pacientes de Medicaid (cofundada en 2019 por Courtney Lyles y Urmimala Sarkar según UCSF, página no abierta). La entrada del correo era una convocatoria.",
+  "fuentes": [
+   "https://solvehealthtech.ucsf.edu/node/156",
+   "https://precisionmedicine.ucsf.edu/node/19586"
+  ]
+ },
+ {
+  "n": "Kolathera",
+  "match": "sure",
+  "w": "https://www.kolathera.com/",
+  "w_src": "https://www.kolathera.com/",
+  "y": "2026",
+  "y_src": "https://www.kolathera.com/about-us/",
+  "fos": [
+   {
+    "n": "Jean-Yves Bonnefoy",
+    "role": "presidente, CEO y fundador",
+    "src": "https://www.kolathera.com/about-us/",
+    "li": "https://www.linkedin.com/in/jean-yves-bonnefoy-7419342/",
+    "li_src": "https://www.kolathera.com/about-us/"
+   },
+   {
+    "n": "Guillaume Mabilleau",
+    "role": "CSO y fundador",
+    "src": "https://www.kolathera.com/about-us/",
+    "li": "https://www.linkedin.com/in/guillaume-mabilleau-302077105/",
+    "li_src": "https://www.kolathera.com/about-us/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.kolathera.com/",
+  "mk_note": "terapia en desarrollo para osteogénesis imperfecta",
+  "fuentes": [
+   "https://www.kolathera.com/",
+   "https://www.kolathera.com/about-us/"
+  ]
+ },
+ {
+  "n": "MediVIE Tech",
+  "match": "sure",
+  "w": "https://www.medivietech.com/",
+  "w_src": "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623",
+  "mk": false,
+  "mk_src": "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623",
+  "mk_note": "wearable PULSAR en certificación (MDR clase IIa), sin ventas aún",
+  "notes": "La web oficial carga sin texto (JS). La ficha VivaTech enumera FC, SpO2, frecuencia respiratoria y tendencias de presión arterial (no cinco signos explícitos). PitchBook (resultado de búsqueda, no abierto) indica fundación 2023 y ~$228K de financiación no dilutiva: no confirmado.",
+  "fuentes": [
+   "https://www.medivietech.com/",
+   "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623"
+  ]
+ },
+ {
+  "n": "Golden Gait",
+  "match": "sure",
+  "w": "https://goldengaitbiotech.com/",
+  "w_src": "https://goldengaitbiotech.com/",
+  "fos": [
+   {
+    "n": "Jascha Blobel",
+    "role": "fundador y CEO",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "n": "Antonio Oliviero",
+    "role": "fundador y director médico",
+    "src": "https://goldengaitbiotech.com/"
+   },
+   {
+    "n": "José Javier Muruzábal Gorri",
+    "role": "fundador y director de desarrollo farmacéutico",
+    "src": "https://goldengaitbiotech.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://goldengaitbiotech.com/",
+  "mk_note": "fármaco GGB-1 en fase clínica (IMPD presentado 2026-08)",
+  "notes": "Nombre completo Golden Gait Biotech (Gipuzkoa). La web cita ayudas públicas (Hazitek, Fast Track SPRI/FEDER 2026) sin importes. Village.ai indica fundación 2024 (no verificado).",
+  "fuentes": [
+   "https://goldengaitbiotech.com/",
+   "https://basque.science/golden-gait-helps-parkinsons-patients-improve-mobility/"
+  ]
+ },
+ {
+  "n": "OncoRNA",
+  "match": "sure",
+  "w": "https://oncorna-omics.com/",
+  "w_src": "https://oncorna-omics.com/",
+  "y": "2023",
+  "y_src": "https://tracxn.com/d/companies/oncorna/__oa0SjAeG4JhrbasrVxbktfpm1wZzxBcsVGJHFMEYVUE",
+  "fos": [
+   {
+    "n": "Jean-Pol Detiffe",
+    "role": "cofundador",
+    "src": "https://tracxn.com/d/companies/oncorna/__oa0SjAeG4JhrbasrVxbktfpm1wZzxBcsVGJHFMEYVUE"
+   },
+   {
+    "n": "Christophe Van Huffel",
+    "role": "cofundador y CSO",
+    "src": "https://hub-xchange.com/experts/christophe-van-huffel"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://oncorna-omics.com/",
+  "mk_note": "preclínico; fase 1 prevista Q3–Q4 2027",
+  "notes": "oncorna.eu redirige a oncorna-omics.com (Bélgica). La web solo dice que el proyecto 'nació de una convicción compartida' por ambos, sin la palabra fundador. The Org la describe como filial de OncoDNA SA. Año solo de Tracxn (resultado de búsqueda).",
+  "fuentes": [
+   "https://oncorna.eu/",
+   "https://oncorna-omics.com/",
+   "https://tracxn.com/d/companies/oncorna/__oa0SjAeG4JhrbasrVxbktfpm1wZzxBcsVGJHFMEYVUE",
+   "https://hub-xchange.com/experts/christophe-van-huffel",
+   "https://theorg.com/org/oncorna"
+  ]
+ },
+ {
+  "n": "Smartery",
+  "match": "sure",
+  "w": "https://www.smartery.fr/",
+  "w_src": "https://www.smartery.fr/",
+  "y": "2023",
+  "y_src": "https://www.pulsalys.fr/startup/smartery",
+  "fos": [
+   {
+    "n": "Benoit Cosset",
+    "role": "fundador y CEO",
+    "src": "https://www.smartery.fr/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.pulsalys.fr/startup/smartery",
+  "mk_note": "endoprótesis en fase preclínica (design freeze alcanzado)",
+  "notes": "Fundada en octubre de 2023 (Pulsalys); laureada i-Lab 2025 según Pulsalys, sin importe confirmado. Una presentación no datada menciona objetivo de levantar 3 M€; no hay ronda cerrada confirmada.",
+  "fuentes": [
+   "https://www.smartery.fr/",
+   "https://www.pulsalys.fr/startup/smartery",
+   "https://lyonbiopole.com/en/news/nouveau-membre-smartery"
+  ]
+ },
+ {
+  "n": "Neocor",
+  "match": "sure",
+  "w": "https://neocor.fr/",
+  "w_src": "https://neocor.fr/",
+  "y": "2023",
+  "y_src": "https://madeinmarseille.net/actualite/189431-la-biotech-neocor-therapeutics-innove-pour-reparer-le-coeur/",
+  "fos": [
+   {
+    "n": "Matthieu Metz",
+    "role": "CEO y fundador",
+    "src": "https://neocor.fr/"
+   },
+   {
+    "n": "Francesca Rochais",
+    "role": "CSO y fundadora",
+    "src": "https://neocor.fr/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "subvención pública (i-Lab 2025)",
+    "a": "370K€",
+    "d": "2025-10",
+    "src": "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/",
+  "mk_note": "terapia génica preclínica; fase I/II prevista 2027",
+  "notes": "Nombre completo Neocor Therapeutics (Marseille). La web no indica año; prensa: 'fondée fin 2023'. Busca 7,5 M€ (Made in Marseille).",
+  "fuentes": [
+   "https://neocor.fr/",
+   "https://madeinmarseille.net/actualite/189431-la-biotech-neocor-therapeutics-innove-pour-reparer-le-coeur/",
+   "https://www.eurobiomed.org/en/actualites/neocor-therapeutics-laureate-du-concours-i-lab-2025-avec-sa-therapie-genique-de-regeneration-cardiaque/"
+  ]
+ },
+ {
+  "n": "Aceso Tx",
+  "match": "sure",
+  "w": "https://www.aceso-therapeutics.com/",
+  "w_src": "https://www.aceso-therapeutics.com/",
+  "fos": [
+   {
+    "n": "Thomas Tran",
+    "role": "fundador y CEO",
+    "src": "https://www.aceso-therapeutics.com/leadership/"
+   },
+   {
+    "n": "Magali Taulan-Cadars",
+    "role": "cofundadora y CSO",
+    "src": "https://www.aceso-therapeutics.com/leadership/"
+   },
+   {
+    "n": "Prisca Boisguerin",
+    "role": "cofundadora y CTO",
+    "src": "https://www.aceso-therapeutics.com/leadership/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.aceso-therapeutics.com/",
+  "mk_note": "preclínico (estudios IND-enabling), CTA prevista 2027",
+  "notes": "Nombre completo Aceso Therapeutics (SAS con sede en Montpellier según registro). La web dice 'más de 1,5 M€ ya invertidos' sin detallar rondas. Sin año de fundación confirmado.",
+  "fuentes": [
+   "https://www.aceso-therapeutics.com/",
+   "https://www.aceso-therapeutics.com/leadership/",
+   "https://entreprises.lagazettefrance.fr/entreprise/aceso-therapeutics-941969859"
+  ]
+ },
+ {
+  "n": "nawu",
+  "match": "sure",
+  "w": "https://nawudx.com/",
+  "w_src": "https://nawudx.com/",
+  "y": "2025",
+  "y_src": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/News/startup-nawu-diagnostics-to-detect-respiratory-infections-in-30-minutes.aspx",
+  "fos": [
+   {
+    "n": "Fanny Turlure",
+    "role": "CEO y cofundadora",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/fannyturlure/",
+    "li_src": "https://nawudx.com/"
+   },
+   {
+    "n": "Joao Trabuco",
+    "role": "CTO y cofundador",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/jrctrabuco/",
+    "li_src": "https://nawudx.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/News/startup-nawu-diagnostics-to-detect-respiratory-infections-in-30-minutes.aspx",
+  "mk_note": "prototipo; primer lanzamiento previsto a finales de 2027",
+  "notes": "Nombre completo nawu diagnostics (spin-off CEA-Leti, 'creada a principios de 2025'). CEA indica que el primer mercado es veterinario (ganado) y humano después; la web oficial se orienta a diagnóstico humano.",
+  "fuentes": [
+   "https://nawudx.com/",
+   "https://www.leti-cea.com/cea-tech/leti/english/Pages/What%27s-On/News/startup-nawu-diagnostics-to-detect-respiratory-infections-in-30-minutes.aspx"
+  ]
+ },
+ {
+  "n": "CardioMatrix",
+  "match": "notfound",
+  "notes": "Ficha BioExpert apunta a Cambridge CardioMatrix Ltd; sin web ni resultados fuera de BioExpert (dominios probados no responden).",
+  "fuentes": []
+ },
+ {
+  "n": "Amy",
+  "match": "sure",
+  "w": "https://amycontigo.com/",
+  "w_src": "https://amycontigo.com/",
+  "mk": false,
+  "mk_src": "https://www.europapress.es/epsocial/igualdad/noticia-ceoma-ibh-crean-herramienta-inteligencia-artificial-ayuda-mayores-casa-20251023173217.html",
+  "mk_note": "en fase piloto (2025)",
+  "notes": "Producto Amy de IBH - Inteligencia para el Bienestar Humano (coincide con la ficha BioExpert); la web lo firma '© IBH'. No se han encontrado fundadores ni año en fuentes válidas.",
+  "fuentes": [
+   "https://amycontigo.com/",
+   "https://www.europapress.es/epsocial/igualdad/noticia-ceoma-ibh-crean-herramienta-inteligencia-artificial-ayuda-mayores-casa-20251023173217.html"
+  ]
+ },
+ {
+  "n": "Quiddita",
+  "match": "sure",
+  "w": "https://www.quidditastherapeutics.com/",
+  "w_src": "https://www.quidditastherapeutics.com/",
+  "y": "2022",
+  "y_src": "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/",
+  "fos": [
+   {
+    "n": "François Cherbonneau",
+    "role": "cofundador y CEO",
+    "src": "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/"
+   },
+   {
+    "n": "Aurore Prunevieille",
+    "role": "cofundadora",
+    "src": "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "ampliación de capital (liderada por iXLife Capital)",
+    "a": "€900K",
+    "d": "2025-05",
+    "src": "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/"
+   },
+   {
+    "r": "subvención pública (Win4Company, Valonia)",
+    "a": "€1.72M",
+    "d": "2025-05",
+    "src": "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/"
+   }
+  ],
+  "notes": "Nombre real Quidditas Therapeutics (Lieja, Bélgica), fundada en diciembre de 2022 según su nota de prensa; total anunciado €2.62M. La web solo enlaza la página de empresa en LinkedIn (no perfiles). La página de equipo da 404.",
+  "fuentes": [
+   "https://www.quidditastherapeutics.com/",
+   "https://www.quidditastherapeutics.com/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/",
+   "https://www.eu-startups.com/2025/05/belgian-biotech-startup-quidditas-raises-e2-62-million-for-genome-editing-technology/"
+  ]
+ },
+ {
+  "n": "Tinnitus",
+  "match": "unsure",
+  "notes": "La ficha BioExpert apunta a JTG Solutions S.L.; jtg-solutions.com está 'en construcción' y no hay otras fuentes que confirmen la terapia bimodal para acúfenos.",
+  "fuentes": [
+   "https://www.jtg-solutions.com/"
+  ]
+ },
+ {
+  "n": "CardioDyn",
+  "match": "sure",
+  "w": "https://cardiodyn.com/",
+  "w_src": "https://cardiodyn.com/en/",
+  "y": "2020",
+  "y_src": "https://cardiodyn.com/en/",
+  "mk": false,
+  "mk_src": "https://cardiodyn.com/en/",
+  "mk_note": "dispositivo en desarrollo, buscando socios para certificación",
+  "notes": "Producto CardioDyn de Bypa Medical Solutions (BMS, Dijon), coincide con la ficha BioExpert. La web lista equipo (Bertrand de Brosses CEO, Frédéric Gouze presidente) sin indicar fundadores. Doctrine indica creación el 10-04-2020.",
+  "fuentes": [
+   "https://cardiodyn.com/en/",
+   "https://www.cardiodyn.com/",
+   "https://www.doctrine.fr/e/ENTA29E2488DCD7DE600415"
+  ]
+ },
+ {
+  "n": "Biometriks Health",
+  "match": "sure",
+  "w": "https://biometriks.es/",
+  "w_src": "https://biometriks.es/",
+  "y": "2021",
+  "y_src": "https://www.spri.eus/es/blog/emprendimiento/biometriks-health-desarrolla-dispositivos-de-sensorica-y-monitorizacion-para-el-ambito-sanitario/",
+  "fos": [
+   {
+    "n": "Nagore Fernández",
+    "role": "CEO y fundadora",
+    "src": "https://biometriks.es/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://biometriks.es/",
+  "mk_note": "en validación clínica; marcado CE pendiente (Trivium)",
+  "notes": "Biometriks Health S.L. (BIC Bizkaia Ezkerraldea). La web no indica año; SPRI: creada en 2021. Hasten Ventures entró en el accionariado en sept. 2024 (importe no publicado).",
+  "fuentes": [
+   "https://biometriks.es/",
+   "https://www.spri.eus/es/blog/emprendimiento/biometriks-health-desarrolla-dispositivos-de-sensorica-y-monitorizacion-para-el-ambito-sanitario/"
+  ]
+ },
+ {
+  "n": "MoAskin",
+  "match": "sure",
+  "w": "https://moaskin-therapeutics.com/",
+  "w_src": "https://moaskin-therapeutics.com/",
+  "notes": "MoAskin Therapeutics (spin-off vinculada a UB/IDIBELL según la web). La web lista a Sara Preciado como CEO y a Concepció Soler/Ouldouz Ghashghaei como CSO, sin indicar fundadores. Indica '1.5 millions raised since 2020' sin detallar rondas. No enlaza LinkedIn.",
+  "fuentes": [
+   "https://moaskin-therapeutics.com/"
+  ]
+ }
+]
