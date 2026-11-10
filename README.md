@@ -5,8 +5,7 @@ Web privada de Gon con startups de salud digital, biotech y medtech extraídas d
 
 - **Web (privada, solo Gon):** https://claude.ai/artifact/LxonRPLvJ9aPSsoPrmxm7T
 - **Datos:** `startups-data.json` (misma ruta siempre; la web lo lee como archivo estático)
-- **Repositorio de destino:** `PENDIENTE` — Gon indica `owner/repo` y ruta; hasta entonces la web y el JSON viven en el artifact de arriba.
-  Formato esperado de esta línea cuando se configure: `Repositorio de destino: gonzapico/<repo> (ruta: startups-data.json, rama: main)`.
+- **Repositorio de destino:** gonzapico/radar-startups-salud (ruta: startups-data.json, rama: main)
 
 ## Estructura
 
