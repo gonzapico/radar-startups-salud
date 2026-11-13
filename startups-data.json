@@ -1,12 +1,63 @@
 {
- "generado": "2026-11-06",
+ "generado": "2026-11-13",
  "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026); Referencia: https://ia.gonzapico.com/salud_digital/startups_europe/ (Perplexity, abr 2026)",
- "total_startups": 600,
- "bioexpert": 391,
+ "total_startups": 603,
+ "bioexpert": 394,
  "startup_health": 160,
- "bioexpert_con_ficha_completa": 309,
+ "bioexpert_con_ficha_completa": 312,
  "nota": "Campos: n=nombre, c=pais, s=sectores, st=fase, f=ronda que busca, t=idea/pitch, d=fecha del correo, dg=digital/IA, y=año fundación, fo=fundadores, u=enlace fuente, src=fuente. StartUp Health: nombres por heurística (puede haber ruido residual); faltan empresas mencionadas en formatos antiguos sin patrón claro. Refresco semanal automático (viernes 9:00 Atlantic/Canary): ver README del proyecto startup-radar.",
  "startups": [
+  {
+   "n": "Acacia Labs",
+   "c": "Spain",
+   "s": [
+    "Longevity",
+    "Drug Discovery"
+   ],
+   "st": "Discovery, Idea",
+   "f": "€200,000",
+   "t": "Targeting Senescence for Longevity",
+   "d": "12 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/acacia-labs/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "AIDO",
+   "c": "France",
+   "s": [
+    "Gastroenterology",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€1,000,000",
+   "t": "A Third Hand for Endoscopists",
+   "d": "10 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aido/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Vigor Medical",
+   "c": "Czech Republic",
+   "s": [
+    "Trauma & Surgery",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€3,000,000",
+   "t": "Chest Drainage and Chest Trauma Diagnosis",
+   "d": "9 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/vigor-medical-cz-s-r-o/",
+   "src": "BioExpert"
+  },
   {
    "n": "CleoCare",
    "c": "Portugal",

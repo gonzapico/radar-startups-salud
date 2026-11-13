@@ -21,7 +21,7 @@ import json
 import os
 import shutil
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 
 from common import normalize_name, slug_of
 from validate import validate
@@ -62,6 +62,11 @@ def merge(data, candidates, campaigns):
         if sl and sl not in by_slug:
             by_slug[sl] = s
     added, completed, skipped = [], [], []
+    # Las fichas completas van antes que los avances "Check out X" (y, a igualdad, el correo más antiguo
+    # primero), para que una startup nueva nazca con su nombre, pitch y fecha de ficha.
+    from common import parse_date  # noqa: PLC0415
+    candidates = sorted(candidates, key=lambda c: (0 if c.get("_kind") == "ficha" else 1,
+                                                   (parse_date(c.get("d", "")) or datetime.min.replace(tzinfo=timezone.utc))))
     for cand in candidates:
         cand = strip_private(cand)
         key = normalize_name(cand.get("n", ""))
