@@ -11,11 +11,11 @@ en el mismo orden, incluidas las no encontradas). Nada más: no toques `startups
    y el sector del lote. Nombres cortos o genéricos (Amy, Samira, Iguana, Tinnitus, VitalSigns…) tienen homónimos:
    si no puedes confirmarlo con dos señales (p. ej. pitch + país, o pitch + nombre de fundador que aparece en la
    ficha BioExpert), marca `match: "unsure"` y no rellenes datos. Si no hay rastro, `match: "notfound"`.
-   Herramientas: para LOCALIZAR usa primero `python3 /home/user/startup-radar/pipeline/search.py "consulta"`
+   Herramientas: para LOCALIZAR usa primero `python3 /home/user/radar-startups-salud/pipeline/search.py "consulta"`
    desde Bash (buscador vía proxy, sin cupo); `WebSearch` tiene un cupo compartido de 200 por turno entre todos
    los agentes, resérvalo para cuando search.py no dé nada. Consulta típica: nombre + palabras del pitch, y
    añade país o sector si hay homónimos. Para ABRIR
-   páginas usa SIEMPRE, desde Bash, `python3 /home/user/startup-radar/pipeline/fetch.py URL` (la herramienta
+   páginas usa SIEMPRE, desde Bash, `python3 /home/user/radar-startups-salud/pipeline/fetch.py URL` (la herramienta
    WebFetch está bloqueada en este entorno; `fetch.py` sale por el proxy y devuelve el texto de la página).
    Las fichas de BioExpert (`u`) exigen login y no se pueden leer: no las abras. Abre como mínimo la web
    oficial, incluida su página de equipo/about con `--links linkedin` para ver si enlaza perfiles de LinkedIn.
@@ -49,7 +49,7 @@ en el mismo orden, incluidas las no encontradas). Nada más: no toques `startups
 - No inventes, no deduzcas, no redondees: copia importes y años tal como aparecen.
 - Fuentes válidas: web oficial, ficha BioExpert/Capital Cell, Crunchbase público, Dealroom, registros públicos,
   prensa y notas de prensa, webs de inversores/aceleradoras. No uses LinkedIn como fuente de nada.
-- No uses WebFetch (bloqueado): usa `python3 /home/user/startup-radar/pipeline/fetch.py URL [--links linkedin]`.
+- No uses WebFetch (bloqueado): usa `python3 /home/user/radar-startups-salud/pipeline/fetch.py URL [--links linkedin]`.
   Si una URL falla, prueba `WebSearch` con el nombre; si sigue sin haber datos, déjalo en blanco.
 - Un dato que solo aparece en un resultado de búsqueda sin haber abierto la página es válido si la URL es de
   una fuente admitida; pero el año, los fundadores y el mercado deben confirmarse abriendo la web oficial o la
