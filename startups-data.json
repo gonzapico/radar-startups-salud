@@ -1,12 +1,97 @@
 {
- "generado": "2026-11-13",
+ "generado": "2026-11-20",
  "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026); Referencia: https://ia.gonzapico.com/salud_digital/startups_europe/ (Perplexity, abr 2026)",
- "total_startups": 603,
- "bioexpert": 394,
+ "total_startups": 608,
+ "bioexpert": 399,
  "startup_health": 160,
- "bioexpert_con_ficha_completa": 312,
+ "bioexpert_con_ficha_completa": 317,
  "nota": "Campos: n=nombre, c=pais, s=sectores, st=fase, f=ronda que busca, t=idea/pitch, d=fecha del correo, dg=digital/IA, y=año fundación, fo=fundadores, u=enlace fuente, src=fuente. StartUp Health: nombres por heurística (puede haber ruido residual); faltan empresas mencionadas en formatos antiguos sin patrón claro. Refresco semanal automático (viernes 9:00 Atlantic/Canary): ver README del proyecto startup-radar.",
  "startups": [
+  {
+   "n": "JSN Biomedicals",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€6,000,000",
+   "t": "Unlocking durable responses in solid tumours",
+   "d": "19 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/jsn-biomedicals/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Ubitelcare",
+   "c": "Spain",
+   "s": [
+    "Cardiology",
+    "Digital Health"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€400,000",
+   "t": "The platform to reduce cardiac deaths?",
+   "d": "18 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ubitelcare/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Salute360",
+   "c": "Italy",
+   "s": [
+    "Healthcare Administration",
+    "AI"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1,500,000",
+   "t": "Can the fragmented healthcare journey be fixed?",
+   "d": "17 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/salute360/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Aphea Tech",
+   "c": "France",
+   "s": [
+    "Obstetrics",
+    "Medical Devices"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€500,000",
+   "t": "Intelligent Fetal Monitoring to Prevent Fetal Brain Injury",
+   "d": "16 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/aphea-tech/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "RI Medical",
+   "c": "Spain",
+   "s": [
+    "Urology",
+    "Medical Devices"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€250,000",
+   "t": "Objective, quantifiable prostate screening",
+   "d": "13 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/ri-medical/",
+   "src": "BioExpert"
+  },
   {
    "n": "Acacia Labs",
    "c": "Spain",
@@ -25075,6 +25160,14 @@
   }
  ],
  "campanias_capital_cell": [
+  {
+   "n": "Amadix",
+   "d": "19 Nov 2026",
+   "f": "Ronda de 42 M€, tramo actual 12 M€ (cierre previsto en noviembre); 9,89 € por participación; EIC Fund 15 M€",
+   "t": "PreveCol, test sanguíneo de detección precoz del cáncer colorrectal (designación FDA Breakthrough Device, dic 2023); acuerdo de distribución en 8 países europeos y estudio pivotal en EE. UU.",
+   "dg": true,
+   "u": ""
+  },
   {
    "n": "Nanogrow",
    "d": "5 nov",

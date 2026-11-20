@@ -12,7 +12,9 @@ import sys
 
 from common import fmt_date, guess_digital, strip_links
 
-SUBJECT = re.compile(r"nueva oportunidad de inversi[oó]n en\s+(.+?)\s*$", re.IGNORECASE)
+SUBJECT = re.compile(
+    r"(?:nueva oportunidad de inversi[oó]n en|oportunidad de inversi[oó]n(?: exclusiva)? en|nueva ronda(?: de)?)\s+"
+    r"(.+?)\s*(?:/.*)?$", re.IGNORECASE)
 OBJETIVO = re.compile(r"\*\s*Objetivo:\s*([^\n]+)")
 MINIMO = re.compile(r"\*\s*Inversi[oó]n m[ií]nima:\s*([^\n]+)")
 CAMPAIGN_URL = re.compile(r"https://capitalcell\.com/(?:en/)?campaign/[a-z0-9-]+/?")
@@ -29,7 +31,7 @@ def parse_message(msg):
     text = strip_links(body)
     # primer párrafo tras el saludo
     pitch = ""
-    mm = re.search(r"Hola [^\n]*,\s*\n+([^\n]+)", text)
+    mm = re.search(r"(?:Hola [^\n]*|Estimad[oa]s [^\n]*),\s*\n+([^\n]+)", text)
     if mm:
         first = mm.group(1).strip()
         pitch = re.split(r"(?<=[.!?])\s", first)[0].strip()
