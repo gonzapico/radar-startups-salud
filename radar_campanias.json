@@ -1,0 +1,85 @@
+{
+ "generado": "2026-11-27",
+ "campanias": [
+  {
+   "id": "amadix",
+   "nombre": "Amadix",
+   "fecha": "19 Nov 2026",
+   "ronda": "Ronda de 42 M€, tramo actual 12 M€ (cierre previsto en noviembre); 9,89 € por participación; EIC Fund 15 M€",
+   "resumen": "PreveCol, test sanguíneo de detección precoz del cáncer colorrectal (designación FDA Breakthrough Device, dic 2023); acuerdo de distribución en 8 países europeos y estudio pivotal en EE. UU.",
+   "digital": "sí",
+   "enlace": "https://capitalcell.com/campaign/amadix-preemption/",
+   "fuentes": "Capital Cell · 19 Nov 2026"
+  },
+  {
+   "id": "nanogrow",
+   "nombre": "Nanogrow",
+   "fecha": "5 nov",
+   "ronda": "3,25 M€",
+   "resumen": "Inmunoterapia contra tumores sólidos con nanobodies (preclínico → ensayos)",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 5 nov"
+  },
+  {
+   "id": "e-mirgency",
+   "nombre": "e-miRgency",
+   "fecha": "27 oct",
+   "ronda": "",
+   "resumen": "Detección de microARN sin amplificación (CNRS / Paris-Saclay, 10 años de investigación)",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 27 oct"
+  },
+  {
+   "id": "fetalife-technologies",
+   "nombre": "fetaLife Technologies",
+   "fecha": "15 y 21 sep",
+   "ronda": "Objetivo 1.000.000 €, mínimo 1.500 €",
+   "resumen": "Placenta artificial para prematuros extremos",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 15 y 21 sep"
+  },
+  {
+   "id": "vrain-medical",
+   "nombre": "VRAIn Medical",
+   "fecha": "14 y 18 sep",
+   "ronda": "",
+   "resumen": "Gemelos inmersivos 3D a partir de resonancias y TAC para traumatólogos",
+   "digital": "sí",
+   "enlace": "",
+   "fuentes": "Capital Cell · 14 y 18 sep"
+  },
+  {
+   "id": "lucky-loop-medical",
+   "nombre": "Lucky Loop Medical",
+   "fecha": "3 y 8 sep",
+   "ronda": "Superó el objetivo inicial de 250.000 € (overfunding)",
+   "resumen": "Loop Brush: toma de muestras en quistes pancreáticos",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 3 y 8 sep"
+  },
+  {
+   "id": "cell-guidance-systems",
+   "nombre": "Cell Guidance Systems",
+   "fecha": "11 y 14 ago",
+   "ronda": "",
+   "resumen": "",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 11 y 14 ago"
+  },
+  {
+   "id": "airway-shield",
+   "nombre": "Airway Shield",
+   "fecha": "23 jun",
+   "ronda": "",
+   "resumen": "",
+   "digital": "",
+   "enlace": "",
+   "fuentes": "Capital Cell · 23 jun"
+  }
+ ]
+}

@@ -243,6 +243,8 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
 .tag { font: 500 11px/1 var(--body); padding: 5px 7px; border-radius: 2px; background: var(--tag); color: var(--ink-2); border: 0; cursor: pointer; }
 .tag.tech { background: var(--tech-soft); color: var(--tech); }
 .tag.dg { background: var(--digital-soft); color: var(--digital); cursor: default; }
+.tag.dud { background: var(--digital-soft); color: var(--digital); cursor: default; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; font-size: 9.5px; }
+.card.is-dudosa h2 { color: var(--ink-2); }
 .tag:hover:not(.dg) { outline: 1px solid currentColor; }
 .mk { display: inline-block; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-radius: 2px; text-decoration: none; }
 .mk .mk-note { text-transform: none; letter-spacing: 0; font-family: var(--body); font-weight: 400; font-size: 11.5px; }
@@ -341,7 +343,8 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     <div class="sel"><select id="country" aria-label="País"><option value="">Todos los países</option></select></div>
     <div class="sel"><select id="stage" aria-label="Fase"><option value="">Todas las fases</option></select></div>
     <div class="sel"><select id="mk" aria-label="Mercado"><option value="">Mercado: todo</option><option value="yes">En mercado</option><option value="no">Sin producto en mercado</option><option value="none">Sin dato de mercado</option></select></div>
-    <div class="sel"><select id="src" aria-label="Fuente"><option value="">Todas las fuentes</option><option value="BioExpert">BioExpert</option><option value="StartUp Health">StartUp Health</option><option value="Referencia">Referencia (scale-ups)</option></select></div>
+    <div class="sel"><select id="src" aria-label="Fuente"><option value="">Todas las fuentes</option></select></div>
+    <div class="sel"><select id="estado" aria-label="Estado"><option value="">Activas y dudosas</option><option value="activas">Solo activas</option><option value="dudosas">Solo dudosas</option></select></div>
     <div class="sel"><select id="sort" aria-label="Orden"><option value="recent">Más reciente</option><option value="round">Mayor ronda buscada</option><option value="raised">Mayor capital cerrado</option><option value="az">A – Z</option><option value="founded">Más antigua (fundación)</option><option value="country">Por país</option><option value="stage">Por fase</option></select></div>
     <button type="button" class="clear" id="clear" hidden>Limpiar filtros</button>
   </div>
@@ -366,7 +369,7 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   const COUNTRY_FIX = { 'uk': 'United Kingdom', 'united kingdom': 'United Kingdom', 'united kingdom ': 'United Kingdom', 'usa': 'USA', 'us': 'USA', 'united states': 'USA', 'the netherlands': 'Netherlands' };
   const ISO = { 'Spain': 'ES', 'France': 'FR', 'Switzerland': 'CH', 'Italy': 'IT', 'Netherlands': 'NL', 'United Kingdom': 'GB', 'Germany': 'DE', 'Sweden': 'SE', 'USA': 'US', 'Austria': 'AT', 'Ireland': 'IE', 'Belgium': 'BE', 'Denmark': 'DK', 'Poland': 'PL', 'Portugal': 'PT', 'Greece': 'GR', 'Finland': 'FI', 'Norway': 'NO', 'Croatia': 'HR', 'Malta': 'MT', 'Cyprus': 'CY', 'South Africa': 'ZA', 'Estonia': 'EE', 'Luxembourg': 'LU', 'Hungary': 'HU', 'Brazil': 'BR', 'Israel': 'IL', 'Canada': 'CA', 'Australia': 'AU', 'India': 'IN', 'Czech Republic': 'CZ', 'Czechia': 'CZ', 'Romania': 'RO', 'Slovenia': 'SI', 'Slovakia': 'SK', 'Lithuania': 'LT', 'Latvia': 'LV', 'Iceland': 'IS', 'Turkey': 'TR', 'Türkiye': 'TR', 'Mexico': 'MX', 'Argentina': 'AR', 'Chile': 'CL', 'Colombia': 'CO', 'Japan': 'JP', 'China': 'CN', 'Singapore': 'SG', 'Serbia': 'RS', 'Bulgaria': 'BG', 'Ukraine': 'UA', 'United Arab Emirates': 'AE', 'Egypt': 'EG', 'Morocco': 'MA', 'New Zealand': 'NZ', 'South Korea': 'KR' };
   const EUROPE = ['PT', 'ES', 'FR', 'GB', 'IE', 'DE', 'IT', 'SE', 'FI', 'NO', 'PL', 'GR', 'CY', 'EE'];
-  const SECTOR_FIX = { 'artifical intelligence': 'Artificial Intelligence', 'ai': 'Artificial Intelligence', 'opthalmology': 'Ophthalmology', 'gynecology': 'Gynaecology', 'medial devices': 'Medical Devices', 'medical device': 'Medical Devices', 'infectious disease': 'Infectious Diseases', 'respiratory disease': 'Respiratory Diseases', 'preventative medicine': 'Preventive Medicine', 'healthcare adminsitration': 'Health Administration', 'personalised medicine': 'Precision Medicine', 'in vitro': '' };
+  const SECTOR_FIX = { 'artifical intelligence': 'Artificial Intelligence', 'ai': 'Artificial Intelligence', 'opthalmology': 'Ophthalmology', 'gynecology': 'Gynaecology', 'medial devices': 'Medical Devices', 'medical device': 'Medical Devices', 'infectious disease': 'Infectious Diseases', 'respiratory disease': 'Respiratory Diseases', 'preventative medicine': 'Preventive Medicine', 'healthcare adminsitration': 'Health Administration', 'healthcare administration': 'Health Administration', 'personalised medicine': 'Precision Medicine', 'in vitro': '' };
   const TECH = new Set(['Medical Devices', 'Drug Discovery', 'Digital Health', 'Artificial Intelligence', 'Diagnostics', 'Drug Delivery', 'Cell Therapy', 'Gene Therapy', 'Genomics & Gene Therapy', 'Regenerative Medicine', 'Nanotechnology', 'Synthetic Biology', 'Bioengineering', 'Medical Imaging', 'Vaccines', 'Genomics', 'Biochemistry', 'Robotics', 'Drug Development', 'Therapeutics', 'Precision Medicine', 'Predictive Medicine', 'Preventive Medicine', 'Biotech', 'Microbiology', 'Pharmacology', 'Cancer Therapeutics', 'Food tech', 'Agritech',
     'Telemedicine', 'Digital Therapeutics', 'Health Analytics/AI', 'EHR/EMR', 'Medical Devices/Wearables', 'Health Insurance/Insurtech', 'Pharmacy/Medication', 'Patient Engagement', 'Hospital Management', 'Wellness/Prevention', 'Genomics/Precision Medicine']);
   // Fases del pipeline (BioExpert) + madurez de las scale-ups de referencia, en orden
@@ -418,13 +421,15 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   }
   const PAGE = 90;
   const NONE = '__none';
-  const state = { q: '', digital: false, country: '', src: '', sort: 'recent', tags: [], stage: '', mk: '', view: 'cards' };
+  const state = { q: '', digital: false, country: '', src: '', sort: 'recent', tags: [], stage: '', mk: '', estado: '', view: 'cards' };
   let all = [], view = [], shown = PAGE, map = null, mapReady = false, mapFocus = 'eu', cloudOrder = [], tagKind = {};
 
   /* ---------- utilidades ---------- */
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
   function parseDate(d) {
-    const m = /^(?:(\d{1,2})\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{4})$/.exec((d || '').trim());
+    const iso = /(\d{4})-(\d{2})-(\d{2})/.exec(d || '');
+    if (iso) return Date.UTC(+iso[1], +iso[2] - 1, +iso[3]);
+    const m = /(?:(\d{1,2})\s+)?([A-Za-z]{3})[a-z]*\.?\s+(\d{4})/.exec((d || '').trim());
     if (!m) return 0;
     const mo = MONTHS[m[2].toLowerCase()];
     return mo == null ? 0 : Date.UTC(+m[3], mo, m[1] ? +m[1] : 1);
@@ -452,16 +457,42 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
   function isUrl(u) { return typeof u === 'string' && /^https?:\/\//.test(u); }
 
-  function prep(s, i) {
-    s._i = i; s._t = parseDate(s.d); s._amt = parseAmount(s.f);
+  const DIGITAL_TAGS = new Set(['Digital Health', 'Artificial Intelligence', 'AI', 'Medical Imaging', 'Robotics', 'Telemedicine', 'Digital Therapeutics', 'Health Analytics/AI', 'EHR/EMR', 'Medical Devices/Wearables', 'Patient Engagement', 'Hospital Management', 'Health Insurance/Insurtech', 'Predictive Medicine', 'Wellness/Prevention', 'Pharmacy/Medication', 'Software']);
+  const DIGITAL_RX = /\b(ai|ia|artificial intelligence|inteligencia artificial|machine learning|algorithm|algoritmo|digital|app|software|platform|plataforma|virtual reality|vr|wearable|telemedicine|telehealth|remote monitoring|3d|smartphone|sensor)\b/i;
+  const KNOWN_COUNTRIES = new Set(Object.keys(ISO));
+  const URL_RX = /https?:\/\/[^\s|]+/g;
+  function fromPublic(r) {
+    const s = { id: r.id, n: r.nombre || '', w: r.web || '', f: r.ronda_buscada || '', y: r.ano_fundacion || '', fo: r.fundadores || '', cc: r.capital_cerrado || '', reg: r.producto_sanitario_regulado || '', estado: r.estado || 'activa', fuentes: r.fuentes || '', notas: r.notas_publicas || '', tipo: r.tipo_producto || '' };
+    const parts = (r.pais || '').split(',').map((x) => x.trim()).filter(Boolean);
+    if (parts.length > 1 && !KNOWN_COUNTRIES.has(COUNTRY_FIX[parts[0].toLowerCase()] || parts[0])) { s.ci = parts[0]; s.c = parts.slice(1).join(', '); } else { s.ci = ''; s.c = parts.join(', '); }
+    s.s = (r.especialidad || '').split(/\s*,\s*/).filter(Boolean);
+    s.st = r.fase || r.madurez || ''; s.madurez = r.madurez || '';
+    const srcSeg = s.fuentes.split('|')[0];
+    s.src = srcSeg.split('·')[0].trim() || 'Sin fuente';
+    s.d = (srcSeg.split('·')[1] || '').trim();
+    s.urls = (s.fuentes.match(URL_RX) || []);
+    s.u = s.urls.find((u) => /bioexpertnetwork\.com|ia\.gonzapico\.com|capitalcell\.com/.test(u)) || '';
+    const segs = s.notas.split(' | ');
+    s.t = segs[0] && !/^(Nota|Alias):/.test(segs[0]) ? segs[0] : '';
+    s.enr_notes = segs.slice(s.t ? 1 : 0).join(' | ');
+    const mk = (r.en_mercado || '').trim();
+    s.mk = /^s[ií](?=\s|·|$)/i.test(mk) ? true : /^no(?=\s|·|$)/i.test(mk) ? false : null;
+    s.mk_note = mk.includes('·') ? mk.split('·').slice(1).join('·').trim() : '';
+    s.dg = s.s.some((x) => DIGITAL_TAGS.has(x)) || DIGITAL_RX.test(s.s.join(' ') + ' ' + s.t);
+    s.dudosa = !/^activa/i.test(s.estado);
+    return s;
+  }
+  function prep(r, i) {
+    const s = fromPublic(r);
+    s._i = i; s._t = parseDate(s.d) || parseDate(s.fuentes); s._amt = parseAmount(s.f);
     s._cs = countries(s.c); if (!s._cs.length) s._cs = [NONE];
     s._tags = sectors(s.s);
     s._y = /^\d{4}$/.test(s.y || '') ? +s.y : 0;
     s._stage = stageOf(s.st);
     s._fp = parseMoney(s.f);
-    s._fin = (s.fin || []).map((r) => parseMoney(r.a)).filter(Boolean);
+    s._fin = s.cc.split(/\s·\s/).map((x) => parseMoney(x)).filter(Boolean);
     s._raised = s._fin.reduce((a, p) => a + p.val, 0);
-    s._hay = [s.n, s.t, s.c, s.ci, s._tags.join(' '), s.st, s._stage, s.src, s.fo, s.w, (s.fin || []).map((r) => (r.r || '') + ' ' + (r.a || '')).join(' ')].join(' ').toLowerCase();
+    s._hay = [s.n, s.t, s.c, s.ci, s._tags.join(' '), s.st, s._stage, s.src, s.fo, s.w, s.cc, s.reg, s.notas].join(' ').toLowerCase();
     return s;
   }
 
@@ -478,6 +509,8 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
       if (state.mk === 'no' && s.mk !== false) return false;
       if (state.mk === 'none' && (s.mk === true || s.mk === false)) return false;
     }
+    if (except !== 'estado' && state.estado === 'activas' && s.dudosa) return false;
+    if (except !== 'estado' && state.estado === 'dudosas' && !s.dudosa) return false;
     if (except !== 'q' && q && !s._hay.includes(q)) return false;
     return true;
   }
@@ -554,32 +587,44 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   function srcLink(text, url, title) {
     return isUrl(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener" title="${esc(title || 'Fuente')}">${text}</a>` : text;
   }
+  function founders(s) {
+    if (!s.fo) return '';
+    return s.fo.split(/;\s*/).filter(Boolean).map((seg) => {
+      const m = /\s·\s(https?:\/\/\S+)\s*$/.exec(seg);
+      const txt = m ? seg.slice(0, m.index) : seg;
+      const li = m ? m[1] : '';
+      const role = /\(([^()]*)\)\s*$/.exec(txt);
+      const name = role ? txt.slice(0, role.index).trim() : txt.trim();
+      return esc(name) + (role ? ` <span class="role">(${esc(role[1])})</span>` : '') + (li ? ` <a class="li" href="${esc(li)}" target="_blank" rel="noopener" title="LinkedIn (enlazado desde su web)">${LI_ICON}</a>` : '');
+    }).join(', ');
+  }
+  function sourcesHtml(s) {
+    const head = esc([s.src, s.d].filter(Boolean).join(' · '));
+    const links = s.urls.slice(0, 6).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">[${i + 1}]</a>`).join(' ');
+    return head + (links ? ' ' + links : '') + (s.urls.length > 6 ? ` <span class="role">+${s.urls.length - 6}</span>` : '');
+  }
   function card(s) {
     const name = s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener" title="Ficha en la fuente">${esc(s.n)}</a>` : esc(s.n);
     const web = isUrl(s.w) ? `<a class="web" href="${esc(s.w)}" target="_blank" rel="noopener" title="Web oficial">web ↗</a>` : '<span class="web blank"></span>';
     const place = [s.ci, s.c].filter(Boolean).join(', ');
     const tags = s._tags.map((x) => `<button type="button" class="tag${TECH.has(x) ? ' tech' : ''}" data-tag="${esc(x)}" title="Filtrar por ${esc(x)}">${esc(x)}</button>`).join('') + (s.dg ? '<span class="tag dg">Digital / IA</span>' : '');
-    const founders = (s.fos && s.fos.length)
-      ? s.fos.map((f) => srcLink(esc(f.n) + (f.role ? ` <span class="role">(${esc(f.role)})</span>` : ''), f.src, 'Fuente') + (isUrl(f.li) ? ` <a class="li" href="${esc(f.li)}" target="_blank" rel="noopener" title="LinkedIn (enlazado desde su web)">${LI_ICON}</a>` : '')).join(', ')
-      : esc(s.fo || '');
-    const rounds = (s.fin || []).map((r) => srcLink(esc([r.r, r.a, r.d].filter(Boolean).join(' ')), r.src, 'Fuente')).join(' · ');
     let market = '';
-    if (s.mk === true || s.mk === false) {
-      const inner = `<span class="mk ${s.mk ? 'yes' : 'no'}">${s.mk ? 'En mercado' : 'Sin producto en mercado'}${s.mk_note ? ` <span class="mk-note">· ${esc(s.mk_note)}</span>` : ''}</span>`;
-      market = isUrl(s.mk_src) ? `<a href="${esc(s.mk_src)}" target="_blank" rel="noopener" title="Fuente" class="plain">${inner}</a>` : inner;
-    }
+    if (s.mk === true || s.mk === false) market = `<span class="mk ${s.mk ? 'yes' : 'no'}">${s.mk ? 'En mercado' : 'Sin producto en mercado'}${s.mk_note ? ` <span class="mk-note">· ${esc(s.mk_note)}</span>` : ''}</span>`;
     const row = (k, v) => `<div class="fact"><dt>${k}</dt><dd>${v}</dd></div>`;
-    return `<article class="card${s.dg ? ' is-digital' : ''}">
-      <div class="card-head"><h2>${name}</h2><div class="card-links">${web}<span class="src">${esc(s.src)}</span></div></div>
+    const dud = s.dudosa ? `<span class="tag dud" title="${esc(s.estado)}">dudosa</span>` : '';
+    return `<article class="card${s.dg ? ' is-digital' : ''}${s.dudosa ? ' is-dudosa' : ''}">
+      <div class="card-head"><h2>${name}</h2><div class="card-links">${dud}${web}<span class="src">${esc(s.src)}</span></div></div>
       <p class="pitch">${esc(s.t || '')}</p>
       <dl class="facts">
         ${row('Ubicación', esc(place))}
-        ${row('Fase', esc(s.st || ''))}
-        ${row('Fundación', s.y ? srcLink(esc(s.y), s.y_src, 'Fuente del año de fundación') : '')}
+        ${row(s.madurez && !s.st ? 'Madurez' : 'Fase', esc(s.st || ''))}
+        ${row('Fundación', esc(s.y))}
         ${row('Especialidad', tags ? `<span class="tags">${tags}</span>` : '')}
-        ${row('Fundadores', founders)}
-        ${row('Rondas cerradas', rounds)}
+        ${row('Fundadores', founders(s))}
+        ${row('Capital cerrado', esc(s.cc))}
         ${row('Mercado', market)}
+        ${row('Regulado', esc(s.reg))}
+        ${row('Fuentes', sourcesHtml(s))}
         ${row('Notas', s.enr_notes ? `<span class="note" title="${esc(s.enr_notes)}">${esc(s.enr_notes)}</span>` : '')}
       </dl>
       <div class="card-foot"><span class="fund">${esc(s.f || '')}</span><span class="date">${esc(s.d || '')}</span></div>
@@ -605,20 +650,18 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     $('count').innerHTML = view.length === total ? `<b>${total}</b> startups` : `<b>${view.length}</b> de ${total} startups`;
     const dg = view.filter((s) => s.dg).length;
     const by = (src) => view.filter((s) => s.src === src).length;
-    const enr = view.filter((s) => s.enr).length;
-    $('hint').textContent = `${dg} digital / IA · ${by('BioExpert')} BioExpert · ${by('StartUp Health')} StartUp Health · ${by('Referencia')} referencia · ${enr} revisadas con fuentes`;
+    const dud = view.filter((s) => s.dudosa).length;
+    $('hint').textContent = `${dg} digital / IA · ${by('BioExpert')} BioExpert · ${by('StartUp Health')} StartUp Health · ${view.length - by('BioExpert') - by('StartUp Health')} otras fuentes · ${dud} dudosas`;
   }
-  const COLS = [['n', 'Startup', 'az'], ['c', 'Ubicación', 'country'], ['s', 'Especialidades', null], ['st', 'Fase', 'stage'], ['f', 'Ronda buscada', 'round'], ['fin', 'Capital cerrado', 'raised'], ['y', 'Fund.', 'founded'], ['fo', 'Fundadores', null], ['mk', 'Mercado', null], ['d', 'Fecha · fuente', 'recent']];
+  const COLS = [['n', 'Startup', 'az'], ['c', 'Ubicación', 'country'], ['s', 'Especialidad', null], ['st', 'Fase / madurez', 'stage'], ['f', 'Ronda buscada', 'round'], ['cc', 'Capital cerrado', 'raised'], ['y', 'Fund.', 'founded'], ['fo', 'Fundadores', null], ['mk', 'Mercado', null], ['reg', 'Regulado', null], ['d', 'Fuente · fecha', 'recent']];
   function renderTable() {
     const head = `<thead><tr>${COLS.map(([k, label, sort]) => `<th>${sort ? `<button type="button" data-sort="${sort}" aria-pressed="${state.sort === sort}">${label}${state.sort === sort ? ' ↓' : ''}</button>` : label}</th>`).join('')}</tr></thead>`;
     const rows = view.slice(0, shown).map((s) => {
       const name = s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n);
       const web = isUrl(s.w) ? ` <a class="web" href="${esc(s.w)}" target="_blank" rel="noopener" title="Web oficial">web ↗</a>` : '';
       const tags = s._tags.map((x) => `<button type="button" class="tag${TECH.has(x) ? ' tech' : ''}" data-tag="${esc(x)}">${esc(x)}</button>`).join('');
-      const fin = s._fin.length ? sumMoney(s._fin).map(([c, v]) => fmtMoney(c, v)).join(' · ') : (s.fin && s.fin.length ? esc(s.fin[0].a) : '');
-      const fos = (s.fos || []).map((f) => srcLink(esc(f.n), f.src, 'Fuente')).join(', ') || esc(s.fo || '');
       const mk = s.mk === true ? '<span class="mk yes">En mercado</span>' : s.mk === false ? '<span class="mk no">No</span>' : '';
-      return `<tr class="${s.dg ? 'is-digital' : ''}"><td class="name">${name}${web}</td><td class="mono">${esc([s.ci, s.c].filter(Boolean).join(', ') || '—')}</td><td><div class="tags">${tags}</div></td><td class="mono">${esc(s._stage || '')}</td><td class="mono">${esc(s.f || '')}</td><td class="mono">${fin}</td><td class="mono">${s.y ? srcLink(esc(s.y), s.y_src, 'Fuente') : ''}</td><td>${fos}</td><td>${isUrl(s.mk_src) ? `<a href="${esc(s.mk_src)}" target="_blank" rel="noopener" style="text-decoration:none">${mk}</a>` : mk}</td><td class="mono">${esc(s.d || '')}<br><span class="src">${esc(s.src)}</span></td></tr>`;
+      return `<tr class="${s.dg ? 'is-digital' : ''}"><td class="name">${name}${web}${s.dudosa ? ' <span class="tag dud">dudosa</span>' : ''}</td><td class="mono">${esc([s.ci, s.c].filter(Boolean).join(', '))}</td><td><div class="tags">${tags}</div></td><td class="mono">${esc(s.st || '')}</td><td class="mono">${esc(s.f || '')}</td><td class="mono">${esc(s.cc)}</td><td class="mono">${esc(s.y)}</td><td>${founders(s)}</td><td>${mk}</td><td class="mono">${esc(s.reg)}</td><td class="mono">${esc(s.d || '')}<br><span class="src">${esc(s.src)}</span></td></tr>`;
     }).join('');
     $('table').innerHTML = head + `<tbody>${rows}</tbody>`;
   }
@@ -630,6 +673,7 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     if (state.country) chips.push({ k: 'country', label: state.country === NONE ? 'Sin país indicado' : state.country });
     if (state.stage) chips.push({ k: 'stage', label: 'Fase: ' + state.stage });
     if (state.mk) chips.push({ k: 'mk', label: state.mk === 'yes' ? 'En mercado' : state.mk === 'no' ? 'Sin producto en mercado' : 'Sin dato de mercado' });
+    if (state.estado) chips.push({ k: 'estado', label: state.estado === 'activas' ? 'Solo activas' : 'Solo dudosas' });
     state.tags.forEach((t) => chips.push({ k: 'tag', v: t, label: t, tech: TECH.has(t) }));
     $('chips').innerHTML = chips.map((c) => `<button type="button" class="chip${c.tech ? ' tech' : ''}" data-k="${c.k}" data-v="${esc(c.v || '')}">${esc(c.label)}<span class="x">×</span></button>`).join('');
     $('clear').hidden = !chips.length;
@@ -796,10 +840,10 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     $('camps').hidden = false;
     $('camps-n').textContent = `${camps.length} campañas`;
     $('camps-list').innerHTML = camps.map((c) => `<div class="camp">
-      <b>${isUrl(c.u) ? `<a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a>` : esc(c.n)}</b>
-      ${c.f ? `<div class="f">${esc(c.f)}</div>` : ''}
-      ${c.t ? `<div class="t">${esc(c.t)}</div>` : ''}
-      <div class="d">${esc(c.d)}${c.dg ? ' · digital' : ''}</div>
+      <b>${isUrl(c.enlace) ? `<a href="${esc(c.enlace)}" target="_blank" rel="noopener">${esc(c.nombre)}</a>` : esc(c.nombre)}</b>
+      ${c.ronda ? `<div class="f">${esc(c.ronda)}</div>` : ''}
+      ${c.resumen ? `<div class="t">${esc(c.resumen)}</div>` : ''}
+      <div class="d">${esc(c.fecha)}${/^s/i.test(c.digital || '') ? ' · digital' : ''}</div>
     </div>`).join('');
   }
 
@@ -820,7 +864,8 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   }
   function syncControls() {
     if ($('q').value !== state.q) $('q').value = state.q;
-    $('src').value = state.src; $('sort').value = state.sort; $('mk').value = state.mk;
+    $('src').value = state.src; if ($('src').value !== state.src) { state.src = ''; $('src').value = ''; }
+    $('sort').value = state.sort; $('mk').value = state.mk; $('estado').value = state.estado;
     $('stage').value = state.stage;
     if ($('stage').value !== state.stage) { state.stage = ''; $('stage').value = ''; }
     $('country').value = state.country;
@@ -828,16 +873,17 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     $('seg-all').setAttribute('aria-pressed', String(!state.digital));
     $('seg-digital').setAttribute('aria-pressed', String(state.digital));
   }
-  function save() { try { localStorage.setItem('radar-filters-v2', JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ } }
+  function save() { try { localStorage.setItem('radar-filters-v3', JSON.stringify(state)); } catch (e) { /* sin almacenamiento */ } }
   function restore() {
     try {
-      const s = JSON.parse(localStorage.getItem('radar-filters-v2') || 'null');
+      const s = JSON.parse(localStorage.getItem('radar-filters-v3') || 'null');
       if (s && typeof s === 'object') {
         Object.assign(state, s);
         if (!Array.isArray(state.tags)) state.tags = [];
         state.tags = state.tags.filter((t) => cloudOrder.includes(t));
         if (!['cards', 'table'].includes(state.view)) state.view = 'cards';
         if (!['', 'yes', 'no', 'none'].includes(state.mk)) state.mk = '';
+        if (!['', 'activas', 'dudosas'].includes(state.estado)) state.estado = '';
         if (typeof state.stage !== 'string') state.stage = '';
       }
     } catch (e) { /* sin almacenamiento */ }
@@ -851,6 +897,7 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     $('sort').addEventListener('change', (e) => { state.sort = e.target.value; apply(); });
     $('stage').addEventListener('change', (e) => { state.stage = e.target.value; apply(); });
     $('mk').addEventListener('change', (e) => { state.mk = e.target.value; apply(); });
+    $('estado').addEventListener('change', (e) => { state.estado = e.target.value; apply(); });
     $('view-cards').addEventListener('click', () => { state.view = 'cards'; render(); save(); });
     $('view-table').addEventListener('click', () => { state.view = 'table'; render(); save(); });
     $('table').addEventListener('click', (e) => {
@@ -858,7 +905,7 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
       const b = e.target.closest('button[data-tag]'); if (b && !state.tags.includes(b.dataset.tag)) toggleTag(b.dataset.tag);
     });
     $('pipe').addEventListener('click', (e) => { const b = e.target.closest('button[data-stage]'); if (!b) return; state.stage = state.stage === b.dataset.stage ? '' : b.dataset.stage; apply(); });
-    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', digital: false, country: '', src: '', tags: [], stage: '', mk: '' }); apply(); });
+    $('clear').addEventListener('click', () => { Object.assign(state, { q: '', digital: false, country: '', src: '', tags: [], stage: '', mk: '', estado: '' }); apply(); });
     $('more').addEventListener('click', () => { shown += PAGE; render(); });
     $('rank').addEventListener('click', (e) => { const b = e.target.closest('button[data-country]'); if (!b) return; const c = b.dataset.country; state.country = state.country === c ? '' : c; apply(); });
     $('cloud').addEventListener('click', (e) => { const b = e.target.closest('button[data-tag]'); if (b) toggleTag(b.dataset.tag); });
@@ -866,7 +913,7 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
     $('chips').addEventListener('click', (e) => {
       const b = e.target.closest('.chip'); if (!b) return;
       const k = b.dataset.k;
-      if (k === 'q') state.q = ''; else if (k === 'digital') state.digital = false; else if (k === 'src') state.src = ''; else if (k === 'country') state.country = ''; else if (k === 'stage') state.stage = ''; else if (k === 'mk') state.mk = ''; else if (k === 'tag') state.tags = state.tags.filter((t) => t !== b.dataset.v);
+      if (k === 'q') state.q = ''; else if (k === 'digital') state.digital = false; else if (k === 'src') state.src = ''; else if (k === 'country') state.country = ''; else if (k === 'stage') state.stage = ''; else if (k === 'mk') state.mk = ''; else if (k === 'estado') state.estado = ''; else if (k === 'tag') state.tags = state.tags.filter((t) => t !== b.dataset.v);
       apply();
     });
     $('panel-toggle').addEventListener('click', () => {
@@ -885,16 +932,25 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   }
 
   /* ---------- arranque ---------- */
-  function boot(data) {
-    all = (data.startups || []).map(prep);
+  function fillSources() {
+    const counts = new Map();
+    all.forEach((s) => counts.set(s.src, (counts.get(s.src) || 0) + 1));
+    const sel = $('src');
+    [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .forEach(([c, n]) => { const o = document.createElement('option'); o.value = c; o.textContent = `${c} (${n})`; sel.appendChild(o); });
+  }
+  function boot(data, campsData) {
+    all = (data.filas || []).map(prep);
     buildCloudOrder();
-    const ref = all.filter((s) => s.src === 'Referencia').length;
-    $('meta').innerHTML = `<span>Actualizado <b>${esc(data.generado || '')}</b></span><span>BioExpert <b>${data.bioexpert || 0}</b></span><span>StartUp Health <b>${data.startup_health || 0}</b></span>${ref ? `<span>Referencia <b>${ref}</b></span>` : ''}`;
-    const enr = all.filter((s) => s.enr).length;
-    $('foot').textContent = (data.fuentes ? 'Fuentes: ' + data.fuentes + '. ' : '') + `Campos en blanco = no constaba en el correo ni en fuentes públicas. Marca Digital/IA por heurística sobre sector y pitch. Datos ampliados (web, fundación, fundadores, rondas cerradas, mercado) con fuente enlazada en cada dato; ${enr} fichas revisadas. "Referencia" son las ${ref} scale-ups europeas de la web previa de Gon (Perplexity, abril 2026), pendientes de contrastar salvo que la ficha indique revisión. Sumas de dinero por moneda, sin convertir; importes sin unidad clara no se suman. Los nombres de especialidad y fase se unifican en pantalla sin tocar los datos.`;
+    const bySrc = new Map(); all.forEach((s) => bySrc.set(s.src, (bySrc.get(s.src) || 0) + 1));
+    const top = [...bySrc.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `<span>${esc(k)} <b>${v}</b></span>`).join('');
+    const dud = all.filter((s) => s.dudosa).length;
+    $('meta').innerHTML = `<span>Actualizado <b>${esc(data.generado || '')}</b></span>${top}${dud ? `<span>dudosas <b>${dud}</b></span>` : ''}`;
+    $('foot').textContent = `Fuente de verdad: ${data.fuente_de_verdad || 'hoja radar'}. Celda en blanco = no constaba en el correo ni en fuentes públicas; nada se inventa. Marca Digital/IA por heurística sobre especialidad y pitch. Las fichas "dudosas" son posibles duplicados o menciones por confirmar (ver notas); se muestran, no se borran. Sumas de dinero por moneda, sin convertir; importes sin unidad clara no se suman. Los nombres de especialidad y fase se unifican solo en pantalla.`;
     fillCountries();
     fillStages();
-    renderCampaigns(data.campanias_capital_cell);
+    fillSources();
+    renderCampaigns((campsData && campsData.campanias) || []);
     restore();
     wire();
     initMap();
@@ -902,17 +958,20 @@ table.t { width: 100%; min-width: 980px; border-collapse: collapse; font-size: 1
   }
   function fail(msg) {
     $('meta').innerHTML = '<span>sin datos</span>';
-    $('grid').innerHTML = `<div class="empty">No se ha podido cargar <code>startups-data.json</code>. ${esc(msg)}</div>`;
+    $('grid').innerHTML = `<div class="empty">No se ha podido cargar <code>radar-public.json</code>. ${esc(msg)}</div>`;
     $('count').textContent = '—';
   }
 
   const inline = document.getElementById('radar-data');
   if (inline) {
-    try { boot(JSON.parse(inline.textContent)); } catch (e) { fail(e.message); }
+    try {
+      const camps = document.getElementById('radar-camps');
+      boot(JSON.parse(inline.textContent), camps ? JSON.parse(camps.textContent) : null);
+    } catch (e) { fail(e.message); }
   } else {
-    fetch('startups-data.json', { cache: 'no-cache' })
-      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(boot)
+    const get = (f) => fetch(f, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(f + ': HTTP ' + r.status); return r.json(); });
+    Promise.all([get('radar-public.json'), get('radar_campanias.json').catch(() => null)])
+      .then(([d, c]) => boot(d, c))
       .catch((e) => fail(e.message));
   }
 })();

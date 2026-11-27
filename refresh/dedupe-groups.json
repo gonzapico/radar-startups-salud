@@ -1,0 +1,51 @@
+{
+ "nota": "Fusiones aprobadas por Gon el 28/11/2026. 'keep' es la ficha que se conserva (la que tiene país); 'merge' se funde en ella y su nombre queda como alias. 'dudosas' se conservan como filas separadas con estado 'dudosa: posible duplicado de <id>'. 'no_fusionar' son pares con el mismo enlace BioExpert pero empresas distintas.",
+ "fusiones": [
+  {"keep": "Neocor Therapeutics", "merge": "Neocor", "motivo": "14 pares de Gon"},
+  {"keep": "Biometriks", "merge": "Biometriks Health", "motivo": "14 pares de Gon"},
+  {"keep": "MoAskin Therapeutics", "merge": "MoAskin", "motivo": "14 pares de Gon"},
+  {"keep": "Protevo", "merge": "Protevo Bio", "motivo": "14 pares de Gon"},
+  {"keep": "Anocis Therapeutics", "merge": "Anocis", "motivo": "14 pares de Gon"},
+  {"keep": "Polygon Therapeutics", "merge": "Polygon", "motivo": "14 pares de Gon"},
+  {"keep": "AlphaOnco", "merge": "Alpha Onco", "motivo": "14 pares de Gon"},
+  {"keep": "VitalSigns", "merge": "Vital Signs", "motivo": "14 pares de Gon"},
+  {"keep": "Qaelon Medical", "merge": "Qaelon", "motivo": "14 pares de Gon"},
+  {"keep": "Loomee Health", "merge": "Loomee", "motivo": "14 pares de Gon"},
+  {"keep": "Tenasors Medical", "merge": "Tenasors", "motivo": "14 pares de Gon"},
+  {"keep": "Spartha Medical", "merge": "Spartha", "motivo": "14 pares de Gon"},
+  {"keep": "Serendo Therapeutics", "merge": "Serendo", "motivo": "14 pares de Gon"},
+  {"keep": "GrayOS", "merge": "Gray OS", "motivo": "14 pares de Gon"},
+  {"keep": "IBH", "merge": "Amy", "motivo": "nombre comercial / razón social"},
+  {"keep": "Tinniless", "merge": "Tinnitus", "motivo": "nombre comercial / razón social"},
+  {"keep": "Bypa Medical Solutions", "merge": "CardioDyn", "motivo": "nombre comercial / razón social"},
+  {"keep": "Innovare Genetics", "merge": "Innovare", "motivo": "nombre comercial / razón social"},
+  {"keep": "Advance Medicinal Consulting", "merge": "Advance Medical Consulting", "motivo": "nombre comercial / razón social"},
+  {"keep": "Magic Genomix", "merge": "Magic Genomics", "motivo": "nombre comercial / razón social"},
+  {"keep": "Mautilus", "merge": "Mautilus Ehealth", "motivo": "nombre comercial / razón social"},
+  {"keep": "ahtida Health Clinic", "merge": "ahtida", "motivo": "nombre comercial / razón social"},
+  {"keep": "CureDiab Metabolic Research", "merge": "CureDiab", "motivo": "nombre comercial / razón social"},
+  {"keep": "Iguana Biotechnology", "merge": "Iguana", "motivo": "nombre comercial / razón social"},
+  {"keep": "Cambridge CardioMatrix", "merge": "CardioMatrix", "motivo": "nombre comercial / razón social"},
+  {"keep": "Aceso Therapeutics", "merge": "Aceso Tx", "motivo": "nombre comercial / razón social"}
+ ],
+ "dudosas": [
+  {"ficha": "Akira Science", "posible": "Akira", "motivo": "normalización (sufijo Science)"},
+  {"ficha": "Blue Route", "posible": "Blue Route Technologies", "motivo": "normalización (sufijo Technologies)"},
+  {"ficha": "Elixion", "posible": "Elixion Biotech", "motivo": "normalización (sufijo Biotech)"},
+  {"ficha": "Eodyne", "posible": "Eodyne Systems", "motivo": "normalización (sufijo Systems)"},
+  {"ficha": "Golden Gait", "posible": "Golden Gait Biotech", "motivo": "normalización (sufijo Biotech)"},
+  {"ficha": "MediVIE Tech", "posible": "MediVie", "motivo": "normalización (sufijo Tech)"},
+  {"ficha": "MIMA", "posible": "MIMA Technologies", "motivo": "normalización (sufijo Technologies)"},
+  {"ficha": "nawu", "posible": "nawu Diagnostics", "motivo": "normalización (sufijo Diagnostics)"},
+  {"ficha": "TeraDx", "posible": "TeraDx Diagnostics", "motivo": "normalización (sufijo Diagnostics)"},
+  {"ficha": "biaEnergy", "posible": "biaNergy", "motivo": "errata del boletín; mismo enlace y misma web"},
+  {"ficha": "Myogene Therapeutics", "posible": "Mygene Therapeutics", "motivo": "errata del boletín; mismo enlace"},
+  {"ficha": "Quiddita", "posible": "Quidditas", "motivo": "errata del boletín; mismo enlace y misma web"},
+  {"ficha": "Star Tric", "posible": "Start Tric 🖖", "motivo": "errata del boletín; mismo enlace y misma web"}
+ ],
+ "no_fusionar": [
+  {"a": "Endostart", "b": "Kinergy", "motivo": "enlace BioExpert erróneo; empresas distintas"},
+  {"a": "eyelumina", "b": "Systol Dynamics", "motivo": "enlace BioExpert erróneo; Gon decide no renombrar"},
+  {"a": "Alexeia", "b": "Brain Innovations", "motivo": "enlace BioExpert erróneo; empresas distintas"}
+ ]
+}

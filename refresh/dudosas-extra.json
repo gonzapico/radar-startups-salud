@@ -1,0 +1,11 @@
+[
+ {"nombre": "Boomerang Ventures", "motivo": "no es una startup: fondo/estudio de venture en salud (mencionado por su inversión en SynchNeuro)"},
+ {"nombre": "Panasonic Well", "motivo": "no es una startup: unidad de innovación/incubadora de Panasonic Holdings"},
+ {"nombre": "Diabetes Center Berne", "motivo": "no es una startup: fundación suiza que apoya innovación en diabetes"},
+ {"nombre": "Beyond Type 1", "motivo": "no es una startup: organización sin ánimo de lucro"},
+ {"nombre": "Clearwater", "motivo": "no es una startup: empresa consolidada (antes Clearwater Compliance, dos décadas)"},
+ {"nombre": "Republic.co", "motivo": "no es una startup de salud: plataforma de inversión/crowdfunding"},
+ {"nombre": "SomaLogic", "motivo": "empresa consolidada (>$485M captados), no startup"},
+ {"nombre": "GuideWell", "motivo": "no es una startup: grupo matriz de Florida Blue; el correo era una convocatoria"},
+ {"nombre": "SOLVE Health Tech", "motivo": "no es una startup: aceleradora/programa de UCSF"}
+]

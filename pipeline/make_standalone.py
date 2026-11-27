@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Genera radar.html: la web con el JSON incrustado, para abrirla en local sin servidor.
+"""Genera radar.html: la web con los JSON públicos incrustados, para abrirla en local sin servidor.
 
-Uso: make_standalone.py [index.html] [startups-data.json] [-o radar.html]
+Uso: make_standalone.py [-o radar.html]  (lee index.html, radar-public.json y radar_campanias.json del proyecto)
 """
 import argparse
 import os
@@ -12,21 +12,21 @@ ROOT = os.path.dirname(HERE)
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("html", nargs="?", default=os.path.join(ROOT, "index.html"))
-    ap.add_argument("data", nargs="?", default=os.path.join(ROOT, "startups-data.json"))
     ap.add_argument("-o", "--out", default=os.path.join(ROOT, "radar.html"))
     args = ap.parse_args()
-    with open(args.html, encoding="utf-8") as fh:
-        html = fh.read()
-    with open(args.data, encoding="utf-8") as fh:
-        data = fh.read().replace("</script", "<\\/script")
-    block = f'<script type="application/json" id="radar-data">{data}</script>\n<script>'
-    out = html.replace("<script>\n(function () {", block + "\n(function () {", 1)
-    if out == html:
-        raise SystemExit("No se encontró el bloque de script de index.html")
+    html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    data = open(os.path.join(ROOT, "radar-public.json"), encoding="utf-8").read().replace("</script", "<\\/script")
+    camps_path = os.path.join(ROOT, "radar_campanias.json")
+    camps = open(camps_path, encoding="utf-8").read().replace("</script", "<\\/script") if os.path.exists(camps_path) else ""
+    block = f'<script type="application/json" id="radar-data">{data}</script>\n'
+    if camps:
+        block += f'<script type="application/json" id="radar-camps">{camps}</script>\n'
+    marker = "<script>\n(function () {\n  'use strict';"
+    if marker not in html:
+        raise SystemExit("No se encontró el bloque de script principal de index.html")
+    out = html.replace(marker, block + marker, 1)
     out = '<!doctype html>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' + out
-    with open(args.out, "w", encoding="utf-8") as fh:
-        fh.write(out)
+    open(args.out, "w", encoding="utf-8").write(out)
     print(f"escrito {args.out}")
 
 
