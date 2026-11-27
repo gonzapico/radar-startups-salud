@@ -1,12 +1,114 @@
 {
- "generado": "2026-11-20",
+ "generado": "2026-11-27",
  "fuentes": "Gmail de Gon: heidi@capitalcell.net (BioExpert Network, mar 2024-nov 2026), capitalcell.net (feb 2020-nov 2026), info@startuphealth.com (sep 2018-feb 2026); Referencia: https://ia.gonzapico.com/salud_digital/startups_europe/ (Perplexity, abr 2026)",
- "total_startups": 608,
- "bioexpert": 399,
+ "total_startups": 614,
+ "bioexpert": 405,
  "startup_health": 160,
- "bioexpert_con_ficha_completa": 317,
+ "bioexpert_con_ficha_completa": 323,
  "nota": "Campos: n=nombre, c=pais, s=sectores, st=fase, f=ronda que busca, t=idea/pitch, d=fecha del correo, dg=digital/IA, y=año fundación, fo=fundadores, u=enlace fuente, src=fuente. StartUp Health: nombres por heurística (puede haber ruido residual); faltan empresas mencionadas en formatos antiguos sin patrón claro. Refresco semanal automático (viernes 9:00 Atlantic/Canary): ver README del proyecto startup-radar.",
  "startups": [
+  {
+   "n": "Scinvivo",
+   "c": "Netherlands",
+   "s": [
+    "Oncology",
+    "Medical Imaging"
+   ],
+   "st": "Development, Clinical Trial",
+   "f": "€6,000,000",
+   "t": "Making bladder cancer visible",
+   "d": "27 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/scinvivo-bv/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "StarkAge Therapeutics",
+   "c": "France",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€2,000,000",
+   "t": "Targeting the hidden driver of cancer and fibrosis",
+   "d": "24 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/starkage-therapeutics/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "SWIIFT Imaging",
+   "c": "France",
+   "s": [
+    "Transversal",
+    "Robotics"
+   ],
+   "st": "Prototyping, Preclinical",
+   "f": "€5,500,000",
+   "t": "A robotic arm for remote ultrasounds",
+   "d": "23 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/swiift-imaging/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Labsinlove",
+   "c": "Spain",
+   "s": [
+    "Oncology",
+    "Drug Discovery"
+   ],
+   "st": "In vitro, Proof of Concept",
+   "f": "€400,000",
+   "t": "Targeted, Single-Day Radiotherapy for Advanced Cancers",
+   "d": "23 Nov 2026",
+   "dg": false,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/labsinlove-sl-2/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Qynapse",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Predictive Medicine"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€1,500,000",
+   "t": "Quantifying Diagnostic Brain MRIs",
+   "d": "20 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/qynapse/",
+   "src": "BioExpert"
+  },
+  {
+   "n": "Rebrain",
+   "c": "France",
+   "s": [
+    "Neurology",
+    "Medical Devices"
+   ],
+   "st": "Sales, Licensing Phases",
+   "f": "€6,000,000",
+   "t": "A personalized roadmap for brain surgery?",
+   "d": "20 Nov 2026",
+   "dg": true,
+   "y": "",
+   "fo": "",
+   "u": "https://bioexpertnetwork.com/projects/rebrain/",
+   "src": "BioExpert"
+  },
   {
    "n": "JSN Biomedicals",
    "c": "Spain",
@@ -25166,7 +25268,7 @@
    "f": "Ronda de 42 M€, tramo actual 12 M€ (cierre previsto en noviembre); 9,89 € por participación; EIC Fund 15 M€",
    "t": "PreveCol, test sanguíneo de detección precoz del cáncer colorrectal (designación FDA Breakthrough Device, dic 2023); acuerdo de distribución en 8 países europeos y estudio pivotal en EE. UU.",
    "dg": true,
-   "u": ""
+   "u": "https://capitalcell.com/campaign/amadix-preemption/"
   },
   {
    "n": "Nanogrow",
