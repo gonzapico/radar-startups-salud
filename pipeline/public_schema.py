@@ -118,3 +118,18 @@ def source_name(r):
     """Primera fuente de la fila ('BioExpert', 'StartUp Health', 'Referencia', 'Sifted'...)."""
     f = (r.get("fuentes") or "").split("|")[0]
     return f.split("·")[0].strip()
+
+
+_COERCIBLE = re.compile(r"^[\s'€£$]*[-+]?[\d.,]+\s*[€£$%]?\s*$|^\d{4}-\d{2}(-\d{2})?$|^\d{1,2}[/-]\d{1,2}([/-]\d{2,4})?$|^\d{1,2}\s+[A-Za-z]{3,}(\s+\d{4})?$|^[=+@]")
+
+
+def sheet_text(v):
+    """Valor listo para update_values/append_values (USER_ENTERED): antepone un apóstrofo a lo que la hoja
+    convertiría en número, moneda o fecha (p. ej. "€6,000,000", "2016", "5 nov"), para que quede como texto."""
+    if isinstance(v, str) and v and _COERCIBLE.match(v):
+        return "'" + v
+    return v
+
+
+def sheet_row(values):
+    return [sheet_text(v) for v in values]

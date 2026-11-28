@@ -1,0 +1,287 @@
+[
+ {
+  "n": "Scinvivo",
+  "c": "Netherlands",
+  "s": [
+   "Oncology",
+   "Medical Imaging"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€6,000,000",
+  "t": "Making bladder cancer visible",
+  "d": "27 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/scinvivo-bv/",
+  "_web_actual": ""
+ },
+ {
+  "n": "StarkAge Therapeutics",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,000,000",
+  "t": "Targeting the hidden driver of cancer and fibrosis",
+  "d": "24 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/starkage-therapeutics/",
+  "_web_actual": ""
+ },
+ {
+  "n": "SWIIFT Imaging",
+  "c": "France",
+  "s": [
+   "Transversal",
+   "Robotics"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,500,000",
+  "t": "A robotic arm for remote ultrasounds",
+  "d": "23 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/swiift-imaging/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Labsinlove",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€400,000",
+  "t": "Targeted, Single-Day Radiotherapy for Advanced Cancers",
+  "d": "23 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/labsinlove-sl-2/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Qynapse",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Predictive Medicine"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€1,500,000",
+  "t": "Quantifying Diagnostic Brain MRIs",
+  "d": "20 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/qynapse/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Rebrain",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€6,000,000",
+  "t": "A personalized roadmap for brain surgery?",
+  "d": "20 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rebrain/",
+  "_web_actual": ""
+ },
+ {
+  "n": "JSN Biomedicals",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€6,000,000",
+  "t": "Unlocking durable responses in solid tumours",
+  "d": "19 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/jsn-biomedicals/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Ubitelcare",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€400,000",
+  "t": "The platform to reduce cardiac deaths?",
+  "d": "18 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ubitelcare/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Salute360",
+  "c": "Italy",
+  "s": [
+   "Healthcare Administration",
+   "AI"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€1,500,000",
+  "t": "Can the fragmented healthcare journey be fixed?",
+  "d": "17 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/salute360/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Aphea Tech",
+  "c": "France",
+  "s": [
+   "Obstetrics",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "Intelligent Fetal Monitoring to Prevent Fetal Brain Injury",
+  "d": "16 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/aphea-tech/",
+  "_web_actual": ""
+ },
+ {
+  "n": "RI Medical",
+  "c": "Spain",
+  "s": [
+   "Urology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€250,000",
+  "t": "Objective, quantifiable prostate screening",
+  "d": "13 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ri-medical/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Acacia Labs",
+  "c": "Spain",
+  "s": [
+   "Longevity",
+   "Drug Discovery"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€200,000",
+  "t": "Targeting Senescence for Longevity",
+  "d": "12 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/acacia-labs/",
+  "_web_actual": ""
+ },
+ {
+  "n": "AIDO",
+  "c": "France",
+  "s": [
+   "Gastroenterology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "A Third Hand for Endoscopists",
+  "d": "10 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/aido/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Vigor Medical",
+  "c": "Czech Republic",
+  "s": [
+   "Trauma & Surgery",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€3,000,000",
+  "t": "Chest Drainage and Chest Trauma Diagnosis",
+  "d": "9 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vigor-medical-cz-s-r-o/",
+  "_web_actual": ""
+ },
+ {
+  "n": "CleoCare",
+  "c": "Portugal",
+  "s": [
+   "Women’s Health",
+   "Digital Health"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "A Smart Glove for Breast Self-Monitoring",
+  "d": "6 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cleocare-glooma-lda/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Debios",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Startup de la lista Biocat INNOPASS de Gon (Cataluña, salud digital); sin más datos de partida",
+  "d": "",
+  "src": "Biocat INNOPASS",
+  "u": "",
+  "_web_actual": ""
+ },
+ {
+  "n": "Healthivity",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Startup de la lista Biocat INNOPASS de Gon (Cataluña, salud digital); sin más datos de partida",
+  "d": "",
+  "src": "Biocat INNOPASS",
+  "u": "",
+  "_web_actual": ""
+ },
+ {
+  "n": "e-Health Technical Solutions",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Startup de la lista Biocat INNOPASS de Gon (Cataluña, salud digital); sin más datos de partida",
+  "d": "",
+  "src": "Biocat INNOPASS",
+  "u": "",
+  "_web_actual": ""
+ },
+ {
+  "n": "Virtest",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Startup de la lista Biocat INNOPASS de Gon (Cataluña, salud digital); sin más datos de partida",
+  "d": "",
+  "src": "Biocat INNOPASS",
+  "u": "",
+  "_web_actual": ""
+ },
+ {
+  "n": "Phi Med Europe",
+  "c": "",
+  "s": [],
+  "st": "",
+  "f": "",
+  "t": "Startup de la lista Biocat INNOPASS de Gon (Cataluña, salud digital); sin más datos de partida",
+  "d": "",
+  "src": "Biocat INNOPASS",
+  "u": "",
+  "_web_actual": ""
+ }
+]

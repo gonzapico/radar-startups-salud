@@ -24,7 +24,7 @@ from datetime import date, datetime, timezone
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from common import normalize_name, parse_date, slug_of  # noqa: E402
 from public_schema import (CAMPANIA_COLUMNS, COLUMNS, PUBLIC_COLUMNS, SHEET_CAMPANIAS, SHEET_RADAR,  # noqa: E402
-                           campaign_to_public, list_to_row, row_to_list, slug, to_public)
+                           campaign_to_public, list_to_row, row_to_list, sheet_row, sheet_text, slug, to_public)
 
 FILLABLE = [c for c in PUBLIC_COLUMNS if c not in ("id", "nombre", "fuentes", "notas_publicas")]
 
@@ -133,7 +133,9 @@ def main():
             row = campaign_to_public(c)
             camp_rows.append([row[k] for k in CAMPANIA_COLUMNS])
             camp_appended.append(row)
-    out = {"append": [row_to_list(r) for r in new_rows], "updates": updates, "campanias_append": camp_rows,
+    for u in updates:
+        u["value"] = sheet_text(u["value"])
+    out = {"append": [sheet_row(row_to_list(r)) for r in new_rows], "updates": updates, "campanias_append": [sheet_row(c) for c in camp_rows],
            "resumen": {"nuevas": len(new_rows), "celdas_actualizadas": len(updates), "sin_cambios": len(skipped), "campanias_nuevas": len(camp_rows)}}
     json.dump(out, open(args.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     by_src = Counter(r["fuentes"].split("|")[0].split("·")[0].strip() for r in rows)

@@ -18,7 +18,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from common import normalize_name  # noqa: E402
-from public_schema import COLUMNS, PUBLIC_COLUMNS, SHEET_RADAR, list_to_row, slug, to_public  # noqa: E402
+from public_schema import COLUMNS, PUBLIC_COLUMNS, SHEET_RADAR, list_to_row, sheet_text, slug, to_public  # noqa: E402
 from sheet_sync import col_letter  # noqa: E402
 
 URL = re.compile(r"^https?://\S+$")
@@ -143,6 +143,8 @@ def main():
             written.append("notas")
         if written:
             log["written"][n] = written
+    for u in updates:
+        u["value"] = sheet_text(u["value"])
     json.dump({"updates": updates}, open(args.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     lines = [f"# Enriquecimiento · {date.today().isoformat()}", "", f"Entradas: {len(items)} · fichas con celdas nuevas: {len(log['written'])} · celdas: {len(updates)}", "",
              "## Fichas completadas", ""] + [f"- {k}: {', '.join(v)}" for k, v in log["written"].items()]
