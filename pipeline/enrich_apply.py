@@ -111,9 +111,10 @@ def main():
             updates.append({"range": f"{SHEET_RADAR}!{col_letter(COLUMNS.index('fuentes'))}{row['_row']}", "value": row["fuentes"]})
         if e.get("match") == "notfound":
             log["notfound"].append(n)
-            if row["estado"] == "activa":
-                row["estado"] = "dudosa: sin rastro en fuentes públicas"
-                updates.append({"range": f"{SHEET_RADAR}!{col_letter(COLUMNS.index('estado'))}{row['_row']}", "value": row["estado"]})
+            nota = f"Nota: sin rastro en fuentes públicas (revisión {date.today().isoformat()})"
+            if "sin rastro en fuentes públicas" not in row.get("notas_publicas", ""):
+                row["notas_publicas"] = (row["notas_publicas"] + " | " + nota).strip(" |")
+                updates.append({"range": f"{SHEET_RADAR}!{col_letter(COLUMNS.index('notas_publicas'))}{row['_row']}", "value": row["notas_publicas"]})
             continue
         if e.get("match", "sure") != "sure":
             log["unsure"].append(f"{n}: {e.get('notes', '')}")
@@ -143,6 +144,10 @@ def main():
             written.append("notas")
         if written:
             log["written"][n] = written
+    last = {}
+    for u in updates:
+        last[u["range"]] = u
+    updates = list(last.values())
     for u in updates:
         u["value"] = sheet_text(u["value"])
     json.dump({"updates": updates}, open(args.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -1,0 +1,519 @@
+[
+ {
+  "n": "Scinvivo",
+  "match": "sure",
+  "w": "https://www.scinvivo.com/",
+  "w_src": "https://www.scinvivo.com/",
+  "y": "2016",
+  "y_src": "https://www.scinvivo.com/",
+  "fos": [
+   {
+    "n": "Marijn van Os",
+    "role": "cofundador y CEO",
+    "src": "https://www.scinvivo.com/",
+    "li": "https://www.linkedin.com/in/marijn-van-os-73bab4/",
+    "li_src": "https://www.scinvivo.com/"
+   },
+   {
+    "n": "Diederik van Lierop",
+    "role": "cofundador (desarrollo hardware/software)",
+    "src": "https://www.scinvivo.com/",
+    "li": "https://www.linkedin.com/in/dvlierop/",
+    "li_src": "https://www.scinvivo.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de inversión (Santec OIS, NLC Health Impact fund, accionistas existentes y préstamo Innovatiekrediet de RVO)",
+    "a": "€4.7M",
+    "d": "2024-02",
+    "src": "https://brainporteindhoven.com/en/news/scinvivo-secures-eur47-million-for-the-market-introduction-of-its-cancer-diagnostics-catheter"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.scinvivo.com/",
+  "mk_note": "Lumante Imaging System: 510(k) pendiente, sin FDA ni marcado CE, no disponible para la venta",
+  "notes": "La web dice que van Os cofundó Scinvivo en 2016, pero el pie de página indica 'Copyright © 2017'. La web está 'en construcción' y la página /team da 404 (el equipo está en la home). Maaike de Jong es CMO 'desde la fundación' pero la web no la llama fundadora. Eindhoven, Países Bajos (coincide con BioExpert).",
+  "fuentes": [
+   "https://www.scinvivo.com/",
+   "https://brainporteindhoven.com/en/news/scinvivo-secures-eur47-million-for-the-market-introduction-of-its-cancer-diagnostics-catheter",
+   "https://www.eu-startups.com/2024/02/eindhoven-based-scinvivo-secures-e4-7-million-to-radically-improve-bladder-cancer-diagnostics/"
+  ]
+ },
+ {
+  "n": "StarkAge Therapeutics",
+  "match": "sure",
+  "w": "https://www.starkage.com/",
+  "w_src": "https://www.starkage.com/",
+  "y": "2018",
+  "y_src": "https://www.starkage.com/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Ronda con business angels especializados en biotech",
+    "a": "€1.2M",
+    "d": "2024-05",
+    "src": "https://www.starkage.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.biospace.com/press-releases/new-preclinical-data-on-stx-1-a-first-in-class-senolytic-adc-to-be-presented-at-aacr-2026",
+  "mk_note": "STX-1 (ADC senolítico anti-DPP4) en preclínica, avanzando hacia estudios IND-enabling",
+  "notes": "Año: la nota de prensa de la propia web (20/05/2024) dice 'founded in 2018'; CB Insights indica 2011. Dominio starkage-therapeutics.com devuelve 502 (dos intentos); starkagetx.com redirige a starkage.com. La web no nombra fundadores de StarkAge (Florence Lhospice es presidenta ejecutiva; Benjamin Le Calvé CEO). CB Insights indica un total captado de $8.47M con Bpifrance entre los inversores (sin detalle de rondas). Paris-Saclay Cancer Cluster lo clasifica como 'Biotech - Lead optimization' (entrada junio 2025). Sede: campus Institut Pasteur de Lille.",
+  "fuentes": [
+   "https://www.starkage.com/",
+   "https://www.cbinsights.com/company/starklab",
+   "https://www.biospace.com/press-releases/new-preclinical-data-on-stx-1-a-first-in-class-senolytic-adc-to-be-presented-at-aacr-2026",
+   "https://www.parissaclaycancercluster.org/en/projet-accompagne/starkage-therapeutics",
+   "https://longevity.technology/news/starkage-therapeutics-collaborates-with-lille-university-to-strengthen-its-platform-exocise/"
+  ]
+ },
+ {
+  "n": "SWIIFT Imaging",
+  "match": "sure",
+  "w": "https://swiiftimaging.com/",
+  "w_src": "https://swiiftimaging.com/",
+  "y": "2021",
+  "y_src": "https://inpuls.pulsalys.fr/startup/pdf/915",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://swiiftimaging.com/",
+  "mk_note": "Producto en desarrollo, sin marcado CE y no disponible para la venta (aviso en la web)",
+  "notes": "Año tomado de la ficha Pulsalys vista en resultados de búsqueda ('Date de création : 12/07/2021'); al abrirla redirige a la home de Pulsalys, no se pudo leer directamente. La ficha Pulsalys cita a Stéphane Luong como 'Entrepreneur' y la web lo presenta como 'Chairman & CMO' (médico vascular); Cyril Jourdan CTO; ninguna fuente usa la palabra fundador, por eso no se listan fundadores. CEO: Jean-Alexandre Kaminisky. Brazo robótico háptico desarrollado con CEA-List. Sede Villeurbanne y Paris Santé Campus. Dominio swiift-imaging.com (con guion) no responde.",
+  "fuentes": [
+   "https://swiiftimaging.com/",
+   "https://swiiftimaging.com/equipe-swiift-imaging/",
+   "https://inpuls.pulsalys.fr/startup/pdf/915"
+  ]
+ },
+ {
+  "n": "Labsinlove",
+  "match": "sure",
+  "w": "https://www.labsinlove.com/",
+  "w_src": "https://www.labsinlove.com/",
+  "y": "2023",
+  "y_src": "https://www.labsinlove.com/",
+  "fos": [
+   {
+    "n": "Ignacio Porras Sánchez",
+    "role": "cofundador y CSO",
+    "src": "https://www.labsinlove.com/",
+    "li": "https://www.linkedin.com/in/ignacio-porras-837364267/",
+    "li_src": "https://www.labsinlove.com/"
+   },
+   {
+    "n": "Carmen Ruiz-Ruiz",
+    "role": "cofundadora, responsable del laboratorio de biología",
+    "src": "https://www.labsinlove.com/"
+   },
+   {
+    "n": "Rosario Núñez Aguilera",
+    "role": "cofundadora, responsable del laboratorio de química",
+    "src": "https://www.labsinlove.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Inversores privados (acumulado)",
+    "a": "70K€",
+    "d": "",
+    "src": "https://elreferente.es/startups/labsinlove-desarrolla-farmacos-dirigidos-para-una-nueva-forma-de-radioterapia-de-precision/"
+   },
+   {
+    "r": "Fondos públicos acumulados (TRADE, Torres Quevedo, Doctorado industrial)",
+    "a": "120K€",
+    "d": "",
+    "src": "https://elreferente.es/startups/labsinlove-desarrolla-farmacos-dirigidos-para-una-nueva-forma-de-radioterapia-de-precision/"
+   },
+   {
+    "r": "Subvención I+D Andalucía TRADE (FEDER, expediente 4IIDE2400014)",
+    "a": "",
+    "d": "2024-08",
+    "src": "https://www.labsinlove.com/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.labsinlove.com/",
+  "mk_note": "Candidatos BOROPEPT (Lil-1, Lil-2) en preclínica, 'no disponibles para tratamiento de pacientes'; sí suministran compuestos BPA/BSH para investigación",
+  "notes": "Los importes de El Referente (05/09/2025) son acumulados 'hasta ahora', sin fecha de cierre; por eso 'd' vacío. Ronda buscada: €400.000 según BioExpert; 1 M€ según El Referente (09/2025); 'dos millones de euros' según prensa de 07/2025 citada en la web. Año: la web dice 'Founded in 2023' y que Labsinlove S.L. se registró el 03/01/2023. CEO Cristina Aguilera Xiol no figura como fundadora. Spin-off UGR/CSIC, Granada (coincide con BioExpert, España).",
+  "fuentes": [
+   "https://www.labsinlove.com/",
+   "https://elreferente.es/startups/labsinlove-desarrolla-farmacos-dirigidos-para-una-nueva-forma-de-radioterapia-de-precision/"
+  ]
+ },
+ {
+  "n": "Qynapse",
+  "match": "sure",
+  "w": "https://qynapse.com/",
+  "w_src": "https://qynapse.com/",
+  "y": "2015",
+  "y_src": "https://qynapse.com/company/",
+  "fos": [
+   {
+    "n": "Olivier Courrèges",
+    "role": "fundador y CEO",
+    "src": "https://qynapse.com/company/"
+   },
+   {
+    "n": "Clarisse Longo Dos Santos",
+    "role": "cofundadora",
+    "src": "https://www.cfnews.net/L-actualite/International/Operations/M-A/Qynapse-s-internationalise-343683"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed",
+    "a": "$2M",
+    "d": "2019",
+    "src": "https://seedtable.com/startups/qynapse"
+   },
+   {
+    "r": "Seed III",
+    "a": "$3M",
+    "d": "2021-06",
+    "src": "https://www.cbinsights.com/company/qynapse/financials"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://qynapse.com/company/",
+  "mk_note": "QyScore: software FDA 510(k) cleared clase II (2020) y marcado CE (2017); comercializado",
+  "notes": "Clarisse Longo Dos Santos como cofundadora procede de CFNews visto en resultados de búsqueda (no abierto); la web solo nombra a Courrèges como fundador. Rondas: CB Insights indica $6.6M en 3 rondas (última Seed III $3M, 24/06/2021); Seedtable solo recoge un Seed de $2M en 2019 (total $2.81M); ambas vistas en resultados de búsqueda sin abrir. La web no enlaza LinkedIn personales (solo página de empresa). Spin-off del consorcio CATI; oficinas en París, Boston y Montreal.",
+  "fuentes": [
+   "https://qynapse.com/",
+   "https://qynapse.com/company/",
+   "https://www.cfnews.net/L-actualite/International/Operations/M-A/Qynapse-s-internationalise-343683",
+   "https://www.cbinsights.com/company/qynapse/financials",
+   "https://seedtable.com/startups/qynapse",
+   "https://www.neurologylive.com/view/fda-clears-qyscore-imaging-software-for-cns-diseases"
+  ]
+ },
+ {
+  "n": "Rebrain",
+  "match": "sure",
+  "w": "https://rebrain.eu/",
+  "w_src": "https://rebrain.eu/",
+  "y": "2021",
+  "y_src": "https://www.vcbacked.co/company/rebrain",
+  "fos": [
+   {
+    "n": "Emmanuel Cuny",
+    "role": "cofundador, CMO y presidente del consejo",
+    "src": "https://rebrain.eu/about-us/"
+   },
+   {
+    "n": "Nejib Zemzemi",
+    "role": "cofundador, CSO y CTO",
+    "src": "https://rebrain.eu/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (liderada por Karista, con Nouvelle Aquitaine Co-Investissement e inversores existentes)",
+    "a": "3,7 M€",
+    "d": "2024-03",
+    "src": "https://www.frenchweb.fr/seed-37-millions-deuros-pour-rebrain-afin-de-combattre-la-maladie-de-parkinson/447509"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://rebrain.eu/",
+  "mk_note": "OptimMRI/OptimDBS: SaMD con marcado CE y FDA 510(k); 60+ centros y 1.000+ intervenciones",
+  "notes": "Año 2021 según VC Backed (resultado de búsqueda, no abierto); coherente con el copyright '2021-2026' de la web y con la nota de prensa SATT Aquitaine/Inria de 08/02/2021 (PDF no legible con fetch). Fecha de la ronda: la nota de prensa es del 18/03/2024 según resultados de búsqueda; el artículo de FrenchWeb confirma el importe y tipo (Seed) pero no se pudo leer su fecha. Prensa menciona una Serie A de ~8 M€ en preparación, no cerrada. Marca escrita 'RebrAIn'/'Rebrain'. La web no enlaza LinkedIn personales. Pessac (Burdeos) y Cambridge MA. Ganadora EIT Health Catapult 2026.",
+  "fuentes": [
+   "https://rebrain.eu/",
+   "https://rebrain.eu/about-us/",
+   "https://www.frenchweb.fr/seed-37-millions-deuros-pour-rebrain-afin-de-combattre-la-maladie-de-parkinson/447509",
+   "https://www.vcbacked.co/company/rebrain",
+   "https://www.satt.fr/wp-content/uploads/2021/02/CP_SATT_Aquitaine_Inria-_licenceRebrain_08_02_2021_VF.pdf",
+   "https://www.actuia.com/en/news/focus-on-rebrain-the-start-up-that-aims-to-revolutionize-the-surgical-targeting-of-deep-cerebral-stimulation/"
+  ]
+ },
+ {
+  "n": "JSN Biomedicals",
+  "match": "notfound",
+  "notes": "Dos búsquedas (con pitch/país y con el nombre exacto) sin ningún resultado sobre la empresa; solo homónimos no relacionados (JS Biomedical UK, JSN Chemicals, JN-International Medical). Sin web ni prensa fuera de la ficha BioExpert.",
+  "fuentes": []
+ },
+ {
+  "n": "Ubitelcare",
+  "match": "sure",
+  "w": "https://ubitelcare.es/",
+  "w_src": "https://ubitelcare.es/",
+  "y": "2020",
+  "y_src": "https://ubitelcare.es/empresa/",
+  "fos": [
+   {
+    "n": "Juan Charneco",
+    "role": "fundador y CEO",
+    "src": "https://ubitelcare.es/empresa/",
+    "li": "https://www.linkedin.com/in/juancharnecofernandez",
+    "li_src": "https://ubitelcare.es/empresa/"
+   }
+  ],
+  "fin": [],
+  "notes": "Mercado: la página 'Hitos' dice que el sistema ha sido 'validado y certificado' y probado con pacientes reales en el Hospital Virgen Macarena, pero El Referente (17/08/2025) decía que estaban preparando la certificación y buscaban 70-100K€ para certificar y comercializar; no hay evidencia de ventas, por eso se omite 'mk'. Google for Startups aportó servicios cloud por valor de 25.000 dólares (en especie, no se incluye como ronda). El Referente habla de 'cuatro ingenieros de telecomunicación' fundadores sin nombrarlos; la web solo identifica a Charneco como fundador (Jorge Calvillo figura como COO). ubitelcare.com redirige a ubitelcare.es. Sevilla. BioExpert busca €400.000.",
+  "fuentes": [
+   "https://ubitelcare.es/",
+   "https://ubitelcare.es/empresa/",
+   "https://ubitelcare.es/inversores/equipo/",
+   "https://ubitelcare.es/inversores/hitos/",
+   "https://elreferente.es/startups/ubitelcare-plataforma-preventiva-y-de-apoyo-al-diagnostico-para-insuficiencia-cardiaca-y-arritmias/"
+  ]
+ },
+ {
+  "n": "Salute360",
+  "match": "sure",
+  "w": "https://www.salute360.eu/",
+  "w_src": "https://www.i3p.it/en/startup/salute360",
+  "y": "2019",
+  "y_src": "https://www.i3p.it/en/startup/salute360",
+  "fos": [
+   {
+    "n": "Alberto Clemenzi",
+    "role": "fundador y CEO",
+    "src": "https://gust.com/companies/salute360"
+   },
+   {
+    "n": "Chiara Barbati",
+    "role": "cofundadora y COO",
+    "src": "https://gust.com/companies/salute360"
+   },
+   {
+    "n": "Elena Ronza",
+    "role": "cofundadora y presidenta",
+    "src": "https://gust.com/companies/salute360"
+   }
+  ],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.salute360.eu/",
+  "mk_note": "Plataforma/app operativa con servicios de pago (entrega de farmacia, teleconsulta, reserva de visitas); PMI innovativa",
+  "notes": "Año: I3P (incubadora) indica octubre 2019 y CB Insights 2019, pero el perfil de Gust dice 'Founded October 2022'. Fundadores tomados del perfil de Gust (autodeclarado); la web oficial no tiene página de equipo. Sociedad: Agorà s.r.l. (Turín); SMAU la sitúa en Milán. CB Insights indica $670K captados en total, sin detalle de rondas. El producto es una plataforma de servicios de salud, no un dispositivo médico regulado. salute360.com redirige a salute360.eu.",
+  "fuentes": [
+   "https://www.salute360.eu/",
+   "https://www.salute360.eu/chi-siamo/",
+   "https://www.i3p.it/en/startup/salute360",
+   "https://gust.com/companies/salute360",
+   "https://www.cbinsights.com/company/salute360/"
+  ]
+ },
+ {
+  "n": "Aphea Tech",
+  "match": "notfound",
+  "notes": "Tres búsquedas (inglés, francés y nombre exacto) sin ningún resultado sobre la empresa; los resultados remiten a Aphea.Bio (agtech belga, no relacionada) y a otras startups de monitorización fetal (Sonio, Nateo, CHD). Sin web ni prensa fuera de la ficha BioExpert.",
+  "fuentes": []
+ },
+ {
+  "n": "RI Medical",
+  "match": "sure",
+  "w": "http://www.rimedical.es/",
+  "w_src": "https://www.reditventures.com/ri_medical_lanzamiento/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://capital-riesgo.es/es/articles/redit-ventures-crea-ri-medical-junto-con-el-ibv-iis-la-fe-la-upv-y-el-csic/",
+  "mk_note": "Dispositivo en fase de pruebas clínicas para su certificación; patentes concedidas en Europa, EE.UU. y México",
+  "notes": "El dominio rimedical.es (enlazado desde REDIT Ventures) no resuelve a 28/11/2026. Fecha de creación: nota del CSIC fechada 11/12/2023 anuncia el lanzamiento, mientras la noticia del IBV del 16/05/2025 dice que 'crean' la compañía; no se encontró año de constitución explícito, por eso 'y' vacío. Fundada por instituciones (IBV, IIS La Fe, UPV, CSIC) con el vehículo REDIT Ventures (primera spin-off de REDIT Ventures); inventor clínico César David Vera Donoso (IIS La Fe); no constan fundadores personas. Valencia.",
+  "fuentes": [
+   "https://www.reditventures.com/ri_medical_lanzamiento/",
+   "https://capital-riesgo.es/es/articles/redit-ventures-crea-ri-medical-junto-con-el-ibv-iis-la-fe-la-upv-y-el-csic/",
+   "https://www.ibv.org/en/latest-news/ibv-instituto-de-investigacion-sanitaria-la-fe-upv-csic-and-redit-ventures-launch-ri-medical-the-technology-based-company-for-more-efficient-and-accurate-prostate-cancer-screening/",
+   "https://capital-riesgo.es/es/articles/ri-medical-apoyada-por-redit-ventures-obtiene-la-patente-europea-para-su-dispositivo-de-cribado-de-c-ncer-de-pr-stata/",
+   "https://delegacion.comunitatvalenciana.csic.es/wp-content/uploads/2023/12/11-12-2023-I3M-RI-Medical.-CAS-1.pdf"
+  ]
+ },
+ {
+  "n": "Acacia Labs",
+  "match": "notfound",
+  "notes": "Dos búsquedas (inglés y español, con senescencia/longevidad y España) sin ningún resultado sobre la empresa; solo aparecen otras longevity startups españolas (Life Length, RxLongevity, Rejuversen). Fase 'Discovery, Idea' en BioExpert, coherente con la ausencia de rastro público.",
+  "fuentes": []
+ },
+ {
+  "n": "AIDO",
+  "match": "sure",
+  "w": "https://aido.health/",
+  "w_src": "https://aido.health/",
+  "fos": [
+   {
+    "n": "Helena Grinberg",
+    "role": "fundadora y CEO",
+    "src": "https://www.life-sciences-europe.com/news/aido-nlc-venture-advance-ventures-netherlands-group-2022-2001-120516.html"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (NLC Ventures)",
+    "a": "€100k",
+    "d": "2022-09",
+    "src": "https://app.dealroom.co/companies/aido_"
+   }
+  ],
+  "notes": "La web oficial es una página mínima (sin equipo ni año). Fundadora y ronda proceden de resultados de búsqueda (nota de prensa NLC 2022 republicada en life-sciences-europe.com y Dealroom) que no se pudieron abrir (403 en life-sciences-france). Venture originada en el IHU Strasbourg (concepto con Dr. Lee Swanstrom); no se confirma que sea spin-off formal. NLC busca CTO para AIDO (ofertas 12/2025 y 06/2026). Sin año de fundación ni evidencia de mercado en fuentes abiertas (BioExpert: prototipo/preclínico).",
+  "fuentes": [
+   "https://aido.health/",
+   "https://app.dealroom.co/companies/aido_",
+   "https://www.life-sciences-europe.com/news/aido-nlc-venture-advance-ventures-netherlands-group-2022-2001-120516.html",
+   "https://www.ziprecruiter.fr/jobs/543041858-cto-head-of-engineering-robotic-endoscopy-a-careers-at-nlc"
+  ]
+ },
+ {
+  "n": "Vigor Medical",
+  "match": "notfound",
+  "notes": "Dos búsquedas (inglés y checo, con 's.r.o.' y drenaje torácico) sin ningún resultado sobre la empresa; los dominios vigormedical.cz, vigor-medical.cz devuelven 502 (no resuelven vía proxy). Solo consta en la ficha BioExpert (Vigor Medical CZ s.r.o.).",
+  "fuentes": []
+ },
+ {
+  "n": "CleoCare",
+  "match": "sure",
+  "w": "https://www.cleocare.pt/",
+  "w_src": "https://www.portugalventures.pt/en/portfolio/cleocare/",
+  "fos": [
+   {
+    "n": "Francisco Neto Nogueira",
+    "role": "cofundador y CEO",
+    "src": "https://www.cleocare.pt/company"
+   },
+   {
+    "n": "Frederico Stock",
+    "role": "cofundador y CFO/COO",
+    "src": "https://www.cleocare.pt/company"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Premio ANI BfK Awards (Born from Knowledge)",
+    "a": "2,500 euros",
+    "d": "2024-04",
+    "src": "https://ani.pt/en/ani-awards-prize-to-sensory-glove-for-early-detection-of-breast-cancer/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.cleocare.pt/",
+  "mk_note": "SenseGlove 'actualmente en desarrollo', lista de espera/pre-reserva; ANI (04/2024) menciona pilotos de pago y registro FDA clase I previsto",
+  "notes": "Antes se llamaba Glooma (Glooma Lda, nombre que aparece en la ficha BioExpert); Portugal Ventures mantiene fichas con ambos nombres. Participada por Portugal Ventures: según InfoANS (no abierto) la ronda fue de 'casi medio millón de euros', sin importe exacto ni fecha, por eso no se incluye en 'fin'. No se encontró año de fundación en fuentes abiertas (unl.pt e infoans no devolvieron texto). Guilherme Stock es CIO, no consta como fundador. Portugal Ventures enlaza LinkedIn de los fundadores pero la web oficial no (solo página de empresa). Braga, Portugal.",
+  "fuentes": [
+   "https://www.cleocare.pt/",
+   "https://www.cleocare.pt/company",
+   "https://www.portugalventures.pt/en/portfolio/cleocare/",
+   "https://ani.pt/en/ani-awards-prize-to-sensory-glove-for-early-detection-of-breast-cancer/"
+  ]
+ },
+ {
+  "n": "Debios",
+  "match": "sure",
+  "w": "https://debiosdx.com/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/debios-dx/6724",
+  "y": "2023",
+  "y_src": "https://startupshub.catalonia.com/startup/barcelona/debios-dx/6724",
+  "fos": [
+   {
+    "n": "Francesc E. Borràs",
+    "role": "cofundador, CSO y director científico",
+    "src": "https://www.germanstrias.org/en/news/546/igtp-welcomes-two-new-spin-offs-debios-diagnostics-and-healthtech-innovations"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://startupshub.catalonia.com/startup/barcelona/debios-dx/6724",
+  "mk_note": "FIBROKIT (test de orina para fibrosis renal) en desarrollo",
+  "notes": "Identificada como Debios Diagnostics / DEBIOS DX, razón social Dual Dynamics Influence SL, spin-off del IGTP (Badalona, Cataluña), diagnóstico IVD no invasivo genitourinario: dos señales (Startup Hub Catalonia + IGTP). El Startup Hub y PitchBook indican fundación 2023, mientras el IGTP la presenta como nueva spin-off en 11/2024. CEO Joan Grasas (no consta como fundador); Crunchbase (resultado de búsqueda) cita a Albert Mascarell como CEO. PitchBook menciona como inversores ACCIÓ, IGTP y 2B Labs sin importes. Seleccionada en EIT Health Catapult 2026. La web oficial no tiene equipo ni LinkedIn personales. Existe una 'Delbios Pharmaceuticals' distinta.",
+  "fuentes": [
+   "https://debiosdx.com/",
+   "https://startupshub.catalonia.com/startup/barcelona/debios-dx/6724",
+   "https://www.germanstrias.org/en/news/546/igtp-welcomes-two-new-spin-offs-debios-diagnostics-and-healthtech-innovations",
+   "https://pitchbook.com/profiles/company/608324-95"
+  ]
+ },
+ {
+  "n": "Healthivity",
+  "match": "notfound",
+  "notes": "Dos búsquedas (con Barcelona/salud digital y nombre exacto) sin ningún resultado sobre una empresa catalana con ese nombre; solo aparece Tivity Health (EE.UU., no relacionada). No se puede confirmar que exista ni que sea de Cataluña.",
+  "fuentes": []
+ },
+ {
+  "n": "e-Health Technical Solutions",
+  "match": "sure",
+  "w": "https://wivivision.com/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/e-health-technical-solutions-sl/4461",
+  "y": "2016",
+  "y_src": "https://wivivision.com/about-us/",
+  "fos": [
+   {
+    "n": "Eva García Ramos",
+    "role": "cofundadora y CEO",
+    "src": "https://wivivision.com/about-us/",
+    "li": "https://www.linkedin.com/in/eva-garc%C3%ADa-ramos/",
+    "li_src": "https://wivivision.com/about-us/"
+   },
+   {
+    "n": "Juan Carlos Ondategui-Parra",
+    "role": "cofundador y CEO",
+    "src": "https://wivivision.com/about-us/",
+    "li": "https://www.linkedin.com/in/juan-carlos-ondategui/",
+    "li_src": "https://wivivision.com/about-us/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de capital (Adara Ventures, HearstLab, Avançsa, CaixaBank DayOne, BBVA Spark, Banco Santander)",
+    "a": "4M €",
+    "d": "2024-02",
+    "src": "https://startupshub.catalonia.com/startup/barcelona/e-health-technical-solutions-sl/4461"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://wivivision.com/",
+  "mk_note": "WIVI Vision con marcado CE, registrado en FDA y licencia de fabricante AEMPS; venta a profesionales de la visión",
+  "notes": "E-Health Technical Solutions SL opera bajo la marca WIVI Vision (Barcelona, Via Laietana 26; spin-off UPC): dos señales (Startup Hub Catalonia + web oficial que nombra a eHTS). La web presenta a ambos fundadores como 'CEO & Co-founder'. Importe de la ronda tomado del Startup Hub (fuente: notas de prensa), no de prensa directa. Neotec 2019 y otras ayudas mencionadas sin importes.",
+  "fuentes": [
+   "https://wivivision.com/",
+   "https://wivivision.com/about-us/",
+   "https://startupshub.catalonia.com/startup/barcelona/e-health-technical-solutions-sl/4461"
+  ]
+ },
+ {
+  "n": "Virtest",
+  "match": "sure",
+  "w": "https://virtest.eu/",
+  "w_src": "https://startupshub.catalonia.com/startup/barcelona/virtest/7117",
+  "y": "2024",
+  "y_src": "https://elreferente.es/inversiones/virtest-technologies-cierra-una-ronda-de-800-000-liderada-por-grow-venture-partners/",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Seed (liderada por Grow Venture Partners con el Fons FITA)",
+    "a": "800.000 euros",
+    "d": "2025-10",
+    "src": "https://elreferente.es/inversiones/virtest-technologies-cierra-una-ronda-de-800-000-liderada-por-grow-venture-partners/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://elreferente.es/inversiones/virtest-technologies-cierra-una-ronda-de-800-000-liderada-por-grow-venture-partners/",
+  "mk_note": "VIDAA sin certificado CE (objetivo en 1-2 años); usada en 9 casos clínicos en directo y estudio retrospectivo IDEAL",
+  "notes": "Virtest Technologies S.L., spin-off de la UPF, Barcelona (Roc Boronat 138), plataforma VIDAA de planificación de intervenciones cardíacas estructurales: dos señales (Startup Hub Catalonia + El Referente). La web virtest.eu devolvió HTTP 429 en dos intentos, no se pudo abrir; 'w' procede del Startup Hub. El Referente dice que el proyecto fue 'impulsado por' Aguado, Mill y Olivares, sin usar la palabra fundadores; se listan con esa cautela. Constituida como empresa en octubre de 2024 (El Referente; Startup Hub: 2024). Antes de constituirse el grupo captó 2,1 M€ de financiación de investigación (2016-2024), no incluidos como ronda. Equipo citado como 'impulsores del proyecto' (no consta la palabra fundador): Jordi Mill (impulsor del proyecto y CEO), Ainhoa Aguado (impulsora del proyecto), Andy Olivares (impulsor del proyecto); no se incluyen como fundadores.",
+  "fuentes": [
+   "https://startupshub.catalonia.com/startup/barcelona/virtest/7117",
+   "https://elreferente.es/inversiones/virtest-technologies-cierra-una-ronda-de-800-000-liderada-por-grow-venture-partners/",
+   "https://capital-riesgo.es/es/articles/grow-venture-partners-lidera-una-ronda-de-800-000-en-virtest-technologies-para-transformar-la-cirug-a-card-aca-con-ia/"
+  ]
+ },
+ {
+  "n": "Phi Med Europe",
+  "match": "sure",
+  "w": "http://www.phimedeurope.com",
+  "w_src": "https://gust.com/companies/phi-med-europe-2",
+  "y": "2011",
+  "y_src": "https://gust.com/companies/phi-med-europe-2",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://beudamed.com/manufacturers/da193086-70ca-4544-bb48-581e987fa480",
+  "mk_note": "Fabricante registrado en EUDAMED (SRN ES-MF-000029605) con 6 dispositivos en mercado en 11 países europeos; primer producto NerveCheck (neuropatía sensitiva, pie diabético), clase I MDD",
+  "notes": "Empresa de electromedicina con sede en Castelldefels (Barcelona) según el registro EUDAMED (beudamed.com) y perfil de Gust en Barcelona: dos señales de empresa catalana de salud. El dominio phimedeurope.com (indicado en Gust) no resuelve a 28/11/2026. Año 'julio 2011' y descripción proceden del perfil de Gust (autodeclarado); los datos de EUDAMED proceden de resultados de búsqueda (la página devolvió 403). Gust lista como contactos a Belén Odriozola y Samantha Odriozola sin indicar que sean fundadoras. Es una empresa establecida (dispositivos ya en mercado), no una startup reciente.",
+  "fuentes": [
+   "https://gust.com/companies/phi-med-europe-2",
+   "https://beudamed.com/manufacturers/da193086-70ca-4544-bb48-581e987fa480",
+   "https://beudamed.com/devices/598c008b-774b-4d43-a015-2ce1a8fdfbd2"
+  ]
+ }
+]
