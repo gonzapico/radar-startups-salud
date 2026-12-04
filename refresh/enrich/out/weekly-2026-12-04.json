@@ -1,0 +1,695 @@
+[
+ {
+  "n": "Phosphoenix",
+  "match": "sure",
+  "w": "https://www.phosphoenix.nl/",
+  "w_src": "https://www.phosphoenix.nl/",
+  "y": "2019",
+  "y_src": "https://app.dealroom.co/companies/phosphoenix",
+  "fos": [
+   {
+    "n": "Bert Monna",
+    "role": "cofundador y CTO",
+    "src": "https://www.phosphoenix.nl/team/",
+    "li": "https://www.linkedin.com/in/bert-monna-447504/",
+    "li_src": "https://www.phosphoenix.nl/team/"
+   },
+   {
+    "n": "Pieter Roelfsema",
+    "role": "cofundador y CSO",
+    "src": "https://www.phosphoenix.nl/team/",
+    "li": "https://www.linkedin.com/in/pieter-roelfsema-b5a5581b/",
+    "li_src": "https://www.phosphoenix.nl/team/"
+   },
+   {
+    "n": "Xing Chen",
+    "role": "cofundadora",
+    "src": "https://www.phosphoenix.nl/team/",
+    "li": "https://www.linkedin.com/in/xing-chen-a7b68b2b/",
+    "li_src": "https://www.phosphoenix.nl/team/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Ronda de financiación (inversores existentes TTT Medtech Fund, FIRST Fund, Innovatiefonds Noord-Holland + nuevo inversor ROM InWest)",
+    "a": "€1.3 million",
+    "d": "2026-09",
+    "src": "https://www.phosphoenix.nl/phosphoenix-secures-1-3-million-financing/"
+   },
+   {
+    "r": "Subvención EIC Transition (proyecto SIGHTED, Horizon Europe)",
+    "a": "€2.5M",
+    "d": "2025-01",
+    "src": "https://eyeandear.org/2025/02/xing-chen-startup-wins-grant/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://cordis.europa.eu/project/id/101212687",
+  "mk_note": "Preclínico; primer implante en humanos previsto para inicios de 2027 (estudio FIH con 5 pacientes), lanzamiento comercial previsto 2032",
+  "notes": "Amsterdam (Países Bajos), spin-off del Netherlands Institute for Neuroscience; KvK 74857061. La web no indica año de fundación: 2019 según Dealroom (resultado de búsqueda; también CB Insights y thecompanycheck). Thecompanycheck sitúa la sede en Delft, frente a Amsterdam en la web. La web menciona rondas pre-seed y seed cerradas sin importe (pre-seed 2022 con BioGeneration Ventures, FIRST Fund e Innovatiefonds Noord-Holland según prensa); CB Insights indica total captado ~$2.59M y una nota convertible en 2025-04 (no verificado). El CEO actual es Hans Brons (no fundador). La noticia de la web sobre la subvención EIC no se pudo abrir (connection reset); importe tomado de Eye & Ear Foundation.",
+  "fuentes": [
+   "https://www.phosphoenix.nl/",
+   "https://www.phosphoenix.nl/team/",
+   "https://www.phosphoenix.nl/news-and-events/",
+   "https://www.phosphoenix.nl/phosphoenix-secures-1-3-million-financing/",
+   "https://eyeandear.org/2025/02/xing-chen-startup-wins-grant/",
+   "https://cordis.europa.eu/project/id/101212687",
+   "https://app.dealroom.co/companies/phosphoenix"
+  ]
+ },
+ {
+  "n": "Viternity Labs",
+  "match": "sure",
+  "w": "",
+  "w_src": "",
+  "y": "2025",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/company/16701899",
+  "fos": [
+   {
+    "n": "Alex Blyth",
+    "role": "fundador (IBTimes la describe como 'su nueva empresa'; fundador y ex CEO de LIfT BioSciences)",
+    "src": "https://www.ibtimes.com/alex-blyth-rise-immune-competence-rethinking-healthspan-through-immune-iq-3798107"
+   }
+  ],
+  "fin": [],
+  "notes": "Identificación por pitch (medición de competencia inmune, plataforma Immune-IQ) + país: Companies House registra VITERNITY LTD (16701899), constituida el 8 de septiembre de 2025 en Brighton (Inglaterra); el lote la llama 'Viternity Labs'. No se encontró web oficial: viternity.com devuelve certificado TLS de otro dominio y viternity.co.uk no responde. Sin rondas publicadas. Según IBTimes la empresa realiza un estudio clínico sobre el efecto de suplementos y fármacos en sus métricas Immune-IQ; sin evidencia de producto comercializado (mk omitido). Las fuentes son artículos de perfil promocional.",
+  "fuentes": [
+   "https://find-and-update.company-information.service.gov.uk/search?q=viternity",
+   "https://find-and-update.company-information.service.gov.uk/company/16701899",
+   "https://www.ibtimes.com/alex-blyth-rise-immune-competence-rethinking-healthspan-through-immune-iq-3798107",
+   "https://uk.entrepreneur.com/entrepreneurs/alex-blyths-journey-of-reimagining-the-limits-of-human/503600"
+  ]
+ },
+ {
+  "n": "NerveAide",
+  "match": "sure",
+  "w": "https://nerveaide.com/",
+  "w_src": "https://nerveaide.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "notes": "La web identifica a NerveAide SAS en el X-Novation Center de École Polytechnique (Paris-Saclay, Francia), con apoyo de French Tech Paris-Saclay y Medicen; coincide con país y pitch (neuroestimulación FES/NMES wearable). Discrepancia: CB Insights describe a NerveAide como fundada en 2016 y con sede en Teherán (Irán). La página 'Leadership' anuncia 'Founders & Leadership' pero no publica nombres. La página 'Quality & Regulatory' habla de SGC ISO 13485 y cumplimiento EU MDR sin afirmar marcado CE de ningún producto; la web lista productos (neWALK, neWALK+, neGRASP, neBACK, neARM) con 'opciones de prueba, alquiler o compra (donde esté disponible)', sin evidencia clara de comercialización, por lo que no se rellena mk. Sin año ni rondas en fuentes admitidas.",
+  "fuentes": [
+   "https://nerveaide.com/",
+   "https://nerveaide.com/en/companyabout",
+   "https://nerveaide.com/en/leadership",
+   "https://nerveaide.com/en/quality-and-regulatory",
+   "https://www.cbinsights.com/company/nerveaide"
+  ]
+ },
+ {
+  "n": "Ovocia",
+  "match": "sure",
+  "w": "https://ovocia.com/",
+  "w_src": "https://ovocia.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://ovocia.com/",
+  "mk_note": "La web afirma que sus diagnósticos de precisión para FIV (Win-Test, personalización del momento de transferencia) 'ya se usan en diez países'; no menciona marcado CE",
+  "notes": "Montpellier (Francia); lema 'Le bon embryon, au bon moment' coincide con el pitch. La web es una landing sin equipo, año ni enlaces; cita resultados clínicos de Haouzi et al. (Reproductive Sciences, 2020). Varias búsquedas (Ovocia + Montpellier/Win-Test/FIV) no devolvieron ninguna otra fuente; el registro francés (annuaire-entreprises, Pappers) no se pudo leer (JS/403). Sin fundadores, año ni rondas confirmables.",
+  "fuentes": [
+   "https://ovocia.com/"
+  ]
+ },
+ {
+  "n": "MediVie",
+  "match": "sure",
+  "w": "https://medivietech.com/",
+  "w_src": "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623",
+  "y": "2023",
+  "y_src": "https://www.imt-starter.fr/en/startup/medivie-tech-2",
+  "fos": [
+   {
+    "n": "Neil Benhamou",
+    "role": "cofundador y CEO",
+    "src": "https://www.imt-starter.fr/en/startup/medivie-tech-2"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623",
+  "mk_note": "PULSAR (wearable de constantes vitales) en desarrollo; busca fondos para completar certificación (posicionamiento clase IIa bajo MDR) y validación clínica; IMT Starter indica objetivo de certificación en 2027",
+  "notes": "MediVIE Tech, París (Francia); pitch 'Vital Signs at any Time' coincide con el wearable PULSAR. La web oficial medivietech.com carga sin texto (JS), por lo que la web se confirma vía b2match (Business France/VivaTech 2026) e IMT Starter. IMT Starter indica que colabora con dos grandes centros sanitarios y cuenta con apoyo de Bpifrance (sin importes). PitchBook (no admitido) menciona ~$228K captados con Agoranov, IMT Starter, Fondation Le Roch Les Mousquetaires y Réseau Entreprendre 92; no se incluye por falta de fuente admitida.",
+  "fuentes": [
+   "https://medivietech.com/",
+   "https://www.b2match.com/e/business-meetings-vivatech-2026/participations/742623",
+   "https://www.imt-starter.fr/en/startup/medivie-tech-2"
+  ]
+ },
+ {
+  "n": "OSMO Medtech",
+  "match": "sure",
+  "w": "https://osmo-medtech.com/",
+  "w_src": "https://osmo-medtech.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "notes": "Pitch (monitorización de volumen de fluidos en insuficiencia cardiaca mediante brazalete + machine learning) coincide exactamente con la web. La web (EN/FR/ES) no indica dirección ni país; el equipo lista a Thibault Degenève (CEO), Ludovic Piret (CTO) y Bilal Fatian (ML engineer) sin la etiqueta de fundador, por lo que no se incluyen. Sin año, rondas ni estado regulatorio en la web; dos búsquedas no devolvieron ninguna otra fuente. mk omitido (BioExpert: prototipo/preclínico).",
+  "fuentes": [
+   "https://osmo-medtech.com/"
+  ]
+ },
+ {
+  "n": "VitroScan",
+  "match": "sure",
+  "w": "https://vitroscan.com/",
+  "w_src": "https://vitroscan.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "Pieter Geelen",
+    "role": "cofundador (fundador de TomTom; aportó gran parte de la ronda semilla)",
+    "src": "https://www.hollandbio.nl/nieuws/vitroscan-closes-funding-round/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (liderada por Libertatis Ergo Holding B.V.)",
+    "a": "€800.000",
+    "d": "2019-04",
+    "src": "https://www.hollandbio.nl/nieuws/vitroscan-closes-funding-round/"
+   },
+   {
+    "r": "Financiación del programa nacional Biotech Booster (Dutch National Growth Fund)",
+    "a": "€1.9 Million",
+    "d": "2024-11",
+    "src": "https://leidenbiosciencepark.nl/vitroscan-secures-funding-to-advance-chemopredict-testing/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://leidenbiosciencepark.nl/vitroscan-secures-funding-to-advance-chemopredict-testing/",
+  "mk_note": "Servicio ChemoPredict (predicción de respuesta a quimioterapia en cáncer de ovario) en preparación para uso clínico; laboratorio con sistema de calidad ISO 15189 y programa de ensayos clínicos; ofrece servicios de testing ex vivo a biofarma",
+  "notes": "Leiden Bio Science Park (Países Bajos). La web no indica año de fundación (2016 según directorios no admitidos). CEO: Willemijn Vader (no se la denomina fundadora). Una nota del parque menciona además una subvención de €200K de Medical:Forge Leipzig (sin fecha confirmada; no incluida). Las búsquedas muestran totales dispares en agregadores ($2.0M–$5.31M). La web de equipo no enlaza perfiles LinkedIn individuales. Publicación 2026-10 con Erasmus MC sobre cáncer de vejiga.",
+  "fuentes": [
+   "https://vitroscan.com/",
+   "https://vitroscan.com/company",
+   "https://www.hollandbio.nl/nieuws/vitroscan-closes-funding-round/",
+   "https://leidenbiosciencepark.nl/vitroscan-secures-funding-to-advance-chemopredict-testing/",
+   "https://plnt.nl/en/news/vitroscan-ontvangt-19-miljoen-euro-van-biotech-booster/"
+  ]
+ },
+ {
+  "n": "BotaniX",
+  "match": "sure",
+  "w": "https://www.botanix.tech/",
+  "w_src": "https://www.botanix.tech/",
+  "y": "2017",
+  "y_src": "https://www.botanix.tech/who-we-are",
+  "fos": [
+   {
+    "n": "Gerard Farache",
+    "role": "cofundador y CEO",
+    "src": "https://www.botanix.tech/who-we-are",
+    "li": "https://www.linkedin.com/in/gerard-farache-351b3399/",
+    "li_src": "https://www.botanix.tech/who-we-are"
+   },
+   {
+    "n": "Charles Soufir",
+    "role": "cofundador, presidente y CFO",
+    "src": "https://www.botanix.tech/who-we-are",
+    "li": "https://www.linkedin.com/in/charles-soufir-a1a6a3",
+    "li_src": "https://www.botanix.tech/who-we-are"
+   },
+   {
+    "n": "Yishai Nissan",
+    "role": "cofundador y COO",
+    "src": "https://www.botanix.tech/who-we-are",
+    "li": "https://www.linkedin.com/in/yishai-nissan-bb004a110",
+    "li_src": "https://www.botanix.tech/who-we-are"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.botanix.tech/who-we-are",
+  "mk_note": "Sin producto sanitario: comercializa activos botánicos para cosmética/nutracéutica ('70+ productos en el mercado', proveedor de material de partida para ensayos clínicos desde 2023); las nanovesículas vegetales para drug delivery están en I+D",
+  "notes": "Saint-Nom-la-Bretèche (Francia); el pitch sobre nanovesículas vegetales corresponde al programa de I+D 'plant-derived delivery technologies' de la web; la actividad principal es cultivo aeropónico e ingredientes botánicos (B-Corp). Sin rondas publicadas. La web menciona cobertura de prensa desde 2022 y una nota de Shiseido (lanzamiento de Ulé) sin enlaces legibles.",
+  "fuentes": [
+   "https://www.botanix.tech/",
+   "https://www.botanix.tech/who-we-are",
+   "https://www.botanix.tech/press"
+  ]
+ },
+ {
+  "n": "Vacuum Cancer",
+  "match": "sure",
+  "w": "https://vacuumcancer.com/",
+  "w_src": "https://vacuumcancer.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://vacuumcancer.com/",
+  "mk_note": "Dispositivo implantable para aspirar fluidos necróticos/intersticiales del microambiente tumoral, en desarrollo ('young European startup', 'we're developing')",
+  "notes": "Bègles (Francia); pitch coincide con la web. La web no publica equipo, año ni financiación. El agregador Prospeo (no admitido) indica fundación en 2025 y a Sebastien Groyer como CEO y cofundador; no se incluye por falta de fuente admitida. Registros franceses no accesibles desde el entorno (annuaire-entreprises sin texto, Pappers 403).",
+  "fuentes": [
+   "https://vacuumcancer.com/",
+   "https://prospeo.io/c/vacuum-cancer"
+  ]
+ },
+ {
+  "n": "Ai.Qimia",
+  "match": "sure",
+  "w": "https://www.aiqimia.com/",
+  "w_src": "https://www.aiqimia.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "Peter Jarowski",
+    "role": "cofundador y CEO",
+    "src": "https://www.aiqimia.com/",
+    "li": "https://www.linkedin.com/in/peter-jarowski-5b507644/",
+    "li_src": "https://www.aiqimia.com/"
+   },
+   {
+    "n": "Jules Eggli",
+    "role": "cofundador y COO",
+    "src": "https://www.aiqimia.com/",
+    "li": "https://www.linkedin.com/in/jules-eggli/",
+    "li_src": "https://www.aiqimia.com/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Préstamo FIT Tech Seed (Foundation for Innovation and Technology)",
+    "a": "CHF 100,000",
+    "d": "2025-09",
+    "src": "https://www.startupticker.ch/en/news/ai-qimia-and-edwatec-awarded-fit-tech-seed-loans"
+   },
+   {
+    "r": "Apoyo del Biopôle Investment Programme",
+    "a": "CHF 20,000",
+    "d": "2025-10",
+    "src": "https://www.aiqimia.com/"
+   }
+  ],
+  "notes": "Lausana (Suiza); pitch 'Simulating scalability in process chemistry' coincide con la web (software ReaQt). El sector del lote (Oncología/IA) no coincide con la actividad (química de procesos). La home lista a Jarowski y Eggli bajo 'Co-founders', pero la misma web dice que Eggli 'se incorporó en 2023' y la página About etiqueta como 'Co-founder' a Victor Canivell (asesor, cofundador de Qilimanjaro). Año no indicado en la web; directorios no admitidos (startup.ch, Swiss Biotech, CB Insights) sitúan la constitución en abril de 2025 como spin-off de ChemAlive (fundada 2014 por Jarowski). PitchBook menciona deuda ~$126K (no verificado). Producto software, no producto sanitario: mk omitido.",
+  "fuentes": [
+   "https://www.aiqimia.com/",
+   "https://www.aiqimia.com/about/",
+   "https://www.startupticker.ch/en/news/ai-qimia-and-edwatec-awarded-fit-tech-seed-loans"
+  ]
+ },
+ {
+  "n": "BioVie",
+  "match": "sure",
+  "w": "https://biovie.co.uk/",
+  "w_src": "https://biovie.co.uk/",
+  "y": "2023",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/company/14671006",
+  "fos": [
+   {
+    "n": "Toby Gunner",
+    "role": "fundador y CEO",
+    "src": "https://biovie.co.uk/",
+    "li": "https://www.linkedin.com/in/toby-gunner-a16bb414/",
+    "li_src": "https://biovie.co.uk/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://biovie.co.uk/",
+  "mk_note": "Beam (cinta tDCS para depresión, uso domiciliario vía NHS) en desarrollo: prototipo funcional, sin aprobación regulatoria; marcado CE clase IIa previsto para finales de 2027, lanzamiento objetivo 2028",
+  "notes": "BioVie Ltd, nº 14671006, Portsmouth (Inglaterra). Companies House: constituida el 17 de febrero de 2023; la tabla de progreso de la web sitúa 'BioVie Ltd formed. IP due diligence and clinician interviews completed (2024)'. No confundir con BioVie Inc. (NASDAQ: BIVI, EE. UU.). Sin rondas cerradas publicadas; la web menciona solicitudes de subvención en curso y una solicitud de patente (2026).",
+  "fuentes": [
+   "https://biovie.co.uk/",
+   "https://find-and-update.company-information.service.gov.uk/company/14671006"
+  ]
+ },
+ {
+  "n": "BioQ",
+  "match": "sure",
+  "w": "https://www.bioq.com/",
+  "w_src": "https://www.bioq.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "Andy Goren",
+    "role": "fundador y director médico",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Raj Airey",
+    "role": "fundador (desarrollo corporativo y estrategia)",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Yotam Levin",
+    "role": "fundador y presidente",
+    "src": "https://www.bioq.com/"
+   },
+   {
+    "n": "Heinz Haenel",
+    "role": "cofundador (operaciones)",
+    "src": "https://www.bioq.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://www.bioq.com/",
+  "mk_note": "Candidatos BQ-001 (alopecia femenina) y BQ-002 (canicie), inyectables de liberación sostenida, en desarrollo; sin producto comercializado",
+  "notes": "BioQ Inc., Lewes, Delaware (EE. UU.); pitch sobre alopecia femenina coincide. La web se describe como 'clinical-stage', mientras BioExpert indica prototipo/preclínico. La web (Wix) no enlaza perfiles LinkedIn del equipo. Sin año de fundación en la web; CB Insights muestra perfiles 'BioQ' con fechas 1997 (Carlsbad) y 2009 (Pleasanton) que probablemente corresponden a otras empresas homónimas. Sin rondas publicadas (la web habla de 'ronda actual' sin cifras).",
+  "fuentes": [
+   "https://www.bioq.com/"
+  ]
+ },
+ {
+  "n": "Haermonics",
+  "match": "sure",
+  "w": "https://www.osalinamed.com/",
+  "w_src": "https://haermonics.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "David R. Koolbergen",
+    "role": "fundador (cirujano cardiaco, Amsterdam UMC; inventor de la terapia)",
+    "src": "https://ioplus.nl/archive/en/haermonics-officially-launches-its-device-to-prevent-heart-surgery-complications/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Serie A (sindicato liderado por BOM; Invest-NL nuevo inversor con €1 million; Demcon y Stepping Stone participan)",
+    "a": "€ 4.3 million",
+    "d": "2022-08",
+    "src": "https://www.invest-nl.nl/en/impact/portfolio/haermonics"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.osalinamed.com/",
+  "mk_note": "Dispositivo de lavado pericárdico postoperatorio en desarrollo: 'Not CE marked or FDA cleared or approved; not available for sale' (web 2026)",
+  "notes": "Cambio de nombre: haermonics.com redirige a osalinamed.com con el aviso 'Haermonics is becoming Osalina Medical'. Países Bajos (origen Amsterdam UMC; sede Eindhoven según Innovation Origins e Invest-NL; MarketScreener indica Amsterdam). Año: CB Insights indica 2015 y el artículo de 2023 habla de 'empresa de ocho años' (no se rellena por falta de fuente admitida directa). Discrepancia de estado: en octubre de 2023 la empresa 'lanzó' el dispositivo Haermonics Pure y anunció que solicitaría marcado CE; la web actual (2026) dice que el dispositivo sigue en desarrollo y sin CE. La web no llama fundador a Koolbergen (aparece en el panel asesor) y no enlaza su LinkedIn; MarketScreener cita también a Johan S. J. Manshanden como cofundador (fuente no admitida). Totales dispares: €5.0m (startups.one.gob.es) vs $4.53M (CB Insights). Financiación previa de ZonMw y Kansen voor West (EFRO) sin importe. CEO actual: Arash Dodge.",
+  "fuentes": [
+   "https://haermonics.com/",
+   "https://www.osalinamed.com/",
+   "https://ioplus.nl/archive/en/haermonics-officially-launches-its-device-to-prevent-heart-surgery-complications/",
+   "https://www.invest-nl.nl/en/impact/portfolio/haermonics"
+  ]
+ },
+ {
+  "n": "nawu Diagnostics",
+  "match": "sure",
+  "w": "https://nawudx.com/",
+  "w_src": "https://nawudx.com/",
+  "y": "2025",
+  "y_src": "https://www.cea.fr/cea-tech/leti/english/Pages/What's-On/News/startup-nawu-diagnostics-to-detect-respiratory-infections-in-30-minutes.aspx",
+  "fos": [
+   {
+    "n": "Fanny Turlure",
+    "role": "cofundadora y CEO",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/fannyturlure/",
+    "li_src": "https://nawudx.com/"
+   },
+   {
+    "n": "Joao Trabuco",
+    "role": "cofundador y CTO",
+    "src": "https://nawudx.com/",
+    "li": "https://www.linkedin.com/in/jrctrabuco/",
+    "li_src": "https://nawudx.com/"
+   }
+  ],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://nawudx.com/",
+  "mk_note": "Lab-on-a-chip de diagnóstico respiratorio por aire exhalado en desarrollo (prueba de concepto); la prensa sitúa la comercialización a inicios de 2027",
+  "notes": "Startup del CEA-Leti (Grenoble, Francia), 'creada a inicios de 2025' según el CEA (publicado 2025-03-28). Discrepancia de aplicación: el CEA describe un uso veterinario (infecciones respiratorias en ganado bovino) mientras la web describe diagnóstico humano (hospitales, consultas, farmacias). Sin rondas cerradas: busca fondos para comercializar (Agra, artículo no accesible: 404). Mentions légales: responsable de publicación Fanny Turlure.",
+  "fuentes": [
+   "https://nawudx.com/",
+   "https://nawudx.com/fr/mentions-legales/",
+   "https://www.cea.fr/cea-tech/leti/english/Pages/What's-On/News/startup-nawu-diagnostics-to-detect-respiratory-infections-in-30-minutes.aspx",
+   "https://www.agra.fr/nawu-diagnostics-cherche-des-fonds-pour-commercialiser-sa-solution"
+  ]
+ },
+ {
+  "n": "Noctua Care",
+  "match": "sure",
+  "w": "https://www.noctua.care/",
+  "w_src": "https://www.noctua.care/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "mk": true,
+  "mk_src": "https://www.noctua.care/en",
+  "mk_note": "Programa digital de apoyo (app + coach + tensiómetro conectado) disponible: app en Google Play (4.7/5), cubierto por Medicare mediante el programa ACCESS para pacientes elegibles, testimonios de pacientes desde 2022; la web aclara que no diagnostica ni trata",
+  "notes": "Noctua Care SAS, 49 rue de Ponthieu, París (Francia), RCS Paris 921 657 110, capital €1.000. Año de fundación no confirmado en fuente admitida (PitchBook: 2022; el registro annuaire-entreprises no devolvió texto). Fundadores: la página Notion de la empresa cita a dos cofundadores X-HEC (Hugo Weidmann y un 'Alexander' de apellido no confirmado); no se pudo abrir (solo título). PitchBook lista como inversores a Paris&Co, Prevent2Care Lab y Wilco sin importes (no incluidos). La página About enlaza solo el LinkedIn corporativo. El pitch del lote habla de 'terapia digital en ensayo clínico'; la web menciona una evaluación con protocolo predefinido ('What we're working on'). Un resultado de búsqueda de la página de empleo de la empresa en Notion cita a Hugo Weidmann como cofundador, pero la página no se pudo abrir: no se registra como fundador.",
+  "fuentes": [
+   "https://www.noctua.care/en",
+   "https://www.noctua.care/en/about",
+   "https://www.noctua.care/en/legal-notice",
+   "https://noctua-care.notion.site/UX-UI-Designer-5d4ea49f8b574ec8b216139d83437c50",
+   "https://pitchbook.com/profiles/company/568165-06"
+  ]
+ },
+ {
+  "n": "LeoMab",
+  "match": "sure",
+  "w": "",
+  "w_src": "",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Premio Venture Kick",
+    "a": "CHF 50'000",
+    "d": "2026",
+    "src": "https://www.venturekick.ch/leomab"
+   },
+   {
+    "r": "Préstamo convertible según Dealroom (la tabla de Dealroom lo etiqueta como subvención)",
+    "a": "CHF 40k",
+    "d": "2026-07",
+    "src": "https://app.dealroom.co/companies/leomab"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://www.venturekick.ch/leomab",
+  "mk_note": "Desarrollo de T-cell engagers biespecíficos para acondicionamiento sin quimioterapia pre-TPH; en desarrollo (prueba de concepto in vitro según BioExpert)",
+  "notes": "Schlieren (Suiza); pitch coincide (acondicionamiento no tóxico para trasplante de células madre). Spin-off del Paul Scherrer Institute según Dealroom (ficha con 403 al abrirla; datos solo de resultados de búsqueda). Sin web oficial confirmada: leomab.com muestra 'site under construction' y no se puede atribuir a la empresa. Sin fundadores ni año en fuentes admitidas; Zefix no accesible desde el entorno.",
+  "fuentes": [
+   "https://www.venturekick.ch/leomab",
+   "https://app.dealroom.co/companies/leomab",
+   "https://leomab.com/"
+  ]
+ },
+ {
+  "n": "Noctuamed",
+  "match": "sure",
+  "w": "https://rhimtec.com/",
+  "w_src": "https://www.b2match.com/e/medica-b2b-2025/participations/594457",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [],
+  "notes": "Las Palmas de Gran Canaria (España); servicio de vigilancia de transmisiones de monitorización remota de marcapasos y otros dispositivos cardiacos gestionado por la plataforma RHIMTeC (coincide con el pitch 'Monitoring Heartbeat 365 Days a Year'). La web rhimtec.com no devuelve texto legible (JS) en dos intentos. Representante: Edgar I. Cabrera Perez, CEO (sin etiqueta de fundador). Sin año, rondas ni evidencia verificable de clientes (mk omitido; BioExpert indica fase de ventas). Ficha EEN (een.ec.europa.eu) no accesible.",
+  "fuentes": [
+   "https://rhimtec.com/",
+   "https://www.b2match.com/e/medica-b2b-2025/participations/594457"
+  ]
+ },
+ {
+  "n": "VRAIn",
+  "match": "sure",
+  "w": "https://www.vrain-medical.com/",
+  "w_src": "https://www.vrain-medical.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Crowdfunding Capital Cell (campaña completada; objetivo €160.000)",
+    "a": "227.289€",
+    "d": "2026",
+    "src": "https://capitalcell.com/en/campaign/vrain-medical/"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://www.vrain-medical.com/",
+  "mk_note": "Plataforma SaaS VRAIn One en uso por médicos y pacientes según testimonios de la web (Dr. Pau Serra) y 'clínicas colaboradoras' según Capital Cell; sin mención de marcado CE",
+  "notes": "Barcelona (España); partners ACCIÓ, Wayra, Lanzadera, ENISA, ICEX en la web. La web lista a Daniel Esteban-Ferrer (Executive Officer) y Azucena Rodríguez (Operations Officer) sin etiqueta de fundador. Año 2020 según MWC/4YFN y directorios (páginas no accesibles: 404). Capital Cell: campaña 'Completed' con 227.289€ invertidos sobre objetivo de 160.000€ (2026), valoración 8.052.941€–8.705.882€ según tramo; menciona '€1.93 mi...' captados previamente (texto truncado, no verificado). Signalbase (no admitido) habla de $702K.",
+  "fuentes": [
+   "https://www.vrain-medical.com/",
+   "https://www.vrain-medical.com/company",
+   "https://capitalcell.com/en/campaign/vrain-medical/"
+  ]
+ },
+ {
+  "n": "Cambridge CardioMatrix",
+  "match": "sure",
+  "w": "https://cardio-matrix.com/",
+  "w_src": "https://cardio-matrix.com/en",
+  "y": "2026",
+  "y_src": "https://find-and-update.company-information.service.gov.uk/search/companies?q=cardiomatrix",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://cardio-matrix.com/en/about-us",
+  "mk_note": "Plataforma implantable de soporte ventricular hidráulico sin contacto con sangre en I+D ('dedicated to research and development'); sin producto",
+  "notes": "Cambridge CardioMatrix Ltd, nº 16948293, constituida el 7 de enero de 2026 (Companies House), Allia Future Business Centre, Kings Hedges Road, Cambridge (Reino Unido). La web se basa en la invención del Prof. Xiaohui Zhou, pero no lo denomina fundador ni publica equipo. Las primeras búsquedas no la localizaron; apareció con búsqueda extendida y en Companies House. Web bilingüe inglés/chino; menciona el mercado chino como objetivo. Sin rondas.",
+  "fuentes": [
+   "https://cardio-matrix.com/en",
+   "https://cardio-matrix.com/en/about-us",
+   "https://find-and-update.company-information.service.gov.uk/search/companies?q=cardiomatrix"
+  ]
+ },
+ {
+  "n": "RNAlead",
+  "match": "sure",
+  "w": "https://rnalead.com/",
+  "w_src": "https://rnalead.com/",
+  "y": "2025",
+  "y_src": "https://rnalead.com/who-we-are/",
+  "fos": [],
+  "fin": [],
+  "mk": false,
+  "mk_src": "https://rnalead.com/",
+  "mk_note": "Plataforma FlashRNA en ensayo clínico (fase I LymphARN, primera inyección prevista finales 2025, FIH 2026); comercializa vectores 'research-grade' y acuerdo de distribución con Tebubio, no producto sanitario",
+  "notes": "Toulouse (Francia), Centre Pierre Potier; creada en 02/2025 según el historial de la web para explotar la tecnología FlashRNA (patentes 2015-2018; spin-off de Flash Therapeutics/Flash BioSolutions según prensa). Christine Duthoit (CEO/CSO) y Valentin Alsat (CFO/COO) aparecen como dirección; la web dice 'RNAlead was founded with the conviction...' sin nombrar fundadores, por lo que no se incluyen (IntuitionLabs, fuente IA no admitida, la llama fundadora científica). La página de equipo enlaza LinkedIn de Duthoit y Alsat. Sin rondas propias publicadas (la financiación de 2021 de 4M€ con TechLife Capital/Elaia corresponde a Flash Therapeutics).",
+  "fuentes": [
+   "https://rnalead.com/",
+   "https://rnalead.com/who-we-are/",
+   "https://rnalead.com/our-team-our-staff/"
+  ]
+ },
+ {
+  "n": "Quidditas",
+  "match": "sure",
+  "w": "",
+  "w_src": "",
+  "y": "2022",
+  "y_src": "https://busibee.be/en/0794472362-quidditas",
+  "fos": [
+   {
+    "n": "François Cherbonneau",
+    "role": "cofundador y CEO",
+    "src": "https://startuprise.co.uk/quidditas-funding-news-belgian-biotech-startup-quidditas-raises-e2-62mn-funding/"
+   },
+   {
+    "n": "Aurore Prunevieille",
+    "role": "cofundadora",
+    "src": "https://startuprise.co.uk/quidditas-funding-news-belgian-biotech-startup-quidditas-raises-e2-62mn-funding/"
+   }
+  ],
+  "fin": [
+   {
+    "r": "Seed (liderada por iXLife Capital, con apoyo regional valón Win4Company)",
+    "a": "€2.62M",
+    "d": "2025-05",
+    "src": "https://www.samedanltd.com/press-releases/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/"
+   }
+  ],
+  "mk": false,
+  "mk_src": "https://startuprise.co.uk/quidditas-funding-news-belgian-biotech-startup-quidditas-raises-e2-62mn-funding/",
+  "mk_note": "Plataforma de edición genómica GREAT (Gene REcombination Along with Transposase) en desarrollo; sin producto",
+  "notes": "Quidditas SA, Avenue Hippocrate 5, Lieja (Bélgica), BE 0794.472.362, constituida el 6 de diciembre de 2022 según el registro (Busibee); otras fuentes dicen 2021 (Les Pépites Tech la sitúa además en Montlhéry, Francia). El registro lista a Prunevieille (directora) y Cherbonneau (administrador estatutario). Sin web oficial localizable: quidditas.bio (502) y quidditas.be (connection reset) no responden. Seedtable menciona una ronda combinada de €4.34M (equity + subvención) no conciliable con los €2.62M; las notas de prensa (Samedan, BeBeez, TechFundingNews) devolvieron 403/404 y los datos proceden de resultados de búsqueda. Startuprise (press release) nombra a los fundadores.",
+  "fuentes": [
+   "https://busibee.be/en/0794472362-quidditas",
+   "https://startuprise.co.uk/quidditas-funding-news-belgian-biotech-startup-quidditas-raises-e2-62mn-funding/",
+   "https://www.samedanltd.com/press-releases/quidditas-raises-e2-62m-to-accelerate-development-of-pioneering-genome-editing-technology/",
+   "https://seedtable.com/companies/quidditas/funding-rounds/seed-2025-05"
+  ]
+ },
+ {
+  "n": "IBH",
+  "match": "sure",
+  "w": "https://amycontigo.com/",
+  "w_src": "https://amycontigo.com/",
+  "y": "",
+  "y_src": "",
+  "fos": [
+   {
+    "n": "Juan Miguel Cabello Neila",
+    "role": "cofundador, director médico y de innovación",
+    "src": "https://amycontigo.com/empresas/",
+    "li": "https://www.linkedin.com/in/jmcabelloneila/",
+    "li_src": "https://amycontigo.com/empresas/"
+   },
+   {
+    "n": "Manuel Nevado Rey",
+    "role": "cofundador, director de I+D+i",
+    "src": "https://amycontigo.com/empresas/",
+    "li": "https://www.linkedin.com/in/mnevadorey/",
+    "li_src": "https://amycontigo.com/empresas/"
+   },
+   {
+    "n": "José María Pujol",
+    "role": "cofundador y CEO",
+    "src": "https://amycontigo.com/empresas/",
+    "li": "https://www.linkedin.com/in/josemariapujolpelaez/",
+    "li_src": "https://amycontigo.com/empresas/"
+   }
+  ],
+  "fin": [],
+  "notes": "IBH · Inteligencia para el Bienestar Humano (info@iabh.ai), producto Amy (asistente IA sociosanitario para mayores, modelo biopsicosocial ABIE); España (CEOMA, testimonios de Madrid/Valencia/Barcelona). Sin año de fundación ni rondas en fuentes admitidas. Estado comercial ambiguo: la web dice 'Amy está lista' y muestra testimonios, pero la prensa (Mallorcadiario, 2025-10-28) describe una fase piloto con CEOMA (16 personas en Madrid gratis tras el testeo); mk omitido. La web cita certificaciones ISO/IEC 42001 y ENS sin enlace verificable. El cofundador Cabello Neila aparece en la prensa como miembro de la Comisión Sanitaria de CEOMA, entidad que promueve el piloto.",
+  "fuentes": [
+   "https://amycontigo.com/",
+   "https://amycontigo.com/empresas/",
+   "https://www.mallorcadiario.com/ceoma-impulsa-amy-una-innovadora-herramienta-de-ia-para-el-bienestar-de-mayores-en-el-hogar"
+  ]
+ },
+ {
+  "n": "GreenBone",
+  "match": "sure",
+  "w": "https://greenbone.it/",
+  "w_src": "https://greenbone.it/",
+  "y": "2015",
+  "y_src": "https://privateequitywire.com/news/start-greenbone-closes-eur10m-series-b-round",
+  "fos": [],
+  "fin": [
+   {
+    "r": "Seed (liderada por ZernikeMeta Ventures vía fondo Ingenium Emilia-Romagna, con IAG)",
+    "a": "€3m",
+    "d": "2015-09",
+    "src": "https://www.unquote.com/southern-europe/official-record/3005383/innogest-invitalia-in-eur84m-series-a-for-greenbone-ortho"
+   },
+   {
+    "r": "Serie A (liderada por Helsinn Investment Fund con €2m; Innogest, Invitalia Ventures, IAG)",
+    "a": "€8.4m",
+    "d": "2017",
+    "src": "https://www.unquote.com/southern-europe/official-record/3005383/innogest-invitalia-in-eur84m-series-a-for-greenbone-ortho"
+   },
+   {
+    "r": "Serie B (accionistas existentes: 3B Future Health Fund, Innogest SGR, Meta Group, CDP Venture Capital, IAG)",
+    "a": "EUR10 million",
+    "d": "2021-04",
+    "src": "https://privateequitywire.com/news/start-greenbone-closes-eur10m-series-b-round"
+   }
+  ],
+  "mk": true,
+  "mk_src": "https://privateequitywire.com/news/start-greenbone-closes-eur10m-series-b-round",
+  "mk_note": "Sustituto óseo b.Bone con marcado CE concedido en diciembre de 2019 (daño óseo traumático/quirúrgico en extremidades y pelvis); la web comercializa b.Bone en cilindros, bloques, cuñas y gránulos",
+  "notes": "GreenBone Ortho S.p.A., Faenza (RA), Italia; planta en Roncadelle (BS). Año: 'inception in 2015' según Private Equity Wire (y Orthoworld), 2014 según Unquote. La fecha de la Serie A (2017) se toma de la mención de Private Equity Wire ('first investment in 2017' de 3B Future Health Fund); Unquote no da fecha explícita en el texto leído. Orthoworld indica €22M captados en total hasta 2021; CB Insights $35.03M. Tecnología de ISTEC-CNR (Dra. Anna Tampieri, hoy consejera); la web no nombra fundadores (Unquote menciona 'the company's founders' sin nombres). CEO actual Saverio Gellini (Lorenzo Pradella en 2021). Subvención regional Lombardía (Tech Fast): proyecto €453.759,16, subvención pagada €190.487,78 (sin fecha en la web, no incluida en fin).",
+  "fuentes": [
+   "https://greenbone.it/",
+   "https://greenbone.it/company-overview",
+   "https://greenbone.it/our-team",
+   "https://privateequitywire.com/news/start-greenbone-closes-eur10m-series-b-round",
+   "https://www.unquote.com/southern-europe/official-record/3005383/innogest-invitalia-in-eur84m-series-a-for-greenbone-ortho",
+   "https://www.odtmag.com/breaking-news/greenbone-ortho-closes-10-million-euros-series-b-funding-round/"
+  ]
+ },
+ {
+  "n": "Tinniless",
+  "match": "unsure",
+  "notes": "La web conocida tinniless.com no responde (tres intentos directos y Wayback: 'Remote end closed connection'/connection reset). Ninguna búsqueda ('Tinniless', 'JTG Solutions') devolvió resultados sobre la empresa; solo aparecen otros dispositivos de tinnitus (Lenire, TinniSoothe). La ficha BioExpert (slug 'jtg-solutions-s-l') sugiere una sociedad limitada española, frente al país Reino Unido del lote. Sin datos confirmables.",
+  "fuentes": [
+   "https://tinniless.com/"
+  ]
+ },
+ {
+  "n": "Longevity Hub",
+  "match": "notfound",
+  "notes": "Nombre genérico en fase 'Discovery, Idea'. Dos búsquedas ('Longevity Hub' + Spain/España) solo devuelven artículos sobre el ecosistema español de longevidad y otras startups (RxLongevity, Hearts Radiant, Helix AI, C+Longevity, N-Gene); longevityhub.es no responde. Sin rastro fuera de la ficha BioExpert.",
+  "fuentes": []
+ }
+]
