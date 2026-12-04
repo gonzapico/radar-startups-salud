@@ -1,0 +1,377 @@
+[
+ {
+  "n": "Phosphoenix",
+  "c": "Netherlands",
+  "s": [
+   "Opthalmology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Restoring Functional Vision by Bypassing the Eyes",
+  "d": "3 Dic 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/phosphoenix/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Viternity Labs",
+  "c": "United Kingdom",
+  "s": [
+   "Longevity",
+   "Artificial Intelligence"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "£5,000,000",
+  "t": "Measuring Cellular Level Immune Competence",
+  "d": "2 Dic 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/viternity/",
+  "_web_actual": ""
+ },
+ {
+  "n": "NerveAide",
+  "c": "France",
+  "s": [
+   "Rehabilitation",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€1,200,000",
+  "t": "Neurostimulation for Everyday Life",
+  "d": "27 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nerveaide/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Ovocia",
+  "c": "France",
+  "s": [
+   "Fertility",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€800,000",
+  "t": "The right embryo at the right time",
+  "d": "4 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ovocia/",
+  "_web_actual": "https://ovocia.com/"
+ },
+ {
+  "n": "MediVie",
+  "c": "France",
+  "s": [
+   "Critical Care",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€850,000",
+  "t": "Vital Signs at any Time",
+  "d": "3 Nov 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/medivie-tech/",
+  "_web_actual": ""
+ },
+ {
+  "n": "OSMO Medtech",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€600,000",
+  "t": "Fluid volume: The crucial factor in heart failure care",
+  "d": "12 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/osmo-medtech/",
+  "_web_actual": "https://osmo-medtech.com/"
+ },
+ {
+  "n": "VitroScan",
+  "c": "Netherlands",
+  "s": [
+   "Oncology",
+   "Predictive Medicine"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,900,000",
+  "t": "Predictive AI for Ovarian Cancer Diagnosis",
+  "d": "8 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vitroscan/",
+  "_web_actual": "https://vitroscan.com/"
+ },
+ {
+  "n": "BotaniX",
+  "c": "France",
+  "s": [
+   "Transversal",
+   "Drug Delivery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,500,000",
+  "t": "Will Plant-Derived Nanovesicles take over Drug Delivery?",
+  "d": "7 Oct 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/botanix-tower-farm/",
+  "_web_actual": "https://www.botanix.tech/"
+ },
+ {
+  "n": "Vacuum Cancer",
+  "c": "France",
+  "s": [
+   "Oncology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€500,000",
+  "t": "A vacuum cleaner for the tumour microenvironment",
+  "d": "29 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vacuum-cancer-2/",
+  "_web_actual": "https://vacuumcancer.com/"
+ },
+ {
+  "n": "Ai.Qimia",
+  "c": "Switzerland",
+  "s": [
+   "Oncology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€850,000",
+  "t": "Simulating scalability in process chemistry",
+  "d": "24 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ai-qimia/",
+  "_web_actual": "https://www.aiqimia.com/"
+ },
+ {
+  "n": "BioVie",
+  "c": "United Kingdom",
+  "s": [
+   "Psychiatry",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "£750,000",
+  "t": "An at-home device to break the cycle of depression?",
+  "d": "22 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/biovie-ltd/",
+  "_web_actual": "https://biovie.co.uk/"
+ },
+ {
+  "n": "BioQ",
+  "c": "USA",
+  "s": [
+   "Dermatology",
+   "Regenerative Medicine"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2500,000",
+  "t": "Female Baldness - An Underaddressed Issue",
+  "d": "16 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/bioq/",
+  "_web_actual": "https://www.bioq.com/"
+ },
+ {
+  "n": "Haermonics",
+  "c": "Netherlands",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,000,000",
+  "t": "Preventing Cardiac Surgery Bleeding Complications",
+  "d": "15 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/haermonics-bv/",
+  "_web_actual": "https://haermonics.com/"
+ },
+ {
+  "n": "nawu Diagnostics",
+  "c": "France",
+  "s": [
+   "Infectious Diseases",
+   "Diagnostics"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,000,000",
+  "t": "No Swab, no Lab, just Breath",
+  "d": "14 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nawu-diagnostics/",
+  "_web_actual": "https://nawudx.com/"
+ },
+ {
+  "n": "Noctua Care",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Digital Therapy for Cardiovascular Health",
+  "d": "10 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/noctua-care/",
+  "_web_actual": "https://www.noctua.care/"
+ },
+ {
+  "n": "LeoMab",
+  "c": "Switzerland",
+  "s": [
+   "Hematology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€2,000,000",
+  "t": "Non-Toxic Stem Cell Transplant Conditioning",
+  "d": "8 Sep 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/leomab/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Noctuamed",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€500,000",
+  "t": "Monitoring Heartbeat 365 Days a Year",
+  "d": "28 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/noctuamed/",
+  "_web_actual": "https://rhimtec.com/"
+ },
+ {
+  "n": "VRAIn",
+  "c": "Spain",
+  "s": [
+   "Trauma & Surgery",
+   "Artificial Intelligence"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€660,000",
+  "t": "Bringing Bioimages to Life",
+  "d": "27 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vrain-2/",
+  "_web_actual": "https://www.vrain-medical.com/"
+ },
+ {
+  "n": "Cambridge CardioMatrix",
+  "c": "United Kingdom",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "£1,000,000",
+  "t": "Non-blood-contact cardiac support for heart failure",
+  "d": "26 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/cambridge-cardiomatrix-ltd/",
+  "_web_actual": ""
+ },
+ {
+  "n": "RNAlead",
+  "c": "France",
+  "s": [
+   "Drug Delivery",
+   "Bioengineering"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "A delivery platform for next generation RNA therapeutics",
+  "d": "24 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/rnalead/",
+  "_web_actual": "https://rnalead.com/"
+ },
+ {
+  "n": "Quidditas",
+  "c": "Belgium",
+  "s": [
+   "Oncology",
+   "Genomics & Gene Therapy"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "Gene editing with 10x higher efficiency than CRISPR?",
+  "d": "14 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/quidditas-sa/",
+  "_web_actual": ""
+ },
+ {
+  "n": "IBH",
+  "c": "Spain",
+  "s": [
+   "Elderly Care",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€700,000",
+  "t": "Beyond health monitoring to comprehensive elderly care",
+  "d": "13 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ibh-inteligencia-para-el-bienestar-humano/",
+  "_web_actual": "https://amycontigo.com/"
+ },
+ {
+  "n": "GreenBone",
+  "c": "Italy",
+  "s": [
+   "Orthopaedics",
+   "Medical Devices"
+  ],
+  "st": "Sales, Licensing Phases",
+  "f": "€20,000,000",
+  "t": "A bone regeneration technology to replace autografts",
+  "d": "13 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/greenbone-ortho-spa/",
+  "_web_actual": "https://greenbone.it/"
+ },
+ {
+  "n": "Tinniless",
+  "c": "United Kingdom",
+  "s": [
+   "Otolaryngology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€2,400,000",
+  "t": "Addressing one of the largest untreated neurological markets",
+  "d": "12 Aug 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/jtg-solutions-s-l/",
+  "_web_actual": "https://tinniless.com/"
+ },
+ {
+  "n": "Longevity Hub",
+  "c": "Spain",
+  "s": [
+   "Longevity",
+   "Digital Health"
+  ],
+  "st": "Discovery, Idea",
+  "f": "€400,000",
+  "t": "Converting longevity science into actual healthy lifespan increases",
+  "d": "29 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/longevity-hub/",
+  "_web_actual": ""
+ }
+]

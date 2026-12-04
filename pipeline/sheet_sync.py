@@ -114,6 +114,8 @@ def main():
         new_rows.append(pub)
         by_id[pub["id"]] = pub
         by_key[key] = pub
+        if c.get("src") == "BioExpert" and c.get("u"):
+            by_slug.setdefault(slug_of(c["u"]), pub)  # misma ficha BioExpert citada con otra grafía
         appended.append(pub)
     # campañas
     camp_rows, camp_appended = [], []
