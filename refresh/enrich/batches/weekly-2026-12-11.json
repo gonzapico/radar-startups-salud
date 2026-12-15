@@ -1,0 +1,377 @@
+[
+ {
+  "n": "Ceres Brain Therapeutics",
+  "c": "France",
+  "s": [
+   "Neurology",
+   "Pharmacology"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "10,000,000€",
+  "t": "Energizing neurons with intranasal creatine",
+  "d": "10 Dec 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ceres-brain-therapeutics/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Sagitta Biotech",
+  "c": "Belgium",
+  "s": [
+   "Oncology",
+   "Gene Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "2,000,000€",
+  "t": "Delivering genes with measles-derived vectors",
+  "d": "9 Dec 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/sagitta-biotech/",
+  "_web_actual": ""
+ },
+ {
+  "n": "Myosafe",
+  "c": "Spain",
+  "s": [
+   "Emergency Medicine",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "200,000€",
+  "t": "Shaving seconds off the emergency care pathway",
+  "d": "7 Dec 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/myosafe-innovations/",
+  "_web_actual": ""
+ },
+ {
+  "n": "ICHORtec",
+  "c": "Germany",
+  "s": [
+   "Oncology",
+   "Biochemistry"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,500,000",
+  "t": "The right antibody for the right patient",
+  "d": "29 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/ichortec-gmbh/",
+  "_web_actual": "https://ichortec.com/"
+ },
+ {
+  "n": "VRET",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Digital Health"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€300,000",
+  "t": "Curing phobias with VR exposure therapy",
+  "d": "28 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/vret/",
+  "_web_actual": "https://vret.es/"
+ },
+ {
+  "n": "T-heart",
+  "c": "France",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€8,000,000",
+  "t": "Tricuspid valve repacement in one simple step",
+  "d": "20 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/t-heart-sas/",
+  "_web_actual": "https://theartvalve.com/"
+ },
+ {
+  "n": "Augmenteeth",
+  "c": "France",
+  "s": [
+   "Dentistry",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€5,000,000",
+  "t": "Improving the accuracy and safety of dental surgery with mixed reality",
+  "d": "14 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/augmenteeth/",
+  "_web_actual": "https://augmenteeth.com/"
+ },
+ {
+  "n": "Kiur",
+  "c": "Spain",
+  "s": [
+   "Elderly Care",
+   "Artifical Intelligence"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Faster healing and fewer infections with AI-driven chronic wound management",
+  "d": "10 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/kiur-healthcare-s-l/",
+  "_web_actual": "https://kiur.es/"
+ },
+ {
+  "n": "BrainOmega",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Drug Discovery"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "Combining molecular and evironmental simulation in drug discovery",
+  "d": "7 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/brainomega/",
+  "_web_actual": "https://brainomega.ai/"
+ },
+ {
+  "n": "New Leap",
+  "c": "Spain",
+  "s": [
+   "Psychiatry",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€250,000",
+  "t": "Reproducible psilocybin for next generation mental health treatments",
+  "d": "6 Jul 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/newleap-biotech-s-l/",
+  "_web_actual": "https://newleapbiotech.com/"
+ },
+ {
+  "n": "FatrixGel",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Drug Discovery"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€2,600,000",
+  "t": "Human-Derived Extracellular Matrices for Drug Discovery",
+  "d": "29 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fatrixgel/",
+  "_web_actual": ""
+ },
+ {
+  "n": "HD Immune",
+  "c": "Austria",
+  "s": [
+   "Neurology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€300,000",
+  "t": "Are antibodies the answer to curing Huntington's?",
+  "d": "18 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/hd-immune-gmbh/",
+  "_web_actual": "https://www.hdimmune.com/"
+ },
+ {
+  "n": "Start Tric 🖖",
+  "c": "Italy",
+  "s": [
+   "Cardiology",
+   "Medical Devices"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€2,000,000",
+  "t": "A tailored transcatheter solution to tricuspid regurgitation?",
+  "d": "17 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/startric/",
+  "_web_actual": "https://startric.eu/"
+ },
+ {
+  "n": "Fecundis",
+  "c": "Spain",
+  "s": [
+   "Gynaecology",
+   "Medical Devices"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,500,000",
+  "t": "Activating sperm cells to improve IVF success rates",
+  "d": "16 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/fecundis-lab-2/",
+  "_web_actual": "https://fecundis.com/"
+ },
+ {
+  "n": "MoAskin Therapeutics",
+  "c": "Spain",
+  "s": [
+   "Dermatology",
+   "Drug Discovery"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,000,000",
+  "t": "Treating psoriasis without broad immunosuppresion or side effects",
+  "d": "15 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/moaskin-therapeutics/",
+  "_web_actual": "https://moaskin-therapeutics.com/"
+ },
+ {
+  "n": "Captain T Cell",
+  "c": "Germany",
+  "s": [
+   "Oncology",
+   "Cell Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€3,300,000",
+  "t": "The CAR-T alternative for solid tumours",
+  "d": "11 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/captain-t-cell-gmbh/",
+  "_web_actual": "https://www.captaintcell.com/"
+ },
+ {
+  "n": "Dheart",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Artificial Intelligence"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€650,000",
+  "t": "Is an 80% reduction in response time to cardiac events possible?",
+  "d": "10 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/",
+  "_web_actual": "https://dheart.es/"
+ },
+ {
+  "n": "IRM.Life",
+  "c": "Belgium",
+  "s": [
+   "Health Administration",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Wireless powering of medical devices",
+  "d": "2 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/nicola-bv-irm-life/",
+  "_web_actual": "https://irm.life/"
+ },
+ {
+  "n": "Promethenz",
+  "c": "Spain",
+  "s": [
+   "Oncology",
+   "Nanotechnology"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,500,000",
+  "t": "Producing chemotherapeutics at the tumour site",
+  "d": "1 Jun 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/promethenz/",
+  "_web_actual": "https://promethenz.com/"
+ },
+ {
+  "n": "Loma Therapeutics",
+  "c": "Denmark",
+  "s": [
+   "Oncology",
+   "Gene Therapy"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€1,000,000",
+  "t": "Broader, stronger protection against HPV+ cancers",
+  "d": "29 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/loma-therapeutics/",
+  "_web_actual": "https://lomatherapeutics.com/"
+ },
+ {
+  "n": "Protevo",
+  "c": "Germany",
+  "s": [
+   "Immunology",
+   "Synthetic Biology"
+  ],
+  "st": "Development, Market Readiness",
+  "f": "€3,000,000",
+  "t": "Making antibody production scalable and affordable",
+  "d": "27 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/protevo-bio/",
+  "_web_actual": "https://www.protevo.bio/"
+ },
+ {
+  "n": "Famba",
+  "c": "Spain",
+  "s": [
+   "Infectious Diseases",
+   "Digital Health"
+  ],
+  "st": "Development, Clinical Trial",
+  "f": "€500,000",
+  "t": "Moving from reaction to prediction of global disease outbreaks",
+  "d": "21 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/global-health-innovative-solutions-ghis/",
+  "_web_actual": "https://web.fambaproject.com/"
+ },
+ {
+  "n": "Novepa",
+  "c": "Spain",
+  "s": [
+   "Cardiology",
+   "Drug Discovery"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€500,000",
+  "t": "The combined statin therapy of the future?",
+  "d": "21 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/novepa-therapeutics-sl/",
+  "_web_actual": "https://novepa.com/"
+ },
+ {
+  "n": "Humanithics",
+  "c": "Spain",
+  "s": [
+   "Transversal",
+   "Medical Devices"
+  ],
+  "st": "In vitro, Proof of Concept",
+  "f": "€1,300,000",
+  "t": "Genetic identification in minutes",
+  "d": "20 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/humanithics-dnaid/",
+  "_web_actual": "https://www.humanithics.eu/"
+ },
+ {
+  "n": "3dthinks",
+  "c": "Spain",
+  "s": [
+   "Endocrinology",
+   "Medical Devices"
+  ],
+  "st": "Prototyping, Preclinical",
+  "f": "€400,000",
+  "t": "Pocket-sized continuous cortisol monitoring",
+  "d": "18 May 2026",
+  "src": "BioExpert",
+  "u": "https://bioexpertnetwork.com/projects/3dthinks/",
+  "_web_actual": "https://3dthinks.com/"
+ }
+]

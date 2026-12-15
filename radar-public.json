@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-15",
  "fuente_de_verdad": "Hoja de Google 'Prospectos salud digital - Embudo 100k (nov 2026)', pestaña radar",
  "columnas": [
   "id",
@@ -20,9 +20,9 @@
   "notas_publicas",
   "estado"
  ],
- "total": 652,
+ "total": 655,
  "por_fuente": {
-  "BioExpert": 383,
+  "BioExpert": 386,
   "StartUp Health": 159,
   "Referencia": 49,
   "Embudo 100k (Prospectos)": 27,
@@ -35,7 +35,7 @@
   "EU-Startups / Tech.eu": 1,
   "EU-Startups / Sifted": 1
  },
- "dudosas": 23,
+ "dudosas": 25,
  "filas": [
   {
    "id": "scinvivo",
@@ -1206,13 +1206,13 @@
    "fase": "In vitro, Proof of Concept",
    "madurez": "",
    "ronda_buscada": "€1,500,000",
-   "capital_cerrado": "",
+   "capital_cerrado": "Financiacion publica ProFIT (IBB) cofinanciada por FEDER/ERDF",
    "en_mercado": "",
-   "ano_fundacion": "",
+   "ano_fundacion": "2020",
    "fundadores": "Uwe Korth (cofundador y CEO); Oleh Fedorych (cofundador y CTO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 29 Jul 2026 | https://bioexpertnetwork.com/projects/ichortec-gmbh/ | https://ichortec.com/about-us/",
-   "notas_publicas": "The right antibody for the right patient | Nota: ICHORtec GmbH (Düren y Berlín; HRB 88735, Amtsgericht Düsseldorf). Spin-off de IEM. Plataforma Quantum-FMB, con aplicaciones en diagnóstico, edición génica y perfilado antígeno-anticuerpo; la web menciona diagnóstico oncológico, aunque el pitch de la ficha ('el anticuerpo adecuado para el paciente adecuado') no aparece literal. Recibe financiación pública IBB ProFIT cofinanciada por FEDER, sin importe. Ofrece kits IVD point-of-care (MRSA, tuberculosis) sin evidencia de marcado CE ni ventas, así que no se rellena mk. Sin año de fundación ni LinkedIn personales en la web.",
+   "fuentes": "BioExpert · 29 Jul 2026 | https://bioexpertnetwork.com/projects/ichortec-gmbh/ | https://ichortec.com/about-us/ | revisado 2026-12-11 | https://ichortec.com/impressum/",
+   "notas_publicas": "The right antibody for the right patient | Nota: ICHORtec GmbH (Düren y Berlín; HRB 88735, Amtsgericht Düsseldorf). Spin-off de IEM. Plataforma Quantum-FMB, con aplicaciones en diagnóstico, edición génica y perfilado antígeno-anticuerpo; la web menciona diagnóstico oncológico, aunque el pitch de la ficha ('el anticuerpo adecuado para el paciente adecuado') no aparece literal. Recibe financiación pública IBB ProFIT cofinanciada por FEDER, sin importe. Ofrece kits IVD point-of-care (MRSA, tuberculosis) sin evidencia de marcado CE ni ventas, así que no se rellena mk. Sin año de fundación ni LinkedIn personales en la web. | Nota: ICHORtec GmbH, HRB 88735 (Amtsgericht Dusseldorf), fecha de constitucion 06.04.2020 segun el Impressum; sede en Duren y laboratorio en Berlin. Spin-off de IEM segun su pagina About Us, con inversores familiares. Mercado sin resolver: la web ofrece kits IVD point-of-care (MRSA, tuberculosis) con 'Get a Quote' y habla de pasar de TRL4 a TRL7, pero no documenta marcado CE ni ventas, y el lote lo situa en fase in vitro/prueba de concepto; por eso se omite el campo mk. Las paginas /press-release/ y /news-and-events/ devuelven 404.",
    "estado": "activa"
   },
   {
@@ -1230,8 +1230,8 @@
    "ano_fundacion": "",
    "fundadores": "Rayan Chelouati (cofundador técnico)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 28 Jul 2026 | https://bioexpertnetwork.com/projects/vret/ | https://vret.es/sobre-nosotros | https://vret.es/",
-   "notas_publicas": "Curing phobias with VR exposure therapy | Nota: Según el aviso legal, el titular opera como persona física (autónomo) y está prevista la constitución de una S.L., por lo que no hay año de fundación societaria. Eulalio García es asesor clínico, no fundador. La web no enlaza perfiles de LinkedIn.",
+   "fuentes": "BioExpert · 28 Jul 2026 | https://bioexpertnetwork.com/projects/vret/ | https://vret.es/sobre-nosotros | https://vret.es/ | revisado 2026-12-11",
+   "notas_publicas": "Curing phobias with VR exposure therapy | Nota: Según el aviso legal, el titular opera como persona física (autónomo) y está prevista la constitución de una S.L., por lo que no hay año de fundación societaria. Eulalio García es asesor clínico, no fundador. La web no enlaza perfiles de LinkedIn. | Nota: El aviso legal identifica como titular a Rayan Chelouati, persona fisica autonoma, con nombre comercial VRET (Algeciras, Cadiz); no hay sociedad ni ano de fundacion publicado. El equipo son dos personas: Chelouati (cofundador tecnico) y Eulalio Garcia, que figura como asesor clinico y no como fundador. La web no enlaza perfiles de LinkedIn. No consta ninguna ronda.",
    "estado": "activa"
   },
   {
@@ -1344,8 +1344,8 @@
    "ano_fundacion": "2018",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 20 Jul 2026 | https://bioexpertnetwork.com/projects/t-heart-sas/ | https://theartvalve.com/",
-   "notas_publicas": "Tricuspid valve repacement in one simple step | Nota: La web dice que T-Heart fue 'co-founded in late 2018 with iBionext' sin nombrar fundadores personales; Alain Dibie figura como inventor, CSO y director, Ella Faktorovich como CEO (no se indica que sean fundadores). Un resumen de búsqueda mencionaba a otra persona como CEO en 2022; no verificado. Sin importes de rondas en fuentes válidas. Ficha BioExpert inaccesible (requiere login).",
+   "fuentes": "BioExpert · 20 Jul 2026 | https://bioexpertnetwork.com/projects/t-heart-sas/ | https://theartvalve.com/ | revisado 2026-12-11",
+   "notas_publicas": "Tricuspid valve repacement in one simple step | Nota: La web dice que T-Heart fue 'co-founded in late 2018 with iBionext' sin nombrar fundadores personales; Alain Dibie figura como inventor, CSO y director, Ella Faktorovich como CEO (no se indica que sean fundadores). Un resumen de búsqueda mencionaba a otra persona como CEO en 2022; no verificado. Sin importes de rondas en fuentes válidas. Ficha BioExpert inaccesible (requiere login). | Nota: Sede en 74 Rue du Faubourg Saint Antoine, Paris. La web dice que 'T-Heart was co-founded in late 2018 with iBionext' (company builder), pero no atribuye la condicion de fundador a ninguna persona: Ella Faktorovich es CEO y Alain Dibie figura como 'Inventor, CSO and Director', por lo que no se incluye ningun fundador. El perfil de Caplight (resultado de busqueda) cita a iBionext como inversor en Seed y Serie A sin importes ni fechas, asi que no se registra ninguna ronda.",
    "estado": "activa"
   },
   {
@@ -1415,13 +1415,13 @@
    "fase": "Prototyping, Preclinical",
    "madurez": "",
    "ronda_buscada": "€5,000,000",
-   "capital_cerrado": "",
-   "en_mercado": "",
+   "capital_cerrado": "Inversion de varios cirujanos dentistas (2024)",
+   "en_mercado": "sí · pie de web: 'Dispositif medical de classe I'; certificacion ISO 13485 (GMED) en octubre de 2026 y primera cirugia con LuSee el 4 de noviembre de 2026",
    "ano_fundacion": "2024",
-   "fundadores": "",
-   "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 14 Jul 2026 | https://bioexpertnetwork.com/projects/augmenteeth/ | https://recherche-entreprises.api.gouv.fr/search?q=augmenteeth",
-   "notas_publicas": "Improving the accuracy and safety of dental surgery with mixed reality | Nota: Registro francés: AUGMENTEETH, SIREN 930115134, creada 2024-06-07, sede en Osselle-Routelle; la web da dirección en Pirey (25480). El registro cita a Eric Relange (presidente) y Anthony Agustinos (director general), pero ninguna fuente los califica de fundadores. La web cita como socios a PMT Innovation, Bpifrance y Région Bourgogne-Franche-Comté, sin importes. Sin equipo ni LinkedIn personales en la web.",
+   "fundadores": "Eric Relange (cofundador y presidente); Anthony Agustinos (cofundador y director general)",
+   "producto_sanitario_regulado": "pie de web: 'Dispositif medical de classe I'; certificacion ISO 13485 (GMED) en octubre de 2026 y primera cirugia con LuSee el 4 de noviembre de 2026",
+   "fuentes": "BioExpert · 14 Jul 2026 | https://bioexpertnetwork.com/projects/augmenteeth/ | https://recherche-entreprises.api.gouv.fr/search?q=augmenteeth | revisado 2026-12-11 | https://augmenteeth.com/aventure/ | https://augmenteeth.com/",
+   "notas_publicas": "Improving the accuracy and safety of dental surgery with mixed reality | Nota: Registro francés: AUGMENTEETH, SIREN 930115134, creada 2024-06-07, sede en Osselle-Routelle; la web da dirección en Pirey (25480). El registro cita a Eric Relange (presidente) y Anthony Agustinos (director general), pero ninguna fuente los califica de fundadores. La web cita como socios a PMT Innovation, Bpifrance y Région Bourgogne-Franche-Comté, sin importes. Sin equipo ni LinkedIn personales en la web. | Nota: AUGMENTEETH SAS, SIREN 930 115 134; sede social en Osselle-Routelle y locales en Pirey (Besancon). La web fecha la creacion oficial en junio de 2024 (idea en 2022, primera prueba de concepto en 2023). A finales de 2024 varios cirujanos dentistas invirtieron en la empresa, sin importe publicado. La web solo enlaza el LinkedIn de la empresa, no perfiles personales.",
    "estado": "activa"
   },
   {
@@ -1458,8 +1458,8 @@
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 10 Jul 2026 | https://bioexpertnetwork.com/projects/kiur-healthcare-s-l/ | https://kiur.es/",
-   "notas_publicas": "Faster healing and fewer infections with AI-driven chronic wound management | Nota: Herramienta surgida del centro tecnológico Gradiant con SERGAS; según Vigo-E (2025-04) 'será lanzada próximamente como spin-off' y Óscar Pérez García es 'CEO de la futura spin-off'. El aviso legal de kiur.es muestra CIF G36997229 (una fundación, no una S.L.), lo que no cuadra con 'Kiur Healthcare S.L.' de la ficha BioExpert. No consta año de constitución ni fundadores. Apoyo del programa Ignicia (GAIN), sin importe.",
+   "fuentes": "BioExpert · 10 Jul 2026 | https://bioexpertnetwork.com/projects/kiur-healthcare-s-l/ | https://kiur.es/ | revisado 2026-12-11",
+   "notas_publicas": "Faster healing and fewer infections with AI-driven chronic wound management | Nota: Herramienta surgida del centro tecnológico Gradiant con SERGAS; según Vigo-E (2025-04) 'será lanzada próximamente como spin-off' y Óscar Pérez García es 'CEO de la futura spin-off'. El aviso legal de kiur.es muestra CIF G36997229 (una fundación, no una S.L.), lo que no cuadra con 'Kiur Healthcare S.L.' de la ficha BioExpert. No consta año de constitución ni fundadores. Apoyo del programa Ignicia (GAIN), sin importe. | Nota: Iniciativa promovida por GRADIANT (Centro Tecnoloxico de Telecomunicacions de Galicia, Vigo), que es el titular del aviso legal de kiur.es, con FBGS/IISGS y SERGAS; la prensa gallega la describe como spin-off en incubacion en Gradiant. La web no da ano de fundacion ni llama fundador a nadie (Oscar Perez Garcia aparece como CEO), por lo que no se rellenan ni y ni fos. La pagina de equipo enlaza perfiles de LinkedIn, pero los enlaces no van asociados de forma legible a cada nombre, asi que no se cita ninguno. No se encontraron rondas con importe.",
    "estado": "activa"
   },
   {
@@ -1513,10 +1513,10 @@
    "capital_cerrado": "",
    "en_mercado": "",
    "ano_fundacion": "2026",
-   "fundadores": "",
+   "fundadores": "Farhad Rezazadeh (fundador)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 7 Jul 2026 | https://bioexpertnetwork.com/projects/brainomega/ | https://brainomega.ai/company/",
-   "notas_publicas": "Combining molecular and evironmental simulation in drug discovery | Nota: Razón social BRAINOMEGA TECH (Barcelona). La web y Catalonia Startup Hub coinciden en fundación 2026. La web dice 'product in private development/private beta'; no nombra fundadores. No es producto sanitario.",
+   "fuentes": "BioExpert · 7 Jul 2026 | https://bioexpertnetwork.com/projects/brainomega/ | https://brainomega.ai/company/ | revisado 2026-12-11 | https://brainomega.ai/team/",
+   "notas_publicas": "Combining molecular and evironmental simulation in drug discovery | Nota: Razón social BRAINOMEGA TECH (Barcelona). La web y Catalonia Startup Hub coinciden en fundación 2026. La web dice 'product in private development/private beta'; no nombra fundadores. No es producto sanitario. | Nota: Sede en Barcelona (Calle de Pau Gargallo 30). La web fecha la fundacion en 2026 y nombra un unico fundador; el resto del equipo (CEO Pegah Bonehgazy, CSO Azadeh Rahimi) no figura como fundador. No hay rondas cerradas: la web anuncia que esta abriendo una ronda de 2 M€ (17-11-2026) y busca inversor lider, es decir, financiacion buscada y no cerrada. Se omite mk: sus dos productos de software estan disponibles (oncomega.app) pero no es un producto sanitario.",
    "estado": "activa"
   },
   {
@@ -1549,12 +1549,12 @@
    "madurez": "",
    "ronda_buscada": "€250,000",
    "capital_cerrado": "",
-   "en_mercado": "",
+   "en_mercado": "no · 'Our first batches are currently being validated against them'; material solo para investigacion analitica y preclinica, no para uso humano",
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 6 Jul 2026 | https://bioexpertnetwork.com/projects/newleap-biotech-s-l/",
-   "notas_publicas": "Reproducible psilocybin for next generation mental health treatments | Nota: NewLeap Biotech, sociedad limitada con laboratorio en Barcelona; psilocibina de origen fúngico estandarizada para investigación (autorización AEMPS). La web no indica año ni fundadores ni equipo. Es proveedor B2B de material de investigación ('No human use'); no es producto sanitario.",
+   "fuentes": "BioExpert · 6 Jul 2026 | https://bioexpertnetwork.com/projects/newleap-biotech-s-l/ | revisado 2026-12-11 | https://newleapbiotech.com/",
+   "notas_publicas": "Reproducible psilocybin for next generation mental health treatments | Nota: NewLeap Biotech, sociedad limitada con laboratorio en Barcelona; psilocibina de origen fúngico estandarizada para investigación (autorización AEMPS). La web no indica año ni fundadores ni equipo. Es proveedor B2B de material de investigación ('No human use'); no es producto sanitario. | Nota: NewLeap Biotech, S.L. (unipersonal), NIF B26733485, domicilio en Barcelona, inscrita en el Registro Mercantil de Barcelona; autorizacion de la AEMPS para cultivo y produccion de extractos con fines de investigacion. La web no publica ano de fundacion ni nombres de fundadores (solo describe el equipo por disciplinas), y no enlaza LinkedIn. Sin rondas; menciona acuerdos de colaboracion con Eleusis Garden, Biocat y Barcelona Activa.",
    "estado": "activa"
   },
   {
@@ -1572,8 +1572,8 @@
    "ano_fundacion": "",
    "fundadores": "Pablo Sanchez-Rey (fundador y CEO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 29 Jun 2026 | https://bioexpertnetwork.com/projects/fatrixgel/ | https://www.b2match.com/e/sustainablesolutionsmatch2026/participations/701156",
-   "notas_publicas": "Human-Derived Extracellular Matrices for Drug Discovery | Nota: No se encontró web oficial (fatrixgel.com/.es/.eu sin respuesta). Fundador según perfil de evento b2match (autodeclarado). SPRI (2024-10) describía el proyecto (Bilbao/Donostia, fabricación por Tecnalia) y una necesidad de €350,000 en fase 1 (buscada, no cerrada); en 2024 SPRI buscaba un CEO para el proyecto.",
+   "fuentes": "BioExpert · 29 Jun 2026 | https://bioexpertnetwork.com/projects/fatrixgel/ | https://www.b2match.com/e/sustainablesolutionsmatch2026/participations/701156 | revisado 2026-12-11",
+   "notas_publicas": "Human-Derived Extracellular Matrices for Drug Discovery | Nota: No se encontró web oficial (fatrixgel.com/.es/.eu sin respuesta). Fundador según perfil de evento b2match (autodeclarado). SPRI (2024-10) describía el proyecto (Bilbao/Donostia, fabricación por Tecnalia) y una necesidad de €350,000 en fase 1 (buscada, no cerrada); en 2024 SPRI buscaba un CEO para el proyecto. | Nota: Identificacion por pitch mas pais: hidrogeles de matriz extracelular de origen humano (adiposa decelularizada) para descubrimiento de farmacos, start-up de Bilbao. No se encontro web oficial: fatrixgel.com no resuelve (502 del proxy) y no hay dominio citado en las fichas de SPRI ni de b2match. Sin ano de fundacion. SPRI (oct-2024) lo presenta como proyecto deep tech de la red vasca con TRL7, 2 clientes, fabricacion por Tecnalia y necesidad de 350.000 € para la fase 1 (financiacion buscada, no cerrada), y lo atribuye a Beatriz Olalde como promotora, mientras b2match (mar-2026) nombra a Pablo Sanchez-Rey como CEO y fundador: discrepancia entre fuentes sobre quien impulsa el proyecto. Se omite mk: el producto se ofrece para investigacion (RUO), no es producto sanitario.",
    "estado": "activa"
   },
   {
@@ -1664,11 +1664,11 @@
    "ronda_buscada": "€300,000",
    "capital_cerrado": "Pre-seed y seed (aws, banco federal austriaco de desarrollo) · Financiación programa Comet24 (ACIB) · Subvención pública Wirtschaftsagentur Wien (estudios in vivo)",
    "en_mercado": "no · en desarrollo (anticuerpos para Huntington)",
-   "ano_fundacion": "",
-   "fundadores": "",
+   "ano_fundacion": "2024",
+   "fundadores": "Stefan Bartl (cofundador, CEO/CSO); Lionel Wightman (cofundador, CFO/COO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 18 Jun 2026 | https://bioexpertnetwork.com/projects/hd-immune-gmbh/ | https://www.hdimmune.com/team/ | https://www.hdimmune.com/",
-   "notas_publicas": "Are antibodies the answer to curing Huntington's? | Nota: HD Immune GmbH, Viena (registro FN605981z). La web no indica año ni fundadores; Stefan Bartl (CEO/CSO) y Lionel Wightman (CFO/COO) no figuran como fundadores. Las ayudas no tienen importe ni fecha en la web.",
+   "fuentes": "BioExpert · 18 Jun 2026 | https://bioexpertnetwork.com/projects/hd-immune-gmbh/ | https://www.hdimmune.com/team/ | https://www.hdimmune.com/ | revisado 2026-12-11 | https://www.businesswire.com/news/home/20240122135838/en",
+   "notas_publicas": "Are antibodies the answer to curing Huntington's? | Nota: HD Immune GmbH, Viena (registro FN605981z). La web no indica año ni fundadores; Stefan Bartl (CEO/CSO) y Lionel Wightman (CFO/COO) no figuran como fundadores. Las ayudas no tienen importe ni fecha en la web. | Nota: HD Immune GmbH, FN605981z, Postgasse 8b, Viena; laboratorio incubado en la BOKU. La web no indica ano de fundacion ni usa la palabra fundador: el ano 2024 y la condicion de cofundadores de Bartl y Wightman proceden del comunicado de Businesswire de 22-01-2024 titulado 'HD Immune GmbH Foundation...', que no se pudo abrir (HTTP 403) y se cita desde el resultado de busqueda. Los importes de pre-seed/seed y de la subvencion no estan publicados.",
    "estado": "activa"
   },
   {
@@ -1705,8 +1705,8 @@
    "ano_fundacion": "",
    "fundadores": "Eugenio Passanante (cofundador, CFO y COO); Francesco Napolitano (cofundador y presidente); Ottavio Alfieri (cofundador y asesor clínico); Michele De Bonis (cofundador y CMO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 17 Jun 2026 | https://bioexpertnetwork.com/projects/startric/ | https://startric.eu/about-us/ | https://startric.eu/",
-   "notas_publicas": "A tailored transcatheter solution to tricuspid regurgitation? | Nota: StarTric (Milán). La ficha BioExpert indica 'Development, Clinical Trial' pero la web se define como 'preclinical-stage'. CEO: Daniele Zanotti (no fundador). La web no indica año, ni importes, ni enlaza perfiles LinkedIn personales.",
+   "fuentes": "BioExpert · 17 Jun 2026 | https://bioexpertnetwork.com/projects/startric/ | https://startric.eu/about-us/ | https://startric.eu/ | revisado 2026-12-11",
+   "notas_publicas": "A tailored transcatheter solution to tricuspid regurgitation? | Nota: StarTric (Milán). La ficha BioExpert indica 'Development, Clinical Trial' pero la web se define como 'preclinical-stage'. CEO: Daniele Zanotti (no fundador). La web no indica año, ni importes, ni enlaza perfiles LinkedIn personales. | Nota: STAR TRIC SRL, Via della Moscova 3, Milan; IVA 10065420969. La web no publica ano de fundacion; CB Insights (resultado de busqueda, no abierto) indica 2017, sin confirmar, por lo que se deja vacio. La subvencion EIC consta en CORDIS con firma de la CE el 03-06-2025 e inicio el 01-07-2025. La ronda seed con NLC se cita desde el resultado de busqueda de Silicon Canals porque la pagina devuelve HTTP 403, y no da importe; CB Insights y VCBacked dan totales incompatibles (1 M$ frente a 8,8 M$).",
    "estado": "activa"
   },
   {
@@ -1719,13 +1719,13 @@
    "fase": "Development, Market Readiness",
    "madurez": "",
    "ronda_buscada": "€3,500,000",
-   "capital_cerrado": "",
+   "capital_cerrado": "Ronda semilla liderada por DuneGlass Capital (con Zentynel Frontier Investments y GRIDX) $2.4 million (2024-10) · Subvencion CDTI Multi-pais (proyecto Spermy, PERTE Salud de Vanguardia) €265,356.00 (2026-08)",
    "en_mercado": "",
    "ano_fundacion": "",
    "fundadores": "Mariano Buffone (cofundador y CSO) · https://www.linkedin.com/in/mariano-buffone-65068828/; Dario Krapf (cofundador y CSO) · https://www.linkedin.com/in/dario-krapf-a717132/",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 16 Jun 2026 | https://bioexpertnetwork.com/projects/fecundis-lab-2/ | https://fecundis.com/",
-   "notas_publicas": "Activating sperm cells to improve IVF success rates | Nota: Fecundis Lab S.L., sede en Barcelona Science Park. Producto HyperSperm con estudios clínicos publicados (ESHRE 2026); la web no indica explícitamente comercialización ni marcado CE: no se rellena mk. CEO Arina Rogozina (no consta como fundadora). Sin año en la web.",
+   "fuentes": "BioExpert · 16 Jun 2026 | https://bioexpertnetwork.com/projects/fecundis-lab-2/ | https://fecundis.com/ | revisado 2026-12-11 | https://www.asebio.com/en/news-events/news/fecundis-secures-24-million-seed-funding | https://fecundis.com/fecundis-cdti-multipais-funding-spermy/",
+   "notas_publicas": "Activating sperm cells to improve IVF success rates | Nota: Fecundis Lab S.L., sede en Barcelona Science Park. Producto HyperSperm con estudios clínicos publicados (ESHRE 2026); la web no indica explícitamente comercialización ni marcado CE: no se rellena mk. CEO Arina Rogozina (no consta como fundadora). Sin año en la web. | Nota: Fecundis Lab S.L., sede en el Parc Cientific de Barcelona, con operaciones en Argentina (Buenos Aires y Rosario). La web no publica ano de fundacion; CB Insights (resultado de busqueda) indica 2020, sin confirmar. Discrepancia de moneda en la ronda semilla: AseBio titula '$2.4 million' y El Referente habla de '2,4 millones de euros'; tambien difieren los inversores citados (AseBio/El Referente: DuneGlass, Zentynel y GRIDX; otras fuentes anaden Venture Hub, La Vida Es Chula y ROI Ventures). La subvencion CDTI se publico el 20-08-2026 para un proyecto 2024-2026. Se omite mk: HyperSperm tiene evidencia clinica publicada y nacio un bebe en abril de 2023, pero la empresa sigue en 'evaluacion definitiva' y no consta marcado CE ni venta.",
    "estado": "activa"
   },
   {
@@ -1781,8 +1781,8 @@
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 15 Jun 2026 | https://bioexpertnetwork.com/projects/moaskin-therapeutics/ | también 29 Jun 2026",
-   "notas_publicas": "Treating psoriasis without broad immunosuppresion or side effects | Nota: Fuera de la ficha BioExpert (cuyo resumen en buscador solo muestra la dirección del Barcelona Health Hub, que es la de BioExpert) no hay rastro. 'Moaskin' solo da homónimos de cosmética (moaskin.co en Colombia, Moaskin Indonesia, Moä Skincare). Hipótesis no confirmada: el proyecto CaixaImpulse 2025 del IDIBELL sobre TREX2 en queratinocitos para tratar la psoriasis sin inmunosupresión encaja con el pitch, pero no se encontró ningún vínculo con 'MoAskin'. | Alias: MoAskin",
+   "fuentes": "BioExpert · 15 Jun 2026 | https://bioexpertnetwork.com/projects/moaskin-therapeutics/ | también 29 Jun 2026 | revisado 2026-12-11",
+   "notas_publicas": "Treating psoriasis without broad immunosuppresion or side effects | Nota: Fuera de la ficha BioExpert (cuyo resumen en buscador solo muestra la dirección del Barcelona Health Hub, que es la de BioExpert) no hay rastro. 'Moaskin' solo da homónimos de cosmética (moaskin.co en Colombia, Moaskin Indonesia, Moä Skincare). Hipótesis no confirmada: el proyecto CaixaImpulse 2025 del IDIBELL sobre TREX2 en queratinocitos para tratar la psoriasis sin inmunosupresión encaja con el pitch, pero no se encontró ningún vínculo con 'MoAskin'. | Alias: MoAskin | Nota: La web oficial esta en construccion: solo muestra 'MoAskin Therapeutics - A new paradigm in skin health. This website will be ready soon.', lo que encaja con el sector (dermatologia) pero no aporta ningun dato. Las busquedas por el nombre no devuelven ninguna fuente sobre la empresa (solo homonimos de cosmetica), por lo que no hay ano, fundadores, rondas ni informacion de mercado.",
    "estado": "activa"
   },
   {
@@ -1819,8 +1819,8 @@
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 11 Jun 2026 | https://bioexpertnetwork.com/projects/captain-t-cell-gmbh/ | https://www.captaintcell.com/news/captain-t-cell-secures-seed-financing | https://www.captaintcell.com/news/captain-t-cell-closes-financing-round-to-advance-tcr-t-pipeline-into-clinic",
-   "notas_publicas": "The CAR-T alternative for solid tumours | Nota: Captain T Cell GmbH (Schönefeld, Brandenburg; HRB 17686 CB Amtsgericht Cottbus), spin-off del Max Delbrück Center, terapias TCR-T para tumores sólidos: cuadra con pitch y país. La web oficial dice 'founded by a dedicated team of immuno-oncology experts' sin nombrarlos; Felix Lorenz es CEO. La MDC habla de 'iniciativa de los científicos Felix Lorenz, Elisa Kieback, Julian Clauß e Inan Edes' sin usar 'fundador'; why.berlin cita a Janna Hachmann y Lorenz como fundadores (no verificado), por eso fos vacío. Año de fundación no consta en la web (bases externas dan 2022 y 2019). La web no enlaza perfiles de LinkedIn.",
+   "fuentes": "BioExpert · 11 Jun 2026 | https://bioexpertnetwork.com/projects/captain-t-cell-gmbh/ | https://www.captaintcell.com/news/captain-t-cell-secures-seed-financing | https://www.captaintcell.com/news/captain-t-cell-closes-financing-round-to-advance-tcr-t-pipeline-into-clinic | revisado 2026-12-11",
+   "notas_publicas": "The CAR-T alternative for solid tumours | Nota: Captain T Cell GmbH (Schönefeld, Brandenburg; HRB 17686 CB Amtsgericht Cottbus), spin-off del Max Delbrück Center, terapias TCR-T para tumores sólidos: cuadra con pitch y país. La web oficial dice 'founded by a dedicated team of immuno-oncology experts' sin nombrarlos; Felix Lorenz es CEO. La MDC habla de 'iniciativa de los científicos Felix Lorenz, Elisa Kieback, Julian Clauß e Inan Edes' sin usar 'fundador'; why.berlin cita a Janna Hachmann y Lorenz como fundadores (no verificado), por eso fos vacío. Año de fundación no consta en la web (bases externas dan 2022 y 2019). La web no enlaza perfiles de LinkedIn. | Nota: Captain T Cell GmbH, Schonefeld/Berlin, spin-off del Max Delbruck Center. La web es minima y no indica ano de fundacion ni fundadores: las notas de prensa dicen que fue 'founded by a dedicated team of immuno-oncology experts' sin nombres (Felix Lorenz es CEO), por lo que fos queda vacio; CB Insights (resultado de busqueda) indica 2019, sin confirmar. La ronda de noviembre de 2025 no publica importe: la nota solo dice que, con las subvenciones ya logradas, la empresa dispone de un presupuesto total de 20 M€. CB Insights la llama Serie A mientras la empresa la describe solo como ronda de equity.",
    "estado": "activa"
   },
   {
@@ -1838,9 +1838,9 @@
    "ano_fundacion": "2024",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 10 Jun 2026 | https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/ | https://www.iberinform.es/empresa/10815197/dheart-escuchando-al-corazon",
-   "notas_publicas": "Is an 80% reduction in response time to cardiac events possible? | Nota: Sin rastro de 'Dheart / Escuchando al corazón' en España. Dominios probados sin éxito: dheart.es y www.dheart.es (502), dheart.app, d-heart.es (502); dheart.com y dheart.org son webs no relacionadas. Homónimo D-Heart (Italia, ECG para smartphone) no cuadra en país. En esta pasada no quedaba presupuesto de WebSearch para nuevas búsquedas. Ficha BioExpert no abierta (requiere login). Razón social DHEART ESCUCHANDO AL CORAZÓN SL (= slug BioExpert), San Javier (Murcia), CIF B55476378; objeto social: software médico de IA para cardiología (Iberinform). Constitución 30/05/2024. El aviso legal de dheart.es (visto en el buscador) muestra la razón social y el CIF, pero la web dio 502 en todos los intentos, así que no se pudo ver equipo ni LinkedIn. Fundadores no confirmados (Carlos Jiménez Muñoz figura como coinventor del sistema BEATWISE solo en LinkedIn). Homónimo sin relación: D-Heart (ECG portátil italiano).",
-   "estado": "activa"
+   "fuentes": "BioExpert · 10 Jun 2026 | https://bioexpertnetwork.com/projects/dheart-escuchando-al-corazon/ | https://www.iberinform.es/empresa/10815197/dheart-escuchando-al-corazon | revisado 2026-12-11",
+   "notas_publicas": "Is an 80% reduction in response time to cardiac events possible? | Nota: Sin rastro de 'Dheart / Escuchando al corazón' en España. Dominios probados sin éxito: dheart.es y www.dheart.es (502), dheart.app, d-heart.es (502); dheart.com y dheart.org son webs no relacionadas. Homónimo D-Heart (Italia, ECG para smartphone) no cuadra en país. En esta pasada no quedaba presupuesto de WebSearch para nuevas búsquedas. Ficha BioExpert no abierta (requiere login). Razón social DHEART ESCUCHANDO AL CORAZÓN SL (= slug BioExpert), San Javier (Murcia), CIF B55476378; objeto social: software médico de IA para cardiología (Iberinform). Constitución 30/05/2024. El aviso legal de dheart.es (visto en el buscador) muestra la razón social y el CIF, pero la web dio 502 en todos los intentos, así que no se pudo ver equipo ni LinkedIn. Fundadores no confirmados (Carlos Jiménez Muñoz figura como coinventor del sistema BEATWISE solo en LinkedIn). Homónimo sin relación: D-Heart (ECG portátil italiano). | Nota: No se pudo verificar nada: la web conocida dheart.es no responde (el proxy devuelve 502 connect_unreachable y el dominio no resuelve), tras reintentarlo con y sin www. Las busquedas por 'Dheart' con el pitch (reduccion del tiempo de respuesta ante eventos cardiacos, IA, Espana) no devuelven ninguna fuente sobre esta empresa, solo otras startups espanolas de cardiologia e IA (Idoven, Corsonic, Horus ML) que no encajan. Sin segunda senal no se rellenan datos.",
+   "estado": "dudosa: identidad sin confirmar"
   },
   {
    "id": "loutkar-robotics",
@@ -1874,10 +1874,10 @@
    "capital_cerrado": "",
    "en_mercado": "no · infraestructura, no producto sanitario; el marcado CE/FDA corresponde a los OEM; buscan inversores para comercializar",
    "ano_fundacion": "",
-   "fundadores": "",
+   "fundadores": "S. Tan Yetgin (fundador y CEO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 2 Jun 2026 | https://bioexpertnetwork.com/projects/nicola-bv-irm-life/ | https://irm.life/legal-notice",
-   "notas_publicas": "Wireless powering of medical devices | Nota: Integrated Resonance Medical (IRM): energía inalámbrica y datos bidireccionales para hasta 20 dispositivos médicos: cuadra con pitch. El aviso legal (servido por https://irm.life/api/pages.php?slug=legal-notice) indica que lo opera Nicola BV (Países Bajos, KvK 89207017) y Nicola BV Belgium (KBO/BCE 1016284836, Bruselas), lo que cuadra con la ficha BioExpert 'nicola-bv-irm-life'. Socios citados en la web: KU Leuven, TU Eindhoven, Horizon (UE), Solar Impulse. Año y fundadores no constan en lo legible de la web (SPA). Solo enlaza el LinkedIn de empresa. mk=false con matiz: la propia web dice que IRM no es producto sanitario.",
+   "fuentes": "BioExpert · 2 Jun 2026 | https://bioexpertnetwork.com/projects/nicola-bv-irm-life/ | https://irm.life/legal-notice | revisado 2026-12-11",
+   "notas_publicas": "Wireless powering of medical devices | Nota: Integrated Resonance Medical (IRM): energía inalámbrica y datos bidireccionales para hasta 20 dispositivos médicos: cuadra con pitch. El aviso legal (servido por https://irm.life/api/pages.php?slug=legal-notice) indica que lo opera Nicola BV (Países Bajos, KvK 89207017) y Nicola BV Belgium (KBO/BCE 1016284836, Bruselas), lo que cuadra con la ficha BioExpert 'nicola-bv-irm-life'. Socios citados en la web: KU Leuven, TU Eindhoven, Horizon (UE), Solar Impulse. Año y fundadores no constan en lo legible de la web (SPA). Solo enlaza el LinkedIn de empresa. mk=false con matiz: la propia web dice que IRM no es producto sanitario. | Nota: Identificacion coherente con la ficha del lote: IRM (Integrated Resonance Medical) se describe como 'healthcare vertical of Nicola BV (biaNergy)', con sede en Avenue Kersbeek 308, 1180 Bruselas, y su tecnologia es la alimentacion inalambrica de dispositivos medicos. La web es una SPA que no entrega texto al descargarla: los datos del equipo y de la empresa se leyeron del bundle JavaScript de la propia web (https://irm.life/assets/index-BsCr_IcQ.js). No publica ano de fundacion ni rondas. El CTO, Khodr Hammoud, es investigador doctoral en la KU Leuven y no figura como fundador.",
    "estado": "activa"
   },
   {
@@ -1895,8 +1895,8 @@
    "ano_fundacion": "",
    "fundadores": "Lorena Betancor (fundadora y CEO); Valeria Grazú (fundadora); Jesús M. de la Fuente (fundador)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 1 Jun 2026 | https://bioexpertnetwork.com/projects/promethenz/ | https://promethenz.com/",
-   "notas_publicas": "Producing chemotherapeutics at the tumour site | Nota: Plataforma de terapia enzima-profármaco activada por campo magnético en nanopartículas híbridas (producción del quimioterápico en el tumor): cuadra con pitch. Spin-off CSIC-UNIZAR (INMA, Zaragoza) y Universidad ORT Uruguay. La web confirma tres fundadores (la primera pasada solo tenía dos). La web no enlaza perfiles de LinkedIn. Año no consta (pie '© 2024'). Sin rondas localizadas.",
+   "fuentes": "BioExpert · 1 Jun 2026 | https://bioexpertnetwork.com/projects/promethenz/ | https://promethenz.com/ | revisado 2026-12-11",
+   "notas_publicas": "Producing chemotherapeutics at the tumour site | Nota: Plataforma de terapia enzima-profármaco activada por campo magnético en nanopartículas híbridas (producción del quimioterápico en el tumor): cuadra con pitch. Spin-off CSIC-UNIZAR (INMA, Zaragoza) y Universidad ORT Uruguay. La web confirma tres fundadores (la primera pasada solo tenía dos). La web no enlaza perfiles de LinkedIn. Año no consta (pie '© 2024'). Sin rondas localizadas. | Nota: Identificacion por pitch mas pais: nanoparticulas con enzimas que convierten una molecula inactiva en quimioterapico activado de forma remota en el tumor (objetivo inicial, cancer de pancreas); spin-off de la investigacion conjunta entre el Departamento de Biotecnologia de la Universidad ORT Uruguay y el CSIC, con base en Zaragoza. No se pudo abrir la web del lote: promethenz.com cierra la conexion sin respuesta con y sin www, asi que la web no esta confirmada por si misma y w_src apunta al articulo de Forbes Argentina. Sin ano de fundacion verificable (Forbes situa la presentacion de la empresa 'a fines de 2024') y sin rondas cerradas: la entrevista habla de conversaciones con inversores y solicitudes de subvenciones y prestamos blandos.",
    "estado": "activa"
   },
   {
@@ -1911,11 +1911,11 @@
    "ronda_buscada": "€1,000,000",
    "capital_cerrado": "subvención Innobooster (Innovation Fund Denmark), la segunda 5,000,000 DKK (~€670,000) (2026-06) · subvención Grand Solutions (con DTU y Rigshospitalet) (2025-06) · subvención Women TechEU (2024-09)",
    "en_mercado": "no · fase preclínica",
-   "ano_fundacion": "",
+   "ano_fundacion": "2023",
    "fundadores": "Ditte Boilesen (cofundadora, CEO/CSO); Stephanie Holstein-Rønsbo (cofundadora y COO); Lasse Nørregaard (cofundador y CBO)",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 29 May 2026 | https://bioexpertnetwork.com/projects/loma-therapeutics/ | https://lomatherapeutics.com/ | https://lomatherapeutics.com/loma-receives-second-innobooster/ | https://informaconnect.com/bioeurope/sponsors/loma-therapeutics/",
-   "notas_publicas": "Broader, stronger protection against HPV+ cancers | Nota: Copenhague; inmunoterapia contra cánceres HPV+ (E1, E2, E6, E7): cuadra con pitch. La web añade un tercer cofundador (Lasse Nørregaard). Entró en el Venture House de BII en sep 2024 (web); bii.dk cita también Venture Lab en sep 2023. La web solo enlaza el LinkedIn de empresa. Año no consta en la web. Totales en bases (CB Insights $3.75M, Caplight $3.65M) no verificados.",
+   "fuentes": "BioExpert · 29 May 2026 | https://bioexpertnetwork.com/projects/loma-therapeutics/ | https://lomatherapeutics.com/ | https://lomatherapeutics.com/loma-receives-second-innobooster/ | https://informaconnect.com/bioeurope/sponsors/loma-therapeutics/ | revisado 2026-12-11 | https://healthsciences.ku.dk/newsfaculty-news/2024/01/researchers-took-the-plunge-and-started-their-own-company-academia-prepares-you-for-entrepreneurship | https://lomatherapeutics.com/loma-announces-board-of-directors-2/",
+   "notas_publicas": "Broader, stronger protection against HPV+ cancers | Nota: Copenhague; inmunoterapia contra cánceres HPV+ (E1, E2, E6, E7): cuadra con pitch. La web añade un tercer cofundador (Lasse Nørregaard). Entró en el Venture House de BII en sep 2024 (web); bii.dk cita también Venture Lab en sep 2023. La web solo enlaza el LinkedIn de empresa. Año no consta en la web. Totales en bases (CB Insights $3.75M, Caplight $3.65M) no verificados. | Nota: Sede en Ole Maaloes Vej 3, Copenhague; seleccionada para el programa Venture House del BioInnovation Institute (sept-2024) y para Women TechEU (sept-2024). La web no publica ano de fundacion: el 2023 procede de la noticia de la Universidad de Copenhague ('in 2023 they also became partners in Loma Therapeutics'), coincidente con CB Insights. La web menciona una primera subvencion Innobooster anterior (habla de 'second Innobooster') sin importe ni fecha.",
    "estado": "activa"
   },
   {
@@ -1971,8 +1971,8 @@
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 27 May 2026 | https://bioexpertnetwork.com/projects/protevo-bio/ | también 2 Jun 2026",
-   "notas_publicas": "Making antibody production scalable and affordable | Nota: Protevo Bio UG (haftungsbeschränkt), Múnich (HRB 300498, Registergericht München según el Impressum): purificación de proteínas sin cromatografía, escalable y barata; entre sus áreas aparecen anticuerpos para diagnóstico. El pitch habla de anticuerpos; la web, de proteínas en general. Directores generales (Impressum): Dr. Konstantinos Antonopoulos y Dr. Marco Giuman; la web no los llama fundadores, no se incluyen. Activos adquiridos de mk2 Biotechnologies (IZB). Año no consta (pie '© 2025'). Sin enlaces de LinkedIn en la web. | Alias: Protevo Bio",
+   "fuentes": "BioExpert · 27 May 2026 | https://bioexpertnetwork.com/projects/protevo-bio/ | también 2 Jun 2026 | revisado 2026-12-11",
+   "notas_publicas": "Making antibody production scalable and affordable | Nota: Protevo Bio UG (haftungsbeschränkt), Múnich (HRB 300498, Registergericht München según el Impressum): purificación de proteínas sin cromatografía, escalable y barata; entre sus áreas aparecen anticuerpos para diagnóstico. El pitch habla de anticuerpos; la web, de proteínas en general. Directores generales (Impressum): Dr. Konstantinos Antonopoulos y Dr. Marco Giuman; la web no los llama fundadores, no se incluyen. Activos adquiridos de mk2 Biotechnologies (IZB). Año no consta (pie '© 2025'). Sin enlaces de LinkedIn en la web. | Alias: Protevo Bio | Nota: Protevo Bio UG (haftungsbeschrankt), Am Klopferspitz 19, Planegg/Martinsried, HRB 300498 (Munich); segun el Impressum los administradores con poder individual son Konstantinos Antonopoulos y Marco Giuman, descritos en otras fuentes como CEO y CTO, pero ninguna fuente los llama fundadores, asi que fos queda vacio. La web no da ano de fundacion; el IZB describe la empresa como un consorcio de nueva creacion que en junio de 2025 compro los activos de mk2 Biotechnologies, sin importe. Se omite mk: desarrolla procesos de purificacion de proteinas y productos propios para alimentacion, cosmetica, biotools e industria, no un producto sanitario.",
    "estado": "activa"
   },
   {
@@ -2028,8 +2028,8 @@
    "ano_fundacion": "",
    "fundadores": "José Muñoz (fundador y coordinador (médico especialista, Hospital Clínic))",
    "producto_sanitario_regulado": "app disponible en App Store y Google Play con packs de asistencia de pago; no consta marcado CE",
-   "fuentes": "BioExpert · 21 May 2026 | https://bioexpertnetwork.com/projects/global-health-innovative-solutions-ghis/ | https://web.fambaproject.com/sobre-nosotros | https://caixaresearch.org/en/caixaimpulse-health-innovation-call-2024-surveillance-platform-emerging-diseases | https://web.fambaproject.com/",
-   "notas_publicas": "Moving from reaction to prediction of global disease outbreaks | Nota: Famba: app del Servicio de Salud Internacional del Hospital Clínic de Barcelona (chat médico para viajeros) que funciona como plataforma de vigilancia epidemiológica: cuadra con pitch y país. La ficha BioExpert la asocia a 'Global Health Innovative Solutions (GHIS)'; la web no menciona esa sociedad. La web incluye bloques de plantilla (testimonios ficticios). Importe CaixaImpulse no consta. Año no consta. Solo enlaza el LinkedIn del servicio del Clínic.",
+   "fuentes": "BioExpert · 21 May 2026 | https://bioexpertnetwork.com/projects/global-health-innovative-solutions-ghis/ | https://web.fambaproject.com/sobre-nosotros | https://caixaresearch.org/en/caixaimpulse-health-innovation-call-2024-surveillance-platform-emerging-diseases | https://web.fambaproject.com/ | revisado 2026-12-11",
+   "notas_publicas": "Moving from reaction to prediction of global disease outbreaks | Nota: Famba: app del Servicio de Salud Internacional del Hospital Clínic de Barcelona (chat médico para viajeros) que funciona como plataforma de vigilancia epidemiológica: cuadra con pitch y país. La ficha BioExpert la asocia a 'Global Health Innovative Solutions (GHIS)'; la web no menciona esa sociedad. La web incluye bloques de plantilla (testimonios ficticios). Importe CaixaImpulse no consta. Año no consta. Solo enlaza el LinkedIn del servicio del Clínic. | Nota: La web presenta Famba como el servicio de salud internacional del Hospital Clinic de Barcelona y sus terminos identifican como responsables al Hospital Clinic (CIF Q0802070C) y a ISGlobal (CIF G-65341695); la ficha del lote, en cambio, remite a 'Global Health Innovative Solutions (GHIS)', nombre que no aparece en ninguna fuente localizada: discrepancia de titularidad sin resolver. Jose Munoz consta como 'FUNDADOR Y COORDINADOR' en la pagina de equipo y el Clinic lo describe como jefe del Servicio de Salud Internacional y 'developer of Famba'. Sin ano de fundacion publicado y sin importe de la ayuda CaixaImpulse. La web solo enlaza el LinkedIn de la clinica SAVI, no perfiles personales.",
    "estado": "activa"
   },
   {
@@ -2047,8 +2047,8 @@
    "ano_fundacion": "",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 21 May 2026 | https://bioexpertnetwork.com/projects/novepa-therapeutics-sl/ | https://novepa.com/",
-   "notas_publicas": "The combined statin therapy of the future? | Nota: NOVEPA Therapeutics, S.L. (Madrid), spin-off de la Universidad Autónoma de Madrid y 4Ammonium Biotech: plataforma de profármacos de EPA para el riesgo cardiovascular residual en pacientes con estatinas: cuadra con pitch y país. Patente europea solicitada. La web no nombra fundadores ni da año (pie '© 2026', CIF sin rellenar). Antes marcada notfound; resuelta con la web oficial.",
+   "fuentes": "BioExpert · 21 May 2026 | https://bioexpertnetwork.com/projects/novepa-therapeutics-sl/ | https://novepa.com/ | revisado 2026-12-11",
+   "notas_publicas": "The combined statin therapy of the future? | Nota: NOVEPA Therapeutics, S.L. (Madrid), spin-off de la Universidad Autónoma de Madrid y 4Ammonium Biotech: plataforma de profármacos de EPA para el riesgo cardiovascular residual en pacientes con estatinas: cuadra con pitch y país. Patente europea solicitada. La web no nombra fundadores ni da año (pie '© 2026', CIF sin rellenar). Antes marcada notfound; resuelta con la web oficial. | Nota: NOVEPA Therapeutics, S.L., Madrid; la web la presenta como spin-off de la Universidad Autonoma de Madrid (UAM) y de 4Ammonium Biotech, con una plataforma de profarmacos de EPA para el riesgo cardiovascular residual en pacientes tratados con estatinas, lo que cuadra con el pitch y el pais. La web no publica ano de fundacion, no nombra a ningun miembro del equipo fundador (solo describe perfiles) y no enlaza LinkedIn; el pie deja el CIF y el domicilio como plantilla sin rellenar. Sin rondas; menciona una patente europea solicitada. Las busquedas no devuelven ninguna fuente externa sobre la empresa.",
    "estado": "activa"
   },
   {
@@ -2066,9 +2066,9 @@
    "ano_fundacion": "2022",
    "fundadores": "",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 20 May 2026 | https://bioexpertnetwork.com/projects/humanithics-dnaid/ | https://elreferente.es/startup/humanithics/",
-   "notas_publicas": "Genetic identification in minutes | Nota: Sin resultados para Humanithics ni DNAid. Dominios probados: humanithics.com y humanithics.org (conexión reiniciada), humanithics.es y humanithics.eu (certificado no válido para el dominio), dnaid.es (sin respuesta), dnaid.com (error de certificado); no se pudo leer ninguno y no se forzó TLS. En esta pasada no quedaba presupuesto de WebSearch. Ficha BioExpert no abierta (requiere login). Humanithics, Ética Algorítmica SL (Madrid, NIF B72794068; constitución publicada en BORME el 01/12/2022). En el buscador, humanithics.eu dice 'DNAID, nuestra plataforma insignia. Una plataforma portátil de lectura genética ultrarrápida', que coincide con el slug 'humanithics-dnaid' y el pitch. La web dio 403 o error de DNS al abrirla. El Referente la describe como consultora de cumplimiento normativo de IA (año de fundación 2022): parece un giro de actividad hacia DNAID. Fundadores no localizados.",
-   "estado": "activa"
+   "fuentes": "BioExpert · 20 May 2026 | https://bioexpertnetwork.com/projects/humanithics-dnaid/ | https://elreferente.es/startup/humanithics/ | revisado 2026-12-11",
+   "notas_publicas": "Genetic identification in minutes | Nota: Sin resultados para Humanithics ni DNAid. Dominios probados: humanithics.com y humanithics.org (conexión reiniciada), humanithics.es y humanithics.eu (certificado no válido para el dominio), dnaid.es (sin respuesta), dnaid.com (error de certificado); no se pudo leer ninguno y no se forzó TLS. En esta pasada no quedaba presupuesto de WebSearch. Ficha BioExpert no abierta (requiere login). Humanithics, Ética Algorítmica SL (Madrid, NIF B72794068; constitución publicada en BORME el 01/12/2022). En el buscador, humanithics.eu dice 'DNAID, nuestra plataforma insignia. Una plataforma portátil de lectura genética ultrarrápida', que coincide con el slug 'humanithics-dnaid' y el pitch. La web dio 403 o error de DNS al abrirla. El Referente la describe como consultora de cumplimiento normativo de IA (año de fundación 2022): parece un giro de actividad hacia DNAID. Fundadores no localizados. | Nota: No se pudo verificar nada. La web conocida www.humanithics.eu no se puede abrir: por HTTPS falla la verificacion del certificado (primero por no corresponder al dominio y, en humanithics.eu, por certificado caducado) y por HTTP devuelve 403. Las busquedas por 'Humanithics' y por 'Humanithics DNAid' no devuelven ninguna fuente sobre la empresa, solo terminos academicos parecidos y otros proyectos de identificacion genetica rapida que no son esta. Sin segunda senal no se rellenan datos.",
+   "estado": "dudosa: identidad sin confirmar"
   },
   {
    "id": "lucky-loop",
@@ -2120,11 +2120,11 @@
    "ronda_buscada": "€400,000",
    "capital_cerrado": "",
    "en_mercado": "no · proyecto EmotionalSigns en desarrollo (sensores con UPC y UB)",
-   "ano_fundacion": "",
+   "ano_fundacion": "2022",
    "fundadores": "Jaume Sanchez (cofundador y CEO) · https://www.linkedin.com/in/jaumesanchez3dthinks/; Anita Seiverth (cofundadora y CMO) · http://linkedin.com/in/anita-seiverth-309818262",
    "producto_sanitario_regulado": "",
-   "fuentes": "BioExpert · 18 May 2026 | https://bioexpertnetwork.com/projects/3dthinks/ | https://3dthinks.com/about-us/ | https://3dthinks.com/emotional-signs/",
-   "notas_publicas": "Pocket-sized continuous cortisol monitoring | Nota: Barcelona. Antes 'unsure': la web oficial tiene el proyecto EmotionalSigns, con sensores amperométricos para medir de forma continua lactato y cortisol en sudor/saliva (UPC y UB), y 3Dthinks hace la plataforma de datos. Cuadra con el pitch (monitorización continua de cortisol) y con el país. La web no habla de dispositivo 'de bolsillo'. Otros productos: TalX (mensajería inclusiva). Eda Vurgun es CTO, no fundadora. Año no consta en la web (ficha 4YFN: 2022, autodeclarado). Wayra (Telefónica) en 2024; sin importes.",
+   "fuentes": "BioExpert · 18 May 2026 | https://bioexpertnetwork.com/projects/3dthinks/ | https://3dthinks.com/about-us/ | https://3dthinks.com/emotional-signs/ | revisado 2026-12-11 | https://startupshub.catalonia.com/startup/barcelona/3dthinks/5998",
+   "notas_publicas": "Pocket-sized continuous cortisol monitoring | Nota: Barcelona. Antes 'unsure': la web oficial tiene el proyecto EmotionalSigns, con sensores amperométricos para medir de forma continua lactato y cortisol en sudor/saliva (UPC y UB), y 3Dthinks hace la plataforma de datos. Cuadra con el pitch (monitorización continua de cortisol) y con el país. La web no habla de dispositivo 'de bolsillo'. Otros productos: TalX (mensajería inclusiva). Eda Vurgun es CTO, no fundadora. Año no consta en la web (ficha 4YFN: 2022, autodeclarado). Wayra (Telefónica) en 2024; sin importes. | Nota: 3DTHINKS S.L., Barcelona. Identificacion por pitch mas pais: la ficha del Barcelona & Catalonia Startup Hub describe la deteccion de cortisol en saliva como metodo no invasivo de monitorizacion del estres y da como web https://www.3dthinks.com, el dominio del lote. No se pudo abrir la web oficial (3dthinks.com cierra la conexion sin respuesta con y sin www, y WebFetch devolvio 503), asi que no hay confirmacion de ano, fundadores ni mercado desde la propia web. Discrepancias en el ano: el Startup Hub y la ficha de 4YFN dan 2022 y CB Insights 2020. La ficha de 4YFN describe ademas la empresa como 'WhatsApp accesible' con seguimiento de salud, descripcion distinta de la del Startup Hub. CB Insights menciona unos 20.000 $ captados, mayormente subvencion, sin confirmar.",
    "estado": "activa"
   },
   {
@@ -12423,6 +12423,63 @@
    "producto_sanitario_regulado": "",
    "fuentes": "BioExpert · 27 Nov 2026 | https://bioexpertnetwork.com/projects/nerveaide/ | alta 2026-12-04 | revisado 2026-12-04",
    "notas_publicas": "Neurostimulation for Everyday Life | Nota: La web identifica a NerveAide SAS en el X-Novation Center de École Polytechnique (Paris-Saclay, Francia), con apoyo de French Tech Paris-Saclay y Medicen; coincide con país y pitch (neuroestimulación FES/NMES wearable). Discrepancia: CB Insights describe a NerveAide como fundada en 2016 y con sede en Teherán (Irán). La página 'Leadership' anuncia 'Founders & Leadership' pero no publica nombres. La página 'Quality & Regulatory' habla de SGC ISO 13485 y cumplimiento EU MDR sin afirmar marcado CE de ningún producto; la web lista productos (neWALK, neWALK+, neGRASP, neBACK, neARM) con 'opciones de prueba, alquiler o compra (donde esté disponible)', sin evidencia clara de comercialización, por lo que no se rellena mk. Sin año ni rondas en fuentes admitidas.",
+   "estado": "activa"
+  },
+  {
+   "id": "myosafe",
+   "nombre": "Myosafe",
+   "web": "",
+   "pais": "Spain",
+   "especialidad": "Emergency Medicine, Digital Health",
+   "tipo_producto": "",
+   "fase": "Development, Clinical Trial",
+   "madurez": "",
+   "ronda_buscada": "200,000€",
+   "capital_cerrado": "",
+   "en_mercado": "",
+   "ano_fundacion": "2024",
+   "fundadores": "",
+   "producto_sanitario_regulado": "",
+   "fuentes": "BioExpert · 7 Dec 2026 | https://bioexpertnetwork.com/projects/myosafe-innovations/ | alta 2026-12-11 | revisado 2026-12-11 | https://startupshub.catalonia.com/startup/girona/myosafeinn/7153",
+   "notas_publicas": "Shaving seconds off the emergency care pathway | Nota: Myosafe Innovations SL, Comanegre 8, Girona; producto ODISEA, plataforma para la gestion de patologias tiempo-dependientes (infarto, ictus, politrauma, sepsis), lo que cuadra con el pitch y el pais. Spin-off con participacion de centros CERCA (IDIAP, IDIBGI) y la Universitat de Girona; fase pre-seed. No se pudo leer la web oficial: myosafeinn.com devolvio una pagina ajena (contenido de spam), por lo que no hay confirmacion de ano, fundadores ni mercado desde la propia web. Las fichas de MWC/4YFN citadas en busquedas dan 404. El dominio myosafeinn.com que lista Startups Hub Catalonia sirve contenido ajeno: no se registra como web oficial.",
+   "estado": "activa"
+  },
+  {
+   "id": "sagitta-biotech",
+   "nombre": "Sagitta Biotech",
+   "web": "https://sagittabiotech.com/",
+   "pais": "Belgium",
+   "especialidad": "Oncology, Gene Therapy",
+   "tipo_producto": "",
+   "fase": "Prototyping, Preclinical",
+   "madurez": "",
+   "ronda_buscada": "2,000,000€",
+   "capital_cerrado": "",
+   "en_mercado": "no · plataforma de virosomas activos en desarrollo; vacuna tetravalente de gripe como prueba de concepto",
+   "ano_fundacion": "2019",
+   "fundadores": "",
+   "producto_sanitario_regulado": "",
+   "fuentes": "BioExpert · 9 Dec 2026 | https://bioexpertnetwork.com/projects/sagitta-biotech/ | alta 2026-12-11 | revisado 2026-12-11 | https://sagittabiotech.com/ | https://sagittabiotech.com/about-sagitta-biotech/",
+   "notas_publicas": "Delivering genes with measles-derived vectors | Nota: Sede en Lieja (Avenue Pre Aily 10, 4031 Lieja). La web dice que la empresa se constituyo en 2019. No figura ningun fundador: la direccion es Benjamin Damien (CEO) y Helene Gazon (CSO), y el presidente del consejo, Didier Allaer, consta como fundador de Diagenode, no de Sagitta. No se encontraron rondas cerradas; NOSHAQ aparece representado en el consejo (inversor), sin importe.",
+   "estado": "activa"
+  },
+  {
+   "id": "ceres-brain-therapeutics",
+   "nombre": "Ceres Brain Therapeutics",
+   "web": "https://www.ceres-brain.com/",
+   "pais": "France",
+   "especialidad": "Neurology, Pharmacology",
+   "tipo_producto": "",
+   "fase": "Development, Clinical Trial",
+   "madurez": "",
+   "ronda_buscada": "10,000,000€",
+   "capital_cerrado": "Ronda liderada por ANJAC (con Bucephale Finance y Axipiter) €6m (2025-01) · Subvencion i-Lab (Bpifrance) (2020)",
+   "en_mercado": "no · sin producto en mercado; fondos para montar el ensayo fase I first-in-man de CBT101",
+   "ano_fundacion": "2019",
+   "fundadores": "Thomas Joudinaud (fundador, presidente y CEO) · https://www.linkedin.com/in/thomas-joudinaud-b4242311; Henri Benech (fundador, director general y COO) · https://www.linkedin.com/in/henri-b%C3%A9nech-727b576; Aloise Mabondzo (fundador y asesor cientifico jefe) · https://www.linkedin.com/in/alo%C3%AFse-mabondzo-8b839968",
+   "producto_sanitario_regulado": "",
+   "fuentes": "BioExpert · 10 Dec 2026 | https://bioexpertnetwork.com/projects/ceres-brain-therapeutics/ | alta 2026-12-11 | revisado 2026-12-11 | https://www.ceres-brain.com/ | https://www.ceres-brain.com/teams | https://european-biotechnology.com/latest-news/ceres-brain-therapeutics-announces-e6m-financing/ | https://www.ceres-brain.com/investors-awards",
+   "notas_publicas": "Energizing neurons with intranasal creatine | Nota: Spin-off del CEA, sede en el Paris Brain Institute (ICM). La ronda de 6 M€ se cerro en octubre (anunciada en enero de 2025) segun European Biotechnology; la propia web no da importes. El CEA fecha la fundacion en 2019, igual que la web.",
    "estado": "activa"
   }
  ]

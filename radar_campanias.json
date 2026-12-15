@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-15",
  "campanias": [
   {
    "id": "amadix",
@@ -80,6 +80,16 @@
    "digital": "",
    "enlace": "",
    "fuentes": "Capital Cell · 23 jun"
+  },
+  {
+   "id": "detera",
+   "nombre": "Detera",
+   "fecha": "7 y 10 Dec 2026",
+   "ronda": "Pre-seed 500.000 € (mínimo 1.000 €); compromiso de ≥150.000 € de Investessor y 80.000 € de accionistas actuales",
+   "resumen": "DTR8, tratamiento first-in-class para la glomerulonefritis crescéntica (enfermedad renal autoinmune rara); 15 años de investigación en Inserm",
+   "digital": "",
+   "enlace": "https://capitalcell.com/campaign/detera-therapeutics/",
+   "fuentes": "Capital Cell · 7 y 10 Dec 2026"
   }
  ]
 }
